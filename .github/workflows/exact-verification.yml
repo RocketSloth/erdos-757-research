@@ -31,3 +31,30 @@ jobs:
         run: python3 -I -B scripts/test_recovery_replay_portability.py
       - name: TOL2 scope counterexample
         run: python3 -I -B scripts/check_tol2_scope.py
+      - name: RS-0004 EXT14 labeled census and incidence capacity
+        run: |
+          python3 -I -B scripts/record_rs0004_replay.py --check audits/phase28-rs0004
+          python3 -I -B scripts/check_rs0004_capacity.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-capacity.jsonl"
+          diff -u audits/phase28-rs0004/capacity.jsonl "$RUNNER_TEMP/rs0004-capacity.jsonl"
+          python3 -I -B scripts/check_rs0004_followup.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-followup.jsonl"
+          diff -u audits/phase28-rs0004/followup.jsonl "$RUNNER_TEMP/rs0004-followup.jsonl"
+          python3 -I -B scripts/check_rs0004_extended_interfaces.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-extended.jsonl"
+          diff -u audits/phase28-rs0004/extended.jsonl "$RUNNER_TEMP/rs0004-extended.jsonl"
+          python3 -I -B scripts/check_rs0004_rank2.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-rank2.jsonl"
+          diff -u audits/phase28-rs0004/rank2.jsonl "$RUNNER_TEMP/rs0004-rank2.jsonl"
+          python3 -I -B scripts/replay_rs0004_tree_cross.py 3
+          python3 -I -B scripts/replay_rs0004_tree_cross.py 4
+          python3 -I -B scripts/check_rs0004_cross_pattern.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"
+          diff -u audits/phase28-rs0004/cross-pattern.jsonl "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"
+          python3 -I -B scripts/check_rs0004_core_tree_low_ranks.py audits/recovery-2026-12-04/rs0002-full.stdout.txt > "$RUNNER_TEMP/rs0004-core-tree-low-ranks.jsonl"
+          diff -u audits/phase28-rs0004/core-tree-low-ranks.jsonl "$RUNNER_TEMP/rs0004-core-tree-low-ranks.jsonl"
+      - name: RS-0004 CORE8 with both rank-three trees
+        run: python3 -I -B scripts/replay_rs0004_core_tree_rank3.py
+      - name: RS-0004 CORE8 with all three rank-four trees
+        run: python3 -I -B scripts/replay_rs0004_core_tree_rank4.py
+      - name: RS-0004 scoped mixed charge premises
+        run: |
+          python3 -I -B scripts/check_rs0004_mixed_charge.py audits/phase28-rs0004 audits/recovery-2026-12-04/rs0002-full.stdout.txt > "$RUNNER_TEMP/rs0004-mixed-charge.jsonl"
+          diff -u audits/phase28-rs0004/mixed-charge.jsonl "$RUNNER_TEMP/rs0004-mixed-charge.jsonl"
+      - name: RS-0004 EXT14 pair coexistence
+        run: python3 -I -B scripts/replay_rs0004_ext14_pairs.py

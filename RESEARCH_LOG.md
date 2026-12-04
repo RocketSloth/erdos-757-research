@@ -1,5 +1,15 @@
 # Research log — Erdős #757 (store)
 
+## 2026-12-04 (America/Chicago) — Phase XXVIII / RS-0004
+
+- Pinned base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`, verified in the existing Medium desktop seat. Five labeled one-center censuses plus separate claw arithmetic exclusion and slot packing.
+- EXT14 alone has 67 obstructed rows; 48 pass all filters and have exact integer realizations. A two-center exact integer host attains the scoped EXT14 incidence cap of two.
+- Review candidate only. The exact Hall interface scope, commands, full output and hashes, failed shortcuts and next bounded task are in the [RS-0004 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+- Follow-on: all eight pinned saturated-tree templates pass the single-vertex and two-free-pair tests. An exact connected integer host attains 18 individually obstructed centers touching one EXT14 when isolated endpoints are permitted. See the [extended interface handoff](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md) for proof, input/output hashes and scope. Next: exact EXT14–rank-2 census, then revisit the projected capacity.
+- Rank-two batch: 239 obstructed rows among 5,010,463 disjoint triples; no cross survivor. Rank two can be added to the scoped cap of two; 16 internal tree arithmetic rows remain budget-undecided. [Proof, exact evidence, and rank-three next step](docs/phase-reports/RS-0004_RANK2_HANDOFF.md).
+- Rank-three/four batches: 185,343,846 labeled cross triples across five templates; 492 obstructions, all centered \(F_7\) between one EXT14 pendant and one tree block. The scoped cap of two survives across all eight nonisolated saturated-tree types. [Evidence, completeness and CORE8 next step](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md).
+- CORE8 follow-on: exact agreement with the pinned one-edge table, followed by 59 rank-one obstructions among 95,737 disjoint triples; none spans both components. [Scope and next step](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md).
+
 ## 2026-12-03 (America/Chicago) — Phase XXV
 
 Worker `bc-15f98315-6b38-569e-bffc-05d95d454270` (OL-92).

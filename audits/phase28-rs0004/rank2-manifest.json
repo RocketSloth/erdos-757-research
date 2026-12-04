@@ -1,0 +1,48 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_rank2.py",
+    "audits/phase28-rs0004"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources": {
+    "audits/phase28-rs0004/direct.jsonl": {
+      "lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481",
+      "raw": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    "audits/phase28-rs0004/mixed.jsonl": {
+      "lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb",
+      "raw": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb"
+    },
+    "scripts/audit_rs0002_core8.py": {
+      "lf": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    "scripts/check_rs0004_capacity.py": {
+      "lf": "f62971afb4bf5b29403d6f42b1c50f2c8613b57ab0c36a417d9fe11fcd7d33ba",
+      "raw": "4f2cb18acf5c863178ad5b6deb6a066c44fda409feb0a8d580e85c4a6b307335"
+    },
+    "scripts/check_rs0004_rank2.py": {
+      "lf": "b574792793ceafba933e8677d83a73fb0b330c2bb8276dce59be61765f2eaabe",
+      "raw": "3216b9995daceb27a5323d639e300f116f7c0e28f572313ed2441c1d4477fefc"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+    "raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f"
+  }
+}

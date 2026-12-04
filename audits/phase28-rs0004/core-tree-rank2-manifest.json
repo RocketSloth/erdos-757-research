@@ -1,0 +1,47 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_core_tree_rank2.py"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/core-tree-low-ranks.jsonl": {
+      "lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0",
+      "raw": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0"
+    },
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+      "lf": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+      "raw": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450"
+    },
+    "scripts/check_rs0004_core_tree_rank2.py": {
+      "lf": "32fe6fd6c0d21cf0b55a9a39b08296ae3b5b1fdf6efab3a7754a01583c98db4a",
+      "raw": "13ed7eb8bc6a68103e22472df1caa78afe04fe9ca37f5931dc4e7415e48cf08a"
+    },
+    "scripts/check_rs0004_tree_cross.py": {
+      "lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10",
+      "raw": "b7454b45b07d35802e9555a541bf7f037bb2a35ba9e9757b950c20fc36397af7"
+    },
+    "scripts/replay_rs0004_core_tree_rank2.py": {
+      "lf": "28c51ad9c6d75e20e9d7517e9ddfd4f39c7633315bcb768471ae02cacc71522c",
+      "raw": "96e81dd9308b18057b858f7f3dc0488a7c26da4af4dc86ecce622fff1c788e34"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597",
+    "raw": "cd55509aa0be6dca456b6fbeccb1318d05f60e8bc99dc07c5319be19d9fe2ccc"
+  }
+}

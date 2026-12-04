@@ -1,5 +1,14 @@
 # Research queue — active recovery ledger
 
+## Phase XXVIII live assignments (supersedes pre-merge status below)
+
+PR #12 merged; exact launch base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
+
+- [RS-0003 / #9](https://github.com/RocketSloth/erdos-757-research/issues/9): latest submitted forced-cover/spoke-forcing batch in [PR #13](https://github.com/RocketSloth/erdos-757-research/pull/13) at `fdbb1a85d33d4f40651deadeeda298c18d7c5d33`; distinct review pending. No new High research claim here.
+- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): CORE8/tree ranks 0–4 submitted through `79e39f8dc7502ca3a5ec708995ef56ad362a6e38` in [PR #15](https://github.com/RocketSloth/erdos-757-research/pull/15). The [scoped mixed charge](docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md) consumes, but does not rerun or independently audit, those inputs. Next bounded step: test pair-level coexistence of admissible EXT14 internal/cross patterns. Audit pins and live seat status are tracked in the issue.
+
+Both assignments remain open. No Phase XXIX launch or merge is authorized here.
+
 GitHub issues are the live assignment register. IDs are preserved, including already-used IDs in governance PR #4.
 This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 

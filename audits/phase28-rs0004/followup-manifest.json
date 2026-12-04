@@ -1,0 +1,44 @@
+{
+  "capacity": {
+    "argv_after_python": [
+      "-I",
+      "-B",
+      "scripts/check_rs0004_capacity.py",
+      "audits/phase28-rs0004"
+    ],
+    "exit": 0,
+    "source": {
+      "lf": "f62971afb4bf5b29403d6f42b1c50f2c8613b57ab0c36a417d9fe11fcd7d33ba",
+      "raw": "4f2cb18acf5c863178ad5b6deb6a066c44fda409feb0a8d580e85c4a6b307335"
+    },
+    "stderr": {
+      "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "lf": "3cabad1c134ededcd59a119010cadc3bf3bef14e4ad0c700b183267af55fcc7c",
+      "raw": "c78047f44d9a718e08f8984047c3bee7ece70c63e9fd81b4b0eeb123c9292c5b"
+    }
+  },
+  "followup": {
+    "argv_after_python": [
+      "-I",
+      "-B",
+      "scripts/check_rs0004_followup.py",
+      "audits/phase28-rs0004"
+    ],
+    "exit": 0,
+    "source": {
+      "lf": "961600cb822961fa3fd6aeb0fe238b17c1a652cf0f904f4e886e586e1a3017d5",
+      "raw": "0d15fbbbbd0518f4924fc55abde60b0232751b5ae540700e216d5f9ea28841f4"
+    },
+    "stderr": {
+      "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "lf": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01",
+      "raw": "daae093aac09883662c1a44a8d15b34c071e0826cd6795b4c3cb4b65e6a86b29"
+    }
+  }
+}

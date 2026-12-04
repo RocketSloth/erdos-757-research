@@ -5,6 +5,41 @@ Evidence revision: PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd`, using exact
 Audit context: Codex coordinator plus one inherited-context audit agent. This is AI auditing,
 with independent code implementations where specified, not independent human review or formal verification.
 
+Phase XXVIII candidate claims RS-0004-E1–E4 are classified and scoped in the
+[EXT14 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+The cap requires exactly the stated endpoint component family; RS-C0014's
+unrestricted mixed obligations remain open.
+RS-0004-E5–E6 cover the [extended Hall interface and the isolated-endpoint sharp example](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md);
+they do not extend the cap of two to the larger tree interfaces.
+RS-0004-E7 [adds the rank-two tree only](docs/phase-reports/RS-0004_RANK2_HANDOFF.md),
+by excluding all admissible EXT14–rank-two cross obstructions.
+RS-0004-E8–E10 [add the rank-three and rank-four trees](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md):
+finite labeled cross classifications and the consequent scoped EXT14 cap of two,
+pending independent review. This does not cover isolated endpoints or joint recovery.
+RS-0004-E11 is the finite [CORE8 low-rank check](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md):
+no mixed cross obstructions at ranks zero and one.
+RS-0004-E12 is the finite [CORE8 rank-two check](docs/phase-reports/RS-0004_CORE_TREE_RANK2_HANDOFF.md):
+no mixed cross obstructions among 917,508 labeled cross triples; 64
+tree-internal rows pass combinatorial filters but were not tested
+arithmetically in the new hosts. Higher ranks, isolated endpoints and
+joint recovery remain outside scope.
+RS-0004-E13 is the finite [CORE8 rank-three check](docs/phase-reports/RS-0004_CORE_TREE_RANK3_HANDOFF.md):
+no mixed cross obstructions among 4,497,534 labeled cross triples
+for either representative; internal arithmetic is not covered.
+RS-0004-E14 is the finite [CORE8 rank-four check](docs/phase-reports/RS-0004_CORE_TREE_RANK4_HANDOFF.md):
+no mixed cross obstructions among 15,185,418 labeled cross triples per
+representative, before filtering. Internal arithmetic, mixed charging
+and joint recovery are outside scope.
+RS-0004-E15 is the conditional [mixed individual-obstruction charge](docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md).
+It uses the nonisolated endpoint family, exact finite inputs, and corrected TOL2;
+the composite proof and latest finite inputs still need distinct review.
+No global shared-cover conclusion follows.
+The [EXT14 pair handoff](docs/phase-reports/RS-0004_EXT14_PAIRS_HANDOFF.md)
+records E16 (finite: 16 internal/cross survivors per other-component type)
+and E17 (conditional on E15's scope and one-center inputs: each EXT14
+touches at most one cross obstruction, so \(y+2z\le e\)).
+No mixed two-center arithmetic realization is claimed.
+
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
 | RS-C0001 | Every real (4,5)-set has a Sidon subset of density at least 9/17. | General mathematical proof in external literature; historically reproduced by project; primary statement/derivation checked this recovery, not a new full audit of Henning–Yeo. |

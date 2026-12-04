@@ -1,0 +1,36 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_extended_interfaces.py",
+    "audits/phase28-rs0004"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources": {
+    "audits/phase28-rs0004/direct.jsonl": {
+      "lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481",
+      "raw": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    "scripts/check_rs0004_extended_interfaces.py": {
+      "lf": "84460b4afe0f6ec16e61e76c5e9379ecb98186bce3d67b170be6d92e3b964fc4",
+      "raw": "9159c9c0d6e9ef563de8cc105928f545285ee6b710786b77699677dee363062e"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "5578ad9931e2293a731146b329b33a445212af8e195d716aa585dc07ed4e70b2",
+    "raw": "80eb2969febd476fbc4977b11cc5e96e6ecbfb440c02a6eed6b870d98cf40269"
+  }
+}

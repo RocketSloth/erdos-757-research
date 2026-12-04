@@ -1,0 +1,63 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "runs": {
+    "path": {
+      "argv_after_python": [
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank3.py",
+        "--emit",
+        "path"
+      ],
+      "exit": 0,
+      "stderr": {
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "lf": "8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e",
+        "raw": "6418ce2045e15c91ca73624ac65154386e6f03f3b6e508b6fb24436bb48ead42"
+      }
+    },
+    "star": {
+      "argv_after_python": [
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank3.py",
+        "--emit",
+        "star"
+      ],
+      "exit": 0,
+      "stderr": {
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "lf": "d87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346",
+        "raw": "29e7116498c593e0a33c3a63f9d7a79844bf97df58e52dea8c54607f71cba13b"
+      }
+    }
+  },
+  "sources": {
+    "scripts/check_rs0004_core_tree_rank2.py": {
+      "lf": "32fe6fd6c0d21cf0b55a9a39b08296ae3b5b1fdf6efab3a7754a01583c98db4a",
+      "raw": "13ed7eb8bc6a68103e22472df1caa78afe04fe9ca37f5931dc4e7415e48cf08a"
+    },
+    "scripts/check_rs0004_tree_cross.py": {
+      "lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10",
+      "raw": "b7454b45b07d35802e9555a541bf7f037bb2a35ba9e9757b950c20fc36397af7"
+    },
+    "scripts/replay_rs0004_core_tree_rank3.py": {
+      "lf": "a1b732dc6c6c74ce981759ed070f23847496b303175a323152f2e10b52d73f6e",
+      "raw": "e998d03fc78cf0de39457ed155631689feb075e9d6281aaf94a7a0ac7fad4b6c"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  }
+}

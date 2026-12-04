@@ -5,6 +5,15 @@
 
 This candidate does not resolve the review threads on PR #1, and it does not prove a new universal bound. The constant \(5/9\) remains the research target, not a theorem.
 
+## Phase XXVIII review candidates
+
+The Phase XXVII reconciliation merged through [PR #12](https://github.com/RocketSloth/erdos-757-research/pull/12).
+The [RS-0004 initial handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md) gives exact EXT14 obstruction counts,
+integer certificates and a sharp local cap of two under its listed component and host hypotheses.
+It does not establish mixed GOL1 or any form of simultaneous recovery.
+[RS-0003](https://github.com/RocketSloth/erdos-757-research/pull/13) is submitted, with independent audit pending.
+Historical Phase XXVII candidate language below is preserved as provenance.
+
 ## Active corrections
 
 ### RS-0001 — incidence trees
