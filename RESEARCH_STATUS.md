@@ -67,3 +67,7 @@ Mixed GOL1, EXT14 ports, mixed simultaneous recovery, and a universal weighted i
 |---|---|
 | Public starred lower | \(9001/17000\) — do not call invalid |
 | Best unconditional | \(9/17\) |
+
+## Recovery audit — December 4, 2026
+
+This branch adds an AI mathematical/computational audit of exact PR8/PR6/PR5 revisions. See RESEARCH_STATE.md and CLAIMS.md. Both repairs reproduced, including independent code for tree enumeration/witnesses and CORE8 finite counts/certificates; original PR1 threads stay open. Accepted main remains scaffold; no PR merged. Historical baseline wording is not a fresh full reproduction of all literature dependencies. No universal gain or formal/human certificate.

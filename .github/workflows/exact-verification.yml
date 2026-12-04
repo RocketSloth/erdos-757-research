@@ -23,3 +23,7 @@ jobs:
         run: python3 -I -B scripts/audit_rs0002_core8.py
       - name: RS-0002 combinatorial audit
         run: python3 -I -B scripts/audit_rs0002_core8.py --combinatorial-only
+      - name: Independently implemented recovery checks
+        run: |
+          python3 -I -B scripts/independent_phase27_incidence.py
+          python3 -I -B scripts/independent_phase27_core8.py --witness-json audits/recovery-2026-12-04/rs0002-full.stdout.txt

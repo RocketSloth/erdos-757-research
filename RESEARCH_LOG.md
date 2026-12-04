@@ -153,3 +153,7 @@ Worker `bc-dc975ea2-230a-532b-936c-c2001a607044` (OL-83).
 - Phase XV: `docs/phase15-session-report.md` — EX1/EX2, QI, MR, FS, universal toolkit obstruction.
 - Phase XIV: `docs/phase14-session-report.md` — grouping ≡ τ, MD, residual matching, \(S_K\) census.
 - Phases VIII–XIII: `docs/phase8-session-report.md` … `docs/phase13-session-report.md`.
+
+## 2026-12-04 — Master recovery (RS-REC-A/B/C/D)
+
+Refreshed all public branches, PRs, issues, review threads and CI. Found existing PR8 candidate 3365edd2dda8445b60376f3c76df69041c1fdacd and unlaunched issues9/10; preserved their IDs. Read/inspected exact PR6/5 sources, replayed full verifiers, independently reproduced tree census/witnesses and CORE8 census/integer certificates. Added scoped AI audit, persistent state/claims/queue/reproduction/handoff records and self-contained recovery report. Original submissions/certificates preserved. Two seats maximum used; no Phase XXVIII launch, merge, self-approval, outside contact or new universal bound. Evidence and limitations: audits/recovery-2026-12-04/; session inventory docs/master-recovery-session-report.md.

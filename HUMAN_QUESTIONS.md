@@ -24,3 +24,7 @@ Questions worth a human mathematician’s attention. Updated Phase XXVI (2026-12
 ## Not asked of humans (agent-closed)
 
 - Verbatim 104 run; tree census 1/1/2/3; TCP2 extension audit; CLAW9 19/24/372/44/12/32; ECP1 delete-789; Ass10 algebraic identity checks; unrealizability proof for (8,1,2,5,3).
+
+## Recovery supersession — December 4, 2026
+
+The historical resolved list above is not the current classification. P1/P2 repairs passed scoped AI audits and exact replays; ECP1, mixed GOL1 and mixed simultaneous recovery remain open. Tree counts are 1/1/1/2/3 in ranks0–4. CORE8 counts depend on centered/full-host/hereditary filter. Independent human mathematical review remains outstanding; no outside contact was initiated. See CLAIMS.md and QUEUE.md.

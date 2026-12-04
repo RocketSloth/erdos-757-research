@@ -81,3 +81,7 @@ Optional geometry HTML under `media/` may need Plotly if you regenerate visualiz
 ## Publication policy
 
 This repository is public. Only material cleared for public release should be committed. Cite prior work, distinguish evidence from proof, retain corrections, and do not claim priority without independent verification.
+
+## Master recovery handoff
+
+The Phase XXVII recovery audit, exact evidence and current classifications are in [RESEARCH_STATE.md](RESEARCH_STATE.md), [CLAIMS.md](CLAIMS.md), [QUEUE.md](QUEUE.md), [REPRODUCIBILITY.md](REPRODUCIBILITY.md), and the [self-contained MASTER RESEARCH RECOVERY REPORT](audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md). Start a fresh session with [HANDOFF.md](HANDOFF.md). Original phase submissions remain unchanged; mixed GOL1/EXT14/recovery are open.

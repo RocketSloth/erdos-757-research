@@ -98,3 +98,7 @@ HS Thm3(5) / CM1 / XVIII disconnect / t∈{1,2} ban ──► preserved
 - Phase XXV: `data/certificates/phase25-ass1-ass2.json`, `phase25-ass3-core8.json`, `phase25-ass4-ass10.json`
 - Phase XXIV: `data/certificates/phase24-*.json`
 - Phase XXIII: `data/certificates/phase23-*.json`
+
+## Recovery evidence — December 4, 2026
+
+The active Phase XXVII claims above have been AI-audited and their exact verifiers replayed; independent tree/CORE8 checks are recorded in CLAIMS.md and REPRODUCIBILITY.md. This audit does not re-establish ECP1, mixed GOL1, CSR1 for arbitrary residuals, compensation or a universal weighted inequality. Primary Haxell–Scott Theorem3 statements were checked at https://arxiv.org/pdf/1406.7227, p3; external proofs are dependencies, not Lean-certified here.

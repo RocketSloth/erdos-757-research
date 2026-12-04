@@ -1,0 +1,20 @@
+{
+  "submitted_git_blob_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+  "integration_git_blob_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+  "working_file_sha256": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33",
+  "working_file_LF_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+  "artifacts": {
+    "independent-output.txt": {
+      "raw_sha256": "7ceca88414f2e594f94476a6d4243df6cc167ac97ad2e3a2e0dc7f580270dbdb",
+      "LF_sha256": "3e54c84644c5b426d9cb4cf184b9169a4a4e653616ce41932b93a39baf366aab"
+    },
+    "independent_incidence.py": {
+      "raw_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d",
+      "LF_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d"
+    },
+    "original-verifier-output.txt": {
+      "raw_sha256": "1c4c2ead1f6fce107ef5e7ababce5ffca87fb759c371ea50eff45e7be9312147",
+      "LF_sha256": "8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035"
+    }
+  }
+}
