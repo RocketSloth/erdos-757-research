@@ -110,3 +110,7 @@ The preserved original TOL2 last-sentence corollary counting all obstructed tree
 ## Phase XXVIII initial dependency update
 
 RS0003 exact cover-excess and accounting identities have elementary proofs plus separate AI audit. Two exact arithmetic fixtures falsify pairwise-only center compatibility and minimum-cover-only exact-saving shortcuts in their explicit domains. They do not settle mixed assignment-state graph bounds or weighted closure. EXT14 interfaces still depend on RS0004. Evidence: docs/phase-reports/RS-0003_INITIAL_HANDOFF.md, independent_rs0003_routed_cost.py and audits/phase28-rs0003/.
+
+## Phase XXVIII audited interface input
+
+PR16 checks E1-E7 at aeb52fa; PR17 checks E8-E11 at79e39f8. The higher nonisolated EXT14 cap follows from the earlier localization and unchanged34-support relaxation plus absence of admissible higher-rank cross rows. Source completeness and independent checks have distinct coverage, documented in PR17. CORE8 higher-rank E12-E14, E15 mixed charging, E16/E17 coexistence and later PR13 global cost/short-loss premises still need separate exact-head audit; no circular dependence or universal promotion is permitted.

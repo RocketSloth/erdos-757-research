@@ -43,3 +43,11 @@ successful pinned CORE8/one-edge control. This later source is not covered by
 the aeb52fa independent audit. The recorded next task is CORE8/rank2 after
 validating eight-vertex-left local masks against the low-rank controls.
 All four CI jobs on the independent audit PR16 head3eb967b passed.
+
+## Second hourly continuation
+
+Main remains7ff8dae. PR13 advanced to1d760097 and PR15 to817c171f; their later batches are submitted, not covered by old audits. Existing desktop Sol Medium was observed directly, reconciled the background records and saved E15 at3881500. Background footers did not attest actual models/current activity; additional desktop research was withheld after that bounded batch while the coordinator completed its audit. No extra worker, silent model substitution or spending occurred.
+
+PR17 at06ab9e57439cbc676a6576cb7d09bd0cb59f27bc supplies the independent E8-E11 audit of source79e39f8. Four pinned original replay groups pass on Python3.12.16. Separate code independently counts185,343,846 cross triples, checks492 patterns and exhausts full global-cover products for one rank3 and one rank4 representative;7,220 positive/negative Hall controls agree. Exact source/output/version/command/hash records and coverage limits are retained. Other representatives rely on fully inspected/replayed source completeness and reviewed equivalence. E12-E17 and later PR13 proofs are outside the audit; no human/formal validation or global closure is claimed.
+
+Next: audit the exact CORE8 higher-rank/E15/E16-E17 source and later PR13 costs separately, refresh actual worker capacity before dispatch, and retain all16 undecided internal arithmetic rows. GitHub issues preserve status histories and audit boundaries.
