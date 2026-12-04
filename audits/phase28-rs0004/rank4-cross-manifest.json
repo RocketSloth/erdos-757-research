@@ -1,0 +1,57 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_tree_cross.py",
+    "audits/phase28-rs0004",
+    "4"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/direct.jsonl": {
+      "lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481",
+      "raw": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    "audits/phase28-rs0004/mixed.jsonl": {
+      "lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb",
+      "raw": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb"
+    },
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    "audits/phase28-rs0004/rank3-cross.jsonl": {
+      "lf": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094",
+      "raw": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094"
+    },
+    "scripts/check_rs0004_capacity.py": {
+      "lf": "f62971afb4bf5b29403d6f42b1c50f2c8613b57ab0c36a417d9fe11fcd7d33ba",
+      "raw": "4f2cb18acf5c863178ad5b6deb6a066c44fda409feb0a8d580e85c4a6b307335"
+    },
+    "scripts/check_rs0004_tree_cross.py": {
+      "lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10",
+      "raw": "b7454b45b07d35802e9555a541bf7f037bb2a35ba9e9757b950c20fc36397af7"
+    },
+    "scripts/replay_rs0004_tree_cross.py": {
+      "lf": "2ede078c7a3a21baf28de2b10ea903710d429be43f0d015567aadd172af10779",
+      "raw": "72574074bb08c25ac733e04a01d245579a13e9605761b42e53a3cf417b1d1cb7"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65",
+    "raw": "96c0fdc2b0259bfd677f206778e2e80c93bb3a0671e2f891ced631554223400e"
+  }
+}

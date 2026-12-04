@@ -1,0 +1,36 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_cross_pattern.py",
+    "audits/phase28-rs0004"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    "audits/phase28-rs0004/rank3-cross.jsonl": {
+      "lf": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094",
+      "raw": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094"
+    },
+    "audits/phase28-rs0004/rank4-cross.jsonl": {
+      "lf": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65",
+      "raw": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65"
+    },
+    "scripts/check_rs0004_cross_pattern.py": {
+      "lf": "ebc20d9da653c0e19b93064969e70802fe4ddf17e4b2625845fa8f7a19318afd",
+      "raw": "81ac1e7e4fa6fcd7c53d570a7ac7d5d34a7248d97cf8171a47f327a2ad6a1f1a"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "d751aa5cb9c0cd2888f85f5857838a7628daa078d7a5cf709446d6112ccc2006",
+    "raw": "44aac4a7f04ce6af1f5b8ab82e94f2d1fe602d11414098150633c7ba14b22ae3"
+  }
+}

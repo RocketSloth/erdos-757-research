@@ -5,7 +5,7 @@
 PR #12 merged; exact launch base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
 
 - [RS-0003 / #9](https://github.com/RocketSloth/erdos-757-research/issues/9): submitted in [PR #13](https://github.com/RocketSloth/erdos-757-research/pull/13) at `9c430fb8e453303418c9a45d2294789ccd663c15`; open, independent audit pending. Do not duplicate the active audit.
-- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): initial census, scoped capacity, [extended interfaces](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md) and [rank-two census](docs/phase-reports/RS-0004_RANK2_HANDOFF.md) submitted in [PR #15](https://github.com/RocketSloth/erdos-757-research/pull/15). Exact review status and head are tracked on GitHub. Next bounded batch: classify cross attachments with both rank-three trees, then revisit the projected capacity.
+- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): EXT14 census, including the [rank-three/four cross classification](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md) and scoped capacity, submitted in [PR #15](https://github.com/RocketSloth/erdos-757-research/pull/15). Exact review status and head are tracked on GitHub. Next bounded batch: CORE8–rank-one cross classification, validating against the pinned CORE8+one-edge table first.
 
 Both assignments remain open. No Phase XXIX launch or merge is authorized here.
 

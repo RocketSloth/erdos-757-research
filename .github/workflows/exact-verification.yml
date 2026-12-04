@@ -42,3 +42,7 @@ jobs:
           diff -u audits/phase28-rs0004/extended.jsonl "$RUNNER_TEMP/rs0004-extended.jsonl"
           python3 -I -B scripts/check_rs0004_rank2.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-rank2.jsonl"
           diff -u audits/phase28-rs0004/rank2.jsonl "$RUNNER_TEMP/rs0004-rank2.jsonl"
+          python3 -I -B scripts/replay_rs0004_tree_cross.py 3
+          python3 -I -B scripts/replay_rs0004_tree_cross.py 4
+          python3 -I -B scripts/check_rs0004_cross_pattern.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"
+          diff -u audits/phase28-rs0004/cross-pattern.jsonl "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"

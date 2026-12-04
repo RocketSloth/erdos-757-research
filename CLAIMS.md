@@ -13,6 +13,9 @@ RS-0004-E5–E6 cover the [extended Hall interface and the isolated-endpoint sha
 they do not extend the cap of two to the larger tree interfaces.
 RS-0004-E7 [adds the rank-two tree only](docs/phase-reports/RS-0004_RANK2_HANDOFF.md),
 by excluding all admissible EXT14–rank-two cross obstructions.
+RS-0004-E8–E10 [add the rank-three and rank-four trees](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md):
+finite labeled cross classifications and the consequent scoped EXT14 cap of two,
+pending independent review. This does not cover isolated endpoints or joint recovery.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
