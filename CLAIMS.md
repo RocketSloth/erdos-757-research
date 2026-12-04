@@ -17,7 +17,12 @@ RS-0004-E8–E10 [add the rank-three and rank-four trees](docs/phase-reports/RS-
 finite labeled cross classifications and the consequent scoped EXT14 cap of two,
 pending independent review. This does not cover isolated endpoints or joint recovery.
 RS-0004-E11 is the finite [CORE8 low-rank check](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md):
-no mixed cross obstructions at ranks zero and one; larger ranks remain open.
+no mixed cross obstructions at ranks zero and one.
+RS-0004-E12 is the finite [CORE8 rank-two check](docs/phase-reports/RS-0004_CORE_TREE_RANK2_HANDOFF.md):
+no mixed cross obstructions among 917,508 labeled cross triples; 64
+tree-internal rows pass combinatorial filters but were not tested
+arithmetically in the new hosts. Higher ranks, isolated endpoints and
+joint recovery remain outside scope.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
