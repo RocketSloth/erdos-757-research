@@ -3,6 +3,8 @@
 Independent of OPL. Exact rational arithmetic only.  
 **Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
 
+**RS-0002 correction:** [Exact CORE8 audit](docs/rs-0002-core8-audit.md) supersedes the centered-F7 counts and XXV matching argument below. For the pure CORE8 reduction: exact census + hereditary edge bound + degree-3 capacity at vertex 4 imply a matching on the **components**; disjoint witness demands give \(k\ge(t-b)/25\); \(m\le n\) then yields the existing conditional \(252/475\). This audits the CORE8–CORE8 term, not the entire mixed GOL1 claim. The earlier entries are retained as phase history.
+
 ## Phase XXVI (new)
 
 ```

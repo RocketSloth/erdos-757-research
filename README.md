@@ -42,9 +42,11 @@ python3 scripts/verify_phase26_integrity_tcp_tol.py
 # Phase XXVI ECP/GOL / recovery identity
 python3 scripts/verify_phase26_ecp_gol_recovery.py
 
+# RS-0002 exact CORE8 census and arithmetic audit (supersedes the XXIV/XXV census)
+python3 scripts/audit_rs0002_core8.py
+
 # Earlier phases (examples)
 python3 scripts/verify_phase25_ass1_ass2.py
-python3 scripts/verify_phase25_ass3_core8.py
 ```
 
 Most verifiers write or refresh JSON under `data/certificates/` using paths relative to the repo root (`Path(__file__).resolve().parents[1]`). They assert exact rational identities and finite censuses; a clean exit (and printed PASS / ESTABLISHED summaries) means the check succeeded.

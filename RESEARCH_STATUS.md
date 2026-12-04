@@ -15,6 +15,8 @@
 | Conditional CSR2 \(17/32\) | `ESTABLISHED—CONDITIONAL` (not universal) |
 | Conditional CORE8 matching \(252/475\) | `ESTABLISHED—CONDITIONAL` (not universal) |
 
+RS-0002 superseding audit (pending independent review): [exact CORE8 census and hypotheses for \(252/475\)](docs/rs-0002-core8-audit.md). The centered \(F_7\) counts are 6 and 12; the full hereditary host check leaves exactly four local cross-core patterns. \(252/475\) remains conditional on the pure CORE8 reduction and the stated host hypotheses.
+
 ## Completion
 
 | Tier | Status |
