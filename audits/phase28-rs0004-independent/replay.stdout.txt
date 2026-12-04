@@ -1,0 +1,6 @@
+ext 18083 67 {'integer': 48}
+ext-edge 95729 79 {'integer': 48}
+ext-core 643734 86 {'integer': 52}
+ext-ext 3762400 162 {'integer': 100}
+ext-claw 956045 147 {'integer': 72, 'undecided': 8}
+RS-0004 REPLAY PASS
