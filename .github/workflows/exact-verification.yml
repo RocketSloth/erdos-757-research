@@ -56,3 +56,5 @@ jobs:
         run: |
           python3 -I -B scripts/check_rs0004_mixed_charge.py audits/phase28-rs0004 audits/recovery-2026-12-04/rs0002-full.stdout.txt > "$RUNNER_TEMP/rs0004-mixed-charge.jsonl"
           diff -u audits/phase28-rs0004/mixed-charge.jsonl "$RUNNER_TEMP/rs0004-mixed-charge.jsonl"
+      - name: RS-0004 EXT14 pair coexistence
+        run: python3 -I -B scripts/replay_rs0004_ext14_pairs.py

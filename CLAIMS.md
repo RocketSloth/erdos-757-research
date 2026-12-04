@@ -34,6 +34,11 @@ RS-0004-E15 is the conditional [mixed individual-obstruction charge](docs/phase-
 It uses the nonisolated endpoint family, exact finite inputs, and corrected TOL2;
 the composite proof and latest finite inputs still need distinct review.
 No global shared-cover conclusion follows.
+The [EXT14 pair handoff](docs/phase-reports/RS-0004_EXT14_PAIRS_HANDOFF.md)
+records E16 (finite: 16 internal/cross survivors per other-component type)
+and E17 (conditional on E15's scope and one-center inputs: each EXT14
+touches at most one cross obstruction, so \(y+2z\le e\)).
+No mixed two-center arithmetic realization is claimed.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
