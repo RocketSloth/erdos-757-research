@@ -161,3 +161,7 @@ Refreshed all public branches, PRs, issues, review threads and CI. Found existin
 ## Public-release authorization and Cursor review
 
 The owner explicitly cleared public release and work on their behalf after the initial upload gate. Recovery branch publication and a review PR are authorized. Prepared RS-REC-E instructions for the existing waiting Cursor worker; exact SHA assignment and receipt must be recorded publicly. Phase XXVIII stays unlaunched; no automatic merge or own approval.
+
+## 2026-12-04 — RS-REC-F reconciliation portability fix
+
+Corrected PR12 clean-checkout harness defect; direct pinned-byte validation replaces unavailable Git-object lookup. Source-export replay and tamper rejection passed; new regression added to CI. Original verifiers/proofs unchanged. Independent completion and delta review still required. See docs/reconciliation-review-session-report.md.

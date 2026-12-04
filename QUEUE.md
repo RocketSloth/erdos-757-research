@@ -17,3 +17,5 @@ The initialization proposal assigned EXT14 to RS0003 and mixed recovery to RS000
 Research roles: proof development, discovery/falsification, adversarial audit, computation/formal verification. Maximum two concurrent research seats total. This recovery used coordinator + one audit agent; no additional paid workers, Cursor dispatch, scheduling or external contact. Audit roles and shared model/context limits must be disclosed.
 
 RS-REC-E: existing Cursor worker assigned independent clean-checkout review, per docs/cursor-recovery-review-instructions.md. Exact SHA and worker claim must be recorded in the recovery PR; dispatch delivery is not assumed. No Phase XXVIII launch.
+
+RS-REC-F: repair PR12 discussion_r4802070960 on input ead83fe05cdc41caede1dbd791144344720a685d; deliver source-export regression, retained hash gate and updated provenance/docs. Acceptance: all three modes pass without .git; modified source rejected before execution; green CI and independent delta review. Local regression passed; remote/delta review pending. Depends on RS-REC-E for final reconciliation.

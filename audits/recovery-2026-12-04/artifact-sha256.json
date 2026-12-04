@@ -76,11 +76,15 @@
     "LF_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d"
   },
   "scripts/reproduce_phase27_recovery.py": {
-    "raw_sha256": "14396a9a237c3ed51a31b13e234b1d107a16893da6a7b0cbf8bdb312b8f94fb9",
-    "LF_sha256": "14396a9a237c3ed51a31b13e234b1d107a16893da6a7b0cbf8bdb312b8f94fb9"
+    "raw_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a",
+    "LF_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a"
   },
   "scripts/verify_rs0001_incidence_trees.py": {
     "raw_sha256": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33",
     "LF_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0"
+  },
+  "scripts/test_recovery_replay_portability.py": {
+    "raw_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e",
+    "LF_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e"
   }
 }

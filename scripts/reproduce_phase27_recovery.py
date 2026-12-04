@@ -48,11 +48,9 @@ def main():
         if args.core_only and name == "rs0001":
             continue
         revision, source_hash = PINS[relative]
-        blob = subprocess.run(["git", "show", revision + ":" + relative],
-                              cwd=ROOT, capture_output=True, check=True).stdout
         raw = (ROOT / relative).read_bytes()
         normalized = raw.replace(b"\r\n", b"\n")
-        if digest(blob) != source_hash or normalized != blob:
+        if digest(normalized) != source_hash:
             raise RuntimeError("Pinned source mismatch: " + relative)
         command = [sys.executable, "-I", "-B", relative, *extra]
         started = time.time()
@@ -61,7 +59,8 @@ def main():
         (args.output / (name + ".stdout.txt")).write_bytes(stdout)
         (args.output / (name + ".stderr.txt")).write_bytes(result.stderr)
         manifest["inputs"].append({"path": relative, "source_commit": revision,
-                                   "blob_sha256": digest(blob), "raw_sha256": digest(raw)})
+                                   "provenance": "declared source revision; checked by pinned content hash",
+                                   "normalized_sha256": digest(normalized), "raw_sha256": digest(raw)})
         manifest["runs"].append({"name": name, "command": command,
                                  "started_unix": started, "elapsed_seconds": time.time()-started,
                                  "exit_code": result.returncode,

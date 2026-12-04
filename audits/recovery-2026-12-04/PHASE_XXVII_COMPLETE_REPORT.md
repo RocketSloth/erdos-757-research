@@ -6502,11 +6502,9 @@ def main():
         if args.core_only and name == "rs0001":
             continue
         revision, source_hash = PINS[relative]
-        blob = subprocess.run(["git", "show", revision + ":" + relative],
-                              cwd=ROOT, capture_output=True, check=True).stdout
         raw = (ROOT / relative).read_bytes()
         normalized = raw.replace(b"\r\n", b"\n")
-        if digest(blob) != source_hash or normalized != blob:
+        if digest(normalized) != source_hash:
             raise RuntimeError("Pinned source mismatch: " + relative)
         command = [sys.executable, "-I", "-B", relative, *extra]
         started = time.time()
@@ -6515,7 +6513,8 @@ def main():
         (args.output / (name + ".stdout.txt")).write_bytes(stdout)
         (args.output / (name + ".stderr.txt")).write_bytes(result.stderr)
         manifest["inputs"].append({"path": relative, "source_commit": revision,
-                                   "blob_sha256": digest(blob), "raw_sha256": digest(raw)})
+                                   "provenance": "declared source revision; checked by pinned content hash",
+                                   "normalized_sha256": digest(normalized), "raw_sha256": digest(raw)})
         manifest["runs"].append({"name": name, "command": command,
                                  "started_unix": started, "elapsed_seconds": time.time()-started,
                                  "exit_code": result.returncode,
@@ -6618,12 +6617,83 @@ The inventory excludes this report and itself to avoid circular hashes. Source p
     "LF_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d"
   },
   "scripts/reproduce_phase27_recovery.py": {
-    "raw_sha256": "14396a9a237c3ed51a31b13e234b1d107a16893da6a7b0cbf8bdb312b8f94fb9",
-    "LF_sha256": "14396a9a237c3ed51a31b13e234b1d107a16893da6a7b0cbf8bdb312b8f94fb9"
+    "raw_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a",
+    "LF_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a"
   },
   "scripts/verify_rs0001_incidence_trees.py": {
     "raw_sha256": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33",
     "LF_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0"
+  },
+  "scripts/test_recovery_replay_portability.py": {
+    "raw_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e",
+    "LF_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e"
   }
 }
+```
+
+
+## Reconciliation addendum — RS-REC-F source-export portability
+
+# Phase XXVII reconciliation review — December 4, 2026
+
+We found and repaired a real clean-checkout defect while clearing the reconciliation review. The replay harness required historical PR commits that are not ancestors of the recovery branch. It now verifies normalized source bytes directly against the same pinned SHA-256 values, so source exports and shallow checkouts can reproduce the evidence without fetching unrelated objects. Historical source revision IDs remain attribution; the manifest explicitly labels them as declared provenance rather than a newly checked Git-object lookup.
+
+Task RS-REC-F addresses PR12 discussion_r4802070960. The new regression exports only the three needed scripts into a temporary directory with no .git, runs all three modes and checks their historical output digests, then adds controlled modified source and proves the harness rejects it before execution. Python3.12.16, assertions enabled, -I -B; exit0. The original verifier sources, proof reports and mathematical results are unchanged. CI now runs this regression.
+
+Artifacts: scripts/reproduce_phase27_recovery.py, scripts/test_recovery_replay_portability.py, REPRODUCIBILITY.md, audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md and its updated artifact inventory. The combined report explicitly supersedes its earlier harness description while retaining the earlier replay logs as historical evidence.
+
+The prior independent Cursor audit RS-REC-E targets ead83fe05cdc41caede1dbd791144344720a685d. Its completion and a review of this small harness delta must be recorded before marking reconciliation accepted. No human/formal certification, new universal bound, automatic merge or Phase XXVIII launch is claimed by the code fix.
+
+The earlier embedded logs describe the original run and remain preserved. The current harness code above supersedes its old Git-object requirement. Complete regression source:
+
+```python
+"""Regression: replay from a source export without Git or historical objects.
+
+Also ensure modified verifier bytes are rejected before they can execute.
+Standard library only; no repository mutation, network or installs.
+"""
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError("Assertions must be enabled")
+    root = Path(__file__).resolve().parents[1]
+    with tempfile.TemporaryDirectory(prefix="erdos757-replay-") as directory:
+        exported = Path(directory)
+        scripts = exported / "scripts"
+        scripts.mkdir()
+        for name in ("reproduce_phase27_recovery.py", "verify_rs0001_incidence_trees.py",
+                     "audit_rs0002_core8.py"):
+            shutil.copyfile(root / "scripts" / name, scripts / name)
+        assert not (exported / ".git").exists()
+        command = [sys.executable, "-I", "-B", str(scripts / "reproduce_phase27_recovery.py"),
+                   "--output", str(exported / "evidence")]
+        result = subprocess.run(command, cwd=exported, capture_output=True, timeout=1200)
+        assert result.returncode == 0, result.stderr.decode(errors="replace")
+        assert not result.stderr
+        manifest = json.loads((exported / "evidence/replay-manifest.json").read_text())
+        assert len(manifest["runs"]) == 3
+        assert all(r["exit_code"] == 0 and r["matches_previous_lf_digest"]
+                   for r in manifest["runs"])
+        print(result.stdout.decode().strip())
+        source = scripts / "verify_rs0001_incidence_trees.py"
+        source.write_bytes(source.read_bytes() + b"\nraise RuntimeError('must never execute')\n")
+        rejected = subprocess.run(command[:-1] + [str(exported / "rejected")],
+                                  cwd=exported, capture_output=True, timeout=60)
+        assert rejected.returncode != 0
+        assert b"Pinned source mismatch" in rejected.stderr
+        assert b"must never execute" not in rejected.stderr
+        assert not list((exported / "rejected").glob("*.stdout.txt"))
+        print("SOURCE EXPORT REPLAY AND TAMPER REJECTION PASS")
+
+
+if __name__ == "__main__":
+    main()
+
 ```

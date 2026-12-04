@@ -14,7 +14,7 @@ python3 -I -B scripts/independent_phase27_core8.py --witness-json audits/recover
 
 On Windows, replace `python3` with the configured Python executable, using PowerShell's `&` for a quoted path. The Codex bundled Python was used; no owner setup was needed. Shell `python` pointed at an inaccessible Windows Store alias, so it was not used. The managed checkout outside this task's writable roots required extra filesystem access; recovery instead uses the already-cloned workspace repository.
 
-The harness checks exact source blobs against these SHA-256 values before running and verifies historical stdout hashes. Git blobs use LF; Windows checkouts may use CRLF. Both raw and normalized hashes are recorded, and normalized bytes must equal the pinned blob.
+The harness checks normalized local source bytes against these SHA-256 pins before running and verifies historical stdout hashes. Historical source commit IDs are attribution, not a runtime Git-object requirement. Git blobs use LF; Windows checkouts may use CRLF. Both raw and normalized hashes are recorded, and normalized bytes must hash to the pin.
 
 | Source | Git-blob SHA-256 |
 |---|---|
@@ -34,3 +34,7 @@ Full stdout/stderr, exact commands, versions, durations, exits and raw/LF hashes
 Independent incidence code enumerates subsets of connector triples and canonicalizes connector permutations, computes tau by hitting-set recursion, and checks all 4-subsets of the published integer witnesses. Independent CORE8 code enumerates 3-subsets of free pairs, scans cover masks, detects F7 by five-edge subsets and degree signatures, tests all vertex subsets for the hereditary inequality, and checks all four integer certificates directly. It imports no original research code. The seven-vertex degree signature criterion is valid in a linear 3-graph: the unique degree-three vertex has three disjoint endpoint pairs; each remaining edge meets each pair once and the two remaining edges partition the six endpoints.
 
 Limits: independent non-tree graph enumeration and every TCP/TOL finite row were not separately reimplemented; the inspected complete original search was replayed and audited. Independent CORE8 arithmetic checks validate output certificates, not a second implementation of rational-kernel orientation search. No unrestricted theorem follows from finite experiments. External Haxell–Scott and Henning–Yeo theorems remain literature dependencies. No Lean proof or independent human review was performed. Original flawed scripts/certificates stay archived and must not be treated as active verification.
+
+## Source-export portability correction (RS-REC-F)
+
+PR12 finding discussion_r4802070960 identified a runtime dependency on historical non-ancestor Git objects. The harness no longer invokes Git. Run `python3 -I -B scripts/test_recovery_replay_portability.py` to reproduce all three modes in an export without .git and verify modified source is rejected before execution. The regression passed on Python3.12.16 and is required by CI. Earlier replay manifests remain unchanged historical records.
