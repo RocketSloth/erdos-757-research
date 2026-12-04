@@ -1,0 +1,19 @@
+{"all_costs_and_layers_agree": true, "component": "CORE8", "forced_subsets": 256, "tau": 3}
+{"all_costs_and_layers_agree": true, "component": "EXT14", "forced_subsets": 16384, "tau": 5}
+{"all_costs_and_layers_agree": true, "component": "singleton-edge", "forced_subsets": 8, "tau": 1}
+{"all_costs_and_layers_agree": true, "component": "two-intersecting-edges", "forced_subsets": 32, "tau": 1}
+{"all_costs_and_layers_agree": true, "component": "isolated-point", "forced_subsets": 2, "tau": 0}
+{"gaps": [[0, 2]], "marginals": [[0, 3], [1, 3]], "rank": 0, "reachable_states": 2, "tree": 0}
+{"gaps": [[0, 15]], "marginals": [[0, 60], [1, 72]], "rank": 1, "reachable_states": 15, "tree": 1}
+{"gaps": [[0, 113]], "marginals": [[0, 738], [1, 897]], "rank": 2, "reachable_states": 113, "tree": 2}
+{"gaps": [[0, 790], [1, 1]], "marginals": [[0, 7254], [1, 8727]], "rank": 3, "reachable_states": 791, "tree": 3}
+{"gaps": [[0, 847], [1, 4]], "marginals": [[0, 7718], [1, 9420]], "rank": 3, "reachable_states": 851, "tree": 4}
+{"gaps": [[0, 5908], [1, 49]], "marginals": [[0, 69748], [1, 84438]], "rank": 4, "reachable_states": 5957, "tree": 5}
+{"gaps": [[0, 6345], [1, 64]], "marginals": [[0, 74382], [1, 91023]], "rank": 4, "reachable_states": 6409, "tree": 6}
+{"gaps": [[0, 6315], [1, 92]], "marginals": [[0, 74406], [1, 90951]], "rank": 4, "reachable_states": 6407, "tree": 7}
+{"fixture": {"W": 2741, "coordinate_triples": 487344, "full_omission_excess": 1, "k": 8, "m": 73, "maximal_proper_omission_excess": 0, "n": 144, "rank": 1, "root_patterns": 8, "t": 9, "tau_H": 46, "tau_R": 45}}
+{"fixture": {"W": 4873, "coordinate_triples": 2450980, "full_omission_excess": 1, "k": 14, "m": 125, "maximal_proper_omission_excess": 0, "n": 246, "rank": 3, "root_patterns": 32, "t": 15, "tau_H": 78, "tau_R": 77}}
+{"fixture": {"W": 5939, "coordinate_triples": 4322340, "full_omission_excess": 1, "k": 17, "m": 151, "maximal_proper_omission_excess": 0, "n": 297, "rank": 4, "root_patterns": 64, "t": 18, "tau_H": 94, "tau_R": 93}}
+{"nonpositive_control": "3/4", "probabilities_per_case": 5, "rank_four_reserve": 130, "rank_three_reserve": "173/8", "retention_cap": "57/64", "routed_cases": 4}
+{"geometry_hosts": 3, "total_marginal_transitions": 519840, "total_reachable_tree_states": 20545}
+INDEPENDENT RS0003 PROOF CHECKS PASS

@@ -1,0 +1,88 @@
+{
+  "source_head": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources": {
+    "scripts/verify_rs0003_forced_cover.py": {
+      "raw": "a84458082d121729a3248a3f7239c2613a78da3be4d91e130230f509c91a6bec",
+      "lf": "986b2de6f19d010b144a000d7e7458f1b85f01f0a837b70908d2e89bf8b9954a"
+    },
+    "scripts/verify_rs0003_spoke_forcing.py": {
+      "raw": "4dd41f54c8d846563afffa7e05c51cf7b6f185b86503a2b15f837ba9cff81572",
+      "lf": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae"
+    },
+    "scripts/verify_rs0003_short_loss.py": {
+      "raw": "601b3b8185319e7b0f5ea96edfbdb62e5b5e75706e8ea97aacd68b91b5714e07",
+      "lf": "c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268"
+    },
+    "scripts/verify_rs0003_joint_witness.py": {
+      "raw": "a7ff85063cc7915346d86d92c4029cec2d0296fb69b958862b692ce000dd44fb",
+      "lf": "22911bd0024898e9ffb8ca0a2b711d93752c4fbb76bbb87c8115fd772bba18e8"
+    },
+    "scripts/independent_phase27_incidence.py": {
+      "raw": "b5505d4a71dbbaff4d9a9aff59d204d17b506a155447c27f38e8999ca1460f59",
+      "lf": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d"
+    }
+  },
+  "runs": [
+    {
+      "name": "forced_cover",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/verify_rs0003_forced_cover.py"
+      ],
+      "seconds": 0.906,
+      "exit": 0,
+      "stdout": {
+        "raw": "2de69a8a5f3ba33dd6a7a448bceb709259cae1de2836f48d9b696a5698a473e5",
+        "lf": "e0c55c8e5630366ecb8c27d8adf0481e320a3641a3200f6ecd6d3972dcace5ea"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "matches_published_lf": true
+    },
+    {
+      "name": "spoke_forcing",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/verify_rs0003_spoke_forcing.py"
+      ],
+      "seconds": 0.297,
+      "exit": 0,
+      "stdout": {
+        "raw": "21fe2b9c8b425119fb5804bb9d19546bb6c2fbe19634970ac79c81d27e4a8ef4",
+        "lf": "de4259384791d50769b32ab813dc0d18f963caa85d9cab16d208df5087be11c7"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "matches_published_lf": true
+    },
+    {
+      "name": "short_loss",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/verify_rs0003_short_loss.py"
+      ],
+      "seconds": 0.828,
+      "exit": 0,
+      "stdout": {
+        "raw": "0172b28da8f4e18a24c473c4dc4a48e5659a1bf27e87308549a5266ec57dad76",
+        "lf": "6e22e1e10698af504a63929214d9354012532558dd3491865739ff71f0fe527f"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "matches_published_lf": true
+    }
+  ]
+}

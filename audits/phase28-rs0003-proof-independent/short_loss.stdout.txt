@@ -1,0 +1,15 @@
+{"active": 0, "case": "short-marginals", "marginal_counts": [[0, 3], [1, 3]], "rank": 0, "states": 2, "tree": 0}
+{"active": 0, "case": "short-marginals", "marginal_counts": [[0, 60], [1, 72]], "rank": 1, "states": 15, "tree": 1}
+{"active": 0, "case": "short-marginals", "marginal_counts": [[0, 738], [1, 897]], "rank": 2, "states": 113, "tree": 2}
+{"active": 1, "case": "short-marginals", "marginal_counts": [[0, 7254], [1, 8727]], "rank": 3, "states": 791, "tree": 3}
+{"active": 4, "case": "short-marginals", "marginal_counts": [[0, 7718], [1, 9420]], "rank": 3, "states": 851, "tree": 4}
+{"active": 49, "case": "short-marginals", "marginal_counts": [[0, 69748], [1, 84438]], "rank": 4, "states": 5957, "tree": 5}
+{"active": 64, "case": "short-marginals", "marginal_counts": [[0, 74382], [1, 91023]], "rank": 4, "states": 6409, "tree": 6}
+{"active": 92, "case": "short-marginals", "marginal_counts": [[0, 74406], [1, 90951]], "rank": 4, "states": 6407, "tree": 7}
+{"cap": "57/64", "case": "rank-three-reserve", "minimum_remaining_credit": "173/8", "one_set": "7/8", "two_sets": "57/64"}
+{"I": 0, "J": 3, "case": "fixed-route-host", "collide": false, "expected_short_gap_envelope": {"0": ["0", "0", "0"], "1": ["1", "0", "3"], "1/2": ["1/8", "0", "3/4"], "1/3": ["1/27", "0", "1/3"], "1/8": ["1/512", "0", "3/64"]}, "n": 144, "rank": 1, "t": 9}
+{"I": 0, "J": 10, "case": "fixed-route-host", "collide": false, "expected_short_gap_envelope": {"0": ["0", "0", "0"], "1": ["0", "1", "10"], "1/2": ["0", "1/32", "5/2"], "1/3": ["0", "1/243", "10/9"], "1/8": ["0", "1/32768", "5/32"]}, "n": 246, "rank": 3, "t": 15}
+{"I": 0, "J": 15, "case": "fixed-route-host", "collide": true, "expected_short_gap_envelope": {"0": ["0", "0", "0"], "1": ["5", "1", "15"], "1/2": ["5/4", "1/32", "15/4"], "1/3": ["5/9", "1/243", "5/3"], "1/8": ["5/64", "1/32768", "15/64"]}, "n": 246, "rank": 3, "t": 15}
+{"I": 0, "J": 21, "case": "fixed-route-host", "collide": true, "expected_short_gap_envelope": {"0": ["0", "0", "0"], "1": ["6", "1", "21"], "1/2": ["3/2", "1/64", "21/4"], "1/3": ["2/3", "1/729", "7/3"], "1/8": ["3/32", "1/262144", "21/64"]}, "n": 297, "rank": 4, "t": 18}
+{"case": "nonpositive-exact-control", "coarse_bound": "1", "expected": "3/4"}
+RS-0003 SHORT LOSS PASS
