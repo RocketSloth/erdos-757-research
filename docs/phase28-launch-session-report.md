@@ -1,0 +1,7 @@
+# Integration and Phase XXVIII preparation — December 4, 2026
+
+The owner asked us to integrate the reviewed corrections and start the two planned assignments. We checked the actual merge rules. Main requires exact-regression-audit, research-integrity, lean-starter-build, and one approving review with latest-push approval and stale-review dismissal. Administrator enforcement is enabled. These rules remain unchanged.
+
+The research candidate already passed the two research checks and independent scoped AI review. The missing Lean starter is imported from reviewed governance commit ad28c3555b234e22057ba086e60625e0b7d355cb with its pinned toolchain and workflow. Its only theorem proves the conditional algebraic density implication assuming the weighted bound; it does not prove either research premise or certify Erdős #757. Existing proof reports, verifiers and certificates remain preserved.
+
+Prepared launch contracts in docs/phase28-launch-plan.md preserve issue IDs, two-seat limit, exact model requirements, separate worktrees, assumptions, proof/computational deliverables, acceptance criteria, dependencies, reproducibility and adversarial checks. The user has authorized Phase XXVIII, but actual dispatch remains conditional on integration and worker/model/capacity checks. A branch-protection approval cannot be supplied by the PR author approving their own work. No protection setting was weakened or bypassed.
