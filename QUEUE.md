@@ -1,5 +1,14 @@
 # Research queue — active recovery ledger
 
+## Phase XXVIII live assignments (supersedes pre-merge status below)
+
+PR #12 merged; exact launch base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
+
+- [RS-0003 / #9](https://github.com/RocketSloth/erdos-757-research/issues/9): submitted in [PR #13](https://github.com/RocketSloth/erdos-757-research/pull/13) at `9c430fb8e453303418c9a45d2294789ccd663c15`; open, independent audit pending. Do not duplicate the active audit.
+- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): initial census and scoped capacity follow-up submitted for independent review. Exact issue status and PR head are tracked in GitHub. Next bounded batch: rank-two through rank-four saturated trees and isolated-endpoint interface tests, as specified in the [RS-0004 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+
+Both assignments remain open. No Phase XXIX launch or merge is authorized here.
+
 GitHub issues are the live assignment register. IDs are preserved, including already-used IDs in governance PR #4.
 This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 

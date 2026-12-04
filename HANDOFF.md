@@ -1,5 +1,12 @@
 # Resume this research
 
+**Current Phase XXVIII:** use [issue #9](https://github.com/RocketSloth/erdos-757-research/issues/9)
+for the submitted RS-0003 audit and [issue #10](https://github.com/RocketSloth/erdos-757-research/issues/10)
+for the active RS-0004 seat. The pinned base is `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
+See the [RS-0004 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md)
+for its finite domain, replay and next bounded batch. Do not treat the
+pre-merge recovery instructions below as the live launch status.
+
 We have recovered and reproduced Phase XXVII. Its local repairs passed the audit within their stated hypotheses; the universal conjecture and mixed recovery remain unresolved. Continue with review of the recovery candidate, not a Phase XXVIII launch.
 
 1. Read AGENTS.md, README.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, PROOF_DEPENDENCIES.md and the complete handoff at audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md.

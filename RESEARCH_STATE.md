@@ -1,5 +1,9 @@
 # Current verified research state — December 4, 2026
 
+**Phase XXVIII launch update:** PR #12 merged at `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
+The scaffold/main and no-merge statements below describe the prior recovery snapshot.
+Current assignment and independent review status are tracked in [QUEUE.md](QUEUE.md) and its live issue links.
+
 We reproduced the two Phase XXVII repairs and independently checked the missing tree and CORE8 counts. These corrections make the limited claims usable as review candidates; they do not solve Erdős #757. Our next step is owner review of the recovery/integration candidate, then a separate decision on Phase XXVIII.
 
 **Authoritative accepted branch:** main remains `36c56990f40d05bef8516fec284a9788dd02bfac`, the public scaffold. No research PR has merged. **Audited candidate:** PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd`, descendant of PR #1 `beae4e55a0bcb5107363b73f07a03e35c8df2340`. This recovery extends PR8 on a separate branch; it does not amend the original submissions.

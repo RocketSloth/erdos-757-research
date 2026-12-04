@@ -5,6 +5,11 @@ Evidence revision: PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd`, using exact
 Audit context: Codex coordinator plus one inherited-context audit agent. This is AI auditing,
 with independent code implementations where specified, not independent human review or formal verification.
 
+Phase XXVIII candidate claims RS-0004-E1–E4 are classified and scoped in the
+[EXT14 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+The cap requires exactly the stated endpoint component family; RS-C0014's
+unrestricted mixed obligations remain open.
+
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
 | RS-C0001 | Every real (4,5)-set has a Sidon subset of density at least 9/17. | General mathematical proof in external literature; historically reproduced by project; primary statement/derivation checked this recovery, not a new full audit of Henning–Yeo. |

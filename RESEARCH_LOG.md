@@ -1,5 +1,11 @@
 # Research log — Erdős #757 (store)
 
+## 2026-12-04 (America/Chicago) — Phase XXVIII / RS-0004
+
+- Pinned base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`, verified in the existing Medium desktop seat. Five labeled one-center censuses plus separate claw arithmetic exclusion and slot packing.
+- EXT14 alone has 67 obstructed rows; 48 pass all filters and have exact integer realizations. A two-center exact integer host attains the scoped EXT14 incidence cap of two.
+- Review candidate only. The exact Hall interface scope, commands, full output and hashes, failed shortcuts and next bounded task are in the [RS-0004 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+
 ## 2026-12-03 (America/Chicago) — Phase XXV
 
 Worker `bc-15f98315-6b38-569e-bffc-05d95d454270` (OL-92).

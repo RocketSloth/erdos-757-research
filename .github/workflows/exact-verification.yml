@@ -31,3 +31,10 @@ jobs:
         run: python3 -I -B scripts/test_recovery_replay_portability.py
       - name: TOL2 scope counterexample
         run: python3 -I -B scripts/check_tol2_scope.py
+      - name: RS-0004 EXT14 labeled census and incidence capacity
+        run: |
+          python3 -I -B scripts/record_rs0004_replay.py --check audits/phase28-rs0004
+          python3 -I -B scripts/check_rs0004_capacity.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-capacity.jsonl"
+          diff -u audits/phase28-rs0004/capacity.jsonl "$RUNNER_TEMP/rs0004-capacity.jsonl"
+          python3 -I -B scripts/check_rs0004_followup.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-followup.jsonl"
+          diff -u audits/phase28-rs0004/followup.jsonl "$RUNNER_TEMP/rs0004-followup.jsonl"

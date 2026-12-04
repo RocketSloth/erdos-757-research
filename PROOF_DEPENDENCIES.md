@@ -3,6 +3,15 @@
 Independent of OPL. Exact rational arithmetic only.  
 **Handoffs:** [reconciliation index](docs/phase27-reconciliation.md), [RS-0001 report](PHASE_XXVII_COMPLETE_REPORT.md), [RS-0002 audit](docs/rs-0002-core8-audit.md), [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
 
+## Phase XXVIII candidate dependency
+
+The [RS-0004 EXT14 incidence cap](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md)
+depends on the exact labeled one-center census, the verified four-template
+Hall interface, and capacitated packing of the projected endpoint sets.
+It neither assumes RS-0003 global recovery nor proves a mixed GOL1 bound.
+Independent review is pending. The Phase XXVII reconciliation below is
+historical; PR #12 merged before this work was launched.
+
 ## Phase XXVII reconciliation (candidate; not a merge approval)
 
 Neither seat's ledger replaces the other. The fenced blocks below stay as the historical record. Active claims use this section.
