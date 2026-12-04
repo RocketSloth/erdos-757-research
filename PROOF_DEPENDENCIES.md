@@ -114,3 +114,7 @@ RS0003 exact cover-excess and accounting identities have elementary proofs plus 
 ## Phase XXVIII audited interface input
 
 PR16 checks E1-E7 at aeb52fa; PR17 checks E8-E11 at79e39f8. The higher nonisolated EXT14 cap follows from the earlier localization and unchanged34-support relaxation plus absence of admissible higher-rank cross rows. Source completeness and independent checks have distinct coverage, documented in PR17. CORE8 higher-rank E12-E14, E15 mixed charging, E16/E17 coexistence and later PR13 global cost/short-loss premises still need separate exact-head audit; no circular dependence or universal promotion is permitted.
+
+## Scoped mixed count audit — PR18
+
+The E15 partition uses corrected F7-free tree-forest TOL2, absence of CORE8 internal/cross-tree and EXT14 cross-tree obstructions, CORE8 hub2x+y<=a and EXT14 cap w+y+2z<=2e. These yield b<=r+floor((a-y)/2)+2e-z. E17 uses mandatory EXT14 cross hubs4/7 (each residual degree2) to give y+2z<=e. PR18 checks exact finite inputs and proof restrictions at817c171f. It supplies no joint-cover premise, arbitrary residual extension or universal bound.

@@ -32,3 +32,7 @@ Only request owner action when no authorized workaround exists for access/authen
 ## Research acceptance remains separate
 
 Finite witnesses refuting shortcuts do not prove or refute the proposed universal weighted inequality. Independent AI audit is not human validation; CI checks only what it runs; the Lean starter proves a conditional algebra implication, not its weighted premise. Keep complete statements, hypotheses, code and reproducibility evidence with every deliverable. Preserve previous contributions and explicitly supersede errors.
+
+## Specific worker-status access boundary
+
+At the third hourly checkpoint the public worker URL redirected to authenticator.cursor.sh. Browser automatic review denied origin observation because it could expose/manipulate session material and specific authority was absent. Do not bypass through another browser/native surface or raw requests. Specific owner approval is requested once for that read-only inspection; while pending, do not repeatedly notify about the unchanged block. Continue local/connected repository audits and preserve the additional-dispatch hold until actual model/activity/capacity is verified. This does not pause the overall research automation or authorize credential/permission changes.

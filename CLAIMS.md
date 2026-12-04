@@ -44,3 +44,7 @@ All four retain the source handoff assumptions and open gaps. Original author ES
 ## Second hourly audit checkpoint — December4,2026
 
 PR17 independently audits E8-E11 at source79e39f8dc7502ca3a5ec708995ef56ad362a6e38: higher EXT14 interfaces and CORE8 low-rank controls. All original replay groups pass; separate graph counts,492 patterns, two full-product classifications and7,220 hereditary controls agree. It supports the precisely scoped nonisolated EXT14 cap, without human/formal certification or simultaneous recovery. See [full audit](https://github.com/RocketSloth/erdos-757-research/pull/17). E12-E17 and later PR13 proofs remain submitted/pending distinct audit.16 internal arithmetic rows remain undecided; no numerical ledger change.
+
+## E12-E17 independent audit checkpoint — December4,2026
+
+PR18 audits source817c171f: all eight CORE8/tree domains have independently reproduced complete obstruction sets and zero cross obstructions; all1,572 pair candidates agree. E15 b<=r+floor((a-y)/2)+2e-z and E17 y+2z<=e are AI-audited conditional counts under the exact linear/subcubic/F7-free/hereditary/nonisolated endpoint hypotheses. They do not bound joint recovery k or close unrestricted RS-C0014/global density. No arithmetic conclusion is added for32 mixed or16 prior internal cases. Human/formal review remains separate.
