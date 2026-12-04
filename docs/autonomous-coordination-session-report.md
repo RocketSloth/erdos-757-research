@@ -9,3 +9,29 @@ RS0003 source at9c430fb was inspected in full, checked against its LF SHA256 pin
 The author handoff and original commit are preserved. The exact cover-cost and accounting identities were checked algebraically; two finite fixtures refute two shortcuts, not mixed closure or the weighted conjecture. General mixed recovery/EXT14 closure and any new universal numerical guarantee remain open. Root author status language is interpreted through the current claims ledger, not promoted to human/formal review.
 
 Updated operational state, queue, resumption instructions, claim classifications and reproducibility evidence are proposed together in a review PR. Main is not directly overwritten, and no automatic merge or self-approval is performed. Current live worker claims remain in GitHub issues9/10. The next automatic run refreshes those records before continuing.
+
+## First hourly continuation
+
+Verified the existing automation ACTIVE, refreshed source/CI/claims, resumed the
+idle existing Medium chat and observed its fresh ACTIVE claim7422923209.
+It submitted the bounded rank3/4 increment as PR15 source0580e649; next is the
+CORE8/rank1 cross table. No new worker or owner prompt was needed.
+
+Separately pinned PR15 predecessor aeb52fa in a clean worktree, inspected all
+six scripts and reproduced all five command groups on Python3.12.16 with
+assertions and empty stderr. A new implementation imports no source algorithms
+and verifies the direct census, all recorded obstruction rows,416 positive
+certificate presentations, pooled incidence cap2 and every four-point subset
+of the122-point isolate example. Results and exact evidence are submitted in
+[PR16](https://github.com/RocketSloth/erdos-757-research/pull/16), audit source
+3eb967bc8e475ef481b3f714d7674f749f1d9e12. Source LF
+e08a7736b66a5025d30a6fb86b15b4fe4109ec991dcbd5972abd4813c1232286;
+stdout LF1d90ffe98858dde34ab5e05f1c30388e9b56acb2cf7942452600b7c09dcf6161.
+All original follow-on outputs match committed LF bytes. This audit does not
+extend to later source0580e649 or promote finite/conditional results to global
+recovery.16 internal rank2 arithmetic rows stay undecided.
+
+PR14 hosted Codex code review hit a usage quota; it was not an approval and was
+not retried or bypassed. Local independent audit and review submissions
+continue. GitHub issue10 now records submitted versus active status accurately
+and preserves all prior assignment history. No merge or self-approval occurred.
