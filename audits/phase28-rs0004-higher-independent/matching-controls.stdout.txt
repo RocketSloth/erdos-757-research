@@ -1,0 +1,1 @@
+{"controls": 7220, "exhaustive_graph_families": [{"max_edges": 10, "vertices": 5}, {"max_edges": 4, "vertices": 6}], "hereditary_fail": 2413, "hereditary_pass": 4807, "source_lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10"}

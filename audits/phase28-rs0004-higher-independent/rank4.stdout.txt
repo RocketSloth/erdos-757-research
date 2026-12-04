@@ -1,0 +1,6 @@
+{"internal_triples": 56575, "obstructions": 60, "rank2_exact_cross_check": 4953888}
+{"admissible_cross": 0, "arithmetic_tested": 0, "connectors": [[0, 1, 2], [0, 3, 4], [0, 5, 6], [1, 7, 8]], "cross_obstructions": 108, "cross_triples": 49932042, "filters": [[true, true, true, false, 108]], "free_pairs": 757, "min_covers": [73, 4035], "n": 41, "rank": 4}
+{"admissible_cross": 0, "arithmetic_tested": 0, "connectors": [[0, 1, 2], [0, 3, 4], [1, 5, 6], [2, 7, 8]], "cross_obstructions": 108, "cross_triples": 49932042, "filters": [[true, true, true, false, 108]], "free_pairs": 757, "min_covers": [73, 4115], "n": 41, "rank": 4}
+{"admissible_cross": 0, "arithmetic_tested": 0, "connectors": [[0, 1, 2], [0, 3, 4], [1, 5, 6], [3, 7, 8]], "cross_obstructions": 108, "cross_triples": 49932042, "filters": [[true, true, true, false, 108]], "free_pairs": 757, "min_covers": [73, 4147], "n": 41, "rank": 4}
+{"packing": {"inclusion_minimal": 10, "minimum_weight_hitting_set": [3, [0, 4, 6]], "packing": [[0, 4, 7], [6, 8, 10, 11, 12, 13]], "patterns": 34, "relaxed_cap": 2}}
+RS-0004 rank 4 cross-census PASS: 570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65

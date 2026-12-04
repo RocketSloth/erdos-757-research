@@ -1,0 +1,7 @@
+{"cross_triples": 17773860, "independent_full_product_exhausted": false, "minimum_covers": 675, "obstruction_pattern_rows": 84, "rank": 3, "representative": 0}
+{"cross_triples": 17773860, "independent_full_product_exhausted": true, "minimum_covers": 691, "obstruction_pattern_rows": 84, "rank": 3, "representative": 1}
+{"cross_triples": 49932042, "independent_full_product_exhausted": false, "minimum_covers": 4035, "obstruction_pattern_rows": 108, "rank": 4, "representative": 0}
+{"cross_triples": 49932042, "independent_full_product_exhausted": false, "minimum_covers": 4115, "obstruction_pattern_rows": 108, "rank": 4, "representative": 1}
+{"cross_triples": 49932042, "independent_full_product_exhausted": true, "minimum_covers": 4147, "obstruction_pattern_rows": 108, "rank": 4, "representative": 2}
+{"full_product_representatives": [[3, 1], [4, 2]], "independent_count_controls": 640, "input_lf_sha256": {"rank3-cross.jsonl": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094", "rank4-cross.jsonl": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65"}, "total_cross_triples": 185343846}
+INDEPENDENT HIGHER EXT14 AUDIT PASS
