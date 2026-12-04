@@ -38,3 +38,5 @@ jobs:
           diff -u audits/phase28-rs0004/capacity.jsonl "$RUNNER_TEMP/rs0004-capacity.jsonl"
           python3 -I -B scripts/check_rs0004_followup.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-followup.jsonl"
           diff -u audits/phase28-rs0004/followup.jsonl "$RUNNER_TEMP/rs0004-followup.jsonl"
+          python3 -I -B scripts/check_rs0004_extended_interfaces.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-extended.jsonl"
+          diff -u audits/phase28-rs0004/extended.jsonl "$RUNNER_TEMP/rs0004-extended.jsonl"

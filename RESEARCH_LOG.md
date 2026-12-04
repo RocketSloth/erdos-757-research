@@ -5,6 +5,7 @@
 - Pinned base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`, verified in the existing Medium desktop seat. Five labeled one-center censuses plus separate claw arithmetic exclusion and slot packing.
 - EXT14 alone has 67 obstructed rows; 48 pass all filters and have exact integer realizations. A two-center exact integer host attains the scoped EXT14 incidence cap of two.
 - Review candidate only. The exact Hall interface scope, commands, full output and hashes, failed shortcuts and next bounded task are in the [RS-0004 handoff](docs/phase-reports/RS-0004_INITIAL_HANDOFF.md).
+- Follow-on: all eight pinned saturated-tree templates pass the single-vertex and two-free-pair tests. An exact connected integer host attains 18 individually obstructed centers touching one EXT14 when isolated endpoints are permitted. See the [extended interface handoff](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md) for proof, input/output hashes and scope. Next: exact EXT14–rank-2 census, then revisit the projected capacity.
 
 ## 2026-12-03 (America/Chicago) — Phase XXV
 
