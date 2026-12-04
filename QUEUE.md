@@ -4,8 +4,8 @@
 
 PR #12 merged; exact launch base `7ff8dae06904443f896085ba1aa87e5ef28cc8cf`.
 
-- [RS-0003 / #9](https://github.com/RocketSloth/erdos-757-research/issues/9): submitted in [PR #13](https://github.com/RocketSloth/erdos-757-research/pull/13) at `9c430fb8e453303418c9a45d2294789ccd663c15`; open, independent audit pending. Do not duplicate the active audit.
-- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): EXT14 [rank-three/four cross classification](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md), scoped capacity and [CORE8 low-rank controls](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md) submitted in [PR #15](https://github.com/RocketSloth/erdos-757-research/pull/15). Next bounded batch: generalize the local-mask runner to an eight-vertex left component, reproduce the low-rank controls, then classify CORE8–rank-two cross attachments.
+- [RS-0003 / #9](https://github.com/RocketSloth/erdos-757-research/issues/9): latest submitted forced-cover/spoke-forcing batch in [PR #13](https://github.com/RocketSloth/erdos-757-research/pull/13) at `fdbb1a85d33d4f40651deadeeda298c18d7c5d33`; distinct review pending. No new High research claim here.
+- [RS-0004 / #10](https://github.com/RocketSloth/erdos-757-research/issues/10): CORE8/tree ranks 0–4 submitted through `79e39f8dc7502ca3a5ec708995ef56ad362a6e38` in [PR #15](https://github.com/RocketSloth/erdos-757-research/pull/15). The [scoped mixed charge](docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md) consumes, but does not rerun or independently audit, those inputs. Next bounded step: test pair-level coexistence of admissible EXT14 internal/cross patterns. Audit pins and live seat status are tracked in the issue.
 
 Both assignments remain open. No Phase XXIX launch or merge is authorized here.
 

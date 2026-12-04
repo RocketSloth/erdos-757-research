@@ -30,6 +30,10 @@ RS-0004-E14 is the finite [CORE8 rank-four check](docs/phase-reports/RS-0004_COR
 no mixed cross obstructions among 15,185,418 labeled cross triples per
 representative, before filtering. Internal arithmetic, mixed charging
 and joint recovery are outside scope.
+RS-0004-E15 is the conditional [mixed individual-obstruction charge](docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md).
+It uses the nonisolated endpoint family, exact finite inputs, and corrected TOL2;
+the composite proof and latest finite inputs still need distinct review.
+No global shared-cover conclusion follows.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|

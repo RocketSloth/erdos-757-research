@@ -1,0 +1,77 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_mixed_charge.py",
+    "audits/phase28-rs0004",
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/core-tree-low-ranks.jsonl": {
+      "lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0",
+      "raw": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0"
+    },
+    "audits/phase28-rs0004/core-tree-rank2.jsonl": {
+      "lf": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597",
+      "raw": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597"
+    },
+    "audits/phase28-rs0004/core-tree-rank3-path.jsonl": {
+      "lf": "8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e",
+      "raw": "8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e"
+    },
+    "audits/phase28-rs0004/core-tree-rank3-star.jsonl": {
+      "lf": "d87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346",
+      "raw": "d87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl": {
+      "lf": "99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c",
+      "raw": "99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-connector-path.jsonl": {
+      "lf": "7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3",
+      "raw": "7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-connector-star.jsonl": {
+      "lf": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b",
+      "raw": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b"
+    },
+    "audits/phase28-rs0004/direct.jsonl": {
+      "lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481",
+      "raw": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    "audits/phase28-rs0004/mixed.jsonl": {
+      "lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb",
+      "raw": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb"
+    },
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    "audits/phase28-rs0004/rank3-cross.jsonl": {
+      "lf": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094",
+      "raw": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094"
+    },
+    "audits/phase28-rs0004/rank4-cross.jsonl": {
+      "lf": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65",
+      "raw": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65"
+    },
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+      "lf": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+      "raw": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450"
+    },
+    "scripts/check_rs0004_mixed_charge.py": {
+      "lf": "3cf2340241678c75475fb20e0569c99fb0215e8f3a377a8aa672c6c581a2029f",
+      "raw": "7a720a66d8a945f4ca62a285f9e25d4fe05d21d8e4d40418e7526f30af1f639c"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "0d0535b8e8d4e790564c17f2facb3e1fdf6bc92eaabc5f352243cb63454aadef",
+    "raw": "5dfaf4d676796a62441544ecbaba800cfef0cc09871f0af86360aa71aff0a292"
+  }
+}
