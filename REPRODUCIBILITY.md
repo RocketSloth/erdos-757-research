@@ -1,0 +1,40 @@
+# Reproduce Phase XXVII recovery
+
+We replayed the published repairs and checked key finite results with separate implementations. All five runs passed with empty stderr. These checks support the scoped audit; they do not certify the universal conjecture.
+
+Inspected sources are pinned to PR #6 `4a56d433fff14453005ee12ee483ad86226b09d6` and PR #5 `14b80c5623412c26cf10b9d00abba878db75ff2d`; their script bytes in PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd` match. Python 3.12.16, standard library only, Windows 11, Git 2.56.0. No installs, random seeds, external inputs, network or unknown remote scripts are needed. Sources were fully inspected before execution; the two original scripts contain no file writes, subprocesses or network access. The replay harness launches only the pinned local scripts and saves evidence. Keep assertions enabled; never use `-O` or `-OO`. Use `-I -B` as below. Modern Python 3.10+ is needed for strict zip and math.lcm (3.12 is the tested version).
+
+From a clean checkout of the recovery PR's exact head:
+
+```bash
+python3 -I -B scripts/reproduce_phase27_recovery.py --output audits/recovery-replay
+python3 -I -B scripts/independent_phase27_incidence.py
+python3 -I -B scripts/independent_phase27_core8.py --witness-json audits/recovery-replay/rs0002-full.stdout.txt
+```
+
+On Windows, replace `python3` with the configured Python executable, using PowerShell's `&` for a quoted path. The Codex bundled Python was used; no owner setup was needed. Shell `python` pointed at an inaccessible Windows Store alias, so it was not used. The managed checkout outside this task's writable roots required extra filesystem access; recovery instead uses the already-cloned workspace repository.
+
+The harness checks normalized local source bytes against these SHA-256 pins before running and verifies historical stdout hashes. Historical source commit IDs are attribution, not a runtime Git-object requirement. Git blobs use LF; Windows checkouts may use CRLF. Both raw and normalized hashes are recorded, and normalized bytes must hash to the pin.
+
+| Source | Git-blob SHA-256 |
+|---|---|
+| RS0001 original | `e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0` |
+| RS0002 original | `7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c` |
+
+| Run | Exit | LF stdout SHA-256 |
+|---|---:|---|
+| RS0001 original | 0 | `8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035` |
+| RS0002 full | 0 | `3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd` |
+| RS0002 combinatorial | 0 | `a03b776c7f848c7377afa29b924bf5b84915c27eb4e69d8ced8ed1e280a2145d` |
+| Independent incidence | 0 | `3e54c84644c5b426d9cb4cf184b9169a4a4e653616ce41932b93a39baf366aab` |
+| Independent CORE8 | 0 | `1ac73709004aa33fa379a1f46c00311374c4c74f2952eeda3fe4fd58a69e3b64` |
+
+Full stdout/stderr, exact commands, versions, durations, exits and raw/LF hashes: `audits/recovery-2026-12-04/{replay-manifest.json,independent-manifest.json,*.stdout.txt,*.stderr.txt}`. Source/output inventory: `artifact-sha256.json`. `github-snapshot.json` and `head-checks.json` record the remote state before submission; a fresh checkout must refresh GitHub. An empty legacy commit-status list appears as `pending` in the combined API even when check-runs passed; do not label that as failed CI. PR8's exact-regression-audit and research-integrity succeeded; PR4's lean-starter-build is unrelated to certifying these results.
+
+Independent incidence code enumerates subsets of connector triples and canonicalizes connector permutations, computes tau by hitting-set recursion, and checks all 4-subsets of the published integer witnesses. Independent CORE8 code enumerates 3-subsets of free pairs, scans cover masks, detects F7 by five-edge subsets and degree signatures, tests all vertex subsets for the hereditary inequality, and checks all four integer certificates directly. It imports no original research code. The seven-vertex degree signature criterion is valid in a linear 3-graph: the unique degree-three vertex has three disjoint endpoint pairs; each remaining edge meets each pair once and the two remaining edges partition the six endpoints.
+
+Limits: independent non-tree graph enumeration and every TCP/TOL finite row were not separately reimplemented; the inspected complete original search was replayed and audited. Independent CORE8 arithmetic checks validate output certificates, not a second implementation of rational-kernel orientation search. No unrestricted theorem follows from finite experiments. External Haxell–Scott and Henning–Yeo theorems remain literature dependencies. No Lean proof or independent human review was performed. Original flawed scripts/certificates stay archived and must not be treated as active verification.
+
+## Source-export portability correction (RS-REC-F)
+
+PR12 finding discussion_r4802070960 identified a runtime dependency on historical non-ancestor Git objects. The harness no longer invokes Git. Run `python3 -I -B scripts/test_recovery_replay_portability.py` to reproduce all three modes in an export without .git and verify modified source is rejected before execution. The regression passed on Python3.12.16 and is required by CI. Earlier replay manifests remain unchanged historical records.

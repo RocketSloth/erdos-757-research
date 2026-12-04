@@ -1,0 +1,2201 @@
+{
+  "core": {
+    "min_covers": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ]
+    ],
+    "free_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "disjoint_pairs": 47,
+    "uncovered_disjoint_pairs": []
+  },
+  "core_singleton": {
+    "free_pairs": 37,
+    "min_covers": 39,
+    "triples": 2119,
+    "counts": [
+      [
+        "internal",
+        "F7",
+        2,
+        6
+      ],
+      [
+        "internal",
+        "survivor",
+        1,
+        4
+      ],
+      [
+        "internal",
+        "survivor",
+        2,
+        5
+      ]
+    ],
+    "full_filters": [
+      [
+        "internal",
+        "F7",
+        "Hall failure",
+        10
+      ],
+      [
+        "internal",
+        "no F7",
+        "Hall failure",
+        5
+      ]
+    ],
+    "rows": [
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          2,
+          5,
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          1,
+          3,
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          2
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          1
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          11
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          3
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          5
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "pairs": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11
+        ]
+      }
+    ]
+  },
+  "two_core": {
+    "free_pairs": 90,
+    "min_covers": 169,
+    "triples": 51068,
+    "counts": [
+      [
+        "cross",
+        "survivor",
+        0,
+        4
+      ],
+      [
+        "internal",
+        "F7",
+        2,
+        12
+      ],
+      [
+        "internal",
+        "survivor",
+        1,
+        8
+      ],
+      [
+        "internal",
+        "survivor",
+        2,
+        10
+      ]
+    ],
+    "full_filters": [
+      [
+        "cross",
+        "no F7",
+        "no Hall failure",
+        4
+      ],
+      [
+        "internal",
+        "F7",
+        "Hall failure",
+        20
+      ],
+      [
+        "internal",
+        "no F7",
+        "Hall failure",
+        10
+      ]
+    ],
+    "rows": [
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          2,
+          5,
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          1,
+          3,
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          2
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          1
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "cross": true,
+        "induced": [],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": null
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "cross": true,
+        "induced": [],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": null
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          3
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          5
+        ],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "cross": true,
+        "induced": [],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": null
+      },
+      {
+        "pairs": [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "cross": true,
+        "induced": [],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": null
+      },
+      {
+        "pairs": [
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            10,
+            11,
+            12
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          10,
+          13,
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          9,
+          11,
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          10
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          9
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            13,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            9,
+            12,
+            13
+          ],
+          [
+            8,
+            14,
+            15
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            9,
+            12,
+            13
+          ],
+          [
+            8,
+            14,
+            15
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            10,
+            11,
+            12
+          ],
+          [
+            8,
+            14,
+            15
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            8,
+            12
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            10,
+            11,
+            12
+          ],
+          [
+            8,
+            14,
+            15
+          ]
+        ],
+        "center_f7": true,
+        "full_f7_centers": [
+          16
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            10,
+            11,
+            12
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            13,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          11
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [
+          13
+        ],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            15
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            9,
+            12,
+            13
+          ],
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "pairs": [
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "cross": false,
+        "induced": [
+          [
+            10,
+            11,
+            12
+          ],
+          [
+            11,
+            13,
+            14
+          ]
+        ],
+        "center_f7": false,
+        "full_f7_centers": [],
+        "hall_witness": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  }
+}

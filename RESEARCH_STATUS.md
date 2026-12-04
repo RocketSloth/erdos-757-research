@@ -67,3 +67,11 @@ Mixed GOL1, EXT14 ports, mixed simultaneous recovery, and a universal weighted i
 |---|---|
 | Public starred lower | \(9001/17000\) — do not call invalid |
 | Best unconditional | \(9/17\) |
+
+## Recovery audit — December 4, 2026
+
+This branch adds an AI mathematical/computational audit of exact PR8/PR6/PR5 revisions. See RESEARCH_STATE.md and CLAIMS.md. Both repairs reproduced, including independent code for tree enumeration/witnesses and CORE8 finite counts/certificates; original PR1 threads stay open. Accepted main remains scaffold; no PR merged. Historical baseline wording is not a fresh full reproduction of all literature dependencies. No universal gain or formal/human certificate.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

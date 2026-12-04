@@ -1,0 +1,81 @@
+[
+  {
+    "branch": "cursor/sync-project-store-phase-xxvi-0b2a",
+    "sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+    "check_runs": [],
+    "status": "pending",
+    "statuses": []
+  },
+  {
+    "branch": "governance/research-trust-circle",
+    "sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+    "check_runs": [
+      {
+        "id": 144759225771,
+        "name": "exact-regression-audit",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248909140/job/144759225771"
+      },
+      {
+        "id": 144759224939,
+        "name": "research-integrity",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248908924/job/144759224939"
+      },
+      {
+        "id": 144759224896,
+        "name": "lean-starter-build",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248908923/job/144759224896"
+      }
+    ],
+    "status": "pending",
+    "statuses": []
+  },
+  {
+    "branch": "main",
+    "sha": "36c56990f40d05bef8516fec284a9788dd02bfac",
+    "check_runs": [],
+    "status": "pending",
+    "statuses": []
+  },
+  {
+    "branch": "research/RS-0001-incidence-trees",
+    "sha": "4a56d433fff14453005ee12ee483ad86226b09d6",
+    "check_runs": [],
+    "status": "pending",
+    "statuses": []
+  },
+  {
+    "branch": "research/RS-0002-core8-census",
+    "sha": "14b80c5623412c26cf10b9d00abba878db75ff2d",
+    "check_runs": [],
+    "status": "pending",
+    "statuses": []
+  },
+  {
+    "branch": "research/phase-xxvii-reconciliation",
+    "sha": "3365edd2dda8445b60376f3c76df69041c1fdacd",
+    "check_runs": [
+      {
+        "id": 145130205166,
+        "name": "research-integrity",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47358740018/job/145130205166"
+      },
+      {
+        "id": 145130196610,
+        "name": "exact-regression-audit",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47358739932/job/145130196610"
+      }
+    ],
+    "status": "pending",
+    "statuses": []
+  }
+]

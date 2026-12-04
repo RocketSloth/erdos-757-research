@@ -1,0 +1,90 @@
+{
+  "audits/recovery-2026-12-04/github-snapshot.json": {
+    "raw_sha256": "62c560200ac7bc09e7012d8cc7cf5af56c6270c532c69442cce57a516a8ddf96",
+    "LF_sha256": "62c560200ac7bc09e7012d8cc7cf5af56c6270c532c69442cce57a516a8ddf96"
+  },
+  "audits/recovery-2026-12-04/head-checks.json": {
+    "raw_sha256": "b55d63ce8957793fcae1eb695ec252a0e55087599446de806f8a8e361dc3b72a",
+    "LF_sha256": "b55d63ce8957793fcae1eb695ec252a0e55087599446de806f8a8e361dc3b72a"
+  },
+  "audits/recovery-2026-12-04/incidence-audit.md": {
+    "raw_sha256": "b72d1eb2e563b0686a1ef160c36d7b63618138020ea3d58f2a9075afb455fe7e",
+    "LF_sha256": "b72d1eb2e563b0686a1ef160c36d7b63618138020ea3d58f2a9075afb455fe7e"
+  },
+  "audits/recovery-2026-12-04/incidence-original-hashes.json": {
+    "raw_sha256": "606b7de9de5c432ad67dec37191caf10a373198e227b01a710188dce72b28e20",
+    "LF_sha256": "606b7de9de5c432ad67dec37191caf10a373198e227b01a710188dce72b28e20"
+  },
+  "audits/recovery-2026-12-04/independent-core8.stderr.txt": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LF_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audits/recovery-2026-12-04/independent-core8.stdout.txt": {
+    "raw_sha256": "1ac73709004aa33fa379a1f46c00311374c4c74f2952eeda3fe4fd58a69e3b64",
+    "LF_sha256": "1ac73709004aa33fa379a1f46c00311374c4c74f2952eeda3fe4fd58a69e3b64"
+  },
+  "audits/recovery-2026-12-04/independent-incidence.stderr.txt": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LF_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audits/recovery-2026-12-04/independent-incidence.stdout.txt": {
+    "raw_sha256": "3e54c84644c5b426d9cb4cf184b9169a4a4e653616ce41932b93a39baf366aab",
+    "LF_sha256": "3e54c84644c5b426d9cb4cf184b9169a4a4e653616ce41932b93a39baf366aab"
+  },
+  "audits/recovery-2026-12-04/independent-manifest.json": {
+    "raw_sha256": "a80c1100fcfba07ac97d17c6b53a9e597cb852efcf9e8eb932526932f32ed36e",
+    "LF_sha256": "a80c1100fcfba07ac97d17c6b53a9e597cb852efcf9e8eb932526932f32ed36e"
+  },
+  "audits/recovery-2026-12-04/replay-manifest.json": {
+    "raw_sha256": "a6101ff3b9669898fbd8e5bf918e22eab34ee0cb59a16598b7b17ce014249267",
+    "LF_sha256": "eef3fc1ceb07530cc107a18ccaba2e3e0a1cb6d8240a1d83df5a433a50a154fd"
+  },
+  "audits/recovery-2026-12-04/rs0001.stderr.txt": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LF_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audits/recovery-2026-12-04/rs0001.stdout.txt": {
+    "raw_sha256": "8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035",
+    "LF_sha256": "8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035"
+  },
+  "audits/recovery-2026-12-04/rs0002-combinatorial.stderr.txt": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LF_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audits/recovery-2026-12-04/rs0002-combinatorial.stdout.txt": {
+    "raw_sha256": "a03b776c7f848c7377afa29b924bf5b84915c27eb4e69d8ced8ed1e280a2145d",
+    "LF_sha256": "a03b776c7f848c7377afa29b924bf5b84915c27eb4e69d8ced8ed1e280a2145d"
+  },
+  "audits/recovery-2026-12-04/rs0002-full.stderr.txt": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LF_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+    "raw_sha256": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+    "LF_sha256": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd"
+  },
+  "scripts/audit_rs0002_core8.py": {
+    "raw_sha256": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8",
+    "LF_sha256": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c"
+  },
+  "scripts/independent_phase27_core8.py": {
+    "raw_sha256": "76be1aa441cd4bac8c6947d19338c9398993ded6f4d513389a2c917e42c8ef7b",
+    "LF_sha256": "76be1aa441cd4bac8c6947d19338c9398993ded6f4d513389a2c917e42c8ef7b"
+  },
+  "scripts/independent_phase27_incidence.py": {
+    "raw_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d",
+    "LF_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d"
+  },
+  "scripts/reproduce_phase27_recovery.py": {
+    "raw_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a",
+    "LF_sha256": "703df583443add19595805cf3e7e2029b7755f6ac47830634f70a9ba7f9e2e4a"
+  },
+  "scripts/verify_rs0001_incidence_trees.py": {
+    "raw_sha256": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33",
+    "LF_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0"
+  },
+  "scripts/test_recovery_replay_portability.py": {
+    "raw_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e",
+    "LF_sha256": "b71d011e1b14b78b8601671e924b71d1e81e4a5fa7164ff085481682052e327e"
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "retrieved_utc": "2026-12-04 15:22:32 UTC",
+  "branches": [
+    {
+      "name": "cursor/sync-project-store-phase-xxvi-0b2a",
+      "sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+      "protected": false
+    },
+    {
+      "name": "governance/research-trust-circle",
+      "sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "sha": "36c56990f40d05bef8516fec284a9788dd02bfac",
+      "protected": true
+    },
+    {
+      "name": "research/RS-0001-incidence-trees",
+      "sha": "4a56d433fff14453005ee12ee483ad86226b09d6",
+      "protected": false
+    },
+    {
+      "name": "research/RS-0002-core8-census",
+      "sha": "14b80c5623412c26cf10b9d00abba878db75ff2d",
+      "protected": false
+    },
+    {
+      "name": "research/phase-xxvii-reconciliation",
+      "sha": "3365edd2dda8445b60376f3c76df69041c1fdacd",
+      "protected": false
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 8,
+      "title": "Phase XXVII: reconcile RS-0001 and RS-0002 on the Phase XXVI parent",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "research/phase-xxvii-reconciliation",
+      "head_sha": "3365edd2dda8445b60376f3c76df69041c1fdacd",
+      "base_ref": "cursor/sync-project-store-phase-xxvi-0b2a",
+      "base_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "[probe] desktop readiness — close me",
+      "state": "closed",
+      "merged_at": null,
+      "head_ref": "chore/desktop-readiness-probe",
+      "head_sha": "9e27873efd69b99a9ce01f5f8b9d7afc6389798b",
+      "base_ref": "main",
+      "base_sha": "36c56990f40d05bef8516fec284a9788dd02bfac",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "RS-0001: Repair the saturated incidence-tree census",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "research/RS-0001-incidence-trees",
+      "head_sha": "4a56d433fff14453005ee12ee483ad86226b09d6",
+      "base_ref": "cursor/sync-project-store-phase-xxvi-0b2a",
+      "base_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "RS-0002: Correct the CORE8 census and audit dependent claims",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "research/RS-0002-core8-census",
+      "head_sha": "14b80c5623412c26cf10b9d00abba878db75ff2d",
+      "base_ref": "cursor/sync-project-store-phase-xxvi-0b2a",
+      "base_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Establish research trust circle, audit regressions and Lean CI",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "governance/research-trust-circle",
+      "head_sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+      "base_ref": "main",
+      "base_sha": "36c56990f40d05bef8516fec284a9788dd02bfac",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/4"
+    },
+    {
+      "number": 1,
+      "title": "Sync independent Project store through Phase XXVI",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "cursor/sync-project-store-phase-xxvi-0b2a",
+      "head_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+      "base_ref": "main",
+      "base_sha": "36c56990f40d05bef8516fec284a9788dd02bfac",
+      "url": "https://github.com/RocketSloth/erdos-757-research/pull/1"
+    }
+  ],
+  "issues": [
+    {
+      "number": 10,
+      "title": "RS-0004: EXT14 obstruction classification (PREPARED, NOT LAUNCHED)",
+      "state": "open",
+      "state_reason": null,
+      "body": "## Status: PREPARED — NOT LAUNCHED\r\n\r\nDo not start a seat from this issue. Phase XXVIII stays blocked until PR #8 has been reviewed and the owner separately authorizes the launch. This issue records the assignment so it can be tracked. It is not a claim, a dispatch, or permission to spend.\r\n\r\n- Seat, when authorized: RS-IDEA-01\r\n- Model, when authorized: `gpt-6.2-sol-medium` only\r\n- Branch, when authorized: `research/RS-0004-ext14-mixed-obstructions`\r\n- Preferred worker, when authorized: `bcf8b49a-4a5d-56b8-b33e-f7d2b1519734` (`E:\\erdos-757-research` @ `DESKTOP-G77E434`)\r\n- No additional paid cloud worker\r\n\r\n## Objective\r\n\r\nClassify EXT14 attachments and mixed obstruction components. Separate finite censuses from general proofs.\r\n\r\n## Frozen inputs\r\n\r\n- PR #6 `4a56d433fff14453005ee12ee483ad86226b09d6`\r\n- PR #5 `14b80c5623412c26cf10b9d00abba878db75ff2d`\r\n- Integration candidate PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd` once reviewed; do not inherit unresolved mixed claims from PR #1\r\n\r\n## Work, after authorization\r\n\r\n1. Exact EXT14 attachment and minimum-cover properties.\r\n2. Mixed attachments: tree/CORE8, tree/EXT14, CORE8/EXT14, and the other pairs the frozen inputs require.\r\n3. Exact `F7` recognition, hereditary edge bounds, degree constraints, and arithmetic realizability.\r\n4. Component-capacity and obstruction-charging inequalities, with runnable exact verifiers and integer witnesses.\r\n5. Label every claim `ESTABLISHED`, `CONDITIONAL`, `FINITE`, `INCOMPLETE`, `FAILED`, or `CE`.\r\n\r\n## Launch checklist\r\n\r\n- [ ] PR #8 reviewed\r\n- [ ] Owner launch authorization\r\n- [ ] Base SHA recorded\r\n- [ ] At most two research seats, shared with RS-0003 only after that authorization\r\n",
+      "url": "https://github.com/RocketSloth/erdos-757-research/issues/10"
+    },
+    {
+      "number": 9,
+      "title": "RS-0003: Mixed-component simultaneous recovery (PREPARED, NOT LAUNCHED)",
+      "state": "open",
+      "state_reason": null,
+      "body": "## Status: PREPARED — NOT LAUNCHED\r\n\r\nDo not start a seat from this issue. Phase XXVIII stays blocked until PR #8 has been reviewed and the owner separately authorizes the launch. This issue records the assignment so it can be tracked. It is not a claim, a dispatch, or permission to spend.\r\n\r\n- Seat, when authorized: RS-PROOF-01\r\n- Model, when authorized: `gpt-6.2-sol-high` only\r\n- Branch, when authorized: `research/RS-0003-mixed-simultaneous-recovery`\r\n- Preferred worker, when authorized: `bcf8b49a-4a5d-56b8-b33e-f7d2b1519734` (`E:\\erdos-757-research` @ `DESKTOP-G77E434`)\r\n- No additional paid cloud worker\r\n\r\n## Objective\r\n\r\nDevelop a simultaneous-recovery argument for mixed residual components, or give an exact counterexample or a precisely documented obstruction.\r\n\r\n## Frozen inputs\r\n\r\n- PR #6 `4a56d433fff14453005ee12ee483ad86226b09d6`\r\n- PR #5 `14b80c5623412c26cf10b9d00abba878db75ff2d`\r\n- Integration candidate PR #8 `3365edd2dda8445b60376f3c76df69041c1fdacd` once reviewed; do not inherit unresolved mixed claims from PR #1\r\n\r\n## Work, after authorization\r\n\r\n1. Simultaneous recovery for mixed residuals (tree, CORE8, EXT14, and other typed pieces).\r\n2. Explicit Hall witnesses and a decision on whether a conflict graph is sufficient, with a proof or a counterexample.\r\n3. Separate recoverable centers from obstructed centers.\r\n4. Keep the 28-point `t=1, k=0` arithmetic witness green.\r\n5. Treat the all-positive credit inequality before arbitrary residuals.\r\n6. Deliver a proof, an exact counterexample, or a sharp remaining obstruction. Label each claim `ESTABLISHED`, `CONDITIONAL`, `FINITE`, `INCOMPLETE`, `FAILED`, or `CE`.\r\n\r\n## Launch checklist\r\n\r\n- [ ] PR #8 reviewed\r\n- [ ] Owner launch authorization\r\n- [ ] Base SHA recorded\r\n- [ ] At most two research seats, and no duplicate of an in-flight seat\r\n",
+      "url": "https://github.com/RocketSloth/erdos-757-research/issues/9"
+    },
+    {
+      "number": 3,
+      "title": "RS-0002: Correct CORE8 census and audit dependent claims",
+      "state": "closed",
+      "state_reason": "completed",
+      "body": "Blocking audit of PR #1, head beae4e55a0bcb5107363b73f07a03e35c8df2340. See https://github.com/RocketSloth/erdos-757-research/pull/1#discussion_r4794071964 and https://github.com/RocketSloth/erdos-757-research/pull/1#issuecomment-7398494081.\n\nStatus: queued, not claimed. Intended idea/adversarial seat: Cursor Cloud, explicitly selected OpenAI model only. Do not start until coordinator authorizes claim and model is confirmed. Work from PR #1 head or its explicitly recorded successor. Remove single-induced-edge shortcut; independently enumerate minimum covers, free disjoint pair triples and exact F7; reproduce or explain 6/9 and 12/22 counts (4 cross survivors). Check full host exclusions, arithmetic realizability, matching bottleneck and conditional 252/475 dependencies; do not assume downstream conclusions fail or survive. Publish reproducible exact verifier and explicit superseding corrections. No merge, no new universal claim without proof. Produce mandatory phase handoff with complete proofs, full code, exact census, failed arguments, gaps, numerical ledger and exact report path; coordinate integration with RS-0001 only after independent checks. Public release requires owner clearance; no OPL interaction.",
+      "url": "https://github.com/RocketSloth/erdos-757-research/issues/3"
+    },
+    {
+      "number": 2,
+      "title": "RS-0001: Repair saturated incidence-tree enumeration",
+      "state": "closed",
+      "state_reason": "completed",
+      "body": "Blocking audit of PR #1, head beae4e55a0bcb5107363b73f07a03e35c8df2340. See https://github.com/RocketSloth/erdos-757-research/pull/1#discussion_r4794071960 and https://github.com/RocketSloth/erdos-757-research/pull/1#issuecomment-7398494081.\n\nStatus: queued, not claimed. Intended proof seat: Cursor Cloud, explicitly selected OpenAI model only. Do not start until coordinator authorizes claim and model is confirmed. Work from PR #1 head or its explicitly recorded successor, not empty main. Enumerate general connecting-triple incidence trees without assuming each connector has a private leaf; prove completeness, reproduce the n=27 witness and test arithmetic realizability and all additional hypotheses. Audit downstream TCP/TOL/FDC1 and claims. Preserve earlier reports; record corrections and exact census, independently runnable verifier and limitations. No merge, no new universal claim without proof. Produce mandatory PHASE_XXVII_COMPLETE_REPORT.md (or coordinator-assigned phase), with full proofs, executable code, exact counts, failed arguments, gaps, ledger and exact path. Public branch only for owner-cleared material; no OPL interaction.",
+      "url": "https://github.com/RocketSloth/erdos-757-research/issues/2"
+    }
+  ],
+  "runs": [
+    {
+      "id": 47358740018,
+      "name": "Research integrity",
+      "head_sha": "3365edd2dda8445b60376f3c76df69041c1fdacd",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47358740018"
+    },
+    {
+      "id": 47358739932,
+      "name": "Exact verification",
+      "head_sha": "3365edd2dda8445b60376f3c76df69041c1fdacd",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47358739932"
+    },
+    {
+      "id": 47248909140,
+      "name": "Exact verification",
+      "head_sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248909140"
+    },
+    {
+      "id": 47248908924,
+      "name": "Research integrity",
+      "head_sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248908924"
+    },
+    {
+      "id": 47248908923,
+      "name": "Lean verification",
+      "head_sha": "ad28c3555b234e22057ba086e60625e0b7d355cb",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248908923"
+    },
+    {
+      "id": 47248777388,
+      "name": "Lean verification",
+      "head_sha": "9e1342bd1355eb5a226932bde65a2dc1bdd4544a",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248777388"
+    },
+    {
+      "id": 47248777175,
+      "name": "Research integrity",
+      "head_sha": "9e1342bd1355eb5a226932bde65a2dc1bdd4544a",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248777175"
+    },
+    {
+      "id": 47248777037,
+      "name": "Exact verification",
+      "head_sha": "9e1342bd1355eb5a226932bde65a2dc1bdd4544a",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/47248777037"
+    }
+  ],
+  "threads": {
+    "1": [
+      {
+        "id": "PRRT_kwDOWGK0ls6_e-Fu",
+        "is_resolved": false,
+        "is_outdated": false,
+        "head_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+        "path": "scripts/verify_phase26_integrity_tcp_tol.py",
+        "line": 291,
+        "diff_side": "RIGHT",
+        "start_line": 287,
+        "start_diff_side": "RIGHT",
+        "original_line": 291,
+        "original_start_line": 287,
+        "resolved_by": null,
+        "comments": [
+          {
+            "id": "PRRC_kwDOWGK0ls8AAAABHb-7mA",
+            "database_id": 4794071960,
+            "body": "**<sub><sub>![P1 Badge](https://img.shields.io/badge/P1-orange?style=flat)</sub></sub>  Include saturated trees not generated from ordinary trees**\n\nThe ordinary-tree construction misses a positive-deficit isomorphism class, so it cannot supply the exhaustive tree audit used by the preserved FDC1 classification. Take nine private triples `{3i,3i+1,3i+2}` for `i=0..8`, and connecting triples `{0,3,6}`, `{1,9,12}`, `{4,15,18}`, `{7,21,24}`. This is connected, linear, has maximum degree 2, and exact computation gives `(n,m,τ,W,L)=(27,13,9,365,12)`. It is nonisomorphic to either retained rank-4 reconstruction: its dual has a degree-3 vertex whose three neighbors all have degree 2, whereas neither generated graph does. Enumerate the general connecting-triple incidence trees and include this class in the TCP/TOL audits before treating the positive-deficit tree family as covered.\n\nAGENTS.md reference: [AGENTS.md:L6-L7](https://github.com/RocketSloth/erdos-757-research/blob/beae4e55a0bcb5107363b73f07a03e35c8df2340/AGENTS.md#L6-L7)\n\nUseful? React with 👍 / 👎.\n\n<!-- codex-code-review-finding:v1 -->",
+            "created_at": "2026-12-04T01:41:49Z",
+            "updated_at": "2026-12-04T01:41:49Z",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "name": "chatgpt-codex-connector",
+              "email": null,
+              "avatar_url": "https://avatars.githubusercontent.com/in/1144995?v=4",
+              "id": null
+            },
+            "viewer_did_author": false
+          }
+        ]
+      },
+      {
+        "id": "PRRT_kwDOWGK0ls6_e-Fx",
+        "is_resolved": false,
+        "is_outdated": false,
+        "head_sha": "beae4e55a0bcb5107363b73f07a03e35c8df2340",
+        "path": "scripts/verify_phase25_ass3_core8.py",
+        "line": 165,
+        "diff_side": "RIGHT",
+        "start_line": 164,
+        "start_diff_side": "RIGHT",
+        "original_line": 165,
+        "original_start_line": 164,
+        "resolved_by": null,
+        "comments": [
+          {
+            "id": "PRRC_kwDOWGK0ls8AAAABHb-7nA",
+            "database_id": 4794071964,
+            "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Remove the single-induced-edge shortcut from the CORE8 census**\n\nBoth CORE8 census callers explicitly enable this shortcut, which classifies four-edge hosts as the five-edge F7 obstruction and produces incorrect certified counts. For example, in CORE8 plus the singleton `{8,9,10}`, attachment pairs `((0,3),(1,7),(2,5))` are obstructed, but their support induces only `{0,1,2}`; together with the three center edges, the host has four edges and is not F7. Recomputing this census with exact F7 recognition gives 6 F7 exclusions and 9 survivors, rather than the asserted 10 and 5. Use exact recognition and regenerate or explicitly supersede the affected census certificates; the latest handoff expressly rejects this shortcut but still preserves these counts.\n\nAGENTS.md reference: [AGENTS.md:L6-L8](https://github.com/RocketSloth/erdos-757-research/blob/beae4e55a0bcb5107363b73f07a03e35c8df2340/AGENTS.md#L6-L8)\n\nUseful? React with 👍 / 👎.\n\n<!-- codex-code-review-finding:v1 -->",
+            "created_at": "2026-12-04T01:41:49Z",
+            "updated_at": "2026-12-04T01:41:49Z",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "name": "chatgpt-codex-connector",
+              "email": null,
+              "avatar_url": "https://avatars.githubusercontent.com/in/1144995?v=4",
+              "id": null
+            },
+            "viewer_did_author": false
+          }
+        ]
+      }
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "reviews": {
+    "1": [
+      {
+        "id": "PRR_kwDOWGK0ls8AAAABcHXpog",
+        "state": "COMMENTED",
+        "body": "<!-- codex-review-receipt:v1 -->\n\n\n### 💡 Codex Review\n\nHere are some automated review suggestions for this pull request.\n\n**Reviewed commit:** `beae4e55a0`\n    \n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\".\n\nIf Codex has suggestions, it will comment; otherwise it will react with 👍.\n\n\n\n\nCodex can also answer questions or update the PR. Try commenting \"@codex address that feedback\".\n            \n</details>",
+        "submitted_at": "2026-12-04T01:41:49Z",
+        "author": {
+          "login": "chatgpt-codex-connector",
+          "name": "chatgpt-codex-connector",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/in/1144995?v=4",
+          "id": null
+        }
+      }
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "comments": {
+    "pr1": [
+      {
+        "id": 7398049515,
+        "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"beae4e55a0bcb5107363b73f07a03e35c8df2340\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":null,\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":null}} -->\n\n<details>\n<summary><strong>Codex Review Summary</strong>: ✅ Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| 📝 **Code Review** | ✅ **Completed** <relative-time datetime=\"2026-12-04T01:41:51.675656Z\">2026-12-04T01:41:51.675656Z</relative-time> | `beae4e5` | PR opened |\n\n\n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with 👀 while any review is running, comments if it has suggestions, and reacts with 👍 once all reviews finish with no findings.\n\n</details>\n\n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#issuecomment-7398049515",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 4794071960,
+        "body": "**<sub><sub>![P1 Badge](https://img.shields.io/badge/P1-orange?style=flat)</sub></sub>  Include saturated trees not generated from ordinary trees**\n\nThe ordinary-tree construction misses a positive-deficit isomorphism class, so it cannot supply the exhaustive tree audit used by the preserved FDC1 classification. Take nine private triples `{3i,3i+1,3i+2}` for `i=0..8`, and connecting triples `{0,3,6}`, `{1,9,12}`, `{4,15,18}`, `{7,21,24}`. This is connected, linear, has maximum degree 2, and exact computation gives `(n,m,τ,W,L)=(27,13,9,365,12)`. It is nonisomorphic to either retained rank-4 reconstruction: its dual has a degree-3 vertex whose three neighbors all have degree 2, whereas neither generated graph does. Enumerate the general connecting-triple incidence trees and include this class in the TCP/TOL audits before treating the positive-deficit tree family as covered.\n\nAGENTS.md reference: [AGENTS.md:L6-L7](https://github.com/RocketSloth/erdos-757-research/blob/beae4e55a0bcb5107363b73f07a03e35c8df2340/AGENTS.md#L6-L7)\n\nUseful? React with 👍 / 👎.\n\n<!-- codex-code-review-finding:v1 -->",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#discussion_r4794071960",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 4794071964,
+        "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Remove the single-induced-edge shortcut from the CORE8 census**\n\nBoth CORE8 census callers explicitly enable this shortcut, which classifies four-edge hosts as the five-edge F7 obstruction and produces incorrect certified counts. For example, in CORE8 plus the singleton `{8,9,10}`, attachment pairs `((0,3),(1,7),(2,5))` are obstructed, but their support induces only `{0,1,2}`; together with the three center edges, the host has four edges and is not F7. Recomputing this census with exact F7 recognition gives 6 F7 exclusions and 9 survivors, rather than the asserted 10 and 5. Use exact recognition and regenerate or explicitly supersede the affected census certificates; the latest handoff expressly rejects this shortcut but still preserves these counts.\n\nAGENTS.md reference: [AGENTS.md:L6-L8](https://github.com/RocketSloth/erdos-757-research/blob/beae4e55a0bcb5107363b73f07a03e35c8df2340/AGENTS.md#L6-L8)\n\nUseful? React with 👍 / 👎.\n\n<!-- codex-code-review-finding:v1 -->",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#discussion_r4794071964",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 6181743010,
+        "body": "<!-- codex-review-receipt:v1 -->\n\n\n### 💡 Codex Review\n\nHere are some automated review suggestions for this pull request.\n\n**Reviewed commit:** `beae4e55a0`\n    \n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\".\n\nIf Codex has suggestions, it will comment; otherwise it will react with 👍.\n\n\n\n\nCodex can also answer questions or update the PR. Try commenting \"@codex address that feedback\".\n            \n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#pullrequestreview-6181743010",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 7398494081,
+        "body": "## Coordinator audit — blocking findings (commit `beae4e55a0bcb5107363b73f07a03e35c8df2340`)\n\nIndependent bit-mask enumeration and direct incidence checks reproduce both Codex objections. This is an AI mathematical/computational audit, not human peer review.\n\n**RS-0001:** nine disjoint private triples `{3i,3i+1,3i+2}` (i=0,…,8), connectors `{0,3,6}`, `{1,9,12}`, `{4,15,18}`, `{7,21,24}`. The nine disjoint triples force tau>=9; cover `{0,3,7,9,12,15,18,21,24}` hits all 13 edges, so tau=9. Connected, linear, max degree 2, n=27,m=13,p=14,W=365,L=12. The dual has a degree-3 vertex all three of whose neighbors have degree 2. The ordinary-tree reconstruction always gives every connector its own degree-1 private-triple neighbor, so misses this incidence-tree shape. This is an abstract hypergraph witness; arithmetic realizability and all additional hypotheses still need checking before claiming an Erdős counterexample. Enumerate general incidence trees and audit dependent claims.\n\n**RS-0002:** independently enumerate all minimum covers, free pairs, and three disjoint free pairs. Exact local F7 consists of three center edges and two disjoint residual triples partitioning the six endpoints, with each pair crossing the partition. The single-induced-edge shortcut is invalid. CORE8+singleton: 37 free pairs, 39 min covers, 2119 triples, 15 obstructed, **6 F7, 9 survivors** (4 erroneous exclusions). Two CORE8: 90 free pairs, 169 min covers, 51068 triples, 34 obstructed, **12 F7, 22 survivors** (8 erroneous exclusions), 4 cross-component survivors. This corrects the specific local census only; it does not establish arithmetic realizability or a universal bound. Re-audit the matching argument and dependent conditional bounds rather than assume they fail or survive.\n\nDo not merge until both findings are resolved on the exact revised commit, independently reproduced, and all dependent ledger entries reconciled. Preserve original reports and publish a superseding correction; no new universal bound claimed.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#issuecomment-7398494081",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7415030912,
+        "body": "## Reconciliation candidate, not a resolution\r\n\r\nBoth blocking findings now have a single reviewable revision: https://github.com/RocketSloth/erdos-757-research/pull/8 (`3365edd2dda8445b60376f3c76df69041c1fdacd`), branched from this PR's head `beae4e55a0bcb5107363b73f07a03e35c8df2340`.\r\n\r\nIt copies the exact PR #6 and PR #5 verifier sources, reconciles the two ledgers, and leaves the old scripts and certificates in place with supersession pointers. Desktop replay of the pinned sources passed before the push. The exact-verification and research-integrity workflows on that branch are the CI check. There is no Lean certificate.\r\n\r\nThese two review threads are **not** resolved by this comment. Please review PR #8 on its own commit. No merge of PR #1, #5, #6, or #8 is requested. Mixed GOL1, EXT14, and simultaneous recovery remain unestablished. Phase XXVIII is not launched.\r\n",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/1#issuecomment-7415030912",
+        "author": "RocketSloth"
+      }
+    ],
+    "pr4": [
+      {
+        "id": 7398552663,
+        "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"9e1342bd1355eb5a226932bde65a2dc1bdd4544a\",\"has_any_findings\":false,\"has_unresolved_findings\":false,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":null,\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":null}} -->\n\n<details>\n<summary><strong>Codex Review Summary</strong>: ✅ Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| 📝 **Code Review** | ✅ **Completed** <relative-time datetime=\"2026-12-04T02:06:06.711774Z\">2026-12-04T02:06:06.711774Z</relative-time> | `9e1342b` | PR opened |\n\n\n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with 👀 while any review is running, comments if it has suggestions, and reacts with 👍 once all reviews finish with no findings.\n\n</details>\n\n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/4#issuecomment-7398552663",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 7399375888,
+        "body": "## Coordinator update — owner-reported desktop execution\n\nThe project owner reports Cursor is back up and has offloaded research seats to the owner's desktop to reduce cloud costs. This is a narrow execution-environment exception to the prior cloud-only policy, subject to the owner's consent to use that desktop. All existing mathematical, model, release, security, ownership, and independent-review restrictions remain unchanged.\n\nFor RS-0001 and RS-0002, the cloud-capacity gate may be replaced by confirmed owner-authorized desktop availability. Before starting or resuming, verify the actual selected OpenAI model (RS-PROOF-01: gpt-6.2-sol-high; RS-IDEA-01: gpt-6.2-sol-medium), exact base SHA and governance reference from the existing authorization, duplicate-worker status, and available execution capacity. Do not silently substitute models, install unapproved dependencies, access unrelated personal files, incur additional unapproved costs, or switch back to paid cloud execution automatically.\n\nIf already running, report actual seat/session ID, model, environment (local execution versus remote inference), task ID, branch, starting SHA and current status. Do not launch a duplicate. Use distinct worktrees/branches and independent implementations; no shared mutable outputs or automatic merge. Local outputs require exact reproducible commands and independent clean CI reproduction; keep unpublished artifacts local until owner-cleared. GitHub remains authoritative for task ownership and released results.\n\nThis comment records a policy amendment, not an automated dispatch trigger. Actual launch/resume and desktop status have not been verified by ChatGPT. Keep PR #1 blocked pending both audits and PR #4 pending independent review; governance docs need a reviewed update to reflect the narrow local-execution exception.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/4#issuecomment-7399375888",
+        "author": "RocketSloth"
+      }
+    ],
+    "pr5": [
+      {
+        "id": 7399395028,
+        "body": "@codex review\n\nPlease review exact head `14b80c5623412c26cf10b9d00abba878db75ff2d` for RS-0002. Focus on the enumeration domain and cover-bitset check, centered versus full-host F7, hereditary exclusion, exact kernel/witness tests, and whether the component matching and conditional `252/475` use all necessary hypotheses. Please report any finding against this head; no approval or merge requested.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/5#issuecomment-7399395028",
+        "author": "cursor[bot]"
+      },
+      {
+        "id": 7399396256,
+        "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"14b80c5623412c26cf10b9d00abba878db75ff2d\",\"has_any_findings\":false,\"has_unresolved_findings\":false,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":null,\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":null}} -->\n\n<details>\n<summary><strong>Codex Review Summary</strong>: ✅ Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| 📝 **Code Review** | ✅ **Completed** <relative-time datetime=\"2026-12-04T02:52:03.697060Z\">2026-12-04T02:52:03.697060Z</relative-time> | `14b80c5` | PR opened |\n\n\n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with 👀 while any review is running, comments if it has suggestions, and reacts with 👍 once all reviews finish with no findings.\n\n</details>\n\n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/5#issuecomment-7399396256",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 7400099782,
+        "body": "**Independent ChatGPT review — `14b80c5623412c26cf10b9d00abba878db75ff2d`**\n\nCoordinator mathematical audit of the pinned Phase XXVII idea-seat submission. Independent exhaustive minimum-cover and free-pair enumeration reproduces CORE8+singleton: 2119 pair triples, 15 obstructions, 6 added-center F7, 10 full-host F7, 0 hereditary/F7 survivors; CORE8+CORE8: 51068,34,12,20,4 respectively. The four rows reproduce the vertex-4 bottleneck. Reviewed Hall localization, arithmetic kernel argument and pure CORE8 component-disjoint witness coloring; conditional 252/475 algebra checks out under its exact hypotheses. Original full arithmetic verifier was not independently rerun; no Lean or universal bound certified. This is a mathematical review comment, not formal approval or merge authorization.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/5#issuecomment-7400099782",
+        "author": "RocketSloth"
+      }
+    ],
+    "pr6": [
+      {
+        "id": 7399457864,
+        "body": "@codex review\n\nPlease review exact head `4a56d433fff14453005ee12ee483ad86226b09d6` for search completeness, tree canonicalization, matching/capacity hypotheses, and the arithmetic certificates. ChatGPT independent mathematical review is also requested on that exact head, particularly the saturated-dual equivalence; Hall/TCP/TOL reductions; hereditary versus global MidInj; and the nine-row FDC1 cutoff/census. These are review requests, not approval or merge authorization.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/6#issuecomment-7399457864",
+        "author": "cursor[bot]"
+      },
+      {
+        "id": 7399459899,
+        "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"4a56d433fff14453005ee12ee483ad86226b09d6\",\"has_any_findings\":false,\"has_unresolved_findings\":false,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":null,\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":null}} -->\n\n<details>\n<summary><strong>Codex Review Summary</strong>: ✅ Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| 📝 **Code Review** | ✅ **Completed** <relative-time datetime=\"2026-12-04T02:55:12.862020Z\">2026-12-04T02:55:12.862020Z</relative-time> | `4a56d43` | PR opened |\n\n\n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with 👀 while any review is running, comments if it has suggestions, and reacts with 👍 once all reviews finish with no findings.\n\n</details>\n\n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/6#issuecomment-7399459899",
+        "author": "chatgpt-codex-connector[bot]"
+      },
+      {
+        "id": 7400099211,
+        "body": "**Independent ChatGPT review — `4a56d433fff14453005ee12ee483ad86226b09d6`**\n\nCoordinator mathematical audit of the pinned Phase XXVII proof-seat submission. Reviewed dual tree equivalence, saturated tree generation and canonicalizer, arithmetic extension, Hall/TCP, TOL1 and hereditary TOL2 scope, and FDC screening. Independently enumerated non-isomorphic subcubic dual trees with matching number r at m=3r+1 for r=0..4: 1,1,1,2,3. Checked all five Haxell–Scott Theorem 3 inequalities against the paper. The stated proof mechanisms check out under their explicit hypotheses. The full original verifier and all non-tree degree-row counts have not been independently rerun in this review; no Lean certification claimed. Keep mixed recovery and universal bound open. This is a mathematical review comment, not formal approval or merge authorization.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/6#issuecomment-7400099211",
+        "author": "RocketSloth"
+      }
+    ],
+    "pr7": [
+      {
+        "id": 7404057430,
+        "body": "Desktop readiness probe complete; closing without merge.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/7#issuecomment-7404057430",
+        "author": "RocketSloth"
+      }
+    ],
+    "pr8": [
+      {
+        "id": 7415041799,
+        "body": "## CI on this integrated revision\n\nexact-regression-audit and research-integrity both succeeded on `3365edd2dda8445b60376f3c76df69041c1fdacd`. The audit job checked the pinned verifier SHA-256 values and ran RS-0001, the full RS-0002 audit, and the combinatorial RS-0002 audit. Run: https://github.com/RocketSloth/erdos-757-research/actions/runs/47358739932\n\nNo Lean job is attached: this revision does not claim a Lean certificate. The two PR #1 review threads are still open. Phase XXVIII issues #9 and #10 are prepared and not launched.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/8#issuecomment-7415041799",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7415054119,
+        "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"3365edd2dda8445b60376f3c76df69041c1fdacd\",\"has_any_findings\":false,\"has_unresolved_findings\":false,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":null,\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":null}} -->\n\n<details>\n<summary><strong>Codex Review Summary</strong>: ✅ Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| 📝 **Code Review** | ✅ **Completed** <relative-time datetime=\"2026-12-04T14:55:01.427916Z\">2026-12-04T14:55:01.427916Z</relative-time> | `3365edd` | PR opened |\n\n\n\n<details> <summary>ℹ️ About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with 👀 while any review is running, comments if it has suggestions, and reacts with 👍 once all reviews finish with no findings.\n\n</details>\n\n</details>",
+        "url": "https://github.com/RocketSloth/erdos-757-research/pull/8#issuecomment-7415054119",
+        "author": "chatgpt-codex-connector[bot]"
+      }
+    ],
+    "issue2": [
+      {
+        "id": 7399009555,
+        "body": "## Coordinator decision — initialization accepted; conditional seat authorization\n\nDecision ID: RS-INIT-20261203/RS-0001\nStatus: QUEUED / BLOCKED ON CLOUD CAPACITY. This is a reservation of the intended role, **not an active claim, launch command, merge approval, or authorization to incur additional charges**.\n\nThe owner-approved research configuration and Cursor's read-only initialization handoff have been reconciled against GitHub. PR #1 and PR #4 remain open at the pinned revisions. Three starter governance workflows passed; main now reports protection enabled and three required checks. Full protection settings remain unverified.\n\n- Task: RS-0001\n- Intended seat: RS-PROOF-01\n- Explicit model: `gpt-6.2-sol-high` only; no Auto, Composer inheritance, Claude, or silent fallback.\n- Research base: `beae4e55a0bcb5107363b73f07a03e35c8df2340` (PR #1)\n- Governance reference: `ad28c3555b234e22057ba086e60625e0b7d355cb` (PR #4)\n- Suggested branch: `research/RS-0001-incidence-trees`\n- Scope: General connecting-triple incidence-tree enumeration; independent completeness proof, witness, realizability and downstream TCP/TOL/FDC1 audit.\n\n**Launch gates:** owner restores/authorizes cloud capacity within an approved budget; Cursor confirms actual OpenAI model, verifies no active duplicate worker, reads full applicable governance and research documents, checks live issue/PR state and pinned revisions, and records explicit claim with cloud run ID and timestamp at launch. Manual owner-controlled launch only. Do not trigger on this comment or retry quota failures. Keep sync worker paused for math. Max two research seats. No OPL work.\n\nKeep independent implementations separate before recording findings. Preserve failed arguments and existing corpus. No unapproved public release (including branches/comments), no self-approval or merges, no promotion of conditional or finite findings to universal claims. Submit complete proofs, full executable verifiers, exact census, failed arguments, gaps, ledger and exact report path in a self-contained task handoff for integration into PHASE_XXVII_COMPLETE_REPORT.md; do not overwrite the other seat's work. ChatGPT reviews the exact submitted commit; substantive claims remain challenged until dependencies are re-audited.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/2#issuecomment-7399009555",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7399374676,
+        "body": "## Coordinator update — owner-reported desktop execution\n\nThe project owner reports Cursor is back up and has offloaded research seats to the owner's desktop to reduce cloud costs. This is a narrow execution-environment exception to the prior cloud-only policy, subject to the owner's consent to use that desktop. All existing mathematical, model, release, security, ownership, and independent-review restrictions remain unchanged.\n\nFor RS-0001 and RS-0002, the cloud-capacity gate may be replaced by confirmed owner-authorized desktop availability. Before starting or resuming, verify the actual selected OpenAI model (RS-PROOF-01: gpt-6.2-sol-high; RS-IDEA-01: gpt-6.2-sol-medium), exact base SHA and governance reference from the existing authorization, duplicate-worker status, and available execution capacity. Do not silently substitute models, install unapproved dependencies, access unrelated personal files, incur additional unapproved costs, or switch back to paid cloud execution automatically.\n\nIf already running, report actual seat/session ID, model, environment (local execution versus remote inference), task ID, branch, starting SHA and current status. Do not launch a duplicate. Use distinct worktrees/branches and independent implementations; no shared mutable outputs or automatic merge. Local outputs require exact reproducible commands and independent clean CI reproduction; keep unpublished artifacts local until owner-cleared. GitHub remains authoritative for task ownership and released results.\n\nThis comment records a policy amendment, not an automated dispatch trigger. Actual launch/resume and desktop status have not been verified by ChatGPT. Keep PR #1 blocked pending both audits and PR #4 pending independent review; governance docs need a reviewed update to reflect the narrow local-execution exception.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/2#issuecomment-7399374676",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7403395505,
+        "body": "[desktop readiness probe — ignore/delete]",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/2#issuecomment-7403395505",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7415029743,
+        "body": "## Desktop progress — RS-0001 verified; integration candidate opened\r\n\r\nStatus: **SUBMITTED and desktop-verified. Not closed.** The original PR #1 finding stays open until this integrated revision is reviewed. No merge.\r\n\r\n- Exact head remains `4a56d433fff14453005ee12ee483ad86226b09d6` on PR #6.\r\n- Desktop worker `bcf8b49a-4a5d-56b8-b33e-f7d2b1519734` (`E:\\erdos-757-research` @ `DESKTOP-G77E434`) reran `python -I -B scripts/verify_rs0001_incidence_trees.py` on December 4, 2026. Exit 0, empty stderr. LF stdout SHA-256 `8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035`, matching the published text fence. Source SHA-256 `e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0`.\r\n- Integration candidate: https://github.com/RocketSloth/erdos-757-research/pull/8 at `3365edd2dda8445b60376f3c76df69041c1fdacd`, based on `beae4e55a0bcb5107363b73f07a03e35c8df2340`. It keeps the historical Phase XXVI script and certificate, and points active tree claims at the pinned verifier.\r\n- The earlier stall was a local replay that never updated GitHub: that session had no `gh` login, left the candidate unpushed, and the worker then sat idle on bridge heartbeats. This comment is the assignment-record update.\r\n- Phase XXVIII is not launched.\r\n",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/2#issuecomment-7415029743",
+        "author": "RocketSloth"
+      }
+    ],
+    "issue3": [
+      {
+        "id": 7399010212,
+        "body": "## Coordinator decision — initialization accepted; conditional seat authorization\n\nDecision ID: RS-INIT-20261203/RS-0002\nStatus: QUEUED / BLOCKED ON CLOUD CAPACITY. This is a reservation of the intended role, **not an active claim, launch command, merge approval, or authorization to incur additional charges**.\n\nThe owner-approved research configuration and Cursor's read-only initialization handoff have been reconciled against GitHub. PR #1 and PR #4 remain open at the pinned revisions. Three starter governance workflows passed; main now reports protection enabled and three required checks. Full protection settings remain unverified.\n\n- Task: RS-0002\n- Intended seat: RS-IDEA-01\n- Explicit model: `gpt-6.2-sol-medium` only; no Auto, Composer inheritance, Claude, or silent fallback.\n- Research base: `beae4e55a0bcb5107363b73f07a03e35c8df2340` (PR #1)\n- Governance reference: `ad28c3555b234e22057ba086e60625e0b7d355cb` (PR #4)\n- Suggested branch: `research/RS-0002-core8-census`\n- Scope: Independent exact F7 recognition and census; investigate 6/9 and 12/22 counts without hardcoding them; audit full-host restrictions, realizability and downstream CORE8/conditional results.\n\n**Launch gates:** owner restores/authorizes cloud capacity within an approved budget; Cursor confirms actual OpenAI model, verifies no active duplicate worker, reads full applicable governance and research documents, checks live issue/PR state and pinned revisions, and records explicit claim with cloud run ID and timestamp at launch. Manual owner-controlled launch only. Do not trigger on this comment or retry quota failures. Keep sync worker paused for math. Max two research seats. No OPL work.\n\nKeep independent implementations separate before recording findings. Preserve failed arguments and existing corpus. No unapproved public release (including branches/comments), no self-approval or merges, no promotion of conditional or finite findings to universal claims. Submit complete proofs, full executable verifiers, exact census, failed arguments, gaps, ledger and exact report path in a self-contained task handoff for integration into PHASE_XXVII_COMPLETE_REPORT.md; do not overwrite the other seat's work. ChatGPT reviews the exact submitted commit; substantive claims remain challenged until dependencies are re-audited.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/3#issuecomment-7399010212",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7399375255,
+        "body": "## Coordinator update — owner-reported desktop execution\n\nThe project owner reports Cursor is back up and has offloaded research seats to the owner's desktop to reduce cloud costs. This is a narrow execution-environment exception to the prior cloud-only policy, subject to the owner's consent to use that desktop. All existing mathematical, model, release, security, ownership, and independent-review restrictions remain unchanged.\n\nFor RS-0001 and RS-0002, the cloud-capacity gate may be replaced by confirmed owner-authorized desktop availability. Before starting or resuming, verify the actual selected OpenAI model (RS-PROOF-01: gpt-6.2-sol-high; RS-IDEA-01: gpt-6.2-sol-medium), exact base SHA and governance reference from the existing authorization, duplicate-worker status, and available execution capacity. Do not silently substitute models, install unapproved dependencies, access unrelated personal files, incur additional unapproved costs, or switch back to paid cloud execution automatically.\n\nIf already running, report actual seat/session ID, model, environment (local execution versus remote inference), task ID, branch, starting SHA and current status. Do not launch a duplicate. Use distinct worktrees/branches and independent implementations; no shared mutable outputs or automatic merge. Local outputs require exact reproducible commands and independent clean CI reproduction; keep unpublished artifacts local until owner-cleared. GitHub remains authoritative for task ownership and released results.\n\nThis comment records a policy amendment, not an automated dispatch trigger. Actual launch/resume and desktop status have not been verified by ChatGPT. Keep PR #1 blocked pending both audits and PR #4 pending independent review; governance docs need a reviewed update to reflect the narrow local-execution exception.",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/3#issuecomment-7399375255",
+        "author": "RocketSloth"
+      },
+      {
+        "id": 7415030248,
+        "body": "## Desktop progress — RS-0002 verified; integration candidate opened\r\n\r\nStatus: **SUBMITTED and desktop-verified. Not closed.** The original PR #1 finding stays open until this integrated revision is reviewed. No merge.\r\n\r\n- Exact head remains `14b80c5623412c26cf10b9d00abba878db75ff2d` on PR #5.\r\n- The same desktop worker reran `python -I -B scripts/audit_rs0002_core8.py` and `--combinatorial-only` with assertions enabled. Both exited 0 with empty stderr. LF stdout SHA-256 values: full `3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd`, combinatorial `a03b776c7f848c7377afa29b924bf5b84915c27eb4e69d8ced8ed1e280a2145d`. Source SHA-256 `7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c`.\r\n- Centered counts `6/9` and `12/22`, full-host counts `10/5` and `20/14`, and hereditary survivors `0/4` reproduced. Conditional `252/475` stays conditional. The archived dependency row `a≤2t/3` is explicitly superseded by `c≥2t/3`.\r\n- Integration candidate: https://github.com/RocketSloth/erdos-757-research/pull/8. The historical CORE8 script and certificate remain in the tree.\r\n- Phase XXVIII is not launched.\r\n",
+        "url": "https://github.com/RocketSloth/erdos-757-research/issues/3#issuecomment-7415030248",
+        "author": "RocketSloth"
+      }
+    ],
+    "issue9": [],
+    "issue10": []
+  }
+}

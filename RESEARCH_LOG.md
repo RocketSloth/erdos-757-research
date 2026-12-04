@@ -153,3 +153,23 @@ Worker `bc-dc975ea2-230a-532b-936c-c2001a607044` (OL-83).
 - Phase XV: `docs/phase15-session-report.md` — EX1/EX2, QI, MR, FS, universal toolkit obstruction.
 - Phase XIV: `docs/phase14-session-report.md` — grouping ≡ τ, MD, residual matching, \(S_K\) census.
 - Phases VIII–XIII: `docs/phase8-session-report.md` … `docs/phase13-session-report.md`.
+
+## 2026-12-04 — Master recovery (RS-REC-A/B/C/D)
+
+Refreshed all public branches, PRs, issues, review threads and CI. Found existing PR8 candidate 3365edd2dda8445b60376f3c76df69041c1fdacd and unlaunched issues9/10; preserved their IDs. Read/inspected exact PR6/5 sources, replayed full verifiers, independently reproduced tree census/witnesses and CORE8 census/integer certificates. Added scoped AI audit, persistent state/claims/queue/reproduction/handoff records and self-contained recovery report. Original submissions/certificates preserved. Two seats maximum used; no Phase XXVIII launch, merge, self-approval, outside contact or new universal bound. Evidence and limitations: audits/recovery-2026-12-04/; session inventory docs/master-recovery-session-report.md.
+
+## Public-release authorization and Cursor review
+
+The owner explicitly cleared public release and work on their behalf after the initial upload gate. Recovery branch publication and a review PR are authorized. Prepared RS-REC-E instructions for the existing waiting Cursor worker; exact SHA assignment and receipt must be recorded publicly. Phase XXVIII stays unlaunched; no automatic merge or own approval.
+
+## 2026-12-04 — RS-REC-F reconciliation portability fix
+
+Corrected PR12 clean-checkout harness defect; direct pinned-byte validation replaces unavailable Git-object lookup. Source-export replay and tamper rejection passed; new regression added to CI. Original verifiers/proofs unchanged. Independent completion and delta review still required. See docs/reconciliation-review-session-report.md.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
+
+## 2026-12-04 — owner-authorized integration and Phase XXVIII preparation
+
+Owner requested PR12 integration followed by both planned seats. Verified main requires three checks, one distinct approving review and latest-push approval, enforced for administrators. Added pinned reviewed Lean starter and honest conditional-only scope, prepared detailed launch contracts and superseding AGENTS/QUEUE status. Main merge and actual dispatch remain subject to these gates. No protection was weakened, own approval attempted, paid worker purchased or Phase XXVIII claim fabricated. See docs/phase28-launch-session-report.md and docs/phase28-launch-plan.md.

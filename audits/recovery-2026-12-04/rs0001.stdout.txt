@@ -1,0 +1,18 @@
+TREE 0 () MT/free/pair triples/obstructions/F7/survivors (3, 0, 0, 0, 0, 0)
+TREE 1 ((0, 1, 2),) MT/free/pair triples/obstructions/F7/survivors (19, 24, 372, 44, 12, 32)
+TREE 2 ((0, 1, 2), (0, 3, 4)) MT/free/pair triples/obstructions/F7/survivors (115, 84, 38492, 112, 48, 64)
+TREE 3 ((0, 1, 2), (0, 3, 4), (0, 5, 6)) MT/free/pair triples/obstructions/F7/survivors (675, 180, 512880, 204, 108, 96)
+TREE 3 ((0, 1, 2), (0, 3, 4), (1, 5, 6)) MT/free/pair triples/obstructions/F7/survivors (691, 180, 512884, 204, 108, 96)
+TREE 4 ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 7, 8)) MT/free/pair triples/obstructions/F7/survivors (4035, 312, 3119360, 320, 192, 128)
+TREE 4 ((0, 1, 2), (0, 3, 4), (1, 5, 6), (3, 7, 8)) MT/free/pair triples/obstructions/F7/survivors (4147, 312, 3119364, 320, 192, 128)
+TREE 4 ((0, 1, 2), (0, 3, 4), (1, 5, 6), (2, 7, 8)) MT/free/pair triples/obstructions/F7/survivors (4115, 312, 3119364, 320, 192, 128)
+WITNESS (27, 13, 9, 365, 12) label-order coordinates (0, 10, 20, 210, 4210, 8210, 420, 82110, 163800, 1638010, 32760110, 63882210, 3276010, 638822110, 1274368210, 12743682110, 254873600110, 497003518110, 25487360010, 4970035181110, 9914583002210, 99145830022110, 1982916599621110, 3866687369220110, 198291659962110, 38666873692201110, 77135455724440110)
+CONNECTED HOST n,m,t,tau,k,W (28, 16, 1, 10, 0, 312) label-order coordinates (237, 235, 239, 129, 258, 0, 183, 191, 199, 2800, 53660, 104520, 5365, 1045210, 2085055, 20850560, 417008630, 813166700, 41700862, 8131667010, 16221633158, 162216331590, 3244326629900, 6326436928210, 324432662989, 63264369282110, 126204305901231, 279)
+FDC non-tree 5 0 1 4 connected-labelled matching histogram [(2, 6)] positive isomorphism classes 1 [((0, 1), (0, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4))]
+FDC NON-TREE COORDINATES (8, 5, 3, 69, 21) (74, 73, 75, 150, 0, 146, 154, 234)
+FDC non-tree 8 1 2 5 connected-labelled matching histogram [(4, 3360)] positive isomorphism classes 0 []
+FDC non-tree 8 2 0 6 connected-labelled matching histogram [(3, 180), (4, 1620)] positive isomorphism classes 1 [((0, 2), (1, 2), (2, 3), (3, 4), (3, 5), (4, 6), (4, 7), (5, 6), (5, 7), (6, 7))]
+FDC NON-TREE COORDINATES (14, 8, 5, 156, 6) (74, 73, 75, 150, 0, 146, 154, 234, 2350, 4466, 44670, 86990, 869910, 1735354)
+FDC TOTAL 10
+TOL2 GLOBAL-ONLY COUNTEREXAMPLE ((0, 4), (1, 7), (2, 8)) ((1, 3), (4, 7), (5, 8)) packings by F7 presence [(False, 232), (True, 48)]
+RS-0001 PASS
