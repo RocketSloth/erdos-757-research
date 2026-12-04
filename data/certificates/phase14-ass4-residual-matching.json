@@ -1,0 +1,655 @@
+{
+  "OL_46_47": "INCOMPLETE (preserved)",
+  "assignment": "Phase XIV Ass4",
+  "best_packing_ledgers": {
+    "A_base": {
+      "Q_opt": 2,
+      "best_Q": 2,
+      "best_centers": [],
+      "best_charge": 0,
+      "best_d_res": 0,
+      "best_p_live": 2,
+      "best_t": 0,
+      "best_u": 0,
+      "ledger_fail": 0,
+      "matches_Q_opt": true,
+      "odd_bound_fail": 0,
+      "tb_equals_d_res": true,
+      "tutte_berge_res": 0
+    },
+    "O": {
+      "Q_opt": 3,
+      "best_Q": 3,
+      "best_centers": [
+        49
+      ],
+      "best_charge": 1,
+      "best_d_res": 0,
+      "best_p_live": 4,
+      "best_t": 1,
+      "best_u": 0,
+      "ledger_fail": 0,
+      "matches_Q_opt": true,
+      "odd_bound_fail": 0,
+      "tb_equals_d_res": true,
+      "tutte_berge_res": 0
+    },
+    "Pasch": {
+      "Q_opt": 2,
+      "best_Q": 2,
+      "best_centers": [],
+      "best_charge": 0,
+      "best_d_res": 0,
+      "best_p_live": 2,
+      "best_t": 0,
+      "best_u": 0,
+      "ledger_fail": 0,
+      "matches_Q_opt": true,
+      "odd_bound_fail": 0,
+      "tb_equals_d_res": true,
+      "tutte_berge_res": 0
+    },
+    "SMALL": {
+      "Q_opt": 3,
+      "best_Q": 3,
+      "best_centers": [],
+      "best_charge": 0,
+      "best_d_res": 0,
+      "best_p_live": 3,
+      "best_t": 0,
+      "best_u": 0,
+      "ledger_fail": 0,
+      "matches_Q_opt": true,
+      "odd_bound_fail": 0,
+      "tb_equals_d_res": true,
+      "tutte_berge_res": 0
+    }
+  },
+  "blind_p_counterexample": {
+    "blind_bound_holds": false,
+    "centers": [
+      0,
+      200,
+      246
+    ],
+    "clarification": "t=3 means three edge-disjoint size-3 common-vertex groups, not one triple. Single size-3 packing on A_base has p_live\u22645 and does not refute blind \u230ap/2\u230b.",
+    "d_res": 3,
+    "floor_p_live_over_2": 3,
+    "floor_p_over_2": 1,
+    "isolate_vertices": [
+      0,
+      200,
+      243,
+      246,
+      298
+    ],
+    "ledger_fail": 0,
+    "legacy_name": "A_base_triple_size3",
+    "live_vertices": [
+      136,
+      249,
+      272,
+      286,
+      323,
+      400,
+      528,
+      596,
+      1056
+    ],
+    "m": 12,
+    "m_res": 3,
+    "n": 14,
+    "n_iso": 5,
+    "n_live": 9,
+    "name": "A_base_three_size3_groups",
+    "note": "Blind Ass3 reuse of \u230ap/2\u230b on G_res fails (3>1). Recalculated \u230ap_live/2\u230b=\u230a6/2\u230b=3 holds and is sharp. Resolution of apparent p_live\u22645 paradox: more deletions (t=3), not wrong p_live and not Ass3-impossible d_res.",
+    "nu": 0,
+    "odd_bound_fail": 0,
+    "p": 2,
+    "p_live": 6,
+    "p_live_bound_holds": true,
+    "p_live_check": 6,
+    "p_live_identity": "p+3t+4u-n_iso",
+    "packed_groups": [
+      {
+        "center": 0,
+        "edge_indices": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            136,
+            272
+          ],
+          [
+            0,
+            298,
+            596
+          ],
+          [
+            0,
+            528,
+            1056
+          ]
+        ]
+      },
+      {
+        "center": 200,
+        "edge_indices": [
+          1,
+          5,
+          6
+        ],
+        "edges": [
+          [
+            0,
+            200,
+            400
+          ],
+          [
+            200,
+            243,
+            286
+          ],
+          [
+            200,
+            249,
+            298
+          ]
+        ]
+      },
+      {
+        "center": 246,
+        "edge_indices": [
+          7,
+          8,
+          9
+        ],
+        "edges": [
+          [
+            243,
+            246,
+            249
+          ],
+          [
+            246,
+            272,
+            298
+          ],
+          [
+            246,
+            323,
+            400
+          ]
+        ]
+      }
+    ],
+    "residual_edge_indices": [
+      4,
+      10,
+      11
+    ],
+    "residual_edges": [
+      [
+        136,
+        596,
+        1056
+      ],
+      [
+        249,
+        286,
+        323
+      ],
+      [
+        272,
+        400,
+        528
+      ]
+    ],
+    "t": 3,
+    "tutte_berge_res": 3,
+    "u": 0
+  },
+  "blind_p_counterexample_fullstar_alternate": {
+    "blind_bound_holds": false,
+    "centers": [
+      0
+    ],
+    "d_res": 2,
+    "floor_p_live_over_2": 2,
+    "floor_p_over_2": 1,
+    "ledger_fail": 0,
+    "m": 12,
+    "m_res": 8,
+    "n": 14,
+    "n_iso": 1,
+    "n_live": 13,
+    "name": "A_base_full_deg4_star",
+    "note": "Alternate blind refute with a single size-4 packing; p_live=5\u2264p+4.",
+    "nu": 3,
+    "odd_bound_fail": 0,
+    "p": 2,
+    "p_live": 5,
+    "p_live_bound_holds": true,
+    "t": 0,
+    "tutte_berge_res": 2,
+    "u": 1
+  },
+  "claims": {
+    "RM.10_universal_Qn": {
+      "claim": "Residual packing alone proves Q\u2265n/9 or Q/n\u2265501/8500+\u03b4 uniformly",
+      "note": "Reformulation + Ass3 residual bound; no new unconditional density",
+      "status": "INCOMPLETE"
+    },
+    "RM.11_arith_forbid_residual_tutte": {
+      "claim": "AP arithmetic forbids residual Tutte\u2013Berge obstructions beyond MidInj",
+      "note": "No extra forbid established; MidInj already in Ass3",
+      "status": "INCOMPLETE"
+    },
+    "RM.12_finishes_OL46": {
+      "claim": "Ass4 finishes OL-46/47 / strict 5/9",
+      "status": "not claimed"
+    },
+    "RM.1_residual_formula": {
+      "claim": "Any edge-disjoint size-3/4 common-vertex packing gives \u03b1 \u2265 (n+p+t+2u\u2212d_res)/2",
+      "note": "Matching edges of G_res are size-2 common-vertex groups (linearity); Ass2 algebra",
+      "status": "ESTABLISHED"
+    },
+    "RM.2_p_live_deficiency": {
+      "claim": "d_res \u2264 \u230ap_live/2\u230b with p_live = n_live \u2212 m_res after dropping isolates",
+      "note": "Ass3 on live residual MidInj host; ledger checked on named packings",
+      "status": "ESTABLISHED"
+    },
+    "RM.3_blind_p_forbidden": {
+      "claim": "d_res \u2264 \u230ap/2\u230b for residual G_res (reuse original Ass3 bound)",
+      "note": "A_base three size-3 groups (t=3, centers {0,200,246}): d_res=3 > \u230a2/2\u230b=1; p_live=6 via p+3t\u2212n_iso=2+9\u22125. Not a single-triple deletion (those have p_live\u22645 and do not refute).",
+      "status": "REFUTED"
+    },
+    "RM.4_naive_p_weaker": {
+      "claim": "d_res \u2264 \u230a(p+3t+4u)/2\u230b is valid but can be strictly weaker than \u230ap_live/2\u230b",
+      "note": "p_naive = p+3t+4u = p_live + n_iso; A_base has 23 packings with strict gap",
+      "status": "ESTABLISHED"
+    },
+    "RM.5_charge_recovers_opt": {
+      "claim": "max (t+2u\u2212d_res) over packings equals Q_opt \u2212 p = m \u2212 2\u03c4",
+      "note": "Extract size-3/4 parts of an optimal \u0394\u22644 grouping; residual pairs form a max matching",
+      "status": "ESTABLISHED"
+    },
+    "RM.6_empty_baseline": {
+      "claim": "Empty packing \u21d2 Q \u2265 \u2308p/2\u2309 via Ass3",
+      "note": "t=u=0, d_res=def(G)\u2264\u230ap/2\u230b \u21d2 Q=p\u2212d_res \u2265 p\u2212\u230ap/2\u230b=\u2308p/2\u2309",
+      "status": "ESTABLISHED"
+    },
+    "RM.7_packing_can_improve": {
+      "claim": "Nonempty size-3/4 packing can raise charge above empty packing",
+      "note": "Seed O: empty charge \u22121, best charge +1 (t=1,d_res=0)",
+      "status": "ESTABLISHED"
+    },
+    "RM.8_packing_need_not_help": {
+      "claim": "Larger packing need not raise charge (deficiency can cancel)",
+      "note": "A_base: all packings have charge 0; prioritize deficiency control over packing size",
+      "status": "ESTABLISHED"
+    },
+    "RM.9_p_live_sharp": {
+      "claim": "\u230ap_live/2\u230b residual bound is sharp on some packings",
+      "note": "A_base: 10 packings with d_res=\u230ap_live/2\u230b including three size-3 groups (t=3: 3=\u230a6/2\u230b) and full deg-4 star (u=1: 2=\u230a5/2\u230b)",
+      "status": "ESTABLISHED"
+    }
+  },
+  "independence": "no OPL / Erdos-757-Research checkout; exact integers/Fraction only",
+  "named_instances": {
+    "A_base": {
+      "Delta": 4,
+      "Q_opt": 2,
+      "all_alpha_lb_ok": true,
+      "all_naive_ok": true,
+      "all_plive_ok": true,
+      "alpha": 8,
+      "best": {
+        "Q": 2,
+        "alpha_lb": "8/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 12,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 14,
+        "naive_strictly_weaker": false,
+        "nu": 6,
+        "p_live": 2,
+        "p_naive": 2,
+        "p_vc_full": 2,
+        "p_vc_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "best_centers": [],
+      "blind_p_violations": 23,
+      "deg_ge3": 7,
+      "deg_ge4": 1,
+      "empty": {
+        "Q": 2,
+        "alpha_lb": "8/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 12,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 14,
+        "naive_strictly_weaker": false,
+        "nu": 6,
+        "p_live": 2,
+        "p_naive": 2,
+        "p_vc_full": 2,
+        "p_vc_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "empty_ledger": {
+        "ledger_fail": 0,
+        "odd_bound_fail": 0,
+        "tb_equals_d_res": true,
+        "tutte_berge_res": 0
+      },
+      "m": 12,
+      "max_Q": 2,
+      "max_charge": 0,
+      "n": 14,
+      "naive_strictly_weaker_count": 23,
+      "num_packings": 34,
+      "opt_packing_count": 34,
+      "p": 2,
+      "p_live_violations": 0,
+      "p_naive_violations": 0,
+      "recovers_Q_opt": true,
+      "sharp_p_live_count": 10,
+      "tau": 6
+    },
+    "O": {
+      "Delta": 4,
+      "Q_opt": 3,
+      "all_alpha_lb_ok": true,
+      "all_naive_ok": true,
+      "all_plive_ok": true,
+      "alpha": 7,
+      "best": {
+        "Q": 3,
+        "alpha_lb": "7/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [
+          49
+        ],
+        "charge": 1,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 6,
+        "matches_Q_opt": true,
+        "n_iso": 1,
+        "n_live": 10,
+        "naive_strictly_weaker": false,
+        "nu": 3,
+        "p_live": 4,
+        "p_naive": 5,
+        "p_vc_full": 5,
+        "p_vc_live": 3,
+        "sharp_p_live": false,
+        "t": 1,
+        "u": 0
+      },
+      "best_centers": [
+        49
+      ],
+      "blind_p_violations": 2,
+      "deg_ge3": 6,
+      "deg_ge4": 1,
+      "empty": {
+        "Q": 1,
+        "alpha_lb": "6/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": -1,
+        "d_res": 1,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 9,
+        "matches_Q_opt": false,
+        "n_iso": 0,
+        "n_live": 11,
+        "naive_strictly_weaker": false,
+        "nu": 4,
+        "p_live": 2,
+        "p_naive": 2,
+        "p_vc_full": 2,
+        "p_vc_live": 2,
+        "sharp_p_live": true,
+        "t": 0,
+        "u": 0
+      },
+      "empty_ledger": {
+        "ledger_fail": 0,
+        "odd_bound_fail": 0,
+        "tb_equals_d_res": true,
+        "tutte_berge_res": 1
+      },
+      "m": 9,
+      "max_Q": 3,
+      "max_charge": 1,
+      "n": 11,
+      "naive_strictly_weaker_count": 14,
+      "num_packings": 21,
+      "opt_packing_count": 19,
+      "p": 2,
+      "p_live_violations": 0,
+      "p_naive_violations": 0,
+      "recovers_Q_opt": true,
+      "sharp_p_live_count": 6,
+      "tau": 4
+    },
+    "Pasch": {
+      "Delta": 2,
+      "Q_opt": 2,
+      "all_alpha_lb_ok": true,
+      "all_naive_ok": true,
+      "all_plive_ok": true,
+      "alpha": 4,
+      "best": {
+        "Q": 2,
+        "alpha_lb": "4/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 4,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 6,
+        "naive_strictly_weaker": false,
+        "nu": 2,
+        "p_live": 2,
+        "p_naive": 2,
+        "p_vc_full": 2,
+        "p_vc_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "best_centers": [],
+      "blind_p_violations": 0,
+      "deg_ge3": 0,
+      "deg_ge4": 0,
+      "empty": {
+        "Q": 2,
+        "alpha_lb": "4/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 4,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 6,
+        "naive_strictly_weaker": false,
+        "nu": 2,
+        "p_live": 2,
+        "p_naive": 2,
+        "p_vc_full": 2,
+        "p_vc_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "empty_ledger": {
+        "ledger_fail": 0,
+        "odd_bound_fail": 0,
+        "tb_equals_d_res": true,
+        "tutte_berge_res": 0
+      },
+      "m": 4,
+      "max_Q": 2,
+      "max_charge": 0,
+      "n": 6,
+      "naive_strictly_weaker_count": 0,
+      "num_packings": 1,
+      "opt_packing_count": 1,
+      "p": 2,
+      "p_live_violations": 0,
+      "p_naive_violations": 0,
+      "recovers_Q_opt": true,
+      "sharp_p_live_count": 0,
+      "tau": 2
+    },
+    "SMALL": {
+      "Delta": 2,
+      "Q_opt": 3,
+      "all_alpha_lb_ok": true,
+      "all_naive_ok": true,
+      "all_plive_ok": true,
+      "alpha": 4,
+      "best": {
+        "Q": 3,
+        "alpha_lb": "4/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 2,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 5,
+        "naive_strictly_weaker": false,
+        "nu": 1,
+        "p_live": 3,
+        "p_naive": 3,
+        "p_vc_full": 3,
+        "p_vc_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "best_centers": [],
+      "blind_p_violations": 0,
+      "deg_ge3": 0,
+      "deg_ge4": 0,
+      "empty": {
+        "Q": 3,
+        "alpha_lb": "4/1",
+        "alpha_lb_le_alpha": true,
+        "centers_still_live": [],
+        "charge": 0,
+        "d_res": 0,
+        "d_res_le_floor_p": true,
+        "d_res_le_floor_p_live": true,
+        "d_res_le_floor_p_naive": true,
+        "m_res": 2,
+        "matches_Q_opt": true,
+        "n_iso": 0,
+        "n_live": 5,
+        "naive_strictly_weaker": false,
+        "nu": 1,
+        "p_live": 3,
+        "p_naive": 3,
+        "p_vc_full": 3,
+        "p_vc_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "u": 0
+      },
+      "empty_ledger": {
+        "ledger_fail": 0,
+        "odd_bound_fail": 0,
+        "tb_equals_d_res": true,
+        "tutte_berge_res": 0
+      },
+      "m": 2,
+      "max_Q": 3,
+      "max_charge": 0,
+      "n": 5,
+      "naive_strictly_weaker_count": 0,
+      "num_packings": 1,
+      "opt_packing_count": 1,
+      "p": 3,
+      "p_live_violations": 0,
+      "p_naive_violations": 0,
+      "recovers_Q_opt": true,
+      "sharp_p_live_count": 0,
+      "tau": 1
+    }
+  },
+  "phase15_ass7_witness_clarification": {
+    "detail": "Apparent conflict 'p=2 \u21d2 one triple \u21d2 p_live\u22645' vs reported p_live=6 is resolved by reading the witness as t=3 (three size-3 groups), not t=1. Identity and Ass3 live bound hold.",
+    "impossible_d_res_under_Ass3": false,
+    "verdict": "more_deletions",
+    "wrong_p_live": false
+  },
+  "random_45_sample": {
+    "count": 112,
+    "max_n": 11,
+    "p_live_counterexamples": 0,
+    "recover_Q_opt": 112,
+    "samples_with_blind_violations": 0,
+    "seed": 0
+  },
+  "single_size3_blind_scan": {
+    "all_p_live_le_5": true,
+    "blind_violations": 0,
+    "count": 10,
+    "max_p_live": 5,
+    "note": "Deleting one size-3 group: p_live=p+3-n_iso\u22645; no blind refute."
+  },
+  "threshold_arith": {
+    "Qn_for_5_9": "1/9",
+    "Qn_for_9001": "501/8500",
+    "c_9001_17000": "9001/17000",
+    "five_ninths": "5/9",
+    "half": "1/2",
+    "relation": "\u03b1 \u2265 (n+Q)/2 with Q=p+t+2u\u2212d_res \u21d2 same 5/9 and 9001/17000 conditions on Q"
+  },
+  "title": "Larger common-vertex groups + residual matching deficiency"
+}

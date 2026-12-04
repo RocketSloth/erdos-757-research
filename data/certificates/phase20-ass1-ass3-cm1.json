@@ -1,0 +1,92 @@
+{
+  "phase": 20,
+  "ass": "1-3+CM1",
+  "p_res_checks": [
+    {
+      "n": 20,
+      "m": 18,
+      "t": 2,
+      "z": 0,
+      "p_res": 6,
+      "p_res_id": 6,
+      "p_res_ok": true,
+      "deg1": 0,
+      "deg1_id": 0,
+      "deg1_ok": true,
+      "distinct": true
+    },
+    {
+      "n": 15,
+      "m": 12,
+      "t": 1,
+      "z": 1,
+      "p_res": 4,
+      "p_res_id": 4,
+      "p_res_ok": true,
+      "deg1": -1,
+      "deg1_id": -1,
+      "deg1_ok": true,
+      "distinct": true
+    },
+    {
+      "n": 30,
+      "m": 28,
+      "t": 3,
+      "z": 2,
+      "p_res": 6,
+      "p_res_id": 6,
+      "p_res_ok": true,
+      "deg1": -7,
+      "deg1_id": -7,
+      "deg1_ok": true,
+      "distinct": true
+    },
+    {
+      "n": 14,
+      "m": 12,
+      "t": 0,
+      "z": 0,
+      "p_res": 2,
+      "p_res_id": 2,
+      "p_res_ok": true,
+      "deg1": -8,
+      "deg1_id": -8,
+      "deg1_ok": true,
+      "distinct": true
+    }
+  ],
+  "k0_for_t_le_5": true,
+  "cm1_density": "26/49",
+  "cm1_vs_53": "26/49 > 53/100",
+  "sufficiency_samples": [
+    {
+      "n": 5,
+      "m": 3,
+      "lhs": 28800,
+      "rhs": 29351,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "m": 8,
+      "lhs": 63300,
+      "rhs": 63896,
+      "ok": true
+    },
+    {
+      "n": 17,
+      "m": 15,
+      "lhs": 111600,
+      "rhs": 112259,
+      "ok": true
+    },
+    {
+      "n": 50,
+      "m": 48,
+      "lhs": 339300,
+      "rhs": 340256,
+      "ok": true
+    }
+  ],
+  "ok": true
+}

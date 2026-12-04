@@ -1,0 +1,568 @@
+{
+  "OL_46_47": "INCOMPLETE (preserved)",
+  "ass7_flag": {
+    "ass7_flag": "A_base triple size-3 packing: d_res=3, p_live=6, p=2; blind \u230ap/2\u230b=1 fails; live \u230ap_live/2\u230b=3 sharp. Ass7 must correct any Phase XIV A_base ledger that reused p instead of p_live.",
+    "centers": [
+      0,
+      200,
+      246
+    ],
+    "d_res": 3,
+    "floor_p_live_over_2": 3,
+    "floor_p_over_2": 1,
+    "inconsistency_vs_blind_p": true,
+    "live_bound_holds": true,
+    "m_res": 3,
+    "name": "A_base_three_size3_groups",
+    "p": 2,
+    "p_live": 6,
+    "source_cert": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/data/certificates/phase14-ass4-residual-matching.json",
+    "t": 3,
+    "u": 0
+  },
+  "assignment": "Phase XV Ass5",
+  "claims": {
+    "Ass7_A_base_flag": {
+      "claim": "Ass4 cert already records A_base d_res=3 > \u230ap/2\u230b with p_live=6",
+      "note": "A_base triple size-3 packing: d_res=3, p_live=6, p=2; blind \u230ap/2\u230b=1 fails; live \u230ap_live/2\u230b=3 sharp. Ass7 must correct any Phase XIV A_base ledger that reused p instead of p_live. Ass7 session audit already resolved: t=3 packing, p_live=6 correct; theorems unchanged (see internal/phase15-abase-residual-correction.md).",
+      "status": "FLAGGED_FOR_ASS7"
+    },
+    "MR1_single_deletion_pm": {
+      "claim": "p=2, m odd \u21d2 deleting any single conflict leaves a graph with a perfect matching",
+      "note": "After deleting one hyperedge: p_live = 3 \u2212 n_iso \u2264 3 \u21d2 def \u2264 \u230ap_live/2\u230b \u2264 1; m_res = m\u22121 even \u21d2 def even \u21d2 def = 0. Equivalently G is factor-critical.",
+      "status": "ESTABLISHED"
+    },
+    "MR2_barrier_attained_linear": {
+      "claim": "Two-odd-component obstruction attained on some linear MidInj / (4,5) host",
+      "note": "A_base/Pasch: 0 barriers among all two-deletions. Non-linear weak-Sidon shape exists (cert.nonlinear_barrier_shape) but is outside (4,5)/linear scope. Not required for MR2 implication.",
+      "status": "INCOMPLETE"
+    },
+    "MR2_two_deletion_barrier": {
+      "claim": "p=2, m even \u21d2 deleting any two conflicts leaves a PM unless G_res consists of exactly two odd-order connected components",
+      "note": "p_live = 4 \u2212 n_iso \u2264 4 \u21d2 def \u2264 2; m_res even \u21d2 def \u2208 {0,2}. If def=2, every TB witness U satisfies \u230a(p_live\u2212|U|)/2\u230b \u2265 2 \u21d2 p_live=4, U=\u2205; then odd(G_res)=2 and 2c \u2264 4 \u21d2 c=2, both odd. Converse: two odd comps \u21d2 def\u22652 \u21d2 def=2.",
+      "status": "ESTABLISHED"
+    },
+    "MR3_deg2_labeled_extendable": {
+      "claim": "If two deleted conflicts share an original deg-2 vertex, then p_live\u22643 and (when m even) residual has a PM; consequently every deg-2-labeled G-adjacency lies in some perfect matching of G (m even)",
+      "note": "Shared deg-2 label becomes isolated \u21d2 n_iso\u22651 \u21d2 p_live\u22643 \u21d2 def\u22641; m_res even \u21d2 def=0. Extend residual PM by the G-edge. Scoped to m even (when m odd, G itself has no PM by MD.6).",
+      "status": "ESTABLISHED"
+    },
+    "MR_factor_critical": {
+      "claim": "p=2 and m odd \u21d2 G=L(H) is factor-critical (connected odd order, every G\u2212v has PM)",
+      "note": "MR1 + MD.7 (p=2 \u21d2 G connected when m\u22651)",
+      "status": "ESTABLISHED"
+    },
+    "MR_tutte_barrier_class": {
+      "claim": "Only Tutte barrier for two-deletion deficiency under p=2,m even is U=\u2205 with two odd comps",
+      "note": "From Ass3 floor identity forcing U=\u2205 when def=2 and p_live\u22644",
+      "status": "ESTABLISHED"
+    },
+    "OL_46_47": {
+      "claim": "Full deg-1 ban / multi-pair gaps",
+      "status": "INCOMPLETE (preserved)"
+    }
+  },
+  "exact_arith": {
+    "MR1": "p_live = 3 - n_iso \u2264 3; def \u2264 \u230ap_live/2\u230b \u2264 1; m_res even \u21d2 def = 0",
+    "MR2": "p_live = 4 - n_iso \u2264 4; def \u2208 {0,2}; def=2 \u21d2 U=\u2205, odd=2, c=2",
+    "MR3": "deg-2 label isolated \u21d2 n_iso \u2265 1 \u21d2 p_live \u2264 3 \u21d2 residual PM when m even"
+  },
+  "named_all_ok": true,
+  "named_hosts": [
+    {
+      "deficiency": 0,
+      "factor_critical": false,
+      "linear": true,
+      "m": 12,
+      "mr1_applicable": false,
+      "mr1_checked": 0,
+      "mr1_fail_count": 0,
+      "mr1_ok": true,
+      "mr2_applicable": true,
+      "mr2_barrier_count": 0,
+      "mr2_barrier_examples": [],
+      "mr2_checked": 66,
+      "mr2_fail_count": 0,
+      "mr2_ok": true,
+      "mr2_pm_count": 66,
+      "mr3_fail_count": 0,
+      "mr3_ok": true,
+      "mr3_pairs": 7,
+      "mr3_sample": [
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              528,
+              1056
+            ],
+            [
+              136,
+              596,
+              1056
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 1056,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            3,
+            4
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              246,
+              323,
+              400
+            ],
+            [
+              249,
+              286,
+              323
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 323,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            9,
+            10
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              136,
+              272
+            ],
+            [
+              136,
+              596,
+              1056
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 136,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            0,
+            4
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              528,
+              1056
+            ],
+            [
+              272,
+              400,
+              528
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 528,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            3,
+            11
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              200,
+              243,
+              286
+            ],
+            [
+              243,
+              246,
+              249
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 243,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            5,
+            7
+          ],
+          "residual_pm": true
+        }
+      ],
+      "n": 14,
+      "n_deg2": 7,
+      "name": "A_base",
+      "nu": 6,
+      "p": 2,
+      "skipped": false
+    },
+    {
+      "deficiency": 1,
+      "factor_critical": true,
+      "linear": true,
+      "m": 9,
+      "mr1_applicable": true,
+      "mr1_checked": 9,
+      "mr1_fail_count": 0,
+      "mr1_ok": true,
+      "mr2_applicable": false,
+      "mr2_barrier_count": 0,
+      "mr2_barrier_examples": [],
+      "mr2_checked": 0,
+      "mr2_fail_count": 0,
+      "mr2_ok": true,
+      "mr2_pm_count": 0,
+      "mr3_fail_count": 0,
+      "mr3_ok": true,
+      "mr3_pairs": 3,
+      "mr3_sample": [
+        {
+          "def_res": 1,
+          "edges": [
+            [
+              0,
+              49,
+              98
+            ],
+            [
+              75,
+              98,
+              121
+            ]
+          ],
+          "in_some_perfect_matching": false,
+          "label": 98,
+          "label_isolated": true,
+          "n_iso": 2,
+          "note": "m odd \u21d2 G has no perfect matching; MR3 consequently scoped to m even",
+          "p_live": 2,
+          "p_live_le_3": true,
+          "pair": [
+            0,
+            4
+          ],
+          "residual_pm": false
+        },
+        {
+          "def_res": 1,
+          "edges": [
+            [
+              49,
+              75,
+              101
+            ],
+            [
+              83,
+              101,
+              119
+            ]
+          ],
+          "in_some_perfect_matching": false,
+          "label": 101,
+          "label_isolated": true,
+          "n_iso": 1,
+          "note": "m odd \u21d2 G has no perfect matching; MR3 consequently scoped to m even",
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            1,
+            6
+          ],
+          "residual_pm": false
+        },
+        {
+          "def_res": 1,
+          "edges": [
+            [
+              83,
+              101,
+              119
+            ],
+            [
+              117,
+              119,
+              121
+            ]
+          ],
+          "in_some_perfect_matching": false,
+          "label": 119,
+          "label_isolated": true,
+          "n_iso": 1,
+          "note": "m odd \u21d2 G has no perfect matching; MR3 consequently scoped to m even",
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            6,
+            8
+          ],
+          "residual_pm": false
+        }
+      ],
+      "n": 11,
+      "n_deg2": 3,
+      "name": "O",
+      "nu": 4,
+      "p": 2,
+      "skipped": false
+    },
+    {
+      "deficiency": 0,
+      "factor_critical": false,
+      "linear": true,
+      "m": 4,
+      "mr1_applicable": false,
+      "mr1_checked": 0,
+      "mr1_fail_count": 0,
+      "mr1_ok": true,
+      "mr2_applicable": true,
+      "mr2_barrier_count": 0,
+      "mr2_barrier_examples": [],
+      "mr2_checked": 6,
+      "mr2_fail_count": 0,
+      "mr2_ok": true,
+      "mr2_pm_count": 6,
+      "mr3_fail_count": 0,
+      "mr3_ok": true,
+      "mr3_pairs": 6,
+      "mr3_sample": [
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              4,
+              8
+            ],
+            [
+              0,
+              7,
+              14
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 0,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            0,
+            1
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              4,
+              8
+            ],
+            [
+              4,
+              9,
+              14
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 4,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            0,
+            2
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              7,
+              14
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 7,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            1,
+            3
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              0,
+              4,
+              8
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 8,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            0,
+            3
+          ],
+          "residual_pm": true
+        },
+        {
+          "def_res": 0,
+          "edges": [
+            [
+              4,
+              9,
+              14
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ],
+          "in_some_perfect_matching": true,
+          "label": 9,
+          "label_isolated": true,
+          "n_iso": 1,
+          "p_live": 3,
+          "p_live_le_3": true,
+          "pair": [
+            2,
+            3
+          ],
+          "residual_pm": true
+        }
+      ],
+      "n": 6,
+      "n_deg2": 6,
+      "name": "Pasch",
+      "nu": 2,
+      "p": 2,
+      "skipped": false
+    },
+    {
+      "deficiency": null,
+      "factor_critical": false,
+      "m": 2,
+      "mr1_applicable": false,
+      "mr1_checked": 0,
+      "mr1_fail_count": 0,
+      "mr1_ok": true,
+      "mr2_applicable": false,
+      "mr2_barrier_count": 0,
+      "mr2_barrier_examples": [],
+      "mr2_checked": 0,
+      "mr2_fail_count": 0,
+      "mr2_ok": true,
+      "mr2_pm_count": 0,
+      "mr3_fail_count": 0,
+      "mr3_ok": true,
+      "mr3_pairs": 0,
+      "mr3_sample": [],
+      "n": 5,
+      "n_deg2": 0,
+      "name": "SMALL",
+      "nu": null,
+      "p": 3,
+      "skipped": true
+    }
+  ],
+  "nonlinear_barrier_shape": {
+    "A": [
+      39,
+      41,
+      43,
+      47,
+      53,
+      65
+    ],
+    "barrier": {
+      "comp_sizes": [
+        1,
+        1
+      ],
+      "def_res": 2,
+      "deleted_edges": [
+        [
+          39,
+          41,
+          43
+        ],
+        [
+          41,
+          47,
+          53
+        ]
+      ]
+    },
+    "is_45": false,
+    "linear": false,
+    "m": 4,
+    "n": 6,
+    "note": "Weak Sidon, p=2, m=4; deleting (39,41,43) and (41,47,53) leaves G_res=2K_1, def=2, p_live=4. Non-linear / not (4,5) \u2014 shape only.",
+    "p": 2
+  },
+  "samples": {
+    "count": 0,
+    "even_m": 0,
+    "fail_count": 0,
+    "fails": [],
+    "odd_m": 0,
+    "with_barriers": 0
+  },
+  "statements_source": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-mr-statements.md"
+}

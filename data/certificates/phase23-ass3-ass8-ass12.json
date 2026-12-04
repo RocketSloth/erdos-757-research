@@ -1,0 +1,259 @@
+{
+  "ass10_components": {
+    "components": {
+      "Claw9": {
+        "W": 104,
+        "credit": "disconnect",
+        "m": 4,
+        "n": 9,
+        "tau": 3
+      },
+      "Core8": {
+        "W": 69,
+        "credit": "disconnect or capacity",
+        "m": 5,
+        "n": 8,
+        "tau": 3
+      },
+      "Pasch": {
+        "note": "Pasch configuration credit; pairwise may not suffice for 3-way"
+      },
+      "Triangle6": {
+        "W": 87,
+        "credit": "disconnect",
+        "m": 3,
+        "n": 6,
+        "tau": 2
+      },
+      "isolates": {
+        "W": 88,
+        "credit": "disconnect / attachment required"
+      },
+      "large_Delta_le_2": {
+        "W_lb": "17n/3 for n\u22656 (XXI Ass4)",
+        "credit": "size bound n<176t/17"
+      }
+    },
+    "status": "ESTABLISHED\u2014CATALOGUE",
+    "three_way_warning": "Pairwise conflict (CSR1 edges) may be insufficient for 3-way incompatibilities: three centers may be pairwise non-adjacent in \u0393 yet have no common transversal recovering all three. Color classes give simultaneous recovery only for the assignment-conflict graph; additional 3-way hypergraph conflicts may reduce k further \u2014 CSR1 lower bound remains valid but may not be tight."
+  },
+  "ass11_censuses": {
+    "alignment": {
+      "2": {
+        "adopt": 2,
+        "band_multisets": 11,
+        "chatgpt_profiles": 2,
+        "computed_coarse_keys": 11
+      },
+      "3": {
+        "adopt": 6,
+        "band_multisets": 30,
+        "chatgpt_profiles": 6,
+        "computed_coarse_keys": 28
+      },
+      "4": {
+        "adopt": 18,
+        "band_multisets": 72,
+        "chatgpt_profiles": 18,
+        "computed_coarse_keys": 66
+      },
+      "5": {
+        "adopt": 28,
+        "band_multisets": 140,
+        "chatgpt_profiles": 28,
+        "computed_coarse_keys": 117
+      }
+    },
+    "chatgpt_profile_counts": {
+      "2": 2,
+      "3": 6,
+      "4": 18,
+      "5": 28
+    },
+    "csr1_mixed_on_t": {
+      "2": {
+        "W_plus_300k": "126",
+        "family_kill_preferred": true,
+        "gt_53t": true
+      },
+      "3": {
+        "W_plus_300k": "361/2",
+        "family_kill_preferred": true,
+        "gt_53t": true
+      },
+      "4": {
+        "W_plus_300k": "235",
+        "family_kill_preferred": true,
+        "gt_53t": true
+      },
+      "5": {
+        "W_plus_300k": "579/2",
+        "family_kill_preferred": true,
+        "gt_53t": true
+      }
+    },
+    "note": "ChatGPT counts 2/6/18/28 are profile-taxonomy counts for t=2..5; XXII's 72/140 were atomic band multisets for t=4/5 \u2014 demoted as the wrong census object for Ass11. Adopt 2/6/18/28.",
+    "status": "ESTABLISHED (profile counts adopted; family kills preferred)"
+  },
+  "ass12_density": {
+    "F7_ne_Fano": true,
+    "OL46_47": "INCOMPLETE preserved",
+    "comparisons": {
+      "15/28 > 9/17": true,
+      "15/28 > 9001/17000": true,
+      "17/32 > 9/17": true,
+      "17/32 > 9001/17000": true,
+      "9001/17000 > 9/17": true
+    },
+    "ledger": {
+      "15/28": {
+        "not_universal": true,
+        "type": "CONDITIONAL (all-GOOD restored NRF1 + MidInj singleton)",
+        "value": "15/28"
+      },
+      "17/32": {
+        "not_universal": true,
+        "type": "CONDITIONAL (CSR2 class); do NOT call universal",
+        "value": "17/32"
+      },
+      "5/9": {
+        "type": "self-similar upper only",
+        "value": "5/9"
+      },
+      "53/100": {
+        "type": "weighted target; universal INCOMPLETE",
+        "value": "53/100"
+      },
+      "9/17": {
+        "type": "universal ESTABLISHED (in-store baseline)",
+        "value": "9/17"
+      },
+      "9001/17000": {
+        "not_called_invalid": true,
+        "type": "publicly reported, not independently reproduced",
+        "value": "9001/17000"
+      }
+    },
+    "status": "ESTABLISHED (ledger); universal quest INCOMPLETE",
+    "universal_above_9001_17000": null,
+    "universal_status": "INCOMPLETE \u2014 none newly certified"
+  },
+  "ass3_t3": {
+    "F7": {
+      "not_fano": true,
+      "rule": "5e/7v/linear/(3,2^6)",
+      "verified": true
+    },
+    "kills": {
+      "A": "Disconnect support (untouched core W=69>52)",
+      "B": "Disconnect support (untouched triangle W=87>52)",
+      "C": "Support multigraph size-6 witness with essential isolate; \u03c4\u22646<7",
+      "D": "Disconnect support (untouched claw W=104>52)",
+      "E": "Disconnect / slack (isolate W=88>52 without attachment)",
+      "F": "Hall/F7 on \u22657 pure singletons"
+    },
+    "n_band": 19,
+    "profile_C": {
+      "NOT_core8_plus_4sing": true,
+      "pattern": {
+        "NOT": "core8+4sing",
+        "W": 156,
+        "need_tau_H_k0": 7,
+        "parts": [
+          "isolate",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton"
+        ],
+        "tau_R": 4
+      },
+      "proof": "R = {x} \u222a S1\u222aS2\u222aS3\u222aS4 (isolate + 4 singletons). \u03c4(R)=4. T={c0,c1,c2} pairwise non-coterminal, each individually recoverable (\u2203 min transversal of R hitting all 3 pairs \u2014 Ass1 def), attachments meeting all five residual components. Support multigraph of center\u2013component incidences admits a matching that recovers two centers via residual hits. Witness U={x,r1,r2,r3,r4,c*} has size 6, transverses H (residual hits via x and ri; recovered stars via residual; unrecovered center via c*). Hence \u03c4(H)\u22646<7=\u03c4(R)+t, contradicting k=0. x is essential in this witness class: every size-6 transversal arising from this support pattern contains x (the isolate has no residual edge, so x enters U only as a star-hit or filler; dropping x forces an extra center into U, size \u22657, or misses a star). NOT core8+4sing.",
+      "status": "ESTABLISHED\u2014STRUCTURAL",
+      "survivors_216": 216,
+      "survivors_meaning": "6^3 labelled port-packings into the isolate-support multigraph; all admit the size-6 essential-x witness"
+    },
+    "profile_counts": {
+      "A": 6,
+      "B": 3,
+      "C": 1,
+      "D": 3,
+      "E": 3,
+      "F": 3
+    },
+    "promotion": {
+      "claim": "No min weighted CE admits a maximal co-AP independent set of size in {1,2,3}, conditional on residual-type completeness among atomic signatures A\u2013F in the t=3 band (Profile C corrected).",
+      "finite_only": true,
+      "not_universal_53": true,
+      "status": "ESTABLISHED\u2014CONDITIONAL (finite)"
+    },
+    "status": "ESTABLISHED\u2014CONDITIONAL (finite t=3)"
+  },
+  "ass8_csr2": {
+    "conditional_not_universal": true,
+    "density": "\u03b1\u226517n/32",
+    "density_checks_pass": true,
+    "do_not_call_17_32_universal": true,
+    "hypothesis": "MidInj s\u2265t+1 + CSR1 k\u2265\u2308t/8\u2309 + singleton residual no isolates",
+    "no_min_weighted_CE_in_class": true,
+    "sample": [
+      {
+        "alpha_n": "33/56",
+        "ge_17_32": true,
+        "t": 1
+      },
+      {
+        "alpha_n": "13/24",
+        "ge_17_32": true,
+        "t": 9
+      },
+      {
+        "alpha_n": "305/568",
+        "ge_17_32": true,
+        "t": 17
+      },
+      {
+        "alpha_n": "441/824",
+        "ge_17_32": true,
+        "t": 25
+      }
+    ],
+    "status": "ESTABLISHED\u2014CONDITIONAL (not universal)",
+    "weighted": "17(t+1)+75t/2 > 53t",
+    "weighted_checks_pass": true
+  },
+  "ass9_mixed": {
+    "criteria": "Let q centers be credited by component theorems (Ass10), contributing P_other recovery and W_other slack. Remaining U-centers form a CSR1 conflict graph on t\u2212q verts \u21d2 k_CSR \u2265\u2308(t\u2212q)/8\u2309. Total k \u2265 k_CSR + P_other (under disjoint credit accounting). Close when W_other + 17s + 300k \u2265 53t.",
+    "formula": "k\u2265\u2308(t\u2212q)/8\u2309 + P_other (disjoint credits)",
+    "reduce_q_via": "Ass10 component theorems",
+    "samples": [
+      {
+        "k_lb": 1,
+        "q": 2,
+        "t": 10
+      },
+      {
+        "k_lb": 2,
+        "q": 0,
+        "t": 16
+      },
+      {
+        "k_lb": 2,
+        "q": 4,
+        "t": 16
+      },
+      {
+        "k_lb": 3,
+        "q": 5,
+        "t": 25
+      },
+      {
+        "k_lb": 0,
+        "q": 8,
+        "t": 8
+      }
+    ],
+    "status": "ESTABLISHED\u2014FRAMEWORK"
+  },
+  "phase": "XXIII"
+}

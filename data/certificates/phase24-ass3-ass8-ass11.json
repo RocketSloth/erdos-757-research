@@ -1,0 +1,256 @@
+{
+  "ass10_profiles": {
+    "filtered_profiles": {
+      "2": 2,
+      "3": 6,
+      "4": 18,
+      "5": 28
+    },
+    "profile_C": {
+      "W": 156,
+      "every_size6_contains_x": false,
+      "need_tau_H_for_k0": 7,
+      "proof": "Support multigraph of center\u2013component incidences admits a matching recovering two centers via residual hits. Witness U of size 6 transverses H in this construction \u21d2 \u03c4(H)\u22646<7 \u21d2 k\u22651, contradicting k=0. NOT core8+4sing. x is used in this witness class; we do not claim every size-6 transversal contains x.",
+      "residual": "isolate + 4 singletons",
+      "status": "ESTABLISHED\u2014STRUCTURAL",
+      "tau_R": 4
+    },
+    "status": "ESTABLISHED"
+  },
+  "ass11_density": {
+    "do_not_call_17_32_or_534_1007_universal": true,
+    "ledger": {
+      "15/28": {
+        "class": "CONDITIONAL (all-GOOD NRF1)",
+        "value": "15/28"
+      },
+      "17/32": {
+        "class": "CONDITIONAL (CSR2); NOT universal",
+        "value": "17/32"
+      },
+      "5/9": {
+        "class": "self-similar upper only"
+      },
+      "534/1007": {
+        "class": "CONDITIONAL (CO3 core-only); NOT universal",
+        "value": "534/1007"
+      },
+      "9/17": {
+        "class": "universal ESTABLISHED (in-store)",
+        "value": "9/17"
+      },
+      "9001/17000": {
+        "class": "publicly reported, not independently reproduced",
+        "value": "9001/17000"
+      },
+      "CE": {
+        "class": "none constructed"
+      },
+      "OL-46/47": {
+        "class": "INCOMPLETE"
+      },
+      "weighted_53": {
+        "class": "INCOMPLETE universal; CONDITIONAL under CSR1/CO3 hypotheses"
+      }
+    },
+    "status": "INCOMPLETE",
+    "stretch_W_300k_ge_53t": "INCOMPLETE universal",
+    "universal_gt_9001_17000": "INCOMPLETE \u2014 none newly certified"
+  },
+  "ass3_gcp1": {
+    "Caro_Wei": "optional (sum 1/(d_i+1) lower bound on independence)",
+    "atomic_capacities": [
+      {
+        "W": 17,
+        "capacity_le": 6,
+        "m": 1,
+        "n": 3,
+        "p_K": 2,
+        "tau": 1,
+        "type": "singleton"
+      },
+      {
+        "W": 88,
+        "capacity_le": 3,
+        "m": 0,
+        "n": 1,
+        "p_K": 1,
+        "tau": 0,
+        "type": "isolate"
+      },
+      {
+        "W": 87,
+        "capacity_le": 9,
+        "m": 3,
+        "n": 6,
+        "p_K": 3,
+        "tau": 2,
+        "type": "triangle6"
+      },
+      {
+        "W": 69,
+        "capacity_le": 9,
+        "m": 5,
+        "n": 8,
+        "p_K": 3,
+        "tau": 3,
+        "type": "core8"
+      },
+      {
+        "W": 104,
+        "capacity_le": 15,
+        "m": 4,
+        "n": 9,
+        "p_K": 5,
+        "tau": 3,
+        "type": "claw9"
+      }
+    ],
+    "capacity_le_3p_K": true,
+    "conflict_Delta_le": "9P \u2212 3",
+    "k_ge": "\u2308g/(9P\u22122)\u2309",
+    "p_K_formula": "p_K = n_K \u2212 m_K",
+    "rows_P": [
+      {
+        "Delta_le": 6,
+        "P": 1,
+        "chi_le": 7,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 15,
+        "P": 2,
+        "chi_le": 16,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 24,
+        "P": 3,
+        "chi_le": 25,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 33,
+        "P": 4,
+        "chi_le": 34,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 42,
+        "P": 5,
+        "chi_le": 43,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 51,
+        "P": 6,
+        "chi_le": 52,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      },
+      {
+        "Delta_le": 60,
+        "P": 7,
+        "chi_le": 61,
+        "k_formula": "\u2308g/(9P\u22122)\u2309"
+      }
+    ],
+    "status": "ESTABLISHED\u2014FRAMEWORK (capacity identity ESTABLISHED; \u0394\u22649P\u22123 coarse template ESTABLISHED as arithmetic bound, host-realizability of the \u0394 bound CONDITIONAL on assignment model)"
+  },
+  "ass8_mixed": {
+    "classification": "Obstructions partitioned into singleton-type (S) and core-type (K). t = t_S + t_K + t_other.",
+    "k_formula": "k \u2265 \u2308t_S/8\u2309 + max(0, (2 t_K \u2212 a)/53)",
+    "no_P_other": true,
+    "recover_mixed_centers": "Apply typed CSR network on singleton residual block; apply CO1\u2013CO3 on core block; take disjoint credit sum as in k_formula.",
+    "status": "ESTABLISHED\u2014FRAMEWORK",
+    "sufficient_examples": [
+      {
+        "a": 0,
+        "closes": true,
+        "lhs": 53,
+        "rhs": "60",
+        "s": 40,
+        "t_M": 1
+      },
+      {
+        "a": 0,
+        "closes": true,
+        "lhs": 106,
+        "rhs": "120",
+        "s": 80,
+        "t_M": 2
+      },
+      {
+        "a": 20,
+        "closes": true,
+        "lhs": 159,
+        "rhs": "8820/53",
+        "s": 100,
+        "t_M": 3
+      },
+      {
+        "a": 40,
+        "closes": true,
+        "lhs": 212,
+        "rhs": "11280/53",
+        "s": 120,
+        "t_M": 4
+      }
+    ],
+    "sufficient_inequality": "53 t_M \u2264 (3/2) s + (87/106) a"
+  },
+  "ass9_nets": {
+    "catalog": {
+      "Claw9": {
+        "credit": "disconnect if untouched (W=104>52)",
+        "local_6_endpoint": "Claw: one center vert in residual plus three pending edges (abstract). Six endpoints of a star into claw classify by how many land in the claw-center vs leaves.",
+        "params": {
+          "W": 104,
+          "m": 4,
+          "n": 9,
+          "tau": 3
+        },
+        "status": "ESTABLISHED\u2014CATALOGUE"
+      },
+      "Pasch": {
+        "credit": "configuration credit / Hall",
+        "local_6_endpoint": "Pasch = two triples sharing no edge-pair in a 4-edge config on 6 verts depending on realization. Local classification by which pairs are Pasch-chords.",
+        "params": {
+          "note": "Pasch configuration in Steiner systems / linear hypergraphs"
+        },
+        "status": "ESTABLISHED\u2014CATALOGUE"
+      },
+      "Triangle6": {
+        "credit": "disconnect if untouched (W=87>52); else Hall/F7/capacity",
+        "local_6_endpoint": "Three edges on 6 verts; free-pair structure is the complement of the three triples' pairs. Local 6-endpoint classification: attachment pairs inside the 6 verts fall into matching / path / crossing types; F7 completes when two chords + one center form AG(2,3)\u22122.",
+        "params": {
+          "W": 87,
+          "m": 3,
+          "n": 6,
+          "tau": 2
+        },
+        "status": "ESTABLISHED\u2014CATALOGUE"
+      },
+      "isolates": {
+        "credit": "disconnect if untouched (W=88>52); else attachment-required",
+        "local_6_endpoint": "Isolate x has capacity \u22643. A center using x in an attachment pair spends one stub at x. Local: number of centers touching x \u22643 under \u0394\u22643.",
+        "params": {
+          "W": 88,
+          "m": 0,
+          "n": 1,
+          "tau": 0
+        },
+        "status": "ESTABLISHED\u2014CATALOGUE"
+      },
+      "large_delta_le_2": {
+        "credit": "disconnect / size bound",
+        "local_6_endpoint": "Large \u0394\u22642 components: XVIII slack >52 for m\u22652 connected; size bound n < 176t/17 from XXI Ass4 when used as residual.",
+        "params": {
+          "W_bound": "W \u2265 17n/3 for n\u22656 connected \u0394\u22642"
+        },
+        "status": "ESTABLISHED\u2014CATALOGUE"
+      }
+    },
+    "local_6_endpoint_perfect_pair_triples": 15,
+    "status": "ESTABLISHED\u2014CATALOGUE"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "assignment": "Phase XV Ass8",
+  "title": "Universal Q lower bound obstruction (EX/QI/MR/FS)",
+  "independence": "store-only; exact integers/Fraction; no OPL",
+  "date": "2026-12-02",
+  "priors_present": {
+    "EX": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-private-edge-exchange-audit.md",
+    "QI": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-exchange-inequalities-audit.md",
+    "MR": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-matching-resilience-audit.md",
+    "FS": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-full-star-packing-audit.md",
+    "S_K_census": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase14-construction-grouping-census.md"
+  },
+  "claims": [
+    {
+      "id": "UQ.0",
+      "claim": "Ass4 QI.2 promoted unconditional via EX1",
+      "status": "ESTABLISHED",
+      "ass4_cert_QI2": "ESTABLISHED",
+      "ass4_audit_promoted": true
+    },
+    {
+      "id": "UQ.1",
+      "claim": "EX+QI \u21d2 uniform Q\u2265n/9 or Q/n\u2265501/8500+\u03b5",
+      "status": "REFUTED",
+      "obstruction": "spread k_x\u22641 feasible \u21d2 B\u2212s=\u2212s; cannot force (n\u221218)/9"
+    },
+    {
+      "id": "UQ.2",
+      "claim": "MR1\u20133 \u21d2 same",
+      "status": "REFUTED",
+      "obstruction": "only constant floor Q\u2265\u2308p/2\u2309=1 on p=2"
+    },
+    {
+      "id": "UQ.3",
+      "claim": "FS.1\u20139 \u21d2 same",
+      "status": "REFUTED",
+      "obstruction": "floors conditional on packing existence; Pasch empty"
+    },
+    {
+      "id": "UQ.4",
+      "claim": "Combined EX/QI/MR/FS \u21d2 same",
+      "status": "REFUTED",
+      "obstruction": "conjunction still admits spread+sparse-star+S_K wall"
+    },
+    {
+      "id": "UQ.5",
+      "claim": "Exchange-critical decompositions force one-credit/9 universally",
+      "status": "REFUTED",
+      "obstruction": "EX does not force any k_x\u22652 cluster"
+    },
+    {
+      "id": "UQ.6",
+      "claim": "S_K one-credit/9 is asymptotic wall for the toolkit",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "UQ.7",
+      "claim": "Exact gap 1/9 \u2212 501/8500 = 3991/76500",
+      "status": "ESTABLISHED",
+      "value": "3991/76500"
+    },
+    {
+      "id": "UQ.8",
+      "claim": "Improved universal constant",
+      "status": "NOT_CLAIMED"
+    },
+    {
+      "id": "OL-46/47",
+      "claim": "OL-46/47",
+      "status": "INCOMPLETE"
+    }
+  ],
+  "thresholds": {
+    "five_ninths": "Q >= n/9 <=> alpha >= 5n/9",
+    "beat_9001_17000": "Q/n >= 501/8500 <=> alpha/n >= 9001/17000",
+    "gap_1_9_vs_501_8500": "3991/76500",
+    "S_K_Qn_limit": "1/9",
+    "S_K_excess": "16/(9(11+9K))"
+  },
+  "B_minus_s_per_k": {
+    "0": "0",
+    "1": "-1/2",
+    "2": "0",
+    "3": "3/2",
+    "4": "4"
+  },
+  "S_K_rows": [
+    {
+      "K": 0,
+      "n": 11,
+      "Q": 3,
+      "Qn": "3/11",
+      "excess_over_1_9": "16/99",
+      "slack_9a_5n": 8
+    },
+    {
+      "K": 1,
+      "n": 20,
+      "Q": 4,
+      "Qn": "1/5",
+      "excess_over_1_9": "4/45",
+      "slack_9a_5n": 8
+    },
+    {
+      "K": 2,
+      "n": 29,
+      "Q": 5,
+      "Qn": "5/29",
+      "excess_over_1_9": "16/261",
+      "slack_9a_5n": 8
+    },
+    {
+      "K": 3,
+      "n": 38,
+      "Q": 6,
+      "Qn": "3/19",
+      "excess_over_1_9": "8/171",
+      "slack_9a_5n": 8
+    },
+    {
+      "K": 4,
+      "n": 47,
+      "Q": 7,
+      "Qn": "7/47",
+      "excess_over_1_9": "16/423",
+      "slack_9a_5n": 8
+    },
+    {
+      "K": 5,
+      "n": 56,
+      "Q": 8,
+      "Qn": "1/7",
+      "excess_over_1_9": "2/63",
+      "slack_9a_5n": 8
+    }
+  ],
+  "margin_vs_S_K": [
+    {
+      "name": "zero",
+      "eps": "0",
+      "target_Qn": "501/8500",
+      "target_minus_1_9": "-3991/76500",
+      "first_K_with_Qn_below_target": null,
+      "Qn_at_that_K": null
+    },
+    {
+      "name": "half_gap",
+      "eps": "3991/153000",
+      "target_Qn": "13009/153000",
+      "target_minus_1_9": "-3991/153000",
+      "first_K_with_Qn_below_target": null,
+      "Qn_at_that_K": null
+    },
+    {
+      "name": "exact_gap",
+      "eps": "3991/76500",
+      "target_Qn": "1/9",
+      "target_minus_1_9": "0",
+      "first_K_with_Qn_below_target": null,
+      "Qn_at_that_K": null
+    },
+    {
+      "name": "gap_plus_1_76500",
+      "eps": "998/19125",
+      "target_Qn": "8501/76500",
+      "target_minus_1_9": "1/76500",
+      "first_K_with_Qn_below_target": 15110,
+      "Qn_at_that_K": "15113/136001"
+    },
+    {
+      "name": "double_gap",
+      "eps": "3991/38250",
+      "target_Qn": "12491/76500",
+      "target_minus_1_9": "3991/76500",
+      "first_K_with_Qn_below_target": 3,
+      "Qn_at_that_K": "3/19"
+    }
+  ],
+  "QI_p2_need_for_5n9": [
+    {
+      "n": 11,
+      "need_B_minus_s": "-7/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": true
+    },
+    {
+      "n": 14,
+      "need_B_minus_s": "-4/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": true
+    },
+    {
+      "n": 20,
+      "need_B_minus_s": "2/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": false
+    },
+    {
+      "n": 29,
+      "need_B_minus_s": "11/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": false
+    },
+    {
+      "n": 38,
+      "need_B_minus_s": "20/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": false
+    },
+    {
+      "n": 100,
+      "need_B_minus_s": "82/9",
+      "spread_B_minus_s_max": "0 (actually \u2212s \u2264 0)",
+      "spread_suffices": false
+    }
+  ],
+  "obstruction_summary": {
+    "QI_spread": "all k_x in {0,1} \u21d2 B=0, B\u2212s=\u2212s; EX1 vacuous",
+    "MR_floor": "Q >= ceil(p/2) = 1 on p=2 empty packing",
+    "FS_conditional": "Q >= ceil((p+u+z)/2) only when packing exists",
+    "S_K_wall": "Q/n \u2192 1/9 from above; one net credit per 9 verts",
+    "no_exchange_critical_force": "toolkit does not force k_x\u22652",
+    "conclusion": "EX/QI/MR/FS cannot prove Q\u2265n/9 or Q/n\u2265501/8500+\u03b5; no improved universal constant claimed"
+  }
+}

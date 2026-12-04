@@ -1,0 +1,10 @@
+{"class_multiplicities": [1], "classes": 1, "labeled_count": 1, "rank": 0}
+{"class_multiplicities": [1], "classes": 1, "labeled_count": 1, "rank": 1}
+{"class_multiplicities": [15], "classes": 1, "labeled_count": 15, "rank": 2}
+{"class_multiplicities": [105, 630], "classes": 2, "labeled_count": 735, "rank": 3}
+{"class_multiplicities": [7560, 22680, 45360], "classes": 3, "labeled_count": 75600, "rank": 4}
+{"AP_edges": 13, "L": 12, "W": 365, "four_subsets_checked": 17550, "hitting_set_states": 41, "m": 13, "n": 27, "name": "witness", "tau": 9}
+{"AP_edges": 16, "L": 12, "W": 312, "four_subsets_checked": 20475, "hitting_set_states": 133, "m": 16, "n": 28, "name": "host", "tau": 10}
+{"degree_three_vertices": [0, 1, 4, 7, 27], "k": 0, "maximal_selected_centers": [27], "t": 1, "whole_residual_vertices": 27}
+{"HS_necessary_rows": [[4, 3, 0, 1, 9, 1, 57], [5, 0, 1, 4, 8, 2, 21], [7, 4, 1, 2, 15, 2, 42], [8, 1, 2, 5, 14, 3, 6], [8, 2, 0, 6, 14, 3, 6], [10, 5, 2, 3, 21, 3, 27], [10, 6, 0, 4, 21, 3, 27], [13, 6, 3, 4, 27, 4, 12], [13, 7, 1, 5, 27, 4, 12]], "cutoff_at_m16": -3}
+INDEPENDENT INCIDENCE AUDIT PASS

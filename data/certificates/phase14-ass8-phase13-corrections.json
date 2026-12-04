@@ -1,0 +1,118 @@
+{
+  "phase": 14,
+  "assignment": "Ass8",
+  "title": "Phase XIII leftover corrections",
+  "date": "2026-12-02",
+  "timezone": "America/Chicago",
+  "independence": "exact Fraction/integer only; no OPL",
+  "OL46_47": "INCOMPLETE preserved",
+  "checks": [
+    {
+      "id": "AFR.towers",
+      "status": "ESTABLISHED",
+      "r2": {
+        "n": 28,
+        "m": 24,
+        "alpha": 16,
+        "fully_critical": true
+      },
+      "r3": {
+        "n": 42,
+        "m": 36,
+        "cross": 0
+      },
+      "r4": {
+        "n": 56,
+        "m": 48,
+        "q": "62",
+        "t": "2019009"
+      },
+      "r5": {
+        "n": 70,
+        "m": 60,
+        "q": "73",
+        "t": "4168963"
+      },
+      "P_over_n": "1/7"
+    },
+    {
+      "id": "SK.finite",
+      "status": "ESTABLISHED_FINITE",
+      "rows": [
+        {
+          "K": 0,
+          "n": 11,
+          "m": 9,
+          "alpha": 7,
+          "n_rem": 4,
+          "q_max": 2,
+          "p": 2,
+          "p_core": 4,
+          "P_over_n": "4/11"
+        },
+        {
+          "K": 1,
+          "n": 20,
+          "m": 18,
+          "alpha": 12,
+          "n_rem": 3,
+          "q_max": 1,
+          "p": 2,
+          "p_core": 3,
+          "P_over_n": "3/20"
+        },
+        {
+          "K": 2,
+          "n": 29,
+          "m": 27,
+          "alpha": 17,
+          "n_rem": 3,
+          "q_max": 1,
+          "p": 2,
+          "p_core": 3,
+          "P_over_n": "3/29"
+        }
+      ],
+      "all_depth_P_over_n_to_0": "INCOMPLETE"
+    },
+    {
+      "id": "SK.hy_bound",
+      "status": "ESTABLISHED",
+      "limit_bound_over_n": "4/27"
+    },
+    {
+      "id": "THR.classical",
+      "status": "ESTABLISHED",
+      "diff": "1/17000",
+      "threshold": "1/3000",
+      "nonstrict": "3000P>=n",
+      "equality": {
+        "P": 2,
+        "n": 6000
+      }
+    },
+    {
+      "id": "THR.rh",
+      "status": "ESTABLISHED",
+      "nonstrict_9002": "3990Q>=n"
+    },
+    {
+      "id": "CP.residual",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "RH.h",
+      "status": "ESTABLISHED",
+      "definition_in_store_extracts": "INCOMPLETE",
+      "h0": "CONDITIONAL"
+    },
+    {
+      "id": "OL70",
+      "status": "PRESERVED_ESTABLISHED"
+    },
+    {
+      "id": "MT36",
+      "status": "UNAVAILABLE_IN_STORE_EXTRACTS"
+    }
+  ]
+}

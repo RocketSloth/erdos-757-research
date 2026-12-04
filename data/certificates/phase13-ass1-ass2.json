@@ -1,0 +1,96 @@
+{
+  "phase": 13,
+  "ass": "1-2",
+  "arith": "fractions.Fraction",
+  "opl": false,
+  "example_delete_01_2": {
+    "A": [
+      "0",
+      "1",
+      "2",
+      "5",
+      "9"
+    ],
+    "Ap": [
+      "1/10",
+      "1",
+      "2",
+      "5",
+      "9"
+    ],
+    "A_aps": [
+      [
+        "0",
+        "1",
+        "2"
+      ],
+      [
+        "1",
+        "5",
+        "9"
+      ]
+    ],
+    "Ap_aps": [
+      [
+        "1",
+        "5",
+        "9"
+      ]
+    ],
+    "A_is_45": true,
+    "Ap_is_45": true,
+    "same_sorted_order": true
+  },
+  "pasch_delete_0_7_14": {
+    "V": [
+      0,
+      4,
+      7,
+      8,
+      9,
+      14
+    ],
+    "kept_edges": [
+      [
+        "7",
+        "8",
+        "9"
+      ],
+      [
+        "0",
+        "4",
+        "8"
+      ],
+      [
+        "4",
+        "9",
+        "14"
+      ]
+    ],
+    "deleted_edge": [
+      "0",
+      "7",
+      "14"
+    ],
+    "rank_full": 4,
+    "rank_kept": 3,
+    "pert": {
+      "0": "1/10",
+      "4": "142/35",
+      "7": "7",
+      "8": "561/70",
+      "9": "316/35",
+      "14": "14"
+    },
+    "same_order": true,
+    "is_45": true,
+    "deleted_ap_broken": true
+  },
+  "claims": {
+    "ED.1_edge_deletion_realizability": "ESTABLISHED",
+    "ED.2_same_order_nearby_rational": "ESTABLISHED",
+    "ED.3_example_A_to_Ap": "ESTABLISHED",
+    "CR.1_realizable_edge_critical_reduction": "ESTABLISHED",
+    "OL46_47": "PRESERVED_INCOMPLETE"
+  }
+}

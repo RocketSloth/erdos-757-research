@@ -1,0 +1,181 @@
+{
+  "summary": {
+    "title": "phase12-ass6-ass7-source-threecycle-arithmetic",
+    "checked_sizes": 1109,
+    "failures": 0,
+    "S_CE_by_residue": {
+      "1": -5,
+      "2": -1,
+      "4": -2,
+      "6": -3,
+      "8": -4
+    },
+    "sK_equals_S_plus_6_by_residue": {
+      "1": 1,
+      "2": 5,
+      "4": 4,
+      "6": 3,
+      "8": 2
+    },
+    "g_n_minus_g_n_minus_3": 2,
+    "single_essential_gap_a_minus_2_minus_g_n_minus_4": {
+      "1": -1,
+      "2": 0,
+      "4": 0,
+      "6": -1,
+      "8": -1
+    },
+    "ban_by_essential_slack_le_3": [
+      1,
+      6,
+      8
+    ],
+    "probe_no_single_essential_contradiction": [
+      2,
+      4
+    ],
+    "notes": "Certificate for Phase XII Ass6/Ass7 source SCC 3-cycle audit. Exact integer/ceiling arithmetic only."
+  },
+  "sample": [
+    {
+      "n": 6,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 96,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 186,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 276,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 366,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 456,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 546,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 636,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 726,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 816,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 906,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 996,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1086,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1176,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1266,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1356,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1446,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1536,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1626,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    },
+    {
+      "n": 1716,
+      "r": 6,
+      "S": -3,
+      "sK": 3,
+      "essential_gap_n-4": -1
+    }
+  ]
+}

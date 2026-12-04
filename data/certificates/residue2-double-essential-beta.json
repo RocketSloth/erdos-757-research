@@ -1,0 +1,38 @@
+{
+  "title": "residue-2 double-essential and beta identity",
+  "created_utc": "2026-12-02T10:55:39Z",
+  "status": "ESTABLISHED",
+  "statement": "In a size-minimal CE with n\u22612 (mod 9) and deg(x)=1 with unique edge {x,y,z}, one has alpha(H-x)=g(n)-1, both y,z essential in H-x, slack(H-x)=4, and alpha(H-{x,y,z})=alpha(H-x)-1=g(n-3). In particular the drop-by-2 case is impossible by minimality (since g(n)-g(n-3)=2), so deleting both partners does not force negative slack.",
+  "arithmetic": {
+    "g_n_minus_g_n_minus_3": {
+      "2": 499
+    },
+    "slack_Hx": 4,
+    "slack_H_minus_xyz_when_beta_alpha_minus_1": 5,
+    "pack_T5_gap": "ceil(t/9)",
+    "pack_T5_algebraic_failures": 0
+  },
+  "deletion_probe_gaps": {
+    "delete4_restore2": {
+      "1": 99
+    },
+    "delete5_restore2": {
+      "1": 99
+    },
+    "delete5_restore3": {
+      "0": 99
+    },
+    "delete6_restore3": {
+      "1": 99
+    },
+    "delete6_restore2": {
+      "2": 99
+    }
+  },
+  "ap_shared_vertex_roles_on_interval": {
+    "end+end": 1386,
+    "mid+end": 890,
+    "mid+mid": 506,
+    "end+mid": 450
+  }
+}

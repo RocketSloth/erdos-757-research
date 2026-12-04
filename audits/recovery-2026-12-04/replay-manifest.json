@@ -1,0 +1,77 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "assertions_enabled": true,
+  "optimization": 0,
+  "inputs": [
+    {
+      "path": "scripts/verify_rs0001_incidence_trees.py",
+      "source_commit": "4a56d433fff14453005ee12ee483ad86226b09d6",
+      "blob_sha256": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw_sha256": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    {
+      "path": "scripts/audit_rs0002_core8.py",
+      "source_commit": "14b80c5623412c26cf10b9d00abba878db75ff2d",
+      "blob_sha256": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw_sha256": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    {
+      "path": "scripts/audit_rs0002_core8.py",
+      "source_commit": "14b80c5623412c26cf10b9d00abba878db75ff2d",
+      "blob_sha256": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw_sha256": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    }
+  ],
+  "runs": [
+    {
+      "name": "rs0001",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/verify_rs0001_incidence_trees.py"
+      ],
+      "started_unix": 1796397972.1171057,
+      "elapsed_seconds": 4.1795079708099365,
+      "exit_code": 0,
+      "stdout_raw_sha256": "1c4c2ead1f6fce107ef5e7ababce5ffca87fb759c371ea50eff45e7be9312147",
+      "stdout_lf_sha256": "8c39478ffd08c0e3dab8e3c963708a4fb7968d9314772d863684e53a77e1b035",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_previous_lf_digest": true
+    },
+    {
+      "name": "rs0002-full",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/audit_rs0002_core8.py"
+      ],
+      "started_unix": 1796397976.3519242,
+      "elapsed_seconds": 4.032580852508545,
+      "exit_code": 0,
+      "stdout_raw_sha256": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450",
+      "stdout_lf_sha256": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_previous_lf_digest": true
+    },
+    {
+      "name": "rs0002-combinatorial",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/audit_rs0002_core8.py",
+        "--combinatorial-only"
+      ],
+      "started_unix": 1796397980.4276361,
+      "elapsed_seconds": 3.814725160598755,
+      "exit_code": 0,
+      "stdout_raw_sha256": "0e04dd61c7b3fcb084e4f6647bf5b54800eac61e901379a95b7fb83aea81d179",
+      "stdout_lf_sha256": "a03b776c7f848c7377afa29b924bf5b84915c27eb4e69d8ced8ed1e280a2145d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_previous_lf_digest": true
+    }
+  ]
+}

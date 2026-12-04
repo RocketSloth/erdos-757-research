@@ -1,0 +1,522 @@
+{
+  "ass4": {
+    "core8": {
+      "W": 69,
+      "all_disjoint_fp_pairs_coverable": true,
+      "deg1_verts": [
+        7
+      ],
+      "every_vert_in_some_min_T": true,
+      "n_disjoint_fp_pairs": 47,
+      "n_free_pairs": 13,
+      "n_min_T": 13,
+      "status": "ESTABLISHED"
+    },
+    "core_singleton": {
+      "all_survivors_core_only": true,
+      "census": "37/39/2119/15/10/5",
+      "f7_hall": 10,
+      "free_pairs": 37,
+      "min_T": 39,
+      "obstructions": 15,
+      "status": "ESTABLISHED",
+      "survivor_list": [
+        {
+          "core_only": true,
+          "n_induced": 2,
+          "pairs": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "core_only": true,
+          "n_induced": 2,
+          "pairs": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "core_only": true,
+          "n_induced": 2,
+          "pairs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "core_only": true,
+          "n_induced": 2,
+          "pairs": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "core_only": true,
+          "n_induced": 2,
+          "pairs": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ],
+      "survivors": 5,
+      "triple_pairs": 2119
+    },
+    "f7_audit": {
+      "F7_ne_Fano": true,
+      "description": "one center + two singletons 3+3",
+      "iso_ok": true,
+      "non_example_rejected": true,
+      "status": "ESTABLISHED"
+    },
+    "status": "ESTABLISHED",
+    "two_core": {
+      "census": "90/169/51068/34/20/14",
+      "core_only_survivor_list": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            15
+          ]
+        ],
+        [
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        [
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        [
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            15
+          ]
+        ],
+        [
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ]
+      ],
+      "core_only_survivors": 10,
+      "cross_survivor_list": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ]
+      ],
+      "cross_survivors": 4,
+      "f7_hall": 20,
+      "free_pairs": 90,
+      "min_T": 169,
+      "obstructions": 34,
+      "status": "ESTABLISHED",
+      "survivors": 14,
+      "triple_pairs": 51068
+    }
+  },
+  "ass5_co1": {
+    "case1_midinj": {
+      "conclusion": "two centers cannot both be core-only into a single core",
+      "core_capacity": 9,
+      "name": "MidInj / capacity",
+      "status": "ESTABLISHED",
+      "two_centers_need": 12
+    },
+    "case2_census": {
+      "conclusion": "Every obstructed free-pair triple in a two-core residual is among the 34 census obstructions; F7/Hall kill 20; 14 survivors remain (4 cross, 10 core-only = 5 per core).",
+      "core_only_survivors": 10,
+      "cross_survivors": 4,
+      "name": "census",
+      "status": "ESTABLISHED\u2014COMPUTATIONAL",
+      "two_core_census": "90/169/51068/34/20/14"
+    },
+    "case3_hall": {
+      "conclusion": "Cross survivors are Hall-obstructed 3-pair systems spanning both cores (no induced residual edge). Core-only survivors match the five H16 patterns per core; each is F7-free but obstructed.",
+      "cross_list": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ]
+      ],
+      "name": "Hall / F7",
+      "status": "ESTABLISHED"
+    },
+    "deg1": [
+      7
+    ],
+    "internal_pairs": [
+      "{0,4}",
+      "{4,6}"
+    ],
+    "statement": "An obstructed center in a core-only realizable host has its three attachment pairs realized inside a one- or two-core residual; single-core double attachment is capacity-impossible (9<12); two-core attachments are classified by the Ass4 census.",
+    "status": "ESTABLISHED"
+  },
+  "ass6_co2": {
+    "B_structure": "\u0394\u22642 simple \u2014 components are paths and cycles",
+    "C_K": [
+      0,
+      4,
+      6
+    ],
+    "X": "minimum vertex cover of B",
+    "checks_recorded": 42,
+    "inequality": "k \u2265 b \u2212 \u03c4(B) \u2265 (2b \u2212 a)/3",
+    "pairwise_vs_3way": "WARNING: pairwise B may miss 3-way incompatibilities; lower bound on k remains valid but may not be tight.",
+    "proof": "Recover all obstructed centers outside a min vertex cover X of B (pairwise non-adjacent \u21d2 simultaneously recoverable under the core-only assignment). Thus k \u2265 b \u2212 |X| = b \u2212 \u03c4(B). For \u0394\u22642: paths satisfy 3\u230am/2\u230b \u2264 2m\u22121; cycles 3\u2308m/2\u2309 \u2264 2m (m\u22653); sum \u21d2 \u03c4(B) \u2264 (b+a)/3 \u21d2 b\u2212\u03c4(B) \u2265 (2b\u2212a)/3.",
+    "status": "ESTABLISHED (inequality + \u0394\u22642 path/cycle math); B_structure on hosts ESTABLISHED\u2014STRUCTURAL under core-only census linkage"
+  },
+  "ass7_co3": {
+    "combine": "k \u2265 (t\u2212b)/25 and k \u2265 (2b\u2212a)/3 \u21d2 k \u2265 (2t\u2212a)/53 via \u03bc=50/53",
+    "density_534_1007": {
+      "gt_9001_17000": true,
+      "gt_9_17": true,
+      "hypothesis": "core-only residual, MidInj c=2t/3, obstruction edges a=(2/3)t, CO3 k\u2265(2t\u2212a)/53",
+      "status": "ESTABLISHED\u2014CONDITIONAL; do NOT call 534/1007 universal",
+      "value": "534/1007"
+    },
+    "do_not_call_534_1007_universal": true,
+    "proof_identity": "\u03bc(t\u2212b)/25+(1\u2212\u03bc)(2b\u2212a)/3 = (2t\u2212a)/53 with \u03bc=50/53",
+    "status": "ESTABLISHED\u2014CONDITIONAL",
+    "weighted_core_only": {
+      "a_eq_t_fails_at_c_2t_over_3": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        19,
+        21,
+        22,
+        24,
+        25,
+        27,
+        28
+      ],
+      "all_1_to_28_a_le_2t_over_3": true,
+      "formula": "W+300k \u2265 69\u23082t/3\u2309 + 300(2t\u2212a)/53 \u2265 53t under a\u2264(2/3)t (checked t=1..28). a=t fails at c=\u23082t/3\u2309.",
+      "rows_sample": [
+        {
+          "W": 69,
+          "W_plus_300k": "4057/53",
+          "a": "2/3",
+          "c_min": 1,
+          "ge_53t": true,
+          "k_low": "4/159",
+          "t": 1
+        },
+        {
+          "W": 138,
+          "W_plus_300k": "8114/53",
+          "a": "4/3",
+          "c_min": 2,
+          "ge_53t": true,
+          "k_low": "8/159",
+          "t": 2
+        },
+        {
+          "W": 138,
+          "W_plus_300k": "8514/53",
+          "a": "2",
+          "c_min": 2,
+          "ge_53t": true,
+          "k_low": "4/53",
+          "t": 3
+        },
+        {
+          "W": 1242,
+          "W_plus_300k": "76626/53",
+          "a": "18",
+          "c_min": 18,
+          "ge_53t": true,
+          "k_low": "36/53",
+          "t": 27
+        },
+        {
+          "W": 1311,
+          "W_plus_300k": "80683/53",
+          "a": "56/3",
+          "c_min": 19,
+          "ge_53t": true,
+          "k_low": "112/159",
+          "t": 28
+        }
+      ],
+      "status": "ESTABLISHED\u2014CONDITIONAL (core-only; a\u2264(2/3)t; CO2; (t\u2212b)/25)"
+    }
+  }
+}

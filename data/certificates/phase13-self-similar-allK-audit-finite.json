@@ -1,0 +1,167 @@
+{
+  "certificate": "phase13-self-similar-allK-audit-finite-checks",
+  "auditor": "bc-3e75f977-69c9-5b58-b135-3c9bdaca8d43",
+  "created_utc": "2026-12-02T20:32:50Z",
+  "scope": "Finite independent checks only; does NOT certify all-K weak Sidon descent (writeup/certs missing on this VM)",
+  "claims": [
+    {
+      "id": "arith",
+      "claim": "269 prime and gcd(18,269)=1",
+      "status": "ESTABLISHED",
+      "269_prime": true,
+      "gcd": true
+    },
+    {
+      "id": "delta_vals",
+      "claim": "v269(delta(x))=1 iff x in {0,269} else 0 on O",
+      "status": "ESTABLISHED",
+      "table": {
+        "0": 1,
+        "49": 0,
+        "75": 0,
+        "83": 0,
+        "98": 0,
+        "101": 0,
+        "117": 0,
+        "119": 0,
+        "121": 0,
+        "159": 0,
+        "269": 1
+      }
+    },
+    {
+      "id": "H_O",
+      "claim": "H(O) has 9 edges, is linear, O is weak Sidon and (4,5); no edge through {0,269}; edge through {101,119}",
+      "status": "ESTABLISHED",
+      "m": 9,
+      "edges": [
+        [
+          0,
+          49,
+          98
+        ],
+        [
+          49,
+          75,
+          101
+        ],
+        [
+          49,
+          83,
+          117
+        ],
+        [
+          49,
+          159,
+          269
+        ],
+        [
+          75,
+          98,
+          121
+        ],
+        [
+          75,
+          117,
+          159
+        ],
+        [
+          83,
+          101,
+          119
+        ],
+        [
+          83,
+          121,
+          159
+        ],
+        [
+          117,
+          119,
+          121
+        ]
+      ],
+      "linear": true,
+      "weak_sidon": true,
+      "is_45": true,
+      "edge_through_entry_0_269": false,
+      "edge_through_exit_101_119": true
+    },
+    {
+      "id": "SK_le_6",
+      "claim": "S_K for K<=6 is weak Sidon, linear, (4,5), |S|=11+9K, m=9(K+1), zero cross-layer APs",
+      "status": "ESTABLISHED",
+      "rows": [
+        {
+          "K": 0,
+          "n": 11,
+          "m": 9,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 1,
+          "n": 20,
+          "m": 18,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 2,
+          "n": 29,
+          "m": 27,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 3,
+          "n": 38,
+          "m": 36,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 4,
+          "n": 47,
+          "m": 45,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 5,
+          "n": 56,
+          "m": 54,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        },
+        {
+          "K": 6,
+          "n": 65,
+          "m": 63,
+          "weak_sidon": true,
+          "linear": true,
+          "is_45": true,
+          "cross_layer_AP": 0
+        }
+      ]
+    },
+    {
+      "id": "D1_spot",
+      "claim": "On O and S_0..S_6, (4,5) holds iff weak Sidon and linear (spot-check of store Cor D1)",
+      "status": "ESTABLISHED"
+    }
+  ],
+  "sha256": "735ed4e0e3552d33e9cdeb4c8a5c35ba90b02ecf233d0ceaecd9a1808bb750bd"
+}

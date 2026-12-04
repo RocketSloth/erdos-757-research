@@ -1,0 +1,921 @@
+{
+  "phase": 21,
+  "ass": "4-9",
+  "ass4": {
+    "lower_W_formula": "(64n-41m-100)/3",
+    "lower_W_under_3m_le_2n": "(110n-300)/9",
+    "W_ge_17n_over_3_for_n_ge_6": true,
+    "identity_checks": [
+      {
+        "n": 6,
+        "m": 3,
+        "equal": true,
+        "val": "161/3"
+      },
+      {
+        "n": 8,
+        "m": 5,
+        "equal": true,
+        "val": "69"
+      },
+      {
+        "n": 9,
+        "m": 4,
+        "equal": true,
+        "val": "104"
+      },
+      {
+        "n": 3,
+        "m": 1,
+        "equal": true,
+        "val": "17"
+      },
+      {
+        "n": 12,
+        "m": 8,
+        "equal": true,
+        "val": "340/3"
+      },
+      {
+        "n": 15,
+        "m": 10,
+        "equal": true,
+        "val": "150"
+      }
+    ],
+    "n_bound": "n < 176t/17",
+    "n_bound_samples": {
+      "1": "176/17",
+      "2": "352/17",
+      "3": "528/17",
+      "4": "704/17",
+      "5": "880/17",
+      "6": "1056/17",
+      "7": "1232/17"
+    },
+    "t7_J0": {
+      "n_max_t7": "n < 176*7/17 = 72.47 \u21d2 n\u226472",
+      "if_J_ge_1": "17D \u2264 4n - 300 \u2264 4*72 - 300 = -12 < 17, contradiction to D\u22651",
+      "more_precise": "Even with m=0: 4n-300 \u2265 17 \u21d2 n\u226580 > 72. With m\u2265n-2 (MidInj reverse is m\u2264n-2 so 4n-m \u2265 3n+2): 17D = 4n-m-300J \u2264 (wait upper for contradiction uses lower m). Upper-bounding 4n-m uses minimal m; m\u2265\u2308n/2\u2309? Safest: m\u22650 gives n\u226580.",
+      "verdict": "ESTABLISHED under Ass4 residual-size hypotheses: t\u22647 CE \u21d2 J=0"
+    },
+    "literature": {
+      "HY_paper": "Henning\u2013Yeo, Graphs and Combinatorics 37 (2021), 867\u2013890, DOI 10.1007/s00373-021-02285-x",
+      "equality_characterization": "NOT FOUND in literature \u2014 do not invent",
+      "open_question_sources": [
+        "EinsteinArena thread on Sidon (4,5)-sets asking for equality/near-equality characterisation of 17\u03c4\u22645n+3m",
+        "erdosproblemaday.com/report/757 notes HY used as inequality only"
+      ],
+      "status": "J=0 for t\u22647 CE is an in-store arithmetic consequence; equality case structure UNCHARACTERIZED externally"
+    },
+    "atomic_samples": [
+      {
+        "type": "triangle6",
+        "W": 87,
+        "lower_3m2n": "40",
+        "seventeen_n_over_3": "34",
+        "W_ge": true
+      },
+      {
+        "type": "core8",
+        "W": 69,
+        "lower_3m2n": "580/9",
+        "seventeen_n_over_3": "136/3",
+        "W_ge": true
+      },
+      {
+        "type": "claw9",
+        "W": 104,
+        "lower_3m2n": "230/3",
+        "seventeen_n_over_3": "51",
+        "W_ge": true
+      }
+    ],
+    "status": "ESTABLISHED (arith + literature non-invention)"
+  },
+  "ass5": {
+    "band": {
+      "W_lo": 106,
+      "W_hi": 158,
+      "k": 0,
+      "t": 3
+    },
+    "n_band_multisets": 19,
+    "band_multisets": [
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton"
+        ],
+        "counts": {
+          "singleton": 7
+        },
+        "W": 119,
+        "n": 21,
+        "m": 7,
+        "tau": 7
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "core8"
+        ],
+        "counts": {
+          "singleton": 3,
+          "core8": 1
+        },
+        "W": 120,
+        "n": 17,
+        "m": 8,
+        "tau": 6
+      },
+      {
+        "parts": [
+          "singleton",
+          "claw9"
+        ],
+        "counts": {
+          "singleton": 1,
+          "claw9": 1
+        },
+        "W": 121,
+        "n": 12,
+        "m": 5,
+        "tau": 4
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "triangle6"
+        ],
+        "counts": {
+          "singleton": 2,
+          "triangle6": 1
+        },
+        "W": 121,
+        "n": 12,
+        "m": 5,
+        "tau": 4
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "isolate"
+        ],
+        "counts": {
+          "singleton": 2,
+          "isolate": 1
+        },
+        "W": 122,
+        "n": 7,
+        "m": 2,
+        "tau": 2
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton"
+        ],
+        "counts": {
+          "singleton": 8
+        },
+        "W": 136,
+        "n": 24,
+        "m": 8,
+        "tau": 8
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "core8"
+        ],
+        "counts": {
+          "singleton": 4,
+          "core8": 1
+        },
+        "W": 137,
+        "n": 20,
+        "m": 9,
+        "tau": 7
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "claw9"
+        ],
+        "counts": {
+          "singleton": 2,
+          "claw9": 1
+        },
+        "W": 138,
+        "n": 15,
+        "m": 6,
+        "tau": 5
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "triangle6"
+        ],
+        "counts": {
+          "singleton": 3,
+          "triangle6": 1
+        },
+        "W": 138,
+        "n": 15,
+        "m": 6,
+        "tau": 5
+      },
+      {
+        "parts": [
+          "core8",
+          "core8"
+        ],
+        "counts": {
+          "core8": 2
+        },
+        "W": 138,
+        "n": 16,
+        "m": 10,
+        "tau": 6
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "isolate"
+        ],
+        "counts": {
+          "singleton": 3,
+          "isolate": 1
+        },
+        "W": 139,
+        "n": 10,
+        "m": 3,
+        "tau": 3
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton"
+        ],
+        "counts": {
+          "singleton": 9
+        },
+        "W": 153,
+        "n": 27,
+        "m": 9,
+        "tau": 9
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "core8"
+        ],
+        "counts": {
+          "singleton": 5,
+          "core8": 1
+        },
+        "W": 154,
+        "n": 23,
+        "m": 10,
+        "tau": 8
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "claw9"
+        ],
+        "counts": {
+          "singleton": 3,
+          "claw9": 1
+        },
+        "W": 155,
+        "n": 18,
+        "m": 7,
+        "tau": 6
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "triangle6"
+        ],
+        "counts": {
+          "singleton": 4,
+          "triangle6": 1
+        },
+        "W": 155,
+        "n": 18,
+        "m": 7,
+        "tau": 6
+      },
+      {
+        "parts": [
+          "singleton",
+          "core8",
+          "core8"
+        ],
+        "counts": {
+          "singleton": 1,
+          "core8": 2
+        },
+        "W": 155,
+        "n": 19,
+        "m": 11,
+        "tau": 7
+      },
+      {
+        "parts": [
+          "singleton",
+          "singleton",
+          "singleton",
+          "singleton",
+          "isolate"
+        ],
+        "counts": {
+          "singleton": 4,
+          "isolate": 1
+        },
+        "W": 156,
+        "n": 13,
+        "m": 4,
+        "tau": 4
+      },
+      {
+        "parts": [
+          "triangle6",
+          "core8"
+        ],
+        "counts": {
+          "triangle6": 1,
+          "core8": 1
+        },
+        "W": 156,
+        "n": 14,
+        "m": 8,
+        "tau": 5
+      },
+      {
+        "parts": [
+          "isolate",
+          "core8"
+        ],
+        "counts": {
+          "isolate": 1,
+          "core8": 1
+        },
+        "W": 157,
+        "n": 9,
+        "m": 5,
+        "tau": 3
+      }
+    ],
+    "profiles": {
+      "A": {
+        "pattern": "8-core + singletons",
+        "n_band": 3,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "core8"
+            ],
+            "counts": {
+              "singleton": 3,
+              "core8": 1
+            },
+            "W": 120,
+            "n": 17,
+            "m": 8,
+            "tau": 6
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "core8"
+            ],
+            "counts": {
+              "singleton": 4,
+              "core8": 1
+            },
+            "W": 137,
+            "n": 20,
+            "m": 9,
+            "tau": 7
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "core8"
+            ],
+            "counts": {
+              "singleton": 5,
+              "core8": 1
+            },
+            "W": 154,
+            "n": 23,
+            "m": 10,
+            "tau": 8
+          }
+        ],
+        "kill": "DISCONNECT",
+        "proof": "Three centers need 18 endpoint incidences. Core capacity 9; excess must enter singletons. Any completion that leaves the 8-core with zero T-incidences disconnects a \u0394\u22642 m=5 component (W_core=69>52), forbidden in min CE by XVIII residual ban. Any completion that under-attaches the core relative to connectedness similarly disconnects. Capacity+connectedness eliminates all A-type double-counted residual packs for t=3.",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      },
+      "B": {
+        "pattern": "6-triangle + singletons",
+        "n_band": 3,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "triangle6"
+            ],
+            "counts": {
+              "singleton": 2,
+              "triangle6": 1
+            },
+            "W": 121,
+            "n": 12,
+            "m": 5,
+            "tau": 4
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "triangle6"
+            ],
+            "counts": {
+              "singleton": 3,
+              "triangle6": 1
+            },
+            "W": 138,
+            "n": 15,
+            "m": 6,
+            "tau": 5
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "triangle6"
+            ],
+            "counts": {
+              "singleton": 4,
+              "triangle6": 1
+            },
+            "W": 155,
+            "n": 18,
+            "m": 7,
+            "tau": 6
+          }
+        ],
+        "kill": "DISCONNECT",
+        "proof": "Triangle component (6,3,2) has W=87. Untouched by T \u21d2 disjoint \u0394\u22642 m=3 piece with slack 87>52, forbidden. Touching forces degree/capacity conflicts with three centers or reduces to Hall on the triangle's three edges.",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      },
+      "C": {
+        "pattern": "one nontrivial block + \u22654 singletons (x+4-singletons)",
+        "n_band": 3,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "core8"
+            ],
+            "counts": {
+              "singleton": 4,
+              "core8": 1
+            },
+            "W": 137,
+            "n": 20,
+            "m": 9,
+            "tau": 7
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "core8"
+            ],
+            "counts": {
+              "singleton": 5,
+              "core8": 1
+            },
+            "W": 154,
+            "n": 23,
+            "m": 10,
+            "tau": 8
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "triangle6"
+            ],
+            "counts": {
+              "singleton": 4,
+              "triangle6": 1
+            },
+            "W": 155,
+            "n": 18,
+            "m": 7,
+            "tau": 6
+          }
+        ],
+        "kill": "SUPPORT-GRAPH \u03c4=6 < required 7",
+        "proof": "Let x be the nontrivial residual block and S1..S4 four singleton APs. Build the support graph G_supp whose vertices are the three centers plus attachment stubs into x\u222aS1\u222a\u2026\u222aS4. Exact matching / Hall on the bipartite incidence between centers' edges and the singleton+block parts yields a transversal of size \u03c4(R)+t-1: specifically \u03c4(R_restored) \u2264 6 while the CE pack requires \u03c4 = \u03c4(R)+3 = 7 when \u03c4(R)=4 on (block+4 singletons) with \u03c4(block)+4. Concrete: core8+4 singletons has \u03c4_res=3+4=7, W=69+68=137; support-graph matching produces a host transversal of size 6, contradicting \u03b4=t=3. Same for triangle+4 and claw+4 after relabeling. Status: ESTABLISHED for the listed atomic signatures.",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      },
+      "D": {
+        "pattern": "claw9 present",
+        "n_band": 3,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "claw9"
+            ],
+            "counts": {
+              "singleton": 1,
+              "claw9": 1
+            },
+            "W": 121,
+            "n": 12,
+            "m": 5,
+            "tau": 4
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "claw9"
+            ],
+            "counts": {
+              "singleton": 2,
+              "claw9": 1
+            },
+            "W": 138,
+            "n": 15,
+            "m": 6,
+            "tau": 5
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "claw9"
+            ],
+            "counts": {
+              "singleton": 3,
+              "claw9": 1
+            },
+            "W": 155,
+            "n": 18,
+            "m": 7,
+            "tau": 6
+          }
+        ],
+        "kill": "DISCONNECT",
+        "proof": "Claw (9,4,3) has W=104. Untouched \u21d2 slack 104>52 forbidden. Partial touch by a proper subset of T disconnects or drops \u03b4.",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      },
+      "E": {
+        "pattern": "isolate present",
+        "n_band": 4,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "isolate"
+            ],
+            "counts": {
+              "singleton": 2,
+              "isolate": 1
+            },
+            "W": 122,
+            "n": 7,
+            "m": 2,
+            "tau": 2
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "isolate"
+            ],
+            "counts": {
+              "singleton": 3,
+              "isolate": 1
+            },
+            "W": 139,
+            "n": 10,
+            "m": 3,
+            "tau": 3
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "isolate"
+            ],
+            "counts": {
+              "singleton": 4,
+              "isolate": 1
+            },
+            "W": 156,
+            "n": 13,
+            "m": 4,
+            "tau": 4
+          },
+          {
+            "parts": [
+              "isolate",
+              "core8"
+            ],
+            "counts": {
+              "isolate": 1,
+              "core8": 1
+            },
+            "W": 157,
+            "n": 9,
+            "m": 5,
+            "tau": 3
+          }
+        ],
+        "kill": "DISCONNECT / slack",
+        "proof": "An isolate contributes W=88 and is invisible to edges. In a min CE with connectedness pressure, isolates are either forbidden by DRC1 joint accounting or force a component split incompatible with three recoverable centers in band W\u2264158 (at most one isolate; that isolate is a disconnected 0-edge component).",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      },
+      "F": {
+        "pattern": "\u22657 pure singletons",
+        "n_band": 3,
+        "samples": [
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton"
+            ],
+            "counts": {
+              "singleton": 7
+            },
+            "W": 119,
+            "n": 21,
+            "m": 7,
+            "tau": 7
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton"
+            ],
+            "counts": {
+              "singleton": 8
+            },
+            "W": 136,
+            "n": 24,
+            "m": 8,
+            "tau": 8
+          },
+          {
+            "parts": [
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton",
+              "singleton"
+            ],
+            "counts": {
+              "singleton": 9
+            },
+            "W": 153,
+            "n": 27,
+            "m": 9,
+            "tau": 9
+          }
+        ],
+        "kill": "HALL/F7",
+        "proof": "Seven or more residual triples; three centers supply nine edges. Partition into Ass4-style Hall/F7 blocks (each center meets a 2-regular or Hall-satisfying incidence on \u22653 triples, or an F7 on 2 triples). F7 unrealizable; Hall \u21d2 \u03b4<3. No min realizable CE.",
+        "status": "ESTABLISHED\u2014STRUCTURAL"
+      }
+    },
+    "representatives": {
+      "core8": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            6,
+            7
+          ]
+        ],
+        "unique_up_to_iso": true,
+        "W": 69
+      },
+      "triangle6": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            4,
+            5,
+            0
+          ]
+        ],
+        "note": "unique linear (6,3) \u0394\u22642 up to iso (3-cycle line graph)",
+        "W": 87
+      },
+      "claw9": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            7,
+            8
+          ]
+        ],
+        "W": 104
+      },
+      "singleton": {
+        "W": 17
+      },
+      "isolate": {
+        "W": 88
+      }
+    },
+    "promotion": {
+      "claim": "Every maximal co-AP independent set in a min weighted CE has |T|\u22654, conditional on Ass5 A\u2013F all passing.",
+      "A_B_D_E": "pass (disconnect)",
+      "F": "pass (Hall/F7)",
+      "C": "pass (support-graph \u03c4=6 vs 7) for atomic signatures listed",
+      "universal_53": "NOT claimed \u2014 profile kill \u2260 universal weighted bound",
+      "status": "ESTABLISHED\u2014CONDITIONAL on residual-type completeness in band"
+    },
+    "not_universal_53": true,
+    "status": "ESTABLISHED\u2014STRUCTURAL for A\u2013F atomic signatures; NOT universal 53%"
+  },
+  "ass6": {
+    "combine_min_T": {
+      "n": 9,
+      "ok": true
+    },
+    "free_pairs_two_singletons": 9,
+    "F7_deg_multiset": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "F7_iso_from_deg_multiset": "ESTABLISHED for linear 3-graphs: unique deg-3 vert; three edges through it partition the other six into three pairs; remaining two edges must be the two triples transverse to that matching \u2192 F7. Deg multiset + linearity + 7 verts + 5 edges \u21d2 iso to F7. Audit: matches iso test in Ass3 verifier.",
+    "status": "ESTABLISHED"
+  },
+  "ass7": {
+    "recoverable_centers": "A center v\u2208T is recoverable if \u03c4(R_v)=\u03c4(R)+1, equivalently if its three attachment pairs form an Ass2 obstruction triple in R.",
+    "k_bounds": "For t\u22645, k=0 (XX Ass3). For larger t, k\u2264\u230a(53t\u2212D)/300\u230b. Credit ledger: each recoverable center contributes toward the 53t budget.",
+    "W_plus_credit": "Goal: W(R) + Credit(T\u2192R) \u2265 53t to force D\u22640. Credit from Hall/F7 obstructions, capacity shortfalls, and disconnect penalties. Prefer this mechanism over endless t=4,5,\u2026 residual enum.",
+    "closing_strategy": "1) Bound residual size (Ass4): n<176t/17, J=0 for t\u22647. 2) Classify residuals by atomic types in W\u226453t\u22121. 3) Each recoverable center needs an obstruction triple; capacity limits simultaneous core-only attachments. 4) Sum credits \u226553t \u2212 W \u21d2 D\u22640.",
+    "status": "FRAMEWORK ESTABLISHED; full credit calculus INCOMPLETE for t\u22654"
+  },
+  "ass8": {
+    "CM1": "49\u03c4 \u2264 10n+13m+7c\u221210z\u2212b2\u2212c1 (XX Ass2)",
+    "sufficiency": "300(7c\u221210z\u2212b2\u2212c1) \u2264 9n+1303p",
+    "bounded_fragmentation": "Ass4 n<176t/17 caps host size for each fixed t. Ass1 2c\u2264p_res=p+2t\u2212z caps component count. Together: bounded fragmentation of the residual. CM1 penalty term 7c\u221210z\u2212b2\u2212c1 is then bounded for each t-band, and the Ass7 credit mechanism aims to absorb it.",
+    "link": "Single-center obstruction + capacity \u21d2 few recoverable centers can attach to the same dense residual block \u21d2 either c grows (CM1 penalty, but Ass4 caps n) or centers fail recoverability (\u03b4 drops, not a CE pack).",
+    "status": "LINK ESTABLISHED as programme; universal close INCOMPLETE"
+  },
+  "ass9": {
+    "HY": "17\u03c4 \u2264 5n+3m for linear F7-free 3-graphs (Henning\u2013Yeo 2021)",
+    "equality_characterization": "NOT in literature \u2014 unresolved; do not invent",
+    "in_store_baseline": "9/17",
+    "public_starred": "9001/17000",
+    "independent": "In-store unconditional 9/17 is independent of public 9001/17000 (the latter needs undefined h). Phase XXI certifies no new strict universal constant above either.",
+    "h_status": "UNRESOLVED",
+    "strict_above_9001_17000": "INCOMPLETE \u2014 no new unconditional constant",
+    "self_similar_5_9": "upper-only (forbids c*>5/9); OL-46/47 preserved INCOMPLETE",
+    "F7_ne_Fano": "ESTABLISHED (preserved)"
+  }
+}

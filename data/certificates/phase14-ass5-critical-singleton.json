@@ -1,0 +1,442 @@
+{
+  "title": "Criticality \u2194 singleton in optimal common-vertex grouping",
+  "phase": "XIV",
+  "ass": 5,
+  "date": "2026-12-02",
+  "timezone": "America/Chicago",
+  "preserved": [
+    "OL-46",
+    "OL-47"
+  ],
+  "independence": "store Phase XII\u2013XIV only; no OPL",
+  "exact_arithmetic": true,
+  "verdicts": {
+    "CS.forward_critical_implies_singleton_opt": "ESTABLISHED",
+    "CS.reverse_singleton_opt_implies_critical": "ESTABLISHED",
+    "CS.characterization_iff": "ESTABLISHED",
+    "CS.independent_singletons_lemma": "ESTABLISHED",
+    "CS.matching_leaveable_criterion": "ESTABLISHED",
+    "CS.full_G_unmatched_for_critical": "REFUTED",
+    "CS.residual_unmatched_after_34_pack": "ESTABLISHED",
+    "CS.optimality_implies_nu_equals_b": "ESTABLISHED",
+    "CS.finishes_OL46_47": "not claimed",
+    "OL-46": "INCOMPLETE",
+    "OL-47": "INCOMPLETE"
+  },
+  "named_hosts": [
+    {
+      "name": "A_base",
+      "n": 14,
+      "m": 12,
+      "p": 2,
+      "alpha": 8,
+      "tau": 6,
+      "n_critical": 12,
+      "n_removable": 0,
+      "critical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "removable_indices": [],
+      "essential_min_transversals": 143,
+      "groupings_checked": 2757,
+      "singleton_edges_observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rem_as_singleton": [],
+      "crit_not_singleton": [],
+      "sing_adj_violations": 0,
+      "construction_fail": [],
+      "nu": 6,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "crit_leaveable_in_full_G": [],
+      "crit_forced_in_full_G": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "perfect_matching_forces_all": true,
+      "all_crit_residual_leaveable": true,
+      "matching_criterion_perfect_ok": true,
+      "residual_sample": [
+        {
+          "edge_index": 0,
+          "edge_raw": [
+            0,
+            136,
+            272
+          ],
+          "t": 2,
+          "u": 0,
+          "b": 2,
+          "d": 2,
+          "m_res": 6,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 1,
+          "edge_raw": [
+            0,
+            200,
+            400
+          ],
+          "t": 1,
+          "u": 0,
+          "b": 4,
+          "d": 1,
+          "m_res": 9,
+          "nu_res": 4,
+          "nu_res_without_e": 4,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 2,
+          "edge_raw": [
+            0,
+            298,
+            596
+          ],
+          "t": 2,
+          "u": 0,
+          "b": 2,
+          "d": 2,
+          "m_res": 6,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        }
+      ],
+      "residual_count": 12
+    },
+    {
+      "name": "O",
+      "n": 11,
+      "m": 9,
+      "p": 2,
+      "alpha": 7,
+      "tau": 4,
+      "n_critical": 5,
+      "n_removable": 4,
+      "critical_indices": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "removable_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "essential_min_transversals": 15,
+      "groupings_checked": 124,
+      "singleton_edges_observed": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rem_as_singleton": [],
+      "crit_not_singleton": [],
+      "sing_adj_violations": 0,
+      "construction_fail": [],
+      "nu": 4,
+      "deficiency": 1,
+      "floor_p_over_2": 1,
+      "crit_leaveable_in_full_G": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "crit_forced_in_full_G": [],
+      "perfect_matching_forces_all": false,
+      "all_crit_residual_leaveable": true,
+      "matching_criterion_perfect_ok": true,
+      "residual_sample": [
+        {
+          "edge_index": 4,
+          "edge_raw": [
+            75,
+            98,
+            121
+          ],
+          "t": 0,
+          "u": 1,
+          "b": 2,
+          "d": 1,
+          "m_res": 5,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 5,
+          "edge_raw": [
+            75,
+            117,
+            159
+          ],
+          "t": 0,
+          "u": 1,
+          "b": 2,
+          "d": 1,
+          "m_res": 5,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 6,
+          "edge_raw": [
+            83,
+            101,
+            119
+          ],
+          "t": 0,
+          "u": 1,
+          "b": 2,
+          "d": 1,
+          "m_res": 5,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        }
+      ],
+      "residual_count": 5
+    },
+    {
+      "name": "Pasch",
+      "n": 6,
+      "m": 4,
+      "p": 2,
+      "alpha": 4,
+      "tau": 2,
+      "n_critical": 0,
+      "n_removable": 4,
+      "critical_indices": [],
+      "removable_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "essential_min_transversals": 3,
+      "groupings_checked": 3,
+      "singleton_edges_observed": [],
+      "rem_as_singleton": [],
+      "crit_not_singleton": [],
+      "sing_adj_violations": 0,
+      "construction_fail": [],
+      "nu": 2,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "crit_leaveable_in_full_G": [],
+      "crit_forced_in_full_G": [],
+      "perfect_matching_forces_all": true,
+      "all_crit_residual_leaveable": true,
+      "matching_criterion_perfect_ok": true,
+      "residual_sample": [],
+      "residual_count": 0
+    },
+    {
+      "name": "Small",
+      "n": 5,
+      "m": 2,
+      "p": 3,
+      "alpha": 4,
+      "tau": 1,
+      "n_critical": 0,
+      "n_removable": 2,
+      "critical_indices": [],
+      "removable_indices": [
+        0,
+        1
+      ],
+      "essential_min_transversals": 1,
+      "groupings_checked": 1,
+      "singleton_edges_observed": [],
+      "rem_as_singleton": [],
+      "crit_not_singleton": [],
+      "sing_adj_violations": 0,
+      "construction_fail": [],
+      "nu": 1,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "crit_leaveable_in_full_G": [],
+      "crit_forced_in_full_G": [],
+      "perfect_matching_forces_all": true,
+      "all_crit_residual_leaveable": true,
+      "matching_criterion_perfect_ok": true,
+      "residual_sample": [],
+      "residual_count": 0
+    },
+    {
+      "name": "A_base_x2",
+      "n": 14,
+      "m": 12,
+      "p": 2,
+      "alpha": 8,
+      "tau": 6,
+      "n_critical": 12,
+      "n_removable": 0,
+      "critical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "removable_indices": [],
+      "essential_min_transversals": 143,
+      "groupings_checked": 2757,
+      "singleton_edges_observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rem_as_singleton": [],
+      "crit_not_singleton": [],
+      "sing_adj_violations": 0,
+      "construction_fail": [],
+      "nu": 6,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "crit_leaveable_in_full_G": [],
+      "crit_forced_in_full_G": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "perfect_matching_forces_all": true,
+      "all_crit_residual_leaveable": true,
+      "matching_criterion_perfect_ok": true,
+      "residual_sample": [
+        {
+          "edge_index": 0,
+          "edge_raw": [
+            0,
+            272,
+            544
+          ],
+          "t": 2,
+          "u": 0,
+          "b": 2,
+          "d": 2,
+          "m_res": 6,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 1,
+          "edge_raw": [
+            0,
+            400,
+            800
+          ],
+          "t": 1,
+          "u": 0,
+          "b": 4,
+          "d": 1,
+          "m_res": 9,
+          "nu_res": 4,
+          "nu_res_without_e": 4,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        },
+        {
+          "edge_index": 2,
+          "edge_raw": [
+            0,
+            596,
+            1192
+          ],
+          "t": 2,
+          "u": 0,
+          "b": 2,
+          "d": 2,
+          "m_res": 6,
+          "nu_res": 2,
+          "nu_res_without_e": 2,
+          "e_leaveable_unmatched": true,
+          "nu_equals_b": true
+        }
+      ],
+      "residual_count": 12
+    }
+  ],
+  "notes": {
+    "full_G_refute": "A_base has p=2, m=12 even, def(G)=0 (perfect matching). Every maximum matching matches every conflict-vertex; no critical edge can be left unmatched in G itself.",
+    "residual_proof_sketch": "Isolate critical e as a singleton in an optimal grouping (H-e grouping + {e}). Pack size-3/4 parts; residual has b pairs + d singletons. Pair-matching has size b. If some matching of G_res had size >b, rematching residual would yield a common-vertex grouping of size <\u03c4, contradiction. Hence \u03bd=b and the pair-matching is maximum, leaving e unmatched."
+  }
+}

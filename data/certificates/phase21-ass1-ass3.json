@@ -1,0 +1,470 @@
+{
+  "phase": 21,
+  "ass": "1-3",
+  "ass1": {
+    "hall_t1_q3": {
+      "n_left_deg2_configs": 27,
+      "n_connected": 24,
+      "n_two_reg": 6,
+      "hall_from_neighborhood_conditions": true,
+      "claim_holds_on_connected": true,
+      "proof_replacement": "Replace unsupported 'bipartite incidence is 2-regular \u21d2 6-cycle \u21d2 perfect matching' by Hall: each AP-edge meets 2 residual triples; any 2 APs meet \u22652 triples; all 3 meet all 3 triples (connectivity of the incidence graph under the stub-count). These are exactly the Hall conditions on the 3+3 bipartite incidence graph, yielding a system of distinct representatives and thus a size-3 transversal hitting every v-edge and every residual triple \u21d2 \u03b4=0.",
+      "note_2regular": "2-regularity is a consequence of total stubs=6 with each left deg=2 and each right deg averaging 2 WHEN the graph is connected; do not assume 2-regularity a priori. Hall applies directly."
+    },
+    "two_c_le_p_res": {
+      "identity": "p_res = n_live - m_res = p + 2t - z",
+      "proof": "Each MidInj edge-component C_i of the live residual satisfies n_i - m_i \u2265 2 (each surviving edge retains a unique midpoint; a nonempty edge-component has \u22652 non-midpoint hinges under MidInj). Summing over the c edge-components: \u03a3(n_i-m_i) = n_live - m_res = p_res \u2265 2c. This is a direct sum of per-component anchor lower bounds \u2014 NOT a matching-deficiency / Tutte\u2013Berge argument alone.",
+      "samples": [
+        {
+          "n": 20,
+          "m": 18,
+          "t": 2,
+          "z": 0,
+          "p_res": 6,
+          "deg1": 0,
+          "distinct": true
+        },
+        {
+          "n": 16,
+          "m": 13,
+          "t": 2,
+          "z": 0,
+          "p_res": 7,
+          "deg1": 7,
+          "distinct": false
+        },
+        {
+          "n": 7,
+          "m": 5,
+          "t": 1,
+          "z": 0,
+          "p_res": 4,
+          "deg1": 6,
+          "distinct": true
+        },
+        {
+          "n": 10,
+          "m": 6,
+          "t": 1,
+          "z": 0,
+          "p_res": 6,
+          "deg1": 9,
+          "distinct": true
+        }
+      ]
+    },
+    "infeasible_15_12_1_1": {
+      "params": [
+        15,
+        12,
+        1,
+        1
+      ],
+      "n_live": 13,
+      "m_res": 9,
+      "p_res": 4,
+      "deg1": -1,
+      "verdict": "INFEASIBLE",
+      "reason": "Residual deg-1 count 2*n_live-3*m_res=-1 < 0. Under \u0394(H-T)\u22642 with degrees in {1,2}, handshaking forces deg1\u22650. Not an exceptional MidInj case \u2014 simply unrealizable as a \u0394\u22642 residual."
+    },
+    "enumerator_policy": "Future COMPLETE_REPORTs embed full executable enumerators (not kernels/stubs); Phase XXI complies."
+  },
+  "ass2": {
+    "statement": "Let H be a min weighted CE, T a set of pairwise non-coterminal deg-3 verts with t=|T|\u22645, R=H-T, \u03c4(R)=\u03c4-t (so k=0). For each v\u2208T let R_v be R with v and its 3 edges restored. Then \u03c4(R_v)=\u03c4(R)+1 (else \u03c4(H)\u2264\u03c4(R)+t-1=\u03c4-1). Consequently no minimum transversal of R intersects all three attachment pairs of v. Equivalently: the three attachment pairs form an obstruction triple \u2014 every min residual transversal misses \u22651 pair entirely.",
+    "admissible_pair": "Distinct residual verts, not co-appearing in a residual edge (free / non-coterminal in R), and the three pairs mutually disjoint.",
+    "obstruction": "Three mutually disjoint admissible pairs such that every min transversal of R fails to hit at least one of them.",
+    "k_generalization": "When k>0, \u03c4(R)=\u03c4-(t-k)=\u03c4-t+k, so restoring one center need only satisfy \u03c4(R_v)\u2265\u03c4(R)+1 still for \u03b4-accounting per center, but the global pack may share residual transversal budget. Obstruction still necessary for each center that is \u03c4-critical in the restored sense; sufficiency for the pack requires an additional matroid/union argument. Status: mechanism ESTABLISHED for k=0 (t\u22645); generalization to k>0 CONDITIONAL.",
+    "status": "ESTABLISHED for k=0; CONDITIONAL for k>0"
+  },
+  "ass3": {
+    "core_edges": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ]
+    ],
+    "singletons": [
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13
+      ]
+    ],
+    "core_unique": {
+      "n_labeled_connected_n8_m5_grown": 216,
+      "n_with_L_deg_33332": 216,
+      "n_iso_classes": 1,
+      "L_deg_of_H16_CORE": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "vert_deg_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "complement_of_L": "P3+K2 uniquely (deg multiset (2,1^4))",
+      "matches_H16": true,
+      "unique_up_to_iso": true,
+      "status": "ESTABLISHED"
+    },
+    "n_core_min_T": 13,
+    "n_min_residual_T": 117,
+    "n_free_pairs": 70,
+    "n_triple_pairs": 20530,
+    "n_obstructions": 21,
+    "n_f7_obstructions": 16,
+    "n_f7_free_survivors": 5,
+    "survivors": [
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "SURVIVOR"
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "support": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "SURVIVOR"
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "SURVIVOR"
+      },
+      {
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "support": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "SURVIVOR"
+      },
+      {
+        "pairs": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "support": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "SURVIVOR"
+      }
+    ],
+    "f7_sample": [
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "F7"
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 1,
+        "kind": "F7"
+      },
+      {
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "support": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "F7"
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "support": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "F7"
+      },
+      {
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "support": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "core_only": true,
+        "touches_S1": false,
+        "touches_S2": false,
+        "n_induced": 2,
+        "kind": "F7"
+      }
+    ],
+    "all_survivors_core_only": true,
+    "capacity_kill": {
+      "core_capacity": 9,
+      "formula": "7*1 + 1*2 = 9",
+      "two_centers_need": 12,
+      "core_only_double_attachment": "IMPOSSIBLE",
+      "argument": "All F7-free obstruction survivors attach to the 8-core only. Two centers with core-only attachments need 12 endpoint incidences, but core capacity under \u0394\u22643 is 9. Hence no min weighted CE can host two recoverable centers on this residual via core-only obstruction triples. Combined with F7 unrealizability of the 16 F7 obstructions, H16 is eliminated WITHOUT an ALL\u00d7ALL host-completion census."
+    },
+    "expected": {
+      "n_min_T": 117,
+      "n_free_pairs": 70,
+      "n_triple_pairs": 20530,
+      "n_obstructions": 21,
+      "n_f7": 16,
+      "n_f7_free": 5
+    },
+    "matches_mission": true
+  },
+  "t2_promotion": {
+    "claim": "No min weighted CE admits a maximal co-AP independent set of size in {1,2}.",
+    "t1": "ESTABLISHED (XX Ass4 + XXI Hall correction)",
+    "t2": "ESTABLISHED after full Ass2/Ass3 audit: residual types in W\u2264105 reduce to H20/H16 after MidInj/HY; H20 Hall/F7; H16 obstruction census + capacity.",
+    "status": "ESTABLISHED"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "phase": "XVII",
+  "objective": "minimize a+b",
+  "variables": {
+    "a": ">=0",
+    "b": ">=0"
+  },
+  "proved_reduction_constraints": [
+    {
+      "id": "deg4",
+      "inequality": "a+4b >= 1",
+      "status": "ESTABLISHED",
+      "note": "preserves \u03c4\u2264an+bm under deg\u22654 vertex deletion"
+    },
+    {
+      "id": "nonneg",
+      "inequality": "a>=0, b>=0",
+      "status": "ESTABLISHED",
+      "note": "isolates need a>=0; empty graph"
+    }
+  ],
+  "verified_construction_constraints": [
+    {
+      "name": "A_base",
+      "n": 14,
+      "m": 12,
+      "tau": 6,
+      "inequality": "14*a + 12*b >= 6",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "O",
+      "n": 11,
+      "m": 9,
+      "tau": 4,
+      "inequality": "11*a + 9*b >= 4",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "Pasch",
+      "n": 6,
+      "m": 4,
+      "tau": 2,
+      "inequality": "6*a + 4*b >= 2",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "SMALL",
+      "n": 5,
+      "m": 2,
+      "tau": 1,
+      "inequality": "5*a + 2*b >= 1",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "A10",
+      "n": 10,
+      "m": 6,
+      "tau": 3,
+      "inequality": "10*a + 6*b >= 3",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_0",
+      "n": 11,
+      "m": 9,
+      "tau": 4,
+      "inequality": "11*a + 9*b >= 4",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_1",
+      "n": 20,
+      "m": 18,
+      "tau": 8,
+      "inequality": "20*a + 18*b >= 8",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_2",
+      "n": 29,
+      "m": 27,
+      "tau": 12,
+      "inequality": "29*a + 27*b >= 12",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_3",
+      "n": 38,
+      "m": 36,
+      "tau": 16,
+      "inequality": "38*a + 36*b >= 16",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_4",
+      "n": 47,
+      "m": 45,
+      "tau": 20,
+      "inequality": "47*a + 45*b >= 20",
+      "status": "ESTABLISHED"
+    },
+    {
+      "name": "S_5",
+      "n": 56,
+      "m": 54,
+      "tau": 24,
+      "inequality": "56*a + 54*b >= 24",
+      "status": "ESTABLISHED"
+    }
+  ],
+  "target_points": {
+    "HY": {
+      "a": "5/17",
+      "b": "3/17",
+      "c": "9/17"
+    },
+    "53pct": {
+      "a": "22/75",
+      "b": "53/300",
+      "c": "53/100",
+      "cleared": "300\u03c4<=88n+53m"
+    },
+    "five_ninths_sufficiency": {
+      "a": "7/27",
+      "b": "5/27",
+      "c": "5/9",
+      "cleared": "27\u03c4<=7n+5m",
+      "note": "sufficient for 5/9; possibly stronger than needed"
+    },
+    "LP_optimum_under_listed_constraints": {
+      "a": "3/11",
+      "b": "2/11",
+      "a_plus_b": "5/11",
+      "leading": "6/11",
+      "certified_universal": false
+    }
+  },
+  "blocking_constraint": {
+    "for_a_plus_b_below_5_11": "14a+12b >= 6 (A_base) together with a+4b>=1",
+    "for_universal_53pct": "irreducible subcubic min-CE case (Ass5) not closed"
+  },
+  "feasibility": {
+    "53pct": {
+      "c": "53/100",
+      "T_max_a_plus_b": "47/100",
+      "feasible": true,
+      "num_vertices": 3
+    },
+    "9002": {
+      "c": "4501/8500",
+      "T_max_a_plus_b": "3999/8500",
+      "feasible": true,
+      "num_vertices": 3
+    },
+    "9003": {
+      "c": "9003/17000",
+      "T_max_a_plus_b": "7997/17000",
+      "feasible": true,
+      "num_vertices": 3
+    },
+    "9005": {
+      "c": "1801/3400",
+      "T_max_a_plus_b": "1599/3400",
+      "feasible": true,
+      "num_vertices": 3
+    },
+    "9001": {
+      "c": "9001/17000",
+      "T_max_a_plus_b": "7999/17000",
+      "feasible": true,
+      "num_vertices": 3
+    },
+    "nine_seventeenths": {
+      "c": "9/17",
+      "T_max_a_plus_b": "8/17",
+      "feasible": true,
+      "num_vertices": 3
+    }
+  }
+}

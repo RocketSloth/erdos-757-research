@@ -1,0 +1,54 @@
+[
+  {
+    "name": "independent-incidence",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+      "-I",
+      "-B",
+      "scripts/independent_phase27_incidence.py"
+    ],
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "started_unix": 1796397953.1778271,
+    "elapsed_seconds": 14.060044527053833,
+    "exit_code": 0,
+    "source_sha256": "f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d",
+    "stdout_raw_sha256": "7ceca88414f2e594f94476a6d4243df6cc167ac97ad2e3a2e0dc7f580270dbdb",
+    "stdout_lf_sha256": "3e54c84644c5b426d9cb4cf184b9169a4a4e653616ce41932b93a39baf366aab",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assertions": true,
+    "portable_command": [
+      "python3",
+      "-I",
+      "-B",
+      "scripts/independent_phase27_incidence.py"
+    ]
+  },
+  {
+    "name": "independent-core8",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+      "-I",
+      "-B",
+      "scripts/independent_phase27_core8.py",
+      "--witness-json",
+      "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+    ],
+    "portable_command": [
+      "python3",
+      "-I",
+      "-B",
+      "scripts/independent_phase27_core8.py",
+      "--witness-json",
+      "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+    ],
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "started_unix": 1796398309.546075,
+    "elapsed_seconds": 4.687387704849243,
+    "exit_code": 0,
+    "source_sha256": "76be1aa441cd4bac8c6947d19338c9398993ded6f4d513389a2c917e42c8ef7b",
+    "stdout_raw_sha256": "bc8d4610288ccbd89b328da0e1e3517d428d51d8baf39dee0b4f816eae668a8f",
+    "stdout_lf_sha256": "1ac73709004aa33fa379a1f46c00311374c4c74f2952eeda3fe4fd58a69e3b64",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assertions": true
+  }
+]

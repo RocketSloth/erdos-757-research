@@ -1,0 +1,228 @@
+{
+  "title": "residue-2 delete/restore ceiling gaps (Phase IX / Assignment 4)",
+  "created_utc": "2026-12-02T10:59:29Z",
+  "residue": "n \u2261 2 (mod 9)",
+  "range": {
+    "k_min": 1,
+    "k_max": 199,
+    "formula_failures": 0
+  },
+  "status_arithmetic": "ESTABLISHED",
+  "gap_table": {
+    "delete5_restore3": {
+      "delete": 5,
+      "restore": 3,
+      "gap_counts": {
+        "0": 199
+      },
+      "kills_ce_if_justified": true
+    },
+    "delete5_restore2": {
+      "delete": 5,
+      "restore": 2,
+      "gap_counts": {
+        "1": 199
+      },
+      "kills_ce_if_justified": false
+    },
+    "delete4_restore2": {
+      "delete": 4,
+      "restore": 2,
+      "gap_counts": {
+        "1": 199
+      },
+      "kills_ce_if_justified": false
+    },
+    "delete6_restore3": {
+      "delete": 6,
+      "restore": 3,
+      "gap_counts": {
+        "1": 199
+      },
+      "kills_ce_if_justified": false
+    },
+    "delete6_restore4": {
+      "delete": 6,
+      "restore": 4,
+      "gap_counts": {
+        "0": 199
+      },
+      "kills_ce_if_justified": true
+    },
+    "delete7_restore3": {
+      "delete": 7,
+      "restore": 3,
+      "gap_counts": {
+        "1": 199
+      },
+      "kills_ce_if_justified": false
+    },
+    "delete7_restore4": {
+      "delete": 7,
+      "restore": 4,
+      "gap_counts": {
+        "0": 199
+      },
+      "kills_ce_if_justified": true
+    },
+    "delete3_restore2": {
+      "delete": 3,
+      "restore": 2,
+      "gap_counts": {
+        "0": 199
+      },
+      "kills_ce_if_justified": true
+    },
+    "delete2_restore1": {
+      "delete": 2,
+      "restore": 1,
+      "gap_counts": {
+        "1": 199
+      },
+      "kills_ce_if_justified": false
+    }
+  },
+  "samples": [
+    {
+      "n": 11,
+      "move": "delete5_restore3",
+      "gap": 0
+    },
+    {
+      "n": 20,
+      "move": "delete5_restore3",
+      "gap": 0
+    },
+    {
+      "n": 29,
+      "move": "delete5_restore3",
+      "gap": 0
+    },
+    {
+      "n": 11,
+      "move": "delete5_restore2",
+      "gap": 1
+    },
+    {
+      "n": 20,
+      "move": "delete5_restore2",
+      "gap": 1
+    },
+    {
+      "n": 29,
+      "move": "delete5_restore2",
+      "gap": 1
+    },
+    {
+      "n": 11,
+      "move": "delete4_restore2",
+      "gap": 1
+    },
+    {
+      "n": 20,
+      "move": "delete4_restore2",
+      "gap": 1
+    },
+    {
+      "n": 29,
+      "move": "delete4_restore2",
+      "gap": 1
+    },
+    {
+      "n": 11,
+      "move": "delete6_restore3",
+      "gap": 1
+    },
+    {
+      "n": 20,
+      "move": "delete6_restore3",
+      "gap": 1
+    },
+    {
+      "n": 29,
+      "move": "delete6_restore3",
+      "gap": 1
+    },
+    {
+      "n": 11,
+      "move": "delete6_restore4",
+      "gap": 0
+    },
+    {
+      "n": 20,
+      "move": "delete6_restore4",
+      "gap": 0
+    },
+    {
+      "n": 29,
+      "move": "delete6_restore4",
+      "gap": 0
+    },
+    {
+      "n": 11,
+      "move": "delete7_restore3",
+      "gap": 1
+    },
+    {
+      "n": 20,
+      "move": "delete7_restore3",
+      "gap": 1
+    },
+    {
+      "n": 29,
+      "move": "delete7_restore3",
+      "gap": 1
+    },
+    {
+      "n": 11,
+      "move": "delete7_restore4",
+      "gap": 0
+    },
+    {
+      "n": 20,
+      "move": "delete7_restore4",
+      "gap": 0
+    },
+    {
+      "n": 29,
+      "move": "delete7_restore4",
+      "gap": 0
+    },
+    {
+      "n": 11,
+      "move": "delete3_restore2",
+      "gap": 0
+    },
+    {
+      "n": 20,
+      "move": "delete3_restore2",
+      "gap": 0
+    },
+    {
+      "n": 29,
+      "move": "delete3_restore2",
+      "gap": 0
+    },
+    {
+      "n": 11,
+      "move": "delete2_restore1",
+      "gap": 1
+    },
+    {
+      "n": 20,
+      "move": "delete2_restore1",
+      "gap": 1
+    },
+    {
+      "n": 29,
+      "move": "delete2_restore1",
+      "gap": 1
+    }
+  ],
+  "reading": {
+    "delete5_restore3": "gap 0 \u2014 kills CE iff the combinatorial restore of 3 is justified",
+    "delete5_restore2": "gap 1 \u2014 valid under deg(y)=2 (delete {x,y,z,a,b} restore {x,y}) but does not kill",
+    "delete6_restore4": "gap 0 \u2014 alternate arithmetic target",
+    "delete7_restore4": "gap 0 \u2014 both-partners deg-2 full clear arithmetic target"
+  }
+}

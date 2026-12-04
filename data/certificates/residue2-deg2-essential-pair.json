@@ -1,0 +1,64 @@
+{
+  "title": "residue-2 deg-2 partner essential-pair slack identities",
+  "created_utc": "2026-12-02T10:59:29Z",
+  "status": {
+    "deg2_forces_essential_pair_in_core": "ESTABLISHED (combinatorial, from universal blocking + unique extra edge)",
+    "alpha_core_minus_pair_equals_alpha_minus_1": "ESTABLISHED (squeeze: upper from essentiality, lower from g(n-5)=g(n-3)-1)",
+    "drop_by_2_impossible": "ESTABLISHED",
+    "pair_deletion_as_killing_argument": "REFUTED",
+    "nontransfer_of_second_essential_at_slack_1": "ESTABLISHED (Phase VI: no essential at slack<=3)",
+    "delete5_restore2_valid_under_deg2": "CANDIDATE (pending parallel deletion-restoration audit; argument given in notes)",
+    "delete5_restore2_kills_residue2": "REFUTED (gap=1)",
+    "delete5_restore3_generic": "REFUTED as blanket justification; special configs remain CANDIDATE"
+  },
+  "arithmetic_checks": {
+    "slack_identity_failures": 0,
+    "diophantine_failures": 0,
+    "g_n3_minus_g_n5_failures_k_lt_500": 0,
+    "k_checked": 199
+  },
+  "deletion_inequality_on_core": {
+    "s": 5,
+    "r1_bound": 1,
+    "r2_bound": 1,
+    "note": "Essential drop 1 saturates r=1 and r=2 bounds; no contradiction"
+  },
+  "samples": [
+    {
+      "n": 11,
+      "alpha_Hx": 6,
+      "slack_Hx": 4,
+      "alpha_core": 5,
+      "slack_core": 5,
+      "slack_core_minus_one_essential": 1,
+      "alpha_core_minus_pair_drop1": 4,
+      "slack_core_minus_pair_drop1": 6,
+      "slack_if_drop2": -3,
+      "g_n_minus_3_minus_g_n_minus_5": 1
+    },
+    {
+      "n": 20,
+      "alpha_Hx": 11,
+      "slack_Hx": 4,
+      "alpha_core": 10,
+      "slack_core": 5,
+      "slack_core_minus_one_essential": 1,
+      "alpha_core_minus_pair_drop1": 9,
+      "slack_core_minus_pair_drop1": 6,
+      "slack_if_drop2": -3,
+      "g_n_minus_3_minus_g_n_minus_5": 1
+    },
+    {
+      "n": 29,
+      "alpha_Hx": 16,
+      "slack_Hx": 4,
+      "alpha_core": 15,
+      "slack_core": 5,
+      "slack_core_minus_one_essential": 1,
+      "alpha_core_minus_pair_drop1": 14,
+      "slack_core_minus_pair_drop1": 6,
+      "slack_if_drop2": -3,
+      "g_n_minus_3_minus_g_n_minus_5": 1
+    }
+  ]
+}

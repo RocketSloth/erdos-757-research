@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-02",
+  "independence": "exact Fraction arithmetic; no OPL checkout",
+  "preserved": [
+    "OL-46",
+    "OL-47"
+  ],
+  "disclaimer": "Visual patterns from Plotly are hypotheses, not proofs",
+  "examples": [
+    {
+      "name": "A_base",
+      "n": 14,
+      "m": 12,
+      "p": 2,
+      "anchors": [
+        "0",
+        "1056"
+      ],
+      "path_to_anchor": true,
+      "unique_extension": true,
+      "convex_combo_failures": [],
+      "convex_combo_ok": true,
+      "midpoint_weight_failures": [],
+      "midpoint_weights_ok": true,
+      "midpoint_geom_failures": [],
+      "midpoint_geom_ok": true,
+      "projection_midpoint_ok": true,
+      "projection_matches_extension": true,
+      "all_weights_nonneg": true,
+      "weight_sample": {
+        "0": {
+          "0": "1",
+          "1056": "0"
+        },
+        "136": {
+          "0": "115/132",
+          "1056": "17/132"
+        },
+        "200": {
+          "0": "107/132",
+          "1056": "25/132"
+        },
+        "243": {
+          "0": "271/352",
+          "1056": "81/352"
+        },
+        "246": {
+          "0": "135/176",
+          "1056": "41/176"
+        },
+        "249": {
+          "0": "269/352",
+          "1056": "83/352"
+        }
+      },
+      "ass8_4_ok": true
+    },
+    {
+      "name": "O",
+      "n": 11,
+      "m": 9,
+      "p": 2,
+      "anchors": [
+        "0",
+        "269"
+      ],
+      "path_to_anchor": true,
+      "unique_extension": true,
+      "convex_combo_failures": [],
+      "convex_combo_ok": true,
+      "midpoint_weight_failures": [],
+      "midpoint_weights_ok": true,
+      "midpoint_geom_failures": [],
+      "midpoint_geom_ok": true,
+      "projection_midpoint_ok": true,
+      "projection_matches_extension": true,
+      "all_weights_nonneg": true,
+      "weight_sample": {
+        "0": {
+          "0": "1",
+          "269": "0"
+        },
+        "49": {
+          "0": "220/269",
+          "269": "49/269"
+        },
+        "75": {
+          "0": "194/269",
+          "269": "75/269"
+        },
+        "83": {
+          "0": "186/269",
+          "269": "83/269"
+        },
+        "98": {
+          "0": "171/269",
+          "269": "98/269"
+        },
+        "101": {
+          "0": "168/269",
+          "269": "101/269"
+        }
+      },
+      "ass8_4_ok": true
+    },
+    {
+      "name": "Pasch",
+      "n": 6,
+      "m": 4,
+      "p": 2,
+      "anchors": [
+        "0",
+        "14"
+      ],
+      "path_to_anchor": true,
+      "unique_extension": true,
+      "convex_combo_failures": [],
+      "convex_combo_ok": true,
+      "midpoint_weight_failures": [],
+      "midpoint_weights_ok": true,
+      "midpoint_geom_failures": [],
+      "midpoint_geom_ok": true,
+      "projection_midpoint_ok": true,
+      "projection_matches_extension": true,
+      "all_weights_nonneg": true,
+      "weight_sample": {
+        "0": {
+          "0": "1",
+          "14": "0"
+        },
+        "4": {
+          "0": "5/7",
+          "14": "2/7"
+        },
+        "7": {
+          "0": "1/2",
+          "14": "1/2"
+        },
+        "8": {
+          "0": "3/7",
+          "14": "4/7"
+        },
+        "9": {
+          "0": "5/14",
+          "14": "9/14"
+        },
+        "14": {
+          "0": "0",
+          "14": "1"
+        }
+      },
+      "ass8_4_ok": true
+    },
+    {
+      "name": "small_p3",
+      "n": 5,
+      "m": 2,
+      "p": 3,
+      "anchors": [
+        "0",
+        "10",
+        "2"
+      ],
+      "path_to_anchor": true,
+      "unique_extension": true,
+      "convex_combo_failures": [],
+      "convex_combo_ok": true,
+      "midpoint_weight_failures": [],
+      "midpoint_weights_ok": true,
+      "midpoint_geom_failures": [],
+      "midpoint_geom_ok": true,
+      "projection_midpoint_ok": true,
+      "projection_matches_extension": true,
+      "all_weights_nonneg": true,
+      "weight_sample": {
+        "0": {
+          "0": "1",
+          "10": "0",
+          "2": "0"
+        },
+        "2": {
+          "0": "0",
+          "10": "0",
+          "2": "1"
+        },
+        "3": {
+          "0": "1/2",
+          "10": "1/4",
+          "2": "1/4"
+        },
+        "6": {
+          "0": "0",
+          "10": "1/2",
+          "2": "1/2"
+        },
+        "10": {
+          "0": "0",
+          "10": "1",
+          "2": "0"
+        }
+      },
+      "ass8_4_ok": true
+    },
+    {
+      "name": "private_C3",
+      "n": 6,
+      "m": 3,
+      "p": 3,
+      "anchors": [
+        "a",
+        "c",
+        "e"
+      ],
+      "path_to_anchor": true,
+      "unique_extension": true,
+      "convex_combo_failures": [],
+      "convex_combo_ok": true,
+      "midpoint_weight_failures": [],
+      "midpoint_weights_ok": true,
+      "midpoint_geom_failures": [],
+      "midpoint_geom_ok": true,
+      "projection_midpoint_ok": true,
+      "projection_matches_extension": true,
+      "all_weights_nonneg": true,
+      "weight_sample": {
+        "a": {
+          "a": "1",
+          "c": "0",
+          "e": "0"
+        },
+        "b": {
+          "a": "1/2",
+          "c": "1/2",
+          "e": "0"
+        },
+        "c": {
+          "a": "0",
+          "c": "1",
+          "e": "0"
+        },
+        "d": {
+          "a": "0",
+          "c": "1/2",
+          "e": "1/2"
+        },
+        "e": {
+          "a": "0",
+          "c": "0",
+          "e": "1"
+        },
+        "f": {
+          "a": "1/2",
+          "c": "0",
+          "e": "1/2"
+        }
+      },
+      "ass8_4_ok": true
+    }
+  ],
+  "special": [
+    {
+      "name": "private_C3_vector_sum",
+      "forced_weight_2sum_b_d__c_f": true,
+      "forced_vector_2sum_in_embedding": true,
+      "note": "Forbidden form is linear vector-sum equality; do not replace with Euclidean distances",
+      "ok": true
+    },
+    {
+      "name": "closed_block_no_path",
+      "path_to_anchor": false,
+      "unique_barycentric_extension": false,
+      "error": "underdetermined: ['z']",
+      "verdict": "convex-combo claim requires path-to-anchor / AR; bare injective \u03bc insufficient",
+      "ok": true
+    },
+    {
+      "name": "no_euclidean_replacement",
+      "x_projection_midpoints_ok": true,
+      "euclidean_midpoints_in_lift": false,
+      "ok": true,
+      "note": "1D projection preserves AP midpoints; Euclidean geometry in the lift does not"
+    }
+  ],
+  "ok": true
+}

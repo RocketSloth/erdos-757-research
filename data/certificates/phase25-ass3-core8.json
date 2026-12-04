@@ -1,0 +1,297 @@
+{
+  "detail": {
+    "alpha_252_475": {
+      "credit_inequality": "(t\u2212b)/25 \u2265 (t\u2212a/2)/25 under matching 2b\u2264a",
+      "density": "252/475",
+      "density_fraction": "252/475",
+      "do_not_call_universal": true,
+      "gt_9_17": true,
+      "gt_public": true,
+      "k_lower": "(t\u2212a/2)/25",
+      "status": "ESTABLISHED\u2014CONDITIONAL",
+      "supersedes": "534/1007",
+      "universal": false,
+      "weighted_band_a_le_2t_over_3": true
+    },
+    "basics": {
+      "MIN_T": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          7
+        ]
+      ],
+      "W": 69,
+      "deg1": [
+        7
+      ],
+      "every_vert_in_some_min_T": true,
+      "n_free_pairs": 13,
+      "n_min_T": 13,
+      "status": "ESTABLISHED",
+      "vertex_4_edges": 2
+    },
+    "core_sing": {
+      "all_core_only": true,
+      "census": "37/39/2119/15/10/5",
+      "status": "ESTABLISHED",
+      "survivors": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      ]
+    },
+    "gcp1": {
+      "P_definition": "max p_K over residual components",
+      "atoms": {
+        "claw9": {
+          "cap": 15,
+          "m": 4,
+          "n": 9,
+          "p": 5
+        },
+        "core8": {
+          "cap": 9,
+          "m": 5,
+          "n": 8,
+          "p": 3
+        },
+        "isolate": {
+          "cap": 3,
+          "m": 0,
+          "n": 1,
+          "p": 1
+        },
+        "singleton": {
+          "cap": 6,
+          "m": 1,
+          "n": 3,
+          "p": 2
+        },
+        "triangle6": {
+          "cap": 9,
+          "m": 3,
+          "n": 6,
+          "p": 3
+        }
+      },
+      "bound": "k\u2265\u2308g/(9P\u22122)\u2309",
+      "core8_P": 3,
+      "core8_chi_ub": 25,
+      "status": "ESTABLISHED\u2014FRAMEWORK"
+    },
+    "matching": {
+      "B_structure": "matching (\u0394\u22641)",
+      "n_patterns_with_vertex_4": 5,
+      "patterns_meet_hubs": true,
+      "status": "ESTABLISHED\u2014STRUCTURAL",
+      "user_notation": "a=|V(B)|, b=|E(B)|; matching \u21d2 2b\u2264a",
+      "vertex_4_bottleneck": true
+    },
+    "two_core": {
+      "census": "90/169/51068/34/20/14",
+      "core_only_survivors": 10,
+      "cross_list": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            14
+          ]
+        ]
+      ],
+      "cross_survivors": 4,
+      "f7_hall": 20,
+      "free_pairs": 90,
+      "min_T": 169,
+      "obstructions": 34,
+      "status": "ESTABLISHED",
+      "survivors": 14,
+      "triples": 51068
+    }
+  },
+  "summary": {
+    "ASS3_OK": true,
+    "B_matching": true,
+    "MIN_T": 13,
+    "core_sing_census": "37/39/2119/15/10/5",
+    "density_conditional": "252/475",
+    "two_core_census": "90/169/51068/34/20/14"
+  }
+}

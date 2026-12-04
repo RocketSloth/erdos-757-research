@@ -1,0 +1,18 @@
+# Project preferences
+
+- Every research phase or working session must end by updating a user-facing `docs/*-session-report.md` that inventories everything done that session (verdicts, paths, open items). Do not close a turn that finishes a batch of work without that `.md` update. (Added 2026-12-02.)
+- **Primary phase handoff (mandatory from Phase XX onward):** every research phase must write a completely self-contained `PHASE_[ROMAN]_COMPLETE_REPORT.md` at the Project store root (e.g. `PHASE_XXII_COMPLETE_REPORT.md`), with all essential proofs, HS statements, enumeration data, **complete runnable Python verifiers** (not kernels/stubs), network constructions, failed arguments, corrections, irreducible problem, and numerical ledger embedded so a reader with only that file can reproduce arguments and gaps. Session reports under `docs/` are supplements; the COMPLETE_REPORT is the primary handoff. Self-audit for ChatGPT-only reproducibility before closing. (Added 2026-12-03; strengthened Phase XXI–XXII.)
+- Put all Erdős #757 research responses into a `.md` document in the Project store (`docs/phaseX-session-report.md`), with layman explanation then rigorous formal math. (Added earlier; restated 2026-12-02.)
+- Work strictly independently of the Open Problems Lab repository; exact rational arithmetic only. (Added earlier; restated 2026-12-02.)
+- Prefer Ass7-style recoverable-center / credit mechanisms over endless \(t=4,5,\ldots\) residual enumeration when closing weighted 53%. (Added 2026-12-03, Phase XXI.)
+- Prefer size-independent recovery (NRF/CSR1) over endless finite \(t\) when available; distinguish universal / conditional / finite / incomplete / failed / CE carefully. Public \(9001/17000\) = “publicly reported, not independently reproduced” — do not call it invalid. (Added 2026-12-03, Phase XXII.)
+- Prefer CSR1 (\(k\ge\lceil t/8\rceil\), no GOOD fraction) over optional BAD bound \(b\le 4t/25\). Do not call \(17/32\) universal. GOOD = per-center ≤2 endpoints in one triple; Recoverable ⇔ ∃ min transversal of \(R\) hitting all 3 pairs (obstruction = none). XXII network source→center→endpoint→triple is DEMOTED — use restored source→pair→(center,triple)→triple→sink caps 1/1/1/3. Scripts that only check arithmetic/strings are not certificates. (Added 2026-12-03, Phase XXIII.)
+- Prefer CORE8 obstruction-network closure (CO1–CO3) + typed CSR1 over finite \(t\). XXIII circular 104-filter and coarse \(\Delta\le 6\) CSR bypass are DEMOTED — regenerate 104 capacity-first then test inequality; restore typed G/S/P network. F7 = one center + two singletons 3+3 (not two centers). Mixed: \(k\ge\lceil(t-q)/8\rceil\) only — no automatic \(+P_{\mathrm{other}}\). Do not call \(534/1007\) or \(17/32\) universal. (Added 2026-12-03, Phase XXIV.)
+- **XXV correction:** XXIV’s 217-capacity substitution demoting CSR1 is `DEMOTED/INVALID`. Use the user’s verbatim product(range) 104-case verifier (104 pass, 4 tight); artificial signatures such as \((0,0,0,0,6)\) are **not** CSR counterexamples. CSR1 restored via Ass6 local sum (no Δ≤6 shortcut). Prefer CORE8 matching bottleneck (\(2b\le a\)) ⇒ conditional \(252/475\) (supersedes \(534/1007\); not universal). Prefer finite deficit classification \(L_K\) + charging (\(m\le15\) cutoff via HS5; FDC1 ≤10 shapes) toward weighted 53%. Do not call \(17/32\) or \(252/475\) universal. (Added 2026-12-03, Phase XXV.)
+
+
+- **XXVI:** Prefer TCP/TOL/ECP/GOL compression+localization and Ass10 deficit-reduction \(600k+87a+123R+210e+17p\ge72t\). Degree-row (8,1,2,5,3) is UNREALIZABLE. Remaining gap: mixed compressed conflict χ≤8 / 291-bound. No new universal this phase. (Added 2026-12-03, Phase XXVI.)
+
+## Linked workflows
+
+- [Session-end report](workflows/session-end-report.md)

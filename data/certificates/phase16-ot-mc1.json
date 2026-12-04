@@ -1,0 +1,1115 @@
+{
+  "A10": {
+    "MidInj": true,
+    "Q": 4,
+    "WS": true,
+    "all_singleton_private_through_0": true,
+    "alpha": 7,
+    "aps": [
+      [
+        0,
+        547,
+        1094
+      ],
+      [
+        0,
+        601,
+        1202
+      ],
+      [
+        0,
+        636,
+        1272
+      ],
+      [
+        986,
+        1094,
+        1202
+      ],
+      [
+        1094,
+        1272,
+        1450
+      ],
+      [
+        1132,
+        1202,
+        1272
+      ]
+    ],
+    "is_45": true,
+    "k_0": 3,
+    "linear": true,
+    "m": 6,
+    "n": 10,
+    "n_min_transversals": 10,
+    "pair_sums_unique": 45,
+    "tau": 3,
+    "unique_maxW_C": [
+      1094,
+      1202,
+      1272
+    ],
+    "weighted_exchanges": [
+      {
+        "T2": [
+          0,
+          986,
+          1272
+        ],
+        "W_ineq": true,
+        "c": 1094,
+        "c_plus_d": 2296,
+        "d": 1202,
+        "valid": true,
+        "w": 986,
+        "x_plus_w": 986
+      },
+      {
+        "T2": [
+          0,
+          1202,
+          1450
+        ],
+        "W_ineq": true,
+        "c": 1094,
+        "c_plus_d": 2366,
+        "d": 1272,
+        "valid": true,
+        "w": 1450,
+        "x_plus_w": 1450
+      },
+      {
+        "T2": [
+          0,
+          1094,
+          1132
+        ],
+        "W_ineq": true,
+        "c": 1202,
+        "c_plus_d": 2474,
+        "d": 1272,
+        "valid": true,
+        "w": 1132,
+        "x_plus_w": 1132
+      }
+    ]
+  },
+  "A15_multiplicity": {
+    "OT1_fails_on_k4": true,
+    "T_max": [
+      412,
+      494,
+      518,
+      1086
+    ],
+    "W_k4": 1864,
+    "W_max": 2510,
+    "k4_transversal": [
+      206,
+      494,
+      518,
+      646
+    ],
+    "k_412": 4,
+    "k_max_on_maxW": 1,
+    "preserved_phase15_multiplicity_four": true
+  },
+  "S_K_mc1": {
+    "categories": [
+      "e2_I",
+      "E",
+      "E"
+    ],
+    "deltas": [
+      {
+        "dE": 0,
+        "dQ": 1,
+        "de2_I": 1,
+        "dn": 9,
+        "dp_I": 0,
+        "from": 0,
+        "to": 1
+      },
+      {
+        "dE": 1,
+        "dQ": 1,
+        "de2_I": 0,
+        "dn": 9,
+        "dp_I": 0,
+        "from": 1,
+        "to": 2
+      },
+      {
+        "dE": 1,
+        "dQ": 1,
+        "de2_I": 0,
+        "dn": 9,
+        "dp_I": 0,
+        "from": 2,
+        "to": 3
+      }
+    ],
+    "rows": [
+      {
+        "E": 1,
+        "K": 0,
+        "Q": 3,
+        "Qn": "3/11",
+        "W": 475,
+        "e2_I": 0,
+        "n": 11,
+        "p_I": 2,
+        "types": {
+          "D": 3,
+          "surplus": 1
+        }
+      },
+      {
+        "E": 1,
+        "K": 1,
+        "Q": 4,
+        "Qn": "1/5",
+        "W": "247395/269",
+        "e2_I": 1,
+        "n": 20,
+        "p_I": 2,
+        "types": {
+          "D": 5,
+          "S": 2,
+          "surplus": 1
+        }
+      },
+      {
+        "E": 2,
+        "K": 2,
+        "Q": 5,
+        "Qn": "5/29",
+        "W": "97936259/72361",
+        "e2_I": 1,
+        "n": 29,
+        "p_I": 2,
+        "types": {
+          "D": 7,
+          "S": 3,
+          "surplus": 2
+        }
+      },
+      {
+        "E": 3,
+        "K": 3,
+        "Q": 6,
+        "Qn": "3/19",
+        "W": "34773723779/19465109",
+        "e2_I": 1,
+        "n": 38,
+        "p_I": 2,
+        "types": {
+          "D": 9,
+          "S": 4,
+          "surplus": 3
+        }
+      }
+    ]
+  },
+  "arithmetic": "exact Fraction / int only",
+  "claims": [
+    {
+      "claim": "A10 attains k_x=3 on unique max-weight min transversal",
+      "detail": {
+        "MidInj": true,
+        "Q": 4,
+        "WS": true,
+        "all_singleton_private_through_0": true,
+        "alpha": 7,
+        "aps": [
+          [
+            0,
+            547,
+            1094
+          ],
+          [
+            0,
+            601,
+            1202
+          ],
+          [
+            0,
+            636,
+            1272
+          ],
+          [
+            986,
+            1094,
+            1202
+          ],
+          [
+            1094,
+            1272,
+            1450
+          ],
+          [
+            1132,
+            1202,
+            1272
+          ]
+        ],
+        "is_45": true,
+        "k_0": 3,
+        "linear": true,
+        "m": 6,
+        "n": 10,
+        "n_min_transversals": 10,
+        "pair_sums_unique": 45,
+        "tau": 3,
+        "unique_maxW_C": [
+          1094,
+          1202,
+          1272
+        ],
+        "weighted_exchanges": [
+          {
+            "T2": [
+              0,
+              986,
+              1272
+            ],
+            "W_ineq": true,
+            "c": 1094,
+            "c_plus_d": 2296,
+            "d": 1202,
+            "valid": true,
+            "w": 986,
+            "x_plus_w": 986
+          },
+          {
+            "T2": [
+              0,
+              1202,
+              1450
+            ],
+            "W_ineq": true,
+            "c": 1094,
+            "c_plus_d": 2366,
+            "d": 1272,
+            "valid": true,
+            "w": 1450,
+            "x_plus_w": 1450
+          },
+          {
+            "T2": [
+              0,
+              1094,
+              1132
+            ],
+            "W_ineq": true,
+            "c": 1202,
+            "c_plus_d": 2474,
+            "d": 1272,
+            "valid": true,
+            "w": 1132,
+            "x_plus_w": 1132
+          }
+        ]
+      },
+      "id": "A10.sharp3",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "Phase XV A15 k_x=4 on non-max-weight transversal preserved; maxW has k\u22643",
+      "detail": {
+        "OT1_fails_on_k4": true,
+        "T_max": [
+          412,
+          494,
+          518,
+          1086
+        ],
+        "W_k4": 1864,
+        "W_max": 2510,
+        "k4_transversal": [
+          206,
+          494,
+          518,
+          646
+        ],
+        "k_412": 4,
+        "k_max_on_maxW": 1,
+        "preserved_phase15_multiplicity_four": true
+      },
+      "id": "A15.k4_preserved",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "Max-weight min transversal: singleton-private owner largest endpoint; min-weight dual",
+      "hosts_checked": [
+        "A10",
+        "A15",
+        "A_base",
+        "O",
+        "Pasch",
+        "SMALL"
+      ],
+      "id": "OT1",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "Max-weight min transversal: k_x \u2264 3; sharp on A10",
+      "id": "OT2",
+      "k_max_by_host": {
+        "A10": 3,
+        "A15": 1,
+        "A_base": 2,
+        "O": 0,
+        "Pasch": 0,
+        "SMALL": 0
+      },
+      "note": "Five-core outside-midpoint J (not Phase XV owner-only J)",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "Private graph on I is a forest with \u0394 \u2264 3 under max-weight",
+      "forests": {
+        "A10": {
+          "acyclic": true,
+          "delta": 3,
+          "edges": [
+            {
+              "large": 547,
+              "larger_is_mid": true,
+              "mid": 547,
+              "owner": 1094,
+              "small": 0
+            },
+            {
+              "large": 601,
+              "larger_is_mid": true,
+              "mid": 601,
+              "owner": 1202,
+              "small": 0
+            },
+            {
+              "large": 636,
+              "larger_is_mid": true,
+              "mid": 636,
+              "owner": 1272,
+              "small": 0
+            }
+          ],
+          "n_edges": 3,
+          "n_verts": 4
+        },
+        "A15": {
+          "acyclic": true,
+          "delta": 1,
+          "edges": [
+            {
+              "large": 646,
+              "larger_is_mid": true,
+              "mid": 646,
+              "owner": 1086,
+              "small": 206
+            }
+          ],
+          "n_edges": 1,
+          "n_verts": 2
+        },
+        "A_base": {
+          "acyclic": true,
+          "delta": 2,
+          "edges": [
+            {
+              "large": 243,
+              "larger_is_mid": true,
+              "mid": 243,
+              "owner": 286,
+              "small": 200
+            },
+            {
+              "large": 298,
+              "larger_is_mid": true,
+              "mid": 298,
+              "owner": 596,
+              "small": 0
+            },
+            {
+              "large": 528,
+              "larger_is_mid": true,
+              "mid": 528,
+              "owner": 1056,
+              "small": 0
+            }
+          ],
+          "n_edges": 3,
+          "n_verts": 5
+        },
+        "O": {
+          "acyclic": true,
+          "delta": 0,
+          "edges": [],
+          "n_edges": 0,
+          "n_verts": 0
+        },
+        "Pasch": {
+          "acyclic": true,
+          "delta": 0,
+          "edges": [],
+          "n_edges": 0,
+          "n_verts": 0
+        },
+        "SMALL": {
+          "acyclic": true,
+          "delta": 0,
+          "edges": [],
+          "n_edges": 0,
+          "n_verts": 0
+        }
+      },
+      "id": "OT3",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "Q = p_I + e_{2,I} + E with r(c) \u2265 1 and injection C \u2192 I",
+      "id": "MC1",
+      "ledgers": {
+        "A10": {
+          "E": 0,
+          "Q": 4,
+          "e2_I": 0,
+          "identity_ok": true,
+          "p_I": 4,
+          "types": {
+            "S": 3
+          }
+        },
+        "A15": {
+          "E": 2,
+          "Q": 7,
+          "e2_I": 1,
+          "identity_ok": true,
+          "p_I": 4,
+          "types": {
+            "D": 1,
+            "S": 1,
+            "surplus": 2
+          }
+        },
+        "A_base": {
+          "E": 1,
+          "Q": 2,
+          "e2_I": 0,
+          "identity_ok": true,
+          "p_I": 1,
+          "types": {
+            "D": 2,
+            "S": 3,
+            "surplus": 1
+          }
+        },
+        "O": {
+          "E": 1,
+          "Q": 3,
+          "e2_I": 0,
+          "identity_ok": true,
+          "p_I": 2,
+          "types": {
+            "D": 3,
+            "surplus": 1
+          }
+        },
+        "Pasch": {
+          "E": 1,
+          "Q": 2,
+          "e2_I": 0,
+          "identity_ok": true,
+          "p_I": 1,
+          "types": {
+            "D": 1,
+            "surplus": 1
+          }
+        },
+        "SMALL": {
+          "E": 0,
+          "Q": 3,
+          "e2_I": 0,
+          "identity_ok": true,
+          "p_I": 3,
+          "types": {
+            "D": 1
+          }
+        }
+      },
+      "note": "Identity alone does not prove stronger universal bound",
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "E_c=0 \u21d2 Type S or Type D; \u22653 privates \u21d2 surplus \u22651; #outside S\u222aD \u2264 E \u2264 Q",
+      "id": "zero_surplus",
+      "status": "ESTABLISHED",
+      "type_tables": {
+        "A10": [
+          {
+            "E_c": 0,
+            "c": 1094,
+            "mids": [
+              547
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          },
+          {
+            "E_c": 0,
+            "c": 1202,
+            "mids": [
+              601
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          },
+          {
+            "E_c": 0,
+            "c": 1272,
+            "mids": [
+              636
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          }
+        ],
+        "A15": [
+          {
+            "E_c": 1,
+            "c": 412,
+            "mids": [
+              206,
+              529
+            ],
+            "n_priv": 2,
+            "r": 2,
+            "type": "surplus1"
+          },
+          {
+            "E_c": 1,
+            "c": 494,
+            "mids": [
+              350,
+              570
+            ],
+            "n_priv": 2,
+            "r": 2,
+            "type": "surplus1"
+          },
+          {
+            "E_c": 0,
+            "c": 518,
+            "harmonic_4v": 1448,
+            "harmonic_a_b_2y": 1448,
+            "harmonic_ok": true,
+            "mids": [
+              362,
+              518
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 0,
+            "c": 1086,
+            "mids": [
+              646
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          }
+        ],
+        "A_base": [
+          {
+            "E_c": 0,
+            "c": 249,
+            "harmonic_4v": 984,
+            "harmonic_a_b_2y": 984,
+            "harmonic_ok": true,
+            "mids": [
+              249,
+              246
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 0,
+            "c": 272,
+            "harmonic_4v": 544,
+            "harmonic_a_b_2y": 544,
+            "harmonic_ok": true,
+            "mids": [
+              136,
+              272
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 0,
+            "c": 286,
+            "mids": [
+              243
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          },
+          {
+            "E_c": 1,
+            "c": 400,
+            "mids": [
+              200,
+              323
+            ],
+            "n_priv": 2,
+            "r": 2,
+            "type": "surplus1"
+          },
+          {
+            "E_c": 0,
+            "c": 596,
+            "mids": [
+              298
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          },
+          {
+            "E_c": 0,
+            "c": 1056,
+            "mids": [
+              528
+            ],
+            "n_priv": 1,
+            "r": 1,
+            "type": "S"
+          }
+        ],
+        "O": [
+          {
+            "E_c": 0,
+            "c": 98,
+            "harmonic_4v": 196,
+            "harmonic_a_b_2y": 196,
+            "harmonic_ok": true,
+            "mids": [
+              49,
+              98
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 0,
+            "c": 101,
+            "harmonic_4v": 300,
+            "harmonic_a_b_2y": 300,
+            "harmonic_ok": true,
+            "mids": [
+              75,
+              101
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 1,
+            "c": 117,
+            "mids": [
+              83,
+              119
+            ],
+            "n_priv": 2,
+            "r": 2,
+            "type": "surplus1"
+          },
+          {
+            "E_c": 0,
+            "c": 159,
+            "harmonic_4v": 484,
+            "harmonic_a_b_2y": 484,
+            "harmonic_ok": true,
+            "mids": [
+              159,
+              121
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          }
+        ],
+        "Pasch": [
+          {
+            "E_c": 0,
+            "c": 8,
+            "harmonic_4v": 16,
+            "harmonic_a_b_2y": 16,
+            "harmonic_ok": true,
+            "mids": [
+              4,
+              8
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          },
+          {
+            "E_c": 1,
+            "c": 14,
+            "mids": [
+              7,
+              9
+            ],
+            "n_priv": 2,
+            "r": 2,
+            "type": "surplus1"
+          }
+        ],
+        "SMALL": [
+          {
+            "E_c": 0,
+            "c": 6,
+            "harmonic_4v": 12,
+            "harmonic_a_b_2y": 12,
+            "harmonic_ok": true,
+            "mids": [
+              3,
+              6
+            ],
+            "n_priv": 2,
+            "r": 1,
+            "type": "D"
+          }
+        ]
+      }
+    },
+    {
+      "claim": "Type D: 2c=a+b, 2v=c+y \u21d2 4v=a+b+2y",
+      "id": "TypeD_harmonic",
+      "status": "ESTABLISHED"
+    },
+    {
+      "categories": [
+        "e2_I",
+        "E",
+        "E"
+      ],
+      "claim": "S_K: \u0394Q=+1 per 9 verts; contributing MC1 category varies with depth",
+      "deltas": [
+        {
+          "dE": 0,
+          "dQ": 1,
+          "de2_I": 1,
+          "dn": 9,
+          "dp_I": 0,
+          "from": 0,
+          "to": 1
+        },
+        {
+          "dE": 1,
+          "dQ": 1,
+          "de2_I": 0,
+          "dn": 9,
+          "dp_I": 0,
+          "from": 1,
+          "to": 2
+        },
+        {
+          "dE": 1,
+          "dQ": 1,
+          "de2_I": 0,
+          "dn": 9,
+          "dp_I": 0,
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "id": "SK_mc1_recurrence",
+      "note": "Do not claim a single MC1 summand always carries the +1 before proving all-depth recurrence of that summand",
+      "rows": [
+        {
+          "E": 1,
+          "K": 0,
+          "Q": 3,
+          "Qn": "3/11",
+          "W": 475,
+          "e2_I": 0,
+          "n": 11,
+          "p_I": 2,
+          "types": {
+            "D": 3,
+            "surplus": 1
+          }
+        },
+        {
+          "E": 1,
+          "K": 1,
+          "Q": 4,
+          "Qn": "1/5",
+          "W": "247395/269",
+          "e2_I": 1,
+          "n": 20,
+          "p_I": 2,
+          "types": {
+            "D": 5,
+            "S": 2,
+            "surplus": 1
+          }
+        },
+        {
+          "E": 2,
+          "K": 2,
+          "Q": 5,
+          "Qn": "5/29",
+          "W": "97936259/72361",
+          "e2_I": 1,
+          "n": 29,
+          "p_I": 2,
+          "types": {
+            "D": 7,
+            "S": 3,
+            "surplus": 2
+          }
+        },
+        {
+          "E": 3,
+          "K": 3,
+          "Q": 6,
+          "Qn": "3/19",
+          "W": "34773723779/19465109",
+          "e2_I": 1,
+          "n": 38,
+          "p_I": 2,
+          "types": {
+            "D": 9,
+            "S": 4,
+            "surplus": 3
+          }
+        }
+      ],
+      "status": "ESTABLISHED"
+    },
+    {
+      "claim": "MC1 identity alone \u21d2 Q\u2265n/9 or Q/n\u2265501/8500+\u03b5",
+      "gap": "3991/76500",
+      "id": "universal_from_MC1",
+      "obstruction": "S_K has Q/n\u21921/9; MC1 is an exact rewrite of Q, not a density upgrade",
+      "status": "REFUTED"
+    },
+    {
+      "claim": "Uniform charging \u22649 verts per MC1 credit unit forcing margin past 1/9",
+      "id": "charging_9",
+      "note": "S_K saturates 9 verts/credit asymptotically; no stricter universal constant from MC1 alone",
+      "status": "INCOMPLETE"
+    },
+    {
+      "binom_minus_F": "10-5=5",
+      "claim": "Five-core: |E(J)|\u22655, girth\u22655 \u21d2 J\u2245C5; OT1 \u21d2 deg(x)\u22653 contradiction",
+      "id": "OT2_counting",
+      "status": "ESTABLISHED"
+    },
+    {
+      "OL46_47": "INCOMPLETE",
+      "claim": "OL-46/47, deg-1 gap, 5/9 gap preserved INCOMPLETE; XIV/XV failed universals preserved REFUTED/INCOMPLETE",
+      "id": "integrity",
+      "status": "ESTABLISHED",
+      "strict_5_9": "INCOMPLETE"
+    }
+  ],
+  "independence": "store-only; no OPL",
+  "named_hosts": {
+    "A10": {
+      "OT1_ok": true,
+      "Q_over_n": "2/5",
+      "T_max": [
+        1094,
+        1202,
+        1272
+      ],
+      "alpha": 7,
+      "forest_acyclic": true,
+      "forest_delta": 3,
+      "k_max": 3,
+      "m": 6,
+      "maxW": 3568,
+      "mc1": {
+        "E": 0,
+        "Q": 4,
+        "e2_I": 0,
+        "identity_ok": true,
+        "p_I": 4,
+        "r_all_ge1": true,
+        "types": {
+          "S": 3
+        }
+      },
+      "n": 10,
+      "tau": 3
+    },
+    "A15": {
+      "OT1_ok": true,
+      "Q_over_n": "7/15",
+      "T_max": [
+        412,
+        494,
+        518,
+        1086
+      ],
+      "alpha": 11,
+      "forest_acyclic": true,
+      "forest_delta": 1,
+      "k_max": 1,
+      "m": 10,
+      "maxW": 2510,
+      "mc1": {
+        "E": 2,
+        "Q": 7,
+        "e2_I": 1,
+        "identity_ok": true,
+        "p_I": 4,
+        "r_all_ge1": true,
+        "types": {
+          "D": 1,
+          "S": 1,
+          "surplus": 2
+        }
+      },
+      "n": 15,
+      "tau": 4
+    },
+    "A_base": {
+      "OT1_ok": true,
+      "Q_over_n": "1/7",
+      "T_max": [
+        249,
+        272,
+        286,
+        400,
+        596,
+        1056
+      ],
+      "alpha": 8,
+      "forest_acyclic": true,
+      "forest_delta": 2,
+      "k_max": 2,
+      "m": 12,
+      "maxW": 2859,
+      "mc1": {
+        "E": 1,
+        "Q": 2,
+        "e2_I": 0,
+        "identity_ok": true,
+        "p_I": 1,
+        "r_all_ge1": true,
+        "types": {
+          "D": 2,
+          "S": 3,
+          "surplus": 1
+        }
+      },
+      "n": 14,
+      "tau": 6
+    },
+    "O": {
+      "OT1_ok": true,
+      "Q_over_n": "3/11",
+      "T_max": [
+        98,
+        101,
+        117,
+        159
+      ],
+      "alpha": 7,
+      "forest_acyclic": true,
+      "forest_delta": 0,
+      "k_max": 0,
+      "m": 9,
+      "maxW": 475,
+      "mc1": {
+        "E": 1,
+        "Q": 3,
+        "e2_I": 0,
+        "identity_ok": true,
+        "p_I": 2,
+        "r_all_ge1": true,
+        "types": {
+          "D": 3,
+          "surplus": 1
+        }
+      },
+      "n": 11,
+      "tau": 4
+    },
+    "Pasch": {
+      "OT1_ok": true,
+      "Q_over_n": "1/3",
+      "T_max": [
+        8,
+        14
+      ],
+      "alpha": 4,
+      "forest_acyclic": true,
+      "forest_delta": 0,
+      "k_max": 0,
+      "m": 4,
+      "maxW": 22,
+      "mc1": {
+        "E": 1,
+        "Q": 2,
+        "e2_I": 0,
+        "identity_ok": true,
+        "p_I": 1,
+        "r_all_ge1": true,
+        "types": {
+          "D": 1,
+          "surplus": 1
+        }
+      },
+      "n": 6,
+      "tau": 2
+    },
+    "SMALL": {
+      "OT1_ok": true,
+      "Q_over_n": "3/5",
+      "T_max": [
+        6
+      ],
+      "alpha": 4,
+      "forest_acyclic": true,
+      "forest_delta": 0,
+      "k_max": 0,
+      "m": 2,
+      "maxW": 6,
+      "mc1": {
+        "E": 0,
+        "Q": 3,
+        "e2_I": 0,
+        "identity_ok": true,
+        "p_I": 3,
+        "r_all_ge1": true,
+        "types": {
+          "D": 1
+        }
+      },
+      "n": 5,
+      "tau": 1
+    }
+  },
+  "phase": 16,
+  "title": "Ordered optimal transversals, private forests, midpoint credit"
+}

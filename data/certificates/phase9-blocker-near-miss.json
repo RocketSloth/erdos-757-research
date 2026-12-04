@@ -1,0 +1,725 @@
+{
+  "attachment_samples": [
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        272,
+        286,
+        298,
+        323
+      ],
+      "boundary_edge": true,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "Lin"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "opp_reflection=>WS",
+          "ok": false
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "freshness"
+          ],
+          "mech": null,
+          "ok": false
+        }
+      },
+      "y": 0,
+      "z": 136
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        272,
+        286,
+        323,
+        400
+      ],
+      "boundary_edge": true,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "Lin"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "freshness"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "opp_reflection=>WS",
+          "ok": false
+        }
+      },
+      "y": 136,
+      "z": 272
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        272,
+        286,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": true,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "Lin"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "freshness"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "opp_reflection=>WS",
+          "ok": false
+        }
+      },
+      "y": 243,
+      "z": 286
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        246,
+        249,
+        272,
+        298,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": true,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "Lin"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "opp_reflection=>WS",
+          "ok": false
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "freshness"
+          ],
+          "mech": null,
+          "ok": false
+        }
+      },
+      "y": 200,
+      "z": 249
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        246,
+        272,
+        298,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": true,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "Lin"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "freshness"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "MidInj=>WS",
+          "ok": false
+        }
+      },
+      "y": 200,
+      "z": 400
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        286,
+        298,
+        323,
+        400
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "Deg1"
+          ],
+          "mech": null,
+          "ok": false
+        }
+      },
+      "y": 0,
+      "z": 136
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        286,
+        298,
+        323,
+        400
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 136,
+      "z": 298
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        286,
+        323,
+        400,
+        528
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 136,
+      "z": 528
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        286,
+        323,
+        400,
+        596
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": null,
+          "ok": false
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 136,
+      "z": 596
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        286,
+        323,
+        400,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 136,
+      "z": 1056
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        272,
+        298,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 200,
+      "z": 243
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        272,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 243,
+      "z": 246
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        249,
+        272,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 243,
+      "z": 249
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        272,
+        298,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "MidInj=>WS",
+          "ok": false
+        },
+        "Rz": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        }
+      },
+      "y": 200,
+      "z": 243
+    },
+    {
+      "V": [
+        0,
+        136,
+        200,
+        243,
+        272,
+        298,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "boundary_edge": false,
+      "prof": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "roles": {
+        "M": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Ry": {
+          "emp": true,
+          "fail": [],
+          "mech": null,
+          "ok": true
+        },
+        "Rz": {
+          "emp": false,
+          "fail": [
+            "WS"
+          ],
+          "mech": "MidInj=>WS",
+          "ok": false
+        }
+      },
+      "y": 243,
+      "z": 298
+    }
+  ],
+  "blocker_profile_hits": 0,
+  "boundary_edge_lemma_holds_on_mt_slack5": true,
+  "mt_attachment_agg": {
+    "FAIL:M:('Deg1',):beFalse": 1,
+    "FAIL:M:('Lin',):beTrue": 14,
+    "FAIL:M:('WS',):beFalse": 8,
+    "FAIL:M:('freshness',):beTrue": 7,
+    "FAIL:Ry:('Deg1',):beFalse": 3,
+    "FAIL:Ry:('Lin_mid', 'WS'):beTrue": 1,
+    "FAIL:Ry:('Lin_mid',):beTrue": 6,
+    "FAIL:Ry:('WS',):beFalse": 8,
+    "FAIL:Ry:('WS',):beTrue": 5,
+    "FAIL:Ry:('freshness',):beTrue": 9,
+    "FAIL:Rz:('Deg1',):beFalse": 1,
+    "FAIL:Rz:('Lin_mid', 'WS'):beTrue": 1,
+    "FAIL:Rz:('Lin_mid',):beTrue": 6,
+    "FAIL:Rz:('WS',):beFalse": 8,
+    "FAIL:Rz:('WS',):beTrue": 9,
+    "FAIL:Rz:('freshness',):beTrue": 5,
+    "OK:M:beFalse:prof(5, 5, 5, 5)": 60,
+    "OK:Ry:beFalse:prof(5, 5, 5, 5)": 58,
+    "OK:Rz:beFalse:prof(5, 5, 5, 5)": 60
+  },
+  "mt_attachment_rows_count": 90,
+  "one_sided_drop_findings": [],
+  "stats": {
+    "O:n45:exh": 11,
+    "O:prof:(5, 5, 5, 4)": 10,
+    "O:prof:(5, 5, 5, 5)": 11,
+    "O:slack5_a": 21,
+    "greedy180:n45:sample": 10000,
+    "ma_tang:n45:exh": 1001,
+    "ma_tang:prof:(5, 5, 5, 4)": 8,
+    "ma_tang:prof:(5, 5, 5, 5)": 82,
+    "ma_tang:slack5_a": 90
+  }
+}

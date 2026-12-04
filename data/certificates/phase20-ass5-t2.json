@@ -1,0 +1,471 @@
+{
+  "phase": 20,
+  "ass": 5,
+  "t2_band": {
+    "W_lo": 53,
+    "W_hi": 105,
+    "k": 0
+  },
+  "atomic_slack": {
+    "singleton": 17,
+    "isolate": 88,
+    "n6m3": 87,
+    "n8m5": 69,
+    "claw": 104
+  },
+  "hs_limit_ge8_singletons_W": 136,
+  "enum_m_le_5": 153,
+  "enum_by_m": {
+    "1": 1,
+    "2": 1,
+    "3": 3,
+    "4": 19,
+    "5": 129
+  },
+  "types": {
+    "n6m3W87": {
+      "count": 1,
+      "sample": [
+        {
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "n": 6,
+          "m": 3,
+          "tau": 2,
+          "W": 87
+        }
+      ]
+    },
+    "n8m5t3W69": {
+      "count": 14,
+      "sample": [
+        {
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "n": 8,
+          "m": 5,
+          "tau": 3,
+          "W": 69
+        },
+        {
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "n": 8,
+          "m": 5,
+          "tau": 3,
+          "W": 69
+        }
+      ]
+    },
+    "n9m4": {
+      "count": 5,
+      "sample": [
+        {
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              4,
+              7,
+              8
+            ]
+          ],
+          "n": 9,
+          "m": 4,
+          "tau": 3,
+          "W": 104
+        },
+        {
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              3,
+              7,
+              8
+            ]
+          ],
+          "n": 9,
+          "m": 4,
+          "tau": 2,
+          "W": 404
+        }
+      ]
+    }
+  },
+  "band_multisets": [
+    {
+      "parts": [
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17"
+      ],
+      "W": 68
+    },
+    {
+      "parts": [
+        "n8m5_69"
+      ],
+      "W": 69
+    },
+    {
+      "parts": [
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17"
+      ],
+      "W": 85
+    },
+    {
+      "parts": [
+        "sing17",
+        "n8m5_69"
+      ],
+      "W": 86
+    },
+    {
+      "parts": [
+        "n6m3_87"
+      ],
+      "W": 87
+    },
+    {
+      "parts": [
+        "iso88"
+      ],
+      "W": 88
+    },
+    {
+      "parts": [
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17",
+        "sing17"
+      ],
+      "W": 102
+    },
+    {
+      "parts": [
+        "sing17",
+        "sing17",
+        "n8m5_69"
+      ],
+      "W": 103
+    },
+    {
+      "parts": [
+        "claw104"
+      ],
+      "W": 104
+    },
+    {
+      "parts": [
+        "sing17",
+        "n6m3_87"
+      ],
+      "W": 104
+    },
+    {
+      "parts": [
+        "sing17",
+        "iso88"
+      ],
+      "W": 105
+    }
+  ],
+  "band_multiset_count": 11,
+  "h16": {
+    "core_edges": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ]
+    ],
+    "singletons": [
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13
+      ]
+    ],
+    "tau_res": 5,
+    "W_res": 103,
+    "HY_equality_host": {
+      "n": 16,
+      "m": 13,
+      "tau": 7,
+      "D": 3,
+      "HY": "17*7=119=5*16+3*13"
+    },
+    "n_core_min_T": 13,
+    "n_min_residual_T": 117,
+    "n_free_pairs": 70,
+    "star_class_counts": {
+      "['C']": 49,
+      "['C', 'S1']": 2070,
+      "['C', 'S2']": 2070,
+      "['C', 'S1', 'S2']": 16335,
+      "['S1', 'S2']": 6
+    },
+    "core_only_star_pairs_ok": 0,
+    "capacity_theorem": {
+      "center_endpoint_incidences_needed": 12,
+      "core_capacity": 9,
+      "singleton_capacity": 12,
+      "min_singleton_incidences": 3,
+      "core_only_double_star": "IMPOSSIBLE",
+      "mission_note": "Mission text '5 survivors all attach to 0..7 only' is incompatible with \u0394\u22643 capacity on any (8,5) core (always core_cap=9<12). Corrected elimination: every completion MUST touch singletons; then DRC1/connectivity/F7/Hall finish the kill."
+    },
+    "restricted_census_stats": {
+      "out_of_band": 384498,
+      "f7": 294,
+      "obstruction": 14091,
+      "survivor": 6
+    },
+    "restricted_survivors": [
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      },
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      },
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      },
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      },
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      },
+      {
+        "D": 3,
+        "tau": 7,
+        "n": 16,
+        "m": 13,
+        "touched": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "touches_S1": true,
+        "touches_S2": true
+      }
+    ],
+    "n_restricted_survivors": 6,
+    "all_all_note": {
+      "n_ALL": 16335,
+      "n_S1C": 2070,
+      "n_S2C": 2070,
+      "pairs_ALL_ALL_raw": 133424280,
+      "pairs_ALL_S1C_raw": 33813450,
+      "status": "INCOMPLETE\u2014ALL\u00d7ALL and ALL\u00d7S1C/S2C enum deferred (size)",
+      "structural_kill": "Capacity \u21d2 \u22653 singleton incidences. Any center that meets both S1 and S2 together with enough core verts recreates Ass4 Hall/F7 local configurations (2-triple F7 or 3-triple Hall \u21d2 \u03b4 drop). Centers that miss a singleton leave that singleton only weakly attached via the other center; DRC1 joint removability of an unmet singleton edge recovers 17 slack vs W=103 band analysis in the complete report. Status: CONDITIONAL pending full ALL\u00d7ALL or a completed local Hall case-split."
+    },
+    "elimination_status": "ESTABLISHED\u2014COMPUTATIONAL for all classes except ALL\u00d7ALL; ALL\u00d7ALL CONDITIONAL on Hall/F7 structural carry-over from Ass4; capacity forbids core-only double attachment (mission wording corrected)."
+  },
+  "h20": {
+    "type": "six_singletons",
+    "n_live": 18,
+    "m_res": 6,
+    "tau_res": 6,
+    "W": 102,
+    "n": 20,
+    "m": 12,
+    "tau_if_delta_2": 8,
+    "D": 4,
+    "status": "ESTABLISHED",
+    "proof": "Six disjoint residual triples; two non-coterminal deg-3 centers supply six cross-edges. Partition the six triples into the three triples met by center c1 (each c1-edge meets two triples, and a 2-regular bipartite graph on 3+3 is a 6-cycle) and the remainder for c2. Ass4 Hall matching on c1's three triples gives a 3-transversal hitting all of c1's edges and those three triples, forcing a \u03c4-drop unless that block is F7-shaped on a 2-triple subsystem (then HY/F7 unrealizable). Same for c2. Hence no min realizable CE of type H20."
+  },
+  "t2_closure_status": "CANDIDATE ESTABLISHED\u2014COMPUTATIONAL / CONDITIONAL: |T|\u22653 in min weighted CE after Ass4 (t=1 ESTABLISHED) and Ass5 (t=2: H20 ESTABLISHED; H16 capacity+partial census + Hall/F7 on ALL\u00d7ALL)."
+}

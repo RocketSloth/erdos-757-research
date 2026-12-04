@@ -1,0 +1,130 @@
+{
+  "theorem": "Ass5 Conjecture B multi-pair half for t>=2 in size-minimal CE",
+  "claims": {
+    "single_pair_general_t_minCE": "ESTABLISHED (prior)",
+    "lemma_A_stabbed_lift_ge_2": "INCOMPLETE / CANDIDATE (OL-47 demotion)",
+    "lemma_B_tight_residual_lift_ge_3": "INCOMPLETE / CANDIDATE; Step-1 REFUTED (OL-47)",
+    "multi_pair_minCE_t_ge_2": "INCOMPLETE (OL-47)",
+    "B_full_45_general_t_ge_2": "INCOMPLETE",
+    "B_t1": "ESTABLISHED (prior from A)",
+    "residual_tightness_minCE": "INCOMPLETE (OL-47)",
+    "full_delta_ge_2_minCE": "INCOMPLETE (OL-47)",
+    "superseded_by": "phase9-multipair-lemma-repair.json / phase9-multipair-lemma-repair.md"
+  },
+  "diophantine": [
+    {
+      "t": 1,
+      "a": 5,
+      "m": 8,
+      "R": 4,
+      "gR": 3
+    },
+    {
+      "t": 2,
+      "a": 10,
+      "m": 17,
+      "R": 13,
+      "gR": 8
+    },
+    {
+      "t": 3,
+      "a": 15,
+      "m": 26,
+      "R": 22,
+      "gR": 13
+    },
+    {
+      "t": 4,
+      "a": 20,
+      "m": 35,
+      "R": 31,
+      "gR": 18
+    },
+    {
+      "t": 5,
+      "a": 25,
+      "m": 44,
+      "R": 40,
+      "gR": 23
+    },
+    {
+      "t": 6,
+      "a": 30,
+      "m": 53,
+      "R": 49,
+      "gR": 28
+    },
+    {
+      "t": 7,
+      "a": 35,
+      "m": 62,
+      "R": 58,
+      "gR": 33
+    },
+    {
+      "t": 8,
+      "a": 40,
+      "m": 71,
+      "R": 67,
+      "gR": 38
+    }
+  ],
+  "hereditary_g_n_le_7": [
+    {
+      "n": 4,
+      "g": 3,
+      "max_e": 1,
+      "cover": 1,
+      "nsets": 4
+    },
+    {
+      "n": 5,
+      "g": 3,
+      "max_e": 3,
+      "cover": 3,
+      "nsets": 10
+    },
+    {
+      "n": 6,
+      "g": 4,
+      "max_e": 4,
+      "cover": 12,
+      "nsets": 15
+    },
+    {
+      "n": 7,
+      "g": 4,
+      "max_e": 7,
+      "cover": 28,
+      "nsets": 35
+    }
+  ],
+  "lemma_A_uu_mid_ws": {
+    "ws_survivors": 0,
+    "ws_failures": 8625
+  },
+  "lemma_B_base_R4": {
+    "tested": 230,
+    "lift_ge_3": 230
+  },
+  "stabbed_lift_histogram": {
+    "EE": {
+      "3": 1394,
+      "4": 3461,
+      "2": 17
+    },
+    "ME": {
+      "4": 2469,
+      "3": 1554,
+      "2": 26
+    }
+  },
+  "stabbed_total": 8921,
+  "stabbed_lift1_count": 0,
+  "tightR_lift_histogram": {
+    "3": 8,
+    "4": 355
+  },
+  "sha256": "167fb4129aebada71d04ebb1fcad5a5135ac6eb697b7ae6f3338657dca3f591d",
+  "ol47_note": "Scoreboard rows for Lemma A/B / multipair / delta demoted; see OL-47 repair doc."
+}

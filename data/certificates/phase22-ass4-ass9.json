@@ -1,0 +1,586 @@
+{
+  "phase": 22,
+  "ass4": {
+    "density": {
+      "bound": "15/28",
+      "hypothesis": "all GOOD + singleton residual + MidInj s\u2265t+1 + NRF1",
+      "status": "ESTABLISHED\u2014CONDITIONAL",
+      "universal": false
+    },
+    "weighted": {
+      "inequality": "17s+300t/7 > (419/7)t > 53t",
+      "status": "ESTABLISHED\u2014CONDITIONAL (all GOOD)"
+    },
+    "BAD": {
+      "sufficient": "b \u2264 4t/25",
+      "derivation": "17(t+1)+300(t\u2212b)/7 \u226553t \u21d4 b\u2264(119+48t)/300; 4t/25\u2264 that",
+      "status": "ESTABLISHED\u2014CONDITIONAL",
+      "universal": false
+    },
+    "stronger_notes": "Caro\u2013Wei / Brooks on conflict graph could replace \u03c7\u22647 by \u03c7\u2264\u0394\u22646 when \u0393 is not K7, shaving k to \u2308g/6\u2309 on those instances \u2014 not claimed universal here.",
+    "status": "ESTABLISHED\u2014CONDITIONAL (not universal)"
+  },
+  "ass5": {
+    "definition_BAD": "\u22653 attachment endpoints of one center in one residual triple",
+    "stub_total": "6t",
+    "excess_identity": "\u03a3(d_j\u22122)=6t\u22122s; E\u2265max(0,6t\u22122s)",
+    "aim": "b\u22644t/25 for NRF2 weighted close",
+    "status": "ESTABLISHED arithmetic aim; structural b\u22644t/25 still CONDITIONAL on attachment geometry (raw excess alone insufficient)",
+    "sample": [
+      {
+        "t": 1,
+        "s_min": 2,
+        "raw_excess_lb": 2,
+        "b_target_4t_25": "4/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 11,
+        "s_min": 12,
+        "raw_excess_lb": 42,
+        "b_target_4t_25": "44/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 21,
+        "s_min": 22,
+        "raw_excess_lb": 82,
+        "b_target_4t_25": "84/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 31,
+        "s_min": 32,
+        "raw_excess_lb": 122,
+        "b_target_4t_25": "124/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 41,
+        "s_min": 42,
+        "raw_excess_lb": 162,
+        "b_target_4t_25": "164/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 51,
+        "s_min": 52,
+        "raw_excess_lb": 202,
+        "b_target_4t_25": "204/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 61,
+        "s_min": 62,
+        "raw_excess_lb": 242,
+        "b_target_4t_25": "244/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      },
+      {
+        "t": 71,
+        "s_min": 72,
+        "raw_excess_lb": 282,
+        "b_target_4t_25": "284/25",
+        "raw_vs_target": "raw_excess can exceed 4t/25 \u2014 need structure"
+      }
+    ],
+    "separate_recovery": "BAD centers may still be individually recoverable (Ass2 obstruction) and contribute to k via a separate conflict graph; not packed by NRF1."
+  },
+  "ass6": {
+    "inequality": "\u03a3_{K\u2208U} W(K) \u2264 53|N(U)| \u2212 D  (D\u22651 \u21d2 \u226453|N|\u22121)",
+    "global_target": "\u03a3 W(K) + 300k \u2265 53t",
+    "disconnect_ban": "W(K)>52 \u21d2 |N({K})|\u22652 for CE components with large slack",
+    "checks": [
+      {
+        "type": "singleton",
+        "W": 17,
+        "min_|N|_for_CE": 1
+      },
+      {
+        "type": "core8",
+        "W": 69,
+        "min_|N|_for_CE": 2
+      },
+      {
+        "type": "triangle6",
+        "W": 87,
+        "min_|N|_for_CE": 2
+      },
+      {
+        "type": "claw9",
+        "W": 104,
+        "min_|N|_for_CE": 2
+      },
+      {
+        "type": "isolate",
+        "W": 88,
+        "min_|N|_for_CE": 2
+      }
+    ],
+    "status": "ESTABLISHED as charging template; full global close INCOMPLETE"
+  },
+  "ass7": {
+    "exact_theorems": {
+      "E1_Ass2": "ESTABLISHED (arbitrary residual)",
+      "E2_NRF1": "ESTABLISHED (singleton+GOOD)",
+      "E3_W_additive": "ESTABLISHED on atomic types",
+      "E4_disconnect": "ESTABLISHED W>52 \u2227 N=\u2205 forbidden",
+      "E5_NRF_non_singleton": "INCOMPLETE \u2014 need component-valued assignment"
+    },
+    "core_W": {
+      "core8": 69,
+      "triangle6": 87,
+      "claw9": 104,
+      "isolate": 88,
+      "singleton": 17
+    },
+    "samples": [
+      {
+        "counts": {
+          "singleton": 8
+        },
+        "W": 136
+      },
+      {
+        "counts": {
+          "core8": 1,
+          "singleton": 2
+        },
+        "W": 103
+      },
+      {
+        "counts": {
+          "triangle6": 1,
+          "singleton": 1
+        },
+        "W": 104
+      },
+      {
+        "counts": {
+          "claw9": 1
+        },
+        "W": 104
+      },
+      {
+        "counts": {
+          "isolate": 1,
+          "singleton": 3
+        },
+        "W": 139
+      }
+    ],
+    "status": "Exact E1\u2013E4 ESTABLISHED; non-singleton NRF INCOMPLETE"
+  },
+  "ass8": {
+    "t4": {
+      "W_lo": 53,
+      "W_hi": 211,
+      "n_band_multisets": 72,
+      "families": {
+        "has_core": 26,
+        "has_triangle": 20,
+        "has_claw": 15,
+        "has_isolate": 20,
+        "pure_singleton": 9
+      },
+      "n_bound": "704/17",
+      "prefer": "family kills (disconnect / Hall / NRF) over brute host search",
+      "band_head": [
+        {
+          "counts": {
+            "singleton": 4
+          },
+          "W": 68,
+          "n": 12,
+          "m": 4,
+          "tau": 4
+        },
+        {
+          "counts": {
+            "core8": 1
+          },
+          "W": 69,
+          "n": 8,
+          "m": 5,
+          "tau": 3
+        },
+        {
+          "counts": {
+            "singleton": 5
+          },
+          "W": 85,
+          "n": 15,
+          "m": 5,
+          "tau": 5
+        },
+        {
+          "counts": {
+            "singleton": 1,
+            "core8": 1
+          },
+          "W": 86,
+          "n": 11,
+          "m": 6,
+          "tau": 4
+        },
+        {
+          "counts": {
+            "triangle6": 1
+          },
+          "W": 87,
+          "n": 6,
+          "m": 3,
+          "tau": 2
+        },
+        {
+          "counts": {
+            "isolate": 1
+          },
+          "W": 88,
+          "n": 1,
+          "m": 0,
+          "tau": 0
+        },
+        {
+          "counts": {
+            "singleton": 6
+          },
+          "W": 102,
+          "n": 18,
+          "m": 6,
+          "tau": 6
+        },
+        {
+          "counts": {
+            "singleton": 2,
+            "core8": 1
+          },
+          "W": 103,
+          "n": 14,
+          "m": 7,
+          "tau": 5
+        }
+      ]
+    },
+    "t5": {
+      "W_lo": 53,
+      "W_hi": 264,
+      "n_band_multisets": 140,
+      "families": {
+        "has_core": 60,
+        "has_triangle": 46,
+        "has_claw": 34,
+        "has_isolate": 46,
+        "pure_singleton": 12
+      },
+      "n_bound": "880/17",
+      "prefer": "family kills (disconnect / Hall / NRF) over brute host search",
+      "band_head": [
+        {
+          "counts": {
+            "singleton": 4
+          },
+          "W": 68,
+          "n": 12,
+          "m": 4,
+          "tau": 4
+        },
+        {
+          "counts": {
+            "core8": 1
+          },
+          "W": 69,
+          "n": 8,
+          "m": 5,
+          "tau": 3
+        },
+        {
+          "counts": {
+            "singleton": 5
+          },
+          "W": 85,
+          "n": 15,
+          "m": 5,
+          "tau": 5
+        },
+        {
+          "counts": {
+            "singleton": 1,
+            "core8": 1
+          },
+          "W": 86,
+          "n": 11,
+          "m": 6,
+          "tau": 4
+        },
+        {
+          "counts": {
+            "triangle6": 1
+          },
+          "W": 87,
+          "n": 6,
+          "m": 3,
+          "tau": 2
+        },
+        {
+          "counts": {
+            "isolate": 1
+          },
+          "W": 88,
+          "n": 1,
+          "m": 0,
+          "tau": 0
+        },
+        {
+          "counts": {
+            "singleton": 6
+          },
+          "W": 102,
+          "n": 18,
+          "m": 6,
+          "tau": 6
+        },
+        {
+          "counts": {
+            "singleton": 2,
+            "core8": 1
+          },
+          "W": 103,
+          "n": 14,
+          "m": 7,
+          "tau": 5
+        }
+      ]
+    },
+    "necessary_15_28_checks_t1_to_28": {
+      "n_ok": 28,
+      "n_total": 28,
+      "rows": [
+        {
+          "t": 1,
+          "s": 2,
+          "alpha_n": "29/49",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 2,
+          "s": 3,
+          "alpha_n": "4/7",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 3,
+          "s": 4,
+          "alpha_n": "59/105",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 4,
+          "s": 5,
+          "alpha_n": "74/133",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 5,
+          "s": 6,
+          "alpha_n": "89/161",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 6,
+          "s": 7,
+          "alpha_n": "104/189",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 7,
+          "s": 8,
+          "alpha_n": "17/31",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 8,
+          "s": 9,
+          "alpha_n": "134/245",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 9,
+          "s": 10,
+          "alpha_n": "149/273",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 10,
+          "s": 11,
+          "alpha_n": "164/301",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 11,
+          "s": 12,
+          "alpha_n": "179/329",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 12,
+          "s": 13,
+          "alpha_n": "194/357",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 13,
+          "s": 14,
+          "alpha_n": "19/35",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 14,
+          "s": 15,
+          "alpha_n": "32/59",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 15,
+          "s": 16,
+          "alpha_n": "239/441",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 16,
+          "s": 17,
+          "alpha_n": "254/469",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 17,
+          "s": 18,
+          "alpha_n": "269/497",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 18,
+          "s": 19,
+          "alpha_n": "284/525",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 19,
+          "s": 20,
+          "alpha_n": "299/553",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 20,
+          "s": 21,
+          "alpha_n": "314/581",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 21,
+          "s": 22,
+          "alpha_n": "47/87",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 22,
+          "s": 23,
+          "alpha_n": "344/637",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 23,
+          "s": 24,
+          "alpha_n": "359/665",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 24,
+          "s": 25,
+          "alpha_n": "34/63",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 25,
+          "s": 26,
+          "alpha_n": "389/721",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 26,
+          "s": 27,
+          "alpha_n": "404/749",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 27,
+          "s": 28,
+          "alpha_n": "419/777",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        },
+        {
+          "t": 28,
+          "s": 29,
+          "alpha_n": "62/115",
+          "ge_15_28": true,
+          "weighted_gt_53t": true
+        }
+      ]
+    },
+    "mission_18_28": {
+      "note": "Necessary \u03b1\u226515n/28 and weighted 17s+300t/7>53t hold for all t=1..28 under s=t+1 all-GOOD NRF1 (28/28). Family kills preferred; t=4 has 72 atomic band multisets, t=5 has 140.",
+      "t4_band": 72,
+      "t5_band": 140
+    },
+    "n_bound_Ass4": "n < 176t/17 retained; small-comp cases finite",
+    "status": "ESTABLISHED census + necessary inequalities; universal close INCOMPLETE"
+  },
+  "ass9": {
+    "classifications": {
+      "9/17": "universal ESTABLISHED (in-store baseline, HY/Ma\u2013Tang route)",
+      "9001/17000": "publicly reported, not independently reproduced (h-conditional); NOT called invalid",
+      "15/28": "CONDITIONAL (all-GOOD NRF1 + MidInj singleton residual)",
+      "53/100 weighted": "INCOMPLETE universal; CONDITIONAL under NRF2 all-GOOD / b\u22644t/25",
+      "5/9": "self-similar UPPER only \u2014 forbids c*>5/9, not a lower bound",
+      "finite t=1,2": "ESTABLISHED ban of maximal |T|\u2208{1,2} in min weighted CE",
+      "finite t=3 atomic": "ESTABLISHED\u2014CONDITIONAL after Ass1 Profile C repair",
+      "NRF1": "ESTABLISHED theorem (conditional hypotheses)",
+      "CE search": "no realizable weighted CE constructed (Completion C fail)"
+    },
+    "HY_equality": "NOT claimed \u2014 no published characterization; do not invent",
+    "OL46_47": "INCOMPLETE preserved",
+    "F7_ne_Fano": "ESTABLISHED preserved",
+    "universal_gt_9001_17000": "INCOMPLETE \u2014 none newly certified this phase",
+    "public_exact": "9001/17000",
+    "baseline_exact": "9/17",
+    "nrf2_exact": "15/28",
+    "status": "Ledger ESTABLISHED; no new universal constant"
+  }
+}

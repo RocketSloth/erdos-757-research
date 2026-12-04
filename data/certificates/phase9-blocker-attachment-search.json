@@ -1,0 +1,300 @@
+{
+  "diophantine_slack5_blocker_family": [
+    {
+      "a": 5,
+      "k_Ass1": 1,
+      "m": 8,
+      "n_piece": 10,
+      "profile": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "slack": 5,
+      "t": 1
+    },
+    {
+      "a": 10,
+      "k_Ass1": 2,
+      "m": 17,
+      "n_piece": 19,
+      "profile": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "slack": 5,
+      "t": 2
+    },
+    {
+      "a": 15,
+      "k_Ass1": 3,
+      "m": 26,
+      "n_piece": 28,
+      "profile": [
+        15,
+        14,
+        14,
+        14
+      ],
+      "slack": 5,
+      "t": 3
+    },
+    {
+      "a": 20,
+      "k_Ass1": 4,
+      "m": 35,
+      "n_piece": 37,
+      "profile": [
+        20,
+        19,
+        19,
+        19
+      ],
+      "slack": 5,
+      "t": 4
+    },
+    {
+      "a": 25,
+      "k_Ass1": 5,
+      "m": 44,
+      "n_piece": 46,
+      "profile": [
+        25,
+        24,
+        24,
+        24
+      ],
+      "slack": 5,
+      "t": 5
+    },
+    {
+      "a": 30,
+      "k_Ass1": 6,
+      "m": 53,
+      "n_piece": 55,
+      "profile": [
+        30,
+        29,
+        29,
+        29
+      ],
+      "slack": 5,
+      "t": 6
+    },
+    {
+      "a": 35,
+      "k_Ass1": 7,
+      "m": 62,
+      "n_piece": 64,
+      "profile": [
+        35,
+        34,
+        34,
+        34
+      ],
+      "slack": 5,
+      "t": 7
+    }
+  ],
+  "failure_aggregation": {
+    "any_role_ok_count": 0,
+    "fail_clause_counts": {},
+    "named_mechanisms": {},
+    "ns_empirical_mismatches": 0,
+    "num_hits": 0,
+    "role_ok": {}
+  },
+  "hits": [],
+  "hits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "lemma_spotchecks": {
+    "diophantine_t1": {
+      "a": 5,
+      "m": 8,
+      "n": 10,
+      "slack": 5
+    },
+    "midinj_implies_ws_checks": 304,
+    "midinj_implies_ws_failures": 0
+  },
+  "meta": {
+    "arithmetic": "exact int/Fraction",
+    "ass2_ns_source": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase9-arithmetic-attachment-audit.md",
+    "assignment": "Phase IX Ass5",
+    "independence": "no OPL / Erdos-757-Research checkout"
+  },
+  "mt_census_verified": {
+    "blocker_hits": 0,
+    "one_sided_bc_drops": 0,
+    "slack5_profiles": {
+      "(5, 5, 5, 4)": 8,
+      "(5, 5, 5, 5)": 82
+    }
+  },
+  "sanity_nonblocker_example": {
+    "S": [
+      249,
+      400
+    ],
+    "V": [
+      243,
+      246,
+      249,
+      272,
+      286,
+      323,
+      400,
+      528
+    ],
+    "interior_profile": [
+      6,
+      4,
+      4,
+      3
+    ],
+    "is_interior_blocker": false,
+    "note": "Expected interior (6,4,4,3) / totals (6,5,5,5); not T2 blocker.",
+    "slack": 24,
+    "total_profile": [
+      6,
+      5,
+      5,
+      5
+    ]
+  },
+  "searches": {
+    "exhaustive_small": {
+      "C_universe": 19,
+      "blocker_hits": 0,
+      "hi": 18,
+      "lo": 0,
+      "n": 10,
+      "subsets_45": 0
+    },
+    "ma_tang": {
+      "eligible_n_in_base": [
+        10
+      ],
+      "full_base_hits": 0,
+      "stats": {
+        "blocker_hits": 0,
+        "pairs_eligible_diophantine": 45045,
+        "profiles_computed": 45045,
+        "sizes": [
+          10
+        ],
+        "subsets_checked": 1001,
+        "universe_size": 14
+      },
+      "subset_n10_hits": 0
+    },
+    "random_constrained": {
+      "blocker_hits": 0,
+      "is45_found": 110,
+      "n": 10,
+      "seed": 75705,
+      "trials": 12000,
+      "window": [
+        -40,
+        80
+      ]
+    },
+    "self_similar": {
+      "O_entry_exit_profiles": {
+        "entry": {
+          "S": [
+            0,
+            269
+          ],
+          "is_slack5_blocker": false,
+          "m": 9,
+          "profile": [
+            6,
+            5,
+            5,
+            5
+          ],
+          "slack": 9
+        },
+        "exit": {
+          "S": [
+            101,
+            119
+          ],
+          "is_slack5_blocker": false,
+          "m": 9,
+          "profile": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "slack": 9
+        }
+      },
+      "O_full_hits": 0,
+      "O_subset_hits": 0,
+      "O_subset_stats": {
+        "blocker_hits": 0,
+        "pairs_eligible_diophantine": 495,
+        "profiles_computed": 495,
+        "sizes": [
+          10
+        ],
+        "subsets_checked": 11,
+        "universe_size": 11
+      },
+      "S1_hits": 0,
+      "S1_stats": {
+        "S1_size": 20,
+        "blocker_hits": 0,
+        "integer_points": 11,
+        "random_S1_subsets_checked": 4000,
+        "structured_boundaries_checked": 5
+      }
+    }
+  },
+  "summary": {
+    "any_attachment_success": 0,
+    "fail_clause_counts": {},
+    "failures": [],
+    "role_ok": {},
+    "status": "PASS",
+    "total_unique_blocker_hits": 0
+  },
+  "verifier": {
+    "checks": {
+      "O_entry_profile": [
+        6,
+        5,
+        5,
+        5
+      ],
+      "O_exit_profile": [
+        6,
+        6,
+        6,
+        5
+      ],
+      "O_n10_blocker_hits": 0,
+      "bases_are_45": true,
+      "completion_trichotomy": true,
+      "diophantine_t1_to_5": true,
+      "midinj_ws_spotcheck": true,
+      "mt_blocker_hits": 0,
+      "mt_boundary_edge_role_successes": 0,
+      "mt_ns_empirical_mismatches": 0,
+      "mt_one_sided_bc_drop": 0,
+      "mt_profiles": {
+        "(5, 5, 5, 4)": 8,
+        "(5, 5, 5, 5)": 82
+      },
+      "mt_slack5_rows": 90,
+      "single_pair_core_extension_size": 3
+    },
+    "failures": [],
+    "status": "PASS"
+  }
+}
