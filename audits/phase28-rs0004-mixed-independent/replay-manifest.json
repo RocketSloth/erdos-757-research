@@ -1,0 +1,194 @@
+{
+  "source_head": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/core-tree-low-ranks.jsonl": {
+      "raw": "3e50ee2961ac3925e38bb26cb6ea5d7616c3654a1ffa51f2e2063f8eb71de728",
+      "lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0"
+    },
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f",
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+      "raw": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450",
+      "lf": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd"
+    },
+    "scripts/check_rs0004_core_tree_rank2.py": {
+      "raw": "13ed7eb8bc6a68103e22472df1caa78afe04fe9ca37f5931dc4e7415e48cf08a",
+      "lf": "32fe6fd6c0d21cf0b55a9a39b08296ae3b5b1fdf6efab3a7754a01583c98db4a"
+    },
+    "scripts/check_rs0004_tree_cross.py": {
+      "raw": "b7454b45b07d35802e9555a541bf7f037bb2a35ba9e9757b950c20fc36397af7",
+      "lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10"
+    },
+    "scripts/replay_rs0004_core_tree_rank2.py": {
+      "raw": "96e81dd9308b18057b858f7f3dc0488a7c26da4af4dc86ecce622fff1c788e34",
+      "lf": "28c51ad9c6d75e20e9d7517e9ddfd4f39c7633315bcb768471ae02cacc71522c"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803",
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37"
+    },
+    "scripts/replay_rs0004_core_tree_rank3.py": {
+      "raw": "e998d03fc78cf0de39457ed155631689feb075e9d6281aaf94a7a0ac7fad4b6c",
+      "lf": "a1b732dc6c6c74ce981759ed070f23847496b303175a323152f2e10b52d73f6e"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33",
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0"
+    },
+    "scripts/replay_rs0004_core_tree_rank4.py": {
+      "raw": "9a4511f64b356a16e419ca5ab2716bc07882c21ebf84d863b50992dd2bb996d6",
+      "lf": "d287fc9a2757aee72b6565f5151e7424cb0c7e6e9d0abb01db9312064dbfc8c1"
+    },
+    "audits/phase28-rs0004/core-tree-rank2.jsonl": {
+      "raw": "cd55509aa0be6dca456b6fbeccb1318d05f60e8bc99dc07c5319be19d9fe2ccc",
+      "lf": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597"
+    },
+    "audits/phase28-rs0004/core-tree-rank3-path.jsonl": {
+      "raw": "6418ce2045e15c91ca73624ac65154386e6f03f3b6e508b6fb24436bb48ead42",
+      "lf": "8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e"
+    },
+    "audits/phase28-rs0004/core-tree-rank3-star.jsonl": {
+      "raw": "29e7116498c593e0a33c3a63f9d7a79844bf97df58e52dea8c54607f71cba13b",
+      "lf": "d87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl": {
+      "raw": "1a2bd1ab3cb294dcd911fe53e7cc8ddefb88710dafca6e1e7635518670d55aef",
+      "lf": "99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-connector-path.jsonl": {
+      "raw": "fec94a5eb79145d5c61b4f19f722f83c7440f154812df23197386c0fb28eb638",
+      "lf": "7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-connector-star.jsonl": {
+      "raw": "d6d2e94bba63c51f5d77af475336148c9d117b8f217fb9b2d5baa1f9f9e18825",
+      "lf": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b"
+    },
+    "audits/phase28-rs0004/direct.jsonl": {
+      "raw": "2ee9e551276aaccb623c5cd5c5eee1e76400710978c0aacd675fd57a4cf96fb0",
+      "lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    "audits/phase28-rs0004/mixed.jsonl": {
+      "raw": "2bd430fab2fcaca50792b470e5396a30ab5bacc4d100790b66e51958b3620603",
+      "lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb"
+    },
+    "audits/phase28-rs0004/rank3-cross.jsonl": {
+      "raw": "22619b25d3db8356e561cb5ad47212d137435ae00e4f0a1e2e13540eb822d26c",
+      "lf": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094"
+    },
+    "audits/phase28-rs0004/rank4-cross.jsonl": {
+      "raw": "96c0fdc2b0259bfd677f206778e2e80c93bb3a0671e2f891ced631554223400e",
+      "lf": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65"
+    },
+    "scripts/check_rs0004_mixed_charge.py": {
+      "raw": "7a720a66d8a945f4ca62a285f9e25d4fe05d21d8e4d40418e7526f30af1f639c",
+      "lf": "3cf2340241678c75475fb20e0569c99fb0215e8f3a377a8aa672c6c581a2029f"
+    },
+    "scripts/replay_rs0004_ext14_pairs.py": {
+      "raw": "f5afef78208a9e162b5d05e8f7450961001c12dcdbf23a34a8ab03384736cb35",
+      "lf": "46f707a0f974e6ab5a3dd46823f2747f0b7e63107d90cc519fa20f04c090ddd0"
+    }
+  },
+  "runs": [
+    {
+      "name": "core-rank2",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank2.py"
+      ],
+      "exit": 0,
+      "seconds": 6.109,
+      "stdout": {
+        "raw": "58315193877b9526fd09b925b09d44d51b2f333e046b8dd2e2417c9313e37133",
+        "lf": "219950b3832b524f296da88d4db3ed2630d83f9b7f8499fb12bc176acce6dff5"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "core-rank3",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank3.py"
+      ],
+      "exit": 0,
+      "seconds": 84.531,
+      "stdout": {
+        "raw": "5e767a8fc9641a72d1d5352235ace2379fbc5b2d259977911aa184a00ea6bb7b",
+        "lf": "4203f808a63291b718798f5b679f43c9c72fd03110e3f7aa311ad532fc3dce83"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "core-rank4",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank4.py"
+      ],
+      "exit": 0,
+      "seconds": 341.391,
+      "stdout": {
+        "raw": "249a779e13ac29d04588d4c1a2dcc0fd163946c89059919fb8caf6def4d72aaa",
+        "lf": "5550f680e3a81543fb4cc0182fc88456dfcae41ed2f9c51aee2372e482adf978"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "mixed-charge",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_mixed_charge.py",
+        "audits/phase28-rs0004",
+        "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+      ],
+      "exit": 0,
+      "seconds": 0.141,
+      "stdout": {
+        "raw": "5dfaf4d676796a62441544ecbaba800cfef0cc09871f0af86360aa71aff0a292",
+        "lf": "0d0535b8e8d4e790564c17f2facb3e1fdf6bc92eaabc5f352243cb63454aadef"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "matches_committed_lf": true
+    },
+    {
+      "name": "pairs",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_ext14_pairs.py"
+      ],
+      "exit": 0,
+      "seconds": 25.156,
+      "stdout": {
+        "raw": "e9494b5e41cf0d2df78c7fb5fe4d50bf8b7e3b511c75abb61aaad93ff99cbebc",
+        "lf": "cf851deb51d20edda7b24d196208439a513a0f81a8c97ae8e09326cbf2c6cd55"
+      },
+      "stderr": {
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

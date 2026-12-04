@@ -1,0 +1,19 @@
+name: Independent CORE8 and mixed-pair audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  independent:
+    name: rs0004-mixed-independent
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Independent full-product and pair checks
+        run: |
+          python3 -I -B scripts/independent_rs0004_mixed.py audits/phase28-rs0004 > "$RUNNER_TEMP/mixed-independent.txt"
+          diff -u audits/phase28-rs0004-mixed-independent/independent.stdout.txt "$RUNNER_TEMP/mixed-independent.txt"
