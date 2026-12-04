@@ -1,0 +1,341 @@
+{
+  "title": "residue-2 Ass4 bridge existence probes (Phase IX Ass4 follow-up)",
+  "created_utc": "2026-12-02T11:03:01Z",
+  "scope": "AP-hypergraphs H(A) for finite A subset Z. Tests whether two matching leaves with partner deg>=2 FORCE an Ass4-eligible w or a cross-leaf deg-2 bridge. Does not claim CE status for witnesses.",
+  "independence": "Open Problems Lab not used",
+  "verdicts": {
+    "deg2_cross_leaf_bridge_forced_by_AP_leaf_geometry": "REFUTED",
+    "ass4_eligible_w_forced_by_AP_leaf_geometry": "REFUTED",
+    "ass4_eligible_w_forced_in_residue2_size_minimal_CE": "INCOMPLETE",
+    "delete5_restore3_arithmetic_gap0": "ESTABLISHED",
+    "abstract_Ass4_hit_condition_theorem": "ESTABLISHED (Ass3-4 audit; not reopened)"
+  },
+  "census_bounded": {
+    "params": {
+      "N": 12,
+      "max_extra": 3,
+      "base_cap": 80
+    },
+    "counts": {
+      "surviving_two_matching_leaves": 15881,
+      "has_cross_partner_edge": 14256,
+      "has_ass4_eligible_w": 15879,
+      "no_cross_deg2_bridge": 2738,
+      "has_cross_deg2_bridge": 13143,
+      "no_cross_partner_edge": 1625,
+      "no_ass4_eligible_w": 2
+    }
+  },
+  "arithmetic_gap_failures_k_1_to_199": 0,
+  "witnesses": [
+    {
+      "id": "W1_no_ass4_no_cross",
+      "A": [
+        -14,
+        -13,
+        -12,
+        -5,
+        -2,
+        -1,
+        0,
+        1,
+        12
+      ],
+      "leaves": [
+        -13,
+        -5
+      ],
+      "partner_pairs": [
+        [
+          -14,
+          -12
+        ],
+        [
+          -2,
+          1
+        ]
+      ],
+      "edges": [
+        [
+          -14,
+          -13,
+          -12
+        ],
+        [
+          -14,
+          -1,
+          12
+        ],
+        [
+          -12,
+          0,
+          12
+        ],
+        [
+          -5,
+          -2,
+          1
+        ],
+        [
+          -2,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      "degrees": {
+        "-14": 2,
+        "-13": 1,
+        "-12": 2,
+        "-5": 1,
+        "-2": 2,
+        "-1": 3,
+        "0": 3,
+        "1": 2,
+        "12": 2
+      },
+      "ass4_by_D": {
+        "[-14, -2]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-14, 1]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-12, -2]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-12, 1]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        }
+      },
+      "cross_edges_between_partner_pairs": [],
+      "refutes": "Ass4-eligible w forced by AP matching-leaf + partner deg>=2 geometry alone"
+    },
+    {
+      "id": "W2_no_ass4_no_cross",
+      "A": [
+        -14,
+        -13,
+        -12,
+        -4,
+        -1,
+        0,
+        1,
+        2,
+        14
+      ],
+      "leaves": [
+        -13,
+        -4
+      ],
+      "partner_pairs": [
+        [
+          -14,
+          -12
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          -14,
+          -13,
+          -12
+        ],
+        [
+          -14,
+          0,
+          14
+        ],
+        [
+          -12,
+          1,
+          14
+        ],
+        [
+          -4,
+          -1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "degrees": {
+        "-14": 2,
+        "-13": 1,
+        "-12": 2,
+        "-4": 1,
+        "-1": 2,
+        "0": 3,
+        "1": 3,
+        "2": 2,
+        "14": 2
+      },
+      "ass4_by_D": {
+        "[-14, -1]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-14, 2]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-12, -1]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        },
+        "[-12, 2]": {
+          "eligible_w": [],
+          "deg2_hit_condition": []
+        }
+      },
+      "cross_edges_between_partner_pairs": [],
+      "refutes": "same"
+    },
+    {
+      "id": "W3_disjoint_closed_nbhds_but_sibling_ass4",
+      "A": [
+        -20,
+        -19,
+        -18,
+        -17,
+        -13,
+        -12,
+        -11,
+        -10
+      ],
+      "leaves": [
+        -20,
+        -10
+      ],
+      "partner_pairs": [
+        [
+          -19,
+          -18
+        ],
+        [
+          -12,
+          -11
+        ]
+      ],
+      "edges": [
+        [
+          -20,
+          -19,
+          -18
+        ],
+        [
+          -19,
+          -18,
+          -17
+        ],
+        [
+          -13,
+          -12,
+          -11
+        ],
+        [
+          -12,
+          -11,
+          -10
+        ]
+      ],
+      "closed_partner_neighborhoods": [
+        [
+          -19,
+          -18,
+          -17
+        ],
+        [
+          -13,
+          -12,
+          -11
+        ]
+      ],
+      "ass4_by_D": {
+        "[-19, -12]": {
+          "eligible_w": [
+            -18,
+            -17,
+            -13,
+            -11
+          ],
+          "deg2_hit_condition": [
+            -18,
+            -11
+          ]
+        },
+        "[-19, -11]": {
+          "eligible_w": [
+            -18,
+            -17,
+            -13,
+            -12
+          ],
+          "deg2_hit_condition": [
+            -18,
+            -12
+          ]
+        },
+        "[-18, -12]": {
+          "eligible_w": [
+            -19,
+            -17,
+            -13,
+            -11
+          ],
+          "deg2_hit_condition": [
+            -19,
+            -11
+          ]
+        },
+        "[-18, -11]": {
+          "eligible_w": [
+            -19,
+            -17,
+            -13,
+            -12
+          ],
+          "deg2_hit_condition": [
+            -19,
+            -12
+          ]
+        }
+      },
+      "note": "Closed partner-neighborhoods disjoint, but sibling partner can be Ass4-eligible (hit-condition via same-leaf edges). Shows neighborhood-disjointness does not equal Ass4-failure; also shows Ass4 w need not be a cross-leaf deg-2 bridge."
+    },
+    {
+      "id": "W3_no_cross_leaf_deg2_bridge",
+      "A": [
+        -20,
+        -19,
+        -18,
+        -17,
+        -13,
+        -12,
+        -11,
+        -10
+      ],
+      "cross_leaf_deg2_bridges_found": [],
+      "refutes": "Forced existence of deg-2 w with one edge through each of two distinct-leaf partners"
+    }
+  ]
+}

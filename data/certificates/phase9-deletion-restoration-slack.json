@@ -1,0 +1,536 @@
+{
+  "title": "Phase IX Ass3\u20134 deletion-restoration slack certificates",
+  "created_utc": "2026-12-02T10:59:02Z",
+  "independence": "Store-only; no OPL/Erdos-757-Research checkout used",
+  "definitions": {
+    "g(n)": "ceil(5n/9)",
+    "S": "9*alpha(H)-5n",
+    "S_CE": "9*(g(n)-1)-5n = s_tight(n)-9 for size-minimal CE",
+    "budget": "4*|R|-5*|D|"
+  },
+  "global_slack_S_CE": {
+    "1": {
+      "S_CE": -5,
+      "s_tight": 4,
+      "k_checked": 200
+    },
+    "2": {
+      "S_CE": -1,
+      "s_tight": 8,
+      "k_checked": 200
+    },
+    "4": {
+      "S_CE": -2,
+      "s_tight": 7,
+      "k_checked": 200
+    },
+    "6": {
+      "S_CE": -3,
+      "s_tight": 6,
+      "k_checked": 200
+    },
+    "8": {
+      "S_CE": -4,
+      "s_tight": 5,
+      "k_checked": 200
+    }
+  },
+  "theorem_necessary_condition": "If justified (R,D)-move then S >= 4|R|-5|D|; CE forces S=S_CE, so budget>S_CE contradicts",
+  "ass3_catalog": [
+    {
+      "name": "T5_deg1",
+      "r": 1,
+      "d": 1,
+      "budget_4r_minus_5d": -1,
+      "justified_by": "deg(x)=1 unique edge {x,y,z}; R={x}, D={y}",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "T6_shared_hub",
+      "r": 2,
+      "d": 1,
+      "budget_4r_minus_5d": 3,
+      "justified_by": "two leaves share hub v; R={x,w}, D={v}",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "Lemma5_two_leaf_pendant",
+      "r": 2,
+      "d": 1,
+      "budget_4r_minus_5d": 3,
+      "justified_by": "two deg-1 on same edge; R={x,y}, D={z}",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "isolated_vertex",
+      "r": 1,
+      "d": 0,
+      "budget_4r_minus_5d": 4,
+      "justified_by": "Lemma2; R={v}, D=empty",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "pack_T5_t2",
+      "r": 2,
+      "d": 2,
+      "budget_4r_minus_5d": -2,
+      "justified_by": "two matching leaves; R={x1,x2}, D={y1,y2}",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "pack_T5_t3",
+      "r": 3,
+      "d": 3,
+      "budget_4r_minus_5d": -3,
+      "justified_by": "three matching leaves",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "Ass4_multi_leaf",
+      "r": 3,
+      "d": 2,
+      "budget_4r_minus_5d": 2,
+      "justified_by": "R={x1,x2,w}, D={y1,y2}; every edge meeting R meets D",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 199
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gaps": {
+            "0": 200
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "old_deg1_bug",
+      "r": 1,
+      "d": 2,
+      "budget_4r_minus_5d": -6,
+      "justified_by": "UNJUSTIFIED restore after delete {y,z} keeping x",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 200
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 200
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 200
+          },
+          "exact_always_kills_CE": false
+        }
+      }
+    },
+    {
+      "name": "delete5_restore2",
+      "r": 2,
+      "d": 3,
+      "budget_4r_minus_5d": -7,
+      "justified_by": "weaker than Ass4",
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 199
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 200
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": false,
+          "exact_gaps": {
+            "1": 200
+          },
+          "exact_always_kills_CE": false
+        }
+      }
+    }
+  ],
+  "ass4_delete5_restore3": {
+    "r": 3,
+    "d": 2,
+    "budget": 2,
+    "statement": "If every edge meeting R={x1,x2,w} also meets D={y1,y2}, then alpha>=g(n-5)+3>=g(n) on all CE residues",
+    "exact_gaps_g_n_minus_g_n5_minus_3": {
+      "0": {
+        "-1": 499
+      },
+      "1": {
+        "0": 499
+      },
+      "2": {
+        "0": 499
+      },
+      "3": {
+        "0": 499
+      },
+      "4": {
+        "0": 499
+      },
+      "5": {
+        "0": 499
+      },
+      "6": {
+        "0": 500
+      },
+      "7": {
+        "-1": 500
+      },
+      "8": {
+        "0": 500
+      }
+    },
+    "surviving_residue_failures_gap_positive": 0,
+    "k_max_per_residue": 500,
+    "status_arithmetic": "ESTABLISHED",
+    "status_justification_forced_in_all_CE": "INCOMPLETE",
+    "status_conditional_contradiction": "ESTABLISHED"
+  },
+  "fractional_budget_inequality_failures": 0,
+  "ass3_theorem_status": {
+    "independence_step": "ESTABLISHED",
+    "minimality_step": "ESTABLISHED",
+    "necessary_condition_4r_5d_le_S": "ESTABLISHED",
+    "exact_global_S_per_residue": "ESTABLISHED",
+    "unification_T5_T6_Lemma5_pack": "ESTABLISHED",
+    "catalog": "ESTABLISHED"
+  },
+  "summary_failures": {
+    "ass4_gap_positive_on_CE_residues": 0,
+    "fractional_budget_ineq": 0,
+    "frac_implies_exact_catalog_mismatches": 0
+  }
+}

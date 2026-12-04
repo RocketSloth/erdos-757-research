@@ -1,0 +1,460 @@
+{
+  "phase": 22,
+  "ass": 1,
+  "n_band_multisets": 19,
+  "band_multisets": [
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton"
+      ],
+      "counts": {
+        "singleton": 7
+      },
+      "W": 119,
+      "n": 21,
+      "m": 7,
+      "tau": 7
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "core8"
+      ],
+      "counts": {
+        "singleton": 3,
+        "core8": 1
+      },
+      "W": 120,
+      "n": 17,
+      "m": 8,
+      "tau": 6
+    },
+    {
+      "parts": [
+        "singleton",
+        "claw9"
+      ],
+      "counts": {
+        "singleton": 1,
+        "claw9": 1
+      },
+      "W": 121,
+      "n": 12,
+      "m": 5,
+      "tau": 4
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "triangle6"
+      ],
+      "counts": {
+        "singleton": 2,
+        "triangle6": 1
+      },
+      "W": 121,
+      "n": 12,
+      "m": 5,
+      "tau": 4
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "isolate"
+      ],
+      "counts": {
+        "singleton": 2,
+        "isolate": 1
+      },
+      "W": 122,
+      "n": 7,
+      "m": 2,
+      "tau": 2
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton"
+      ],
+      "counts": {
+        "singleton": 8
+      },
+      "W": 136,
+      "n": 24,
+      "m": 8,
+      "tau": 8
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "core8"
+      ],
+      "counts": {
+        "singleton": 4,
+        "core8": 1
+      },
+      "W": 137,
+      "n": 20,
+      "m": 9,
+      "tau": 7
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "claw9"
+      ],
+      "counts": {
+        "singleton": 2,
+        "claw9": 1
+      },
+      "W": 138,
+      "n": 15,
+      "m": 6,
+      "tau": 5
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "triangle6"
+      ],
+      "counts": {
+        "singleton": 3,
+        "triangle6": 1
+      },
+      "W": 138,
+      "n": 15,
+      "m": 6,
+      "tau": 5
+    },
+    {
+      "parts": [
+        "core8",
+        "core8"
+      ],
+      "counts": {
+        "core8": 2
+      },
+      "W": 138,
+      "n": 16,
+      "m": 10,
+      "tau": 6
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "isolate"
+      ],
+      "counts": {
+        "singleton": 3,
+        "isolate": 1
+      },
+      "W": 139,
+      "n": 10,
+      "m": 3,
+      "tau": 3
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton"
+      ],
+      "counts": {
+        "singleton": 9
+      },
+      "W": 153,
+      "n": 27,
+      "m": 9,
+      "tau": 9
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "core8"
+      ],
+      "counts": {
+        "singleton": 5,
+        "core8": 1
+      },
+      "W": 154,
+      "n": 23,
+      "m": 10,
+      "tau": 8
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "claw9"
+      ],
+      "counts": {
+        "singleton": 3,
+        "claw9": 1
+      },
+      "W": 155,
+      "n": 18,
+      "m": 7,
+      "tau": 6
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "triangle6"
+      ],
+      "counts": {
+        "singleton": 4,
+        "triangle6": 1
+      },
+      "W": 155,
+      "n": 18,
+      "m": 7,
+      "tau": 6
+    },
+    {
+      "parts": [
+        "singleton",
+        "core8",
+        "core8"
+      ],
+      "counts": {
+        "singleton": 1,
+        "core8": 2
+      },
+      "W": 155,
+      "n": 19,
+      "m": 11,
+      "tau": 7
+    },
+    {
+      "parts": [
+        "singleton",
+        "singleton",
+        "singleton",
+        "singleton",
+        "isolate"
+      ],
+      "counts": {
+        "singleton": 4,
+        "isolate": 1
+      },
+      "W": 156,
+      "n": 13,
+      "m": 4,
+      "tau": 4
+    },
+    {
+      "parts": [
+        "triangle6",
+        "core8"
+      ],
+      "counts": {
+        "triangle6": 1,
+        "core8": 1
+      },
+      "W": 156,
+      "n": 14,
+      "m": 8,
+      "tau": 5
+    },
+    {
+      "parts": [
+        "isolate",
+        "core8"
+      ],
+      "counts": {
+        "isolate": 1,
+        "core8": 1
+      },
+      "W": 157,
+      "n": 9,
+      "m": 5,
+      "tau": 3
+    }
+  ],
+  "profile_counts": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 3,
+    "E": 4,
+    "F": 3
+  },
+  "xxi_profile_C": {
+    "tau_R": 7,
+    "xxi_claimed_tau_H": 6,
+    "bug": "\u03c4 cannot drop when adding edges/centers; \u03c4(H)\u2265\u03c4(R) always here",
+    "status": "DEMOTED/INVALID"
+  },
+  "corrected_profile_C": {
+    "status": "ESTABLISHED\u2014STRUCTURAL (corrected; XXI \u03c4-drop DEMOTED)",
+    "xxi_invalid": "\u03c4(H)\u22646<7=\u03c4(R) impossible",
+    "corrected": "\u03c4(H)\u2264\u03c4(R)+1 via (C_X + 4 reps + 1 center) < \u03c4(R)+3",
+    "cases": [
+      {
+        "block": "core8",
+        "tau_X": 3,
+        "tau_R": 7,
+        "W_R": 137,
+        "witness_U": "C_X \u222a {r1..r4} \u222a {c*}",
+        "witness_size": 8,
+        "required_for_k0": 10,
+        "contradiction": true,
+        "support_graph": "Three centers bridge five residual components; maximality + obstruction attachments force some min transversal of R to recover \u22652 centers, so one center remains in a transversal of H of size \u03c4(R)+1.",
+        "user_mnemonic_6_vs_7": {
+          "size": 6,
+          "vs": 7,
+          "note": "x contrib 1 + 4 reps + remaining center =6 <7"
+        }
+      },
+      {
+        "block": "triangle6",
+        "tau_X": 2,
+        "tau_R": 6,
+        "W_R": 155,
+        "witness_U": "C_X \u222a {r1..r4} \u222a {c*}",
+        "witness_size": 7,
+        "required_for_k0": 9,
+        "contradiction": true,
+        "support_graph": "Three centers bridge five residual components; maximality + obstruction attachments force some min transversal of R to recover \u22652 centers, so one center remains in a transversal of H of size \u03c4(R)+1.",
+        "user_mnemonic_6_vs_7": {
+          "size": 6,
+          "vs": 7,
+          "note": "x contrib 1 + 4 reps + remaining center =6 <7"
+        }
+      },
+      {
+        "block": "claw9",
+        "tau_X": 3,
+        "tau_R": 7,
+        "W_R": 172,
+        "witness_U": "C_X \u222a {r1..r4} \u222a {c*}",
+        "witness_size": 8,
+        "required_for_k0": 10,
+        "contradiction": true,
+        "support_graph": "Three centers bridge five residual components; maximality + obstruction attachments force some min transversal of R to recover \u22652 centers, so one center remains in a transversal of H of size \u03c4(R)+1.",
+        "user_mnemonic_6_vs_7": {
+          "size": 6,
+          "vs": 7,
+          "note": "x contrib 1 + 4 reps + remaining center =6 <7"
+        }
+      }
+    ]
+  },
+  "representatives": {
+    "core8": {
+      "W": 69,
+      "tau": 3,
+      "unique_up_to_iso": true
+    },
+    "triangle6": {
+      "W": 87,
+      "tau": 2,
+      "unique_up_to_iso": true
+    },
+    "claw9": {
+      "W": 104,
+      "tau": 3,
+      "unique_up_to_iso": "ESTABLISHED for (9,4,3) linear \u0394\u22642 claw type"
+    },
+    "singleton": {
+      "W": 17,
+      "tau": 1
+    },
+    "isolate": {
+      "W": 88,
+      "tau": 0
+    },
+    "F7_only": "5 edges, 7 verts, linear, deg (3,2^6)",
+    "F7_audit": true
+  },
+  "kills": {
+    "A": {
+      "pattern": "8-core + singletons",
+      "n": 3,
+      "kill": "DISCONNECT support",
+      "proof": "Untouched core8 is a disjoint \u0394\u22642 m=5 component with W=69>52, forbidden in min weighted CE (XVIII residual ban). Hence every A-profile completion that leaves the core unattached is banned; attachment-forced disconnect of a positive-slack block likewise kills.",
+      "status": "ESTABLISHED"
+    },
+    "B": {
+      "pattern": "6-triangle + singletons",
+      "n": 3,
+      "kill": "DISCONNECT support",
+      "proof": "Untouched triangle6 has W=87>52; disconnect ban.",
+      "status": "ESTABLISHED"
+    },
+    "C": {
+      "pattern": "one nontrivial + \u22654 singletons",
+      "n": 3,
+      "kill": "CORRECTED support-graph: |U|=\u03c4(R)+1 (x+4 reps+remaining center) vs required \u03c4(R)+3",
+      "proof": "XXI invalidly claimed \u03c4(H)\u22646<\u03c4(R)=7. Corrected: U = C_X \u222a {r1..r4} \u222a {c*} is a transversal of H with |U|=\u03c4(R)+1, so \u03c4(H)\u2264\u03c4(R)+1 < \u03c4(R)+t, killing recoverability of all three centers. Mnemonic 6 vs 7: 1+4+1=6 < 7.",
+      "status": "ESTABLISHED\u2014STRUCTURAL (corrected)"
+    },
+    "D": {
+      "pattern": "claw present",
+      "n": 3,
+      "kill": "DISCONNECT support",
+      "proof": "Untouched claw9 has W=104>52; disconnect ban.",
+      "status": "ESTABLISHED"
+    },
+    "E": {
+      "pattern": "isolate present",
+      "n": 4,
+      "kill": "DISCONNECT support / slack",
+      "proof": "Isolate is a 0-edge component with W=88; disconnect/slack ban in min CE.",
+      "status": "ESTABLISHED"
+    },
+    "F": {
+      "pattern": "\u22657 pure singletons",
+      "n": 3,
+      "kill": "Hall/F7",
+      "proof": "\u22657 residual triples; three centers / nine AP-edges. Partition into Hall SDR blocks or F7 (5 edges,7 verts,linear,deg (3,2^6)). F7 unrealizable under MidInj; Hall \u21d2 \u03b4<3.",
+      "status": "ESTABLISHED"
+    }
+  },
+  "promotion": {
+    "claim": "No min weighted CE admits a maximal co-AP independent set of size in {1,2,3}, conditional on residual-type completeness of atomic signatures A\u2013F in the t=3 band (after Profile C correction).",
+    "t_in_1_2": "ESTABLISHED (XXI Ass3/Ass5 prior)",
+    "t_eq_3_atomic": "ESTABLISHED\u2014CONDITIONAL after corrected A\u2013F",
+    "universal_53": "NOT claimed",
+    "status": "ESTABLISHED\u2014CONDITIONAL"
+  },
+  "F7_rule": "5 edges, 7 verts, linear, deg (3,2\u00d76) only"
+}

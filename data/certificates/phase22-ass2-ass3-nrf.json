@@ -1,0 +1,86 @@
+{
+  "phase": 22,
+  "ass2": {
+    "formula_tau": "\u03c4(H)=min_C [|C|+t\u2212g(C)] (C transverses R)",
+    "formula_k": "k=max_C [g(C)\u2212(|C|\u2212\u03c4(R))]",
+    "arbitrary_t": true,
+    "proof_tau_ge": "\u2265 direction. Let C \u2286 V(R) be any transversal of R, and let Rec(C)={v\u2208T : C meets every attachment pair of v}, g=|Rec(C)|. Then U := C \u222a (T \\ Rec(C)) meets every residual edge (via C) and every star edge {v,a,b}: if v\u2208Rec(C) then C hits {a,b}; else v\u2208U. Hence \u03c4(H) \u2264 |U| = |C| + t \u2212 g. Taking min over C yields \u03c4(H) \u2264 min_C [|C|+t\u2212g(C)].",
+    "proof_tau_le": "\u2264 direction. Let U be a min transversal of H. Set C := U \u2229 V(R) and T_U := U \u2229 T. Every residual edge is disjoint from T, so C transverses R and |C| \u2265 \u03c4(R). For each v\u2208T\\T_U, every star edge {v,a,b} must meet U in {a,b} \u2286 C, so C meets every attachment pair of v, i.e. v\u2208Rec(C). Thus g(C) \u2265 t \u2212 |T_U| = t \u2212 (|U|\u2212|C|), rearranging |U| \u2265 |C| + t \u2212 g(C). Therefore \u03c4(H)=|U| \u2265 min_C [|C|+t\u2212g(C)]. Combined with \u2265, equality.",
+    "proof_k": "k := t \u2212 (\u03c4(H) \u2212 \u03c4(R)). Substitute \u03c4(H)=min_C [|C|+t\u2212g(C)]: k = t \u2212 (min_C [|C|+t\u2212g(C)] \u2212 \u03c4(R)) = max_C [g(C) \u2212 (|C|\u2212\u03c4(R))]. Term |C|\u2212\u03c4(R) is the excess of C over a min residual transversal; g(C) is simultaneous recovery count.",
+    "individual_vs_simultaneous": {
+      "individual": "Center v is individually recoverable if \u2203 transversal C of R with |C|=\u03c4(R) and g_{focus v}(C)=1 (equivalently: no min transversal of R hits all three attachment pairs \u2014 Ass2 obstruction of XXI). Individual recoverability of every v does NOT imply k\u22651 pack-level.",
+      "simultaneous": "Pack-level k counts how many centers can be dropped together for a single C. NRF mechanisms lower-bound simultaneous g on one C."
+    },
+    "W_identity": "W=53t\u2212D\u2212300k; W+300k\u226553t \u21d4 D\u22640",
+    "status": "ESTABLISHED"
+  },
+  "ass3": {
+    "hypotheses": [
+      "singleton-only residual",
+      "no isolates",
+      "\u0394(H)\u22643",
+      "T pairwise non-coterminal",
+      "MidInj",
+      "GOOD centers: \u22642 T-endpoints per residual triple"
+    ],
+    "flow_network": {
+      "S_to_center_cap": 3,
+      "center_to_endpoint_cap": 1,
+      "endpoint_to_triple_cap": 1,
+      "triple_to_sink_cap": 2,
+      "target_value": "3g",
+      "proof": "Network N: source\u2192GOOD centers with cap 3; each center\u2192its residual attachment endpoints with cap 1; each endpoint\u2192its residual triple with cap 1; each triple\u2192sink with cap 2. A feasible flow of value 3g is a fractional selection of 3 endpoints per center obeying the GOOD triple cap. By total unimodularity / integral max-flow on this capacitated digraph (or by standard bipartite b-matching reduction on the center\u2013triple incidence with pair constraints), an integral max-flow of value 3g exists whenever the fractional packing does, yielding the assignment A(c)."
+    },
+    "conflict_graph": {
+      "Delta_le": 6,
+      "chi_le": 7,
+      "proof": "Let \u0393 have vertex-set = GOOD centers. After an integral flow assignment, each GOOD center c receives three assigned residual vertices A(c), with at most two assigned vertices in any residual triple. Place an edge in \u0393 when A(c) and A(c') meet a common residual triple. The three triples meeting A(c) contain at most six vertices outside A(c); each is assigned to at most one other center, so deg_\u0393(c)\u22646. Thus \u0394(\u0393)\u22646, hence \u03c7(\u0393)\u22647."
+    },
+    "NRF1": {
+      "statement": "\u03c4(H) \u2264 s + t \u2212 \u2308g/7\u2309",
+      "k_lb": "k \u2265 \u2308g/7\u2309",
+      "proof": "Take a largest color class Rec in a proper \u03c7(\u0393)-coloring; |Rec|\u2265\u2308g/7\u2309. Let C0=\u22c3_{c\u2208Rec} A(c). Extend C0 to a transversal C of R by adding one vertex from each residual triple disjoint from C0. Then |C|=s (singleton residual) and g(C)\u2265|Rec|\u2265\u2308g/7\u2309. By Ass2, \u03c4(H)\u2264|C|+t\u2212g(C)\u2264s+t\u2212\u2308g/7\u2309, so k\u2265\u2308g/7\u2309."
+    },
+    "checks": [
+      {
+        "s": 8,
+        "t": 3,
+        "g": 3,
+        "tau_ub": 10,
+        "k_lb": 1
+      },
+      {
+        "s": 15,
+        "t": 7,
+        "g": 7,
+        "tau_ub": 21,
+        "k_lb": 1
+      },
+      {
+        "s": 20,
+        "t": 14,
+        "g": 14,
+        "tau_ub": 32,
+        "k_lb": 2
+      },
+      {
+        "s": 10,
+        "t": 5,
+        "g": 4,
+        "tau_ub": 14,
+        "k_lb": 1
+      }
+    ],
+    "status": "ESTABLISHED"
+  },
+  "ass3_audit": {
+    "singleton_residual": "used critically for |C|=s extension",
+    "GOOD_definition": "\u22642 endpoints per residual triple (global T-stubs on that triple)",
+    "BAD_excluded": "NRF1 applies to the GOOD subset g\u2264t; BAD handled in Ass4/Ass5",
+    "flow_integrality": "ESTABLISHED via capacitated network with integer caps; standard integral-flow theorem",
+    "conflict_Delta": "ESTABLISHED \u22646 under assignment+GOOD",
+    "coloring": "\u03c7\u2264\u0394+1=7 (greedy); Brooks not required",
+    "Ass2_bridge": "ESTABLISHED (Ass2)",
+    "status": "ESTABLISHED (principal NRF1)"
+  }
+}

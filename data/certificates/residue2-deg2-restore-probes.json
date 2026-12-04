@@ -1,0 +1,30 @@
+{
+  "title": "residue-2 deg-2 delete-5 restore probes (linear 3-graphs)",
+  "created_utc": "2026-12-02T11:00:34Z",
+  "scope": "Abstract linear 3-uniform hypergraphs with n=11, max 4 edges, fixed leaf edge {0,1,2}, deg(1)=2. Not restricted to AP-hypergraphs; used to refute blanket restore justifications.",
+  "params": {
+    "n": 11,
+    "max_edges": 4,
+    "leaf": 0,
+    "partner_y": 1,
+    "partner_z": 2
+  },
+  "counts": {
+    "deg2_instances": 39816,
+    "restore_xy_ok": 39816,
+    "restore_xyz_fail": 39816,
+    "restore_xya_ok": 29736,
+    "restore_xab_ok": 19656,
+    "choice_ab_ok": 39816,
+    "restore_xya_fail": 10080,
+    "restore_xab_fail": 20160,
+    "leaf_edge_blocks_simultaneous_xyz_restore": true
+  },
+  "verdicts": {
+    "restore_xy_after_delete_xyzab": "holds on all enumerated deg-2 instances (combinatorial clearing of both y-edges)",
+    "restore_xyz_simultaneous": "REFUTED \u2014 {x,y,z} is an edge, so S\u222a{x,y,z} never independent",
+    "restore_xya_blanket": "REFUTED \u2014 failures observed",
+    "restore_xab_blanket": "REFUTED \u2014 failures observed",
+    "choice_restore_third_from_ab": "REFUTED as blanket \u2014 failures observed (some graphs work; not forced)"
+  }
+}

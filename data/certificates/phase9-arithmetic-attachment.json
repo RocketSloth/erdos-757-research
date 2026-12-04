@@ -1,0 +1,201 @@
+{
+  "checks": {
+    "M1_implied_by_weak_Sidon": true,
+    "affine_normalization_roleM": true,
+    "mutual_exclusion_45": true,
+    "ns_grid_checked_45_sets": 1038,
+    "ns_mismatch": {
+      "M": 0,
+      "Ry": 0,
+      "Rz": 0
+    },
+    "ns_positive": {
+      "M": 104,
+      "Ry": 78,
+      "Rz": 78
+    },
+    "roleM_unit_interval_mismatches": 0,
+    "roleM_unit_interval_positives": 75,
+    "trichotomy_failures": 0,
+    "trichotomy_pairs": 342
+  },
+  "summary": {
+    "failure_messages": [],
+    "failures": 0,
+    "status": "PASS"
+  },
+  "witnesses": {
+    "four_term_AP": {
+      "distinct_positive_diffs": 3,
+      "points": [
+        "-2",
+        "0",
+        "2",
+        "4"
+      ]
+    },
+    "positives": {
+      "M": {
+        "A": [
+          "-10",
+          "-7",
+          "0",
+          "2"
+        ],
+        "Ap": [
+          "-10",
+          "-7",
+          "0",
+          "1",
+          "2"
+        ],
+        "edges": [
+          [
+            "0",
+            "1",
+            "2"
+          ]
+        ],
+        "emp": true,
+        "pred": true,
+        "x": "1"
+      },
+      "Ry": {
+        "A": [
+          "-10",
+          "-9",
+          "0",
+          "2"
+        ],
+        "Ap": [
+          "-10",
+          "-9",
+          "-2",
+          "0",
+          "2"
+        ],
+        "edges": [
+          [
+            "-2",
+            "0",
+            "2"
+          ]
+        ],
+        "emp": true,
+        "pred": true,
+        "x": "-2"
+      },
+      "Rz": {
+        "A": [
+          "-10",
+          "0",
+          "2",
+          "5"
+        ],
+        "Ap": [
+          "-10",
+          "0",
+          "2",
+          "4",
+          "5"
+        ],
+        "edges": [
+          [
+            "0",
+            "2",
+            "4"
+          ]
+        ],
+        "emp": true,
+        "pred": true,
+        "x": "4"
+      }
+    },
+    "roleM_WS_vs_deg1": {
+      "A": [
+        "-12",
+        "-11",
+        "0",
+        "2"
+      ],
+      "A_is_45": true,
+      "Ap_is_45": false,
+      "Lin": true,
+      "M2": true,
+      "WS_ext": false,
+      "collision": [
+        "-11",
+        "-10"
+      ]
+    },
+    "roleM_deg1_vs_45": {
+      "A": [
+        "-11",
+        "-5",
+        "0",
+        "2"
+      ],
+      "A_is_45": true,
+      "Ap_is_45": true,
+      "Lin": true,
+      "M2": false,
+      "WS_ext": true,
+      "deg": 2,
+      "role": "M",
+      "x": "1"
+    },
+    "roleM_linearity": {
+      "A": [
+        "-1",
+        "0",
+        "1",
+        "4"
+      ],
+      "A_is_45": true,
+      "emp": false,
+      "pred": false,
+      "reason": "contains Ry=-1; old edge {-1,0,1} shares {0,1} with midpoint leaf"
+    },
+    "roleRy_MidInj_implies_WS": {
+      "A": [
+        "-3",
+        "0",
+        "2",
+        "3"
+      ],
+      "A_is_45": true,
+      "Ap_weak_sidon": false,
+      "blocker_edge_mid_y": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "sum_collision": "(-2)+2 = (-3)+3 = 0"
+    },
+    "roleRy_deg1_vs_45": {
+      "A": [
+        "0",
+        "2",
+        "3",
+        "8"
+      ],
+      "A_is_45": true,
+      "Ap_is_45": true,
+      "deg": 2,
+      "edges_through_x": [
+        [
+          "-2",
+          "0",
+          "2"
+        ],
+        [
+          "-2",
+          "3",
+          "8"
+        ]
+      ],
+      "pred": false,
+      "x": "-2"
+    }
+  }
+}

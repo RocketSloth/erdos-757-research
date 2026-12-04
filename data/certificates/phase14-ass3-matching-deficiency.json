@@ -1,0 +1,165 @@
+{
+  "OL_46_47": "INCOMPLETE (preserved)",
+  "assignment": "Phase XIV Ass3",
+  "claims": {
+    "MD.10_finishes_OL46": {
+      "claim": "Matching deficiency finishes OL-46/47 / full deg-1 ban / strict 5/9",
+      "status": "not claimed"
+    },
+    "MD.11_literature_novelty": {
+      "claim": "Deep novelty beyond Tutte\u2013Berge + MidInj packaging",
+      "note": "Do not assert first discovery; Tutte\u2013Berge classical; MidInj cap from Ma\u2013Tang / Phase XI",
+      "status": "INCOMPLETE"
+    },
+    "MD.1_component_midpoint_cap": {
+      "claim": "For realizable MidInj H, every edge-containing component of H-U has n_i-m_i >= 2",
+      "note": "Geometric min/max under injective realization; equivalently hereditary weak Sidon m(H[V_i]) <= n_i-2",
+      "status": "ESTABLISHED"
+    },
+    "MD.2_line_graph_components": {
+      "claim": "Components of G-U = L(H-U) biject with edge-containing components of H-U",
+      "note": "Standard for uniform hypergraphs; isolates of H-U absent from G",
+      "status": "ESTABLISHED"
+    },
+    "MD.3_two_c_budget": {
+      "claim": "2c(G-U) <= p+|U|",
+      "note": "sum (n_i-m_i) = p+|U| >= 2c + n_iso",
+      "status": "ESTABLISHED"
+    },
+    "MD.4_tutte_odd_bound": {
+      "claim": "odd(G-U)-|U| <= floor(p/2)",
+      "note": "odd <= c <= floor((p+|U|)/2) => odd-|U| <= floor((p-|U|)/2) <= floor(p/2)",
+      "status": "ESTABLISHED"
+    },
+    "MD.5_deficiency": {
+      "claim": "def(G)=m-2\u03bd(G) <= floor(p/2) for realizable MidInj AP-hypergraphs",
+      "note": "Tutte\u2013Berge + MD.4",
+      "status": "ESTABLISHED"
+    },
+    "MD.6_p2_parity": {
+      "claim": "p=2 => perfect matching in G if m even; deficiency 1 if m odd",
+      "note": "def <= 1 and def \u2261 m (mod 2)",
+      "status": "ESTABLISHED"
+    },
+    "MD.7_p2_no_cut_split": {
+      "claim": "p=2 => deleting one conflict cannot split G into two nonempty components",
+      "note": "2c <= p+1 = 3 => c <= 1",
+      "status": "ESTABLISHED"
+    },
+    "MD.8_isolates": {
+      "claim": "Isolated original vertices are absent from G and only help the budget",
+      "status": "ESTABLISHED"
+    },
+    "MD.9_abstract_without_realization": {
+      "claim": "Injective \u03bc alone (no realization) => component bound / deficiency",
+      "note": "Fano MidInj: p=0, n-m component bound fails, deficiency 1 > 0",
+      "status": "REFUTED"
+    }
+  },
+  "fano_abstract_counterexample_to_bare_MidInj": {
+    "component_bound_holds": false,
+    "component_n_minus_m": [
+      0
+    ],
+    "def_le_bound": false,
+    "deficiency": 1,
+    "floor_p_over_2": 0,
+    "m": 7,
+    "mids": [
+      0,
+      3,
+      5,
+      1,
+      4,
+      6,
+      2
+    ],
+    "n": 7,
+    "name": "Fano_abstract_MidInj",
+    "note": "Abstract MidInj with p=0; component bound n_i-m_i>=2 fails; deficiency 1 > floor(0/2).",
+    "nu": 3,
+    "p": 0
+  },
+  "independence": "no OPL / Erdos-757-Research checkout; exact integers only",
+  "named_instances": [
+    {
+      "cut_split": false,
+      "def_le_bound": true,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "is_45": true,
+      "ledger_fail": 0,
+      "m": 12,
+      "n": 14,
+      "name": "A_base",
+      "nu": 6,
+      "odd_bound_fail": 0,
+      "p": 2,
+      "parity_ok": true,
+      "tb_equals_def": true,
+      "tutte_berge": 0,
+      "weak_sidon": true
+    },
+    {
+      "cut_split": false,
+      "def_le_bound": true,
+      "deficiency": 1,
+      "floor_p_over_2": 1,
+      "is_45": true,
+      "ledger_fail": 0,
+      "m": 9,
+      "n": 11,
+      "name": "O",
+      "nu": 4,
+      "odd_bound_fail": 0,
+      "p": 2,
+      "parity_ok": true,
+      "tb_equals_def": true,
+      "tutte_berge": 1,
+      "weak_sidon": true
+    },
+    {
+      "cut_split": false,
+      "def_le_bound": true,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "is_45": true,
+      "ledger_fail": 0,
+      "m": 4,
+      "n": 6,
+      "name": "Pasch",
+      "nu": 2,
+      "odd_bound_fail": 0,
+      "p": 2,
+      "parity_ok": true,
+      "tb_equals_def": true,
+      "tutte_berge": 0,
+      "weak_sidon": true
+    },
+    {
+      "cut_split": false,
+      "def_le_bound": true,
+      "deficiency": 0,
+      "floor_p_over_2": 1,
+      "is_45": true,
+      "ledger_fail": 0,
+      "m": 2,
+      "n": 5,
+      "name": "SMALL",
+      "nu": 1,
+      "odd_bound_fail": 0,
+      "p": 3,
+      "parity_ok": true,
+      "tb_equals_def": true,
+      "tutte_berge": 0,
+      "weak_sidon": true
+    }
+  ],
+  "random_45_sample": {
+    "count": 156,
+    "counterexamples": 0,
+    "max_n": 11,
+    "seed": 0
+  },
+  "title": "Anchor-controlled matching deficiency of G=L(H)"
+}

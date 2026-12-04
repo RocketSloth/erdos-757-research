@@ -1,0 +1,207 @@
+{
+  "phase": 13,
+  "ass": "3-4",
+  "title": "combined potential P(X,q) + high-degree pruning |B|/11",
+  "independence": "no OPL checkout; exact Fraction arithmetic",
+  "preserved": [
+    "OL-46",
+    "OL-47"
+  ],
+  "checks": [
+    {
+      "id": "U.threshold",
+      "status": "ESTABLISHED",
+      "9001/17000-9/17": "1/17000",
+      "17/(3*17000)": "1/3000"
+    },
+    {
+      "id": "U.asymp_need",
+      "status": "ESTABLISHED",
+      "need": "P/n > 1/3000",
+      "note": "ignoring o(1) terms; uniform strict >9001/17000 needs P/n \u2265 1/3000+\u03b5"
+    },
+    {
+      "id": "U.finite_threshold",
+      "status": "ESTABLISHED",
+      "rows": [
+        {
+          "n": 14,
+          "min_P_for_ge_9001/17000": 1
+        },
+        {
+          "n": 20,
+          "min_P_for_ge_9001/17000": 1
+        },
+        {
+          "n": 29,
+          "min_P_for_ge_9001/17000": 1
+        },
+        {
+          "n": 100,
+          "min_P_for_ge_9001/17000": 1
+        },
+        {
+          "n": 3000,
+          "min_P_for_ge_9001/17000": 1
+        },
+        {
+          "n": 3001,
+          "min_P_for_ge_9001/17000": 2
+        },
+        {
+          "n": 6000,
+          "min_P_for_ge_9001/17000": 2
+        }
+      ]
+    },
+    {
+      "id": "C.potential_identity",
+      "status": "ESTABLISHED",
+      "formula": "\u03b1 \u2265 [9n + 3(p + e_del - 4t + q)]/17"
+    },
+    {
+      "id": "H.factor11",
+      "status": "ESTABLISHED",
+      "sharp_at_d": 5,
+      "uniform_improve_below_11": false
+    },
+    {
+      "id": "H.cutoff_factors",
+      "status": "ESTABLISHED",
+      "cutoffs": {
+        "5": {
+          "sharp_ratio": "11",
+          "ceil_int_factor": 11,
+          "open_nbhd_ratio_at_D": "10"
+        },
+        "6": {
+          "sharp_ratio": "13/2",
+          "ceil_int_factor": 7,
+          "open_nbhd_ratio_at_D": "6"
+        },
+        "7": {
+          "sharp_ratio": "5",
+          "ceil_int_factor": 5,
+          "open_nbhd_ratio_at_D": "14/3"
+        },
+        "8": {
+          "sharp_ratio": "17/4",
+          "ceil_int_factor": 5,
+          "open_nbhd_ratio_at_D": "4"
+        },
+        "9": {
+          "sharp_ratio": "19/5",
+          "ceil_int_factor": 4,
+          "open_nbhd_ratio_at_D": "18/5"
+        },
+        "10": {
+          "sharp_ratio": "7/2",
+          "ceil_int_factor": 4,
+          "open_nbhd_ratio_at_D": "10/3"
+        },
+        "11": {
+          "sharp_ratio": "23/7",
+          "ceil_int_factor": 4,
+          "open_nbhd_ratio_at_D": "22/7"
+        }
+      }
+    },
+    {
+      "id": "H.open_nbhd_factor10",
+      "status": "ESTABLISHED",
+      "note": "If B \u2286 \u222a open N(v_i), charge \u03a3 2d_i and factor 10 at d\u22655"
+    },
+    {
+      "id": "H.examples_no_high_deg",
+      "status": "ESTABLISHED",
+      "examples": {
+        "A_base": {
+          "n": 14,
+          "m": 12,
+          "p": 2,
+          "degrees": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          "deg_ge_5": [],
+          "P_lower_from_p_only": 2,
+          "P_over_n": "1/7"
+        },
+        "O": {
+          "n": 11,
+          "m": 9,
+          "p": 2,
+          "degrees": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          "deg_ge_5": [],
+          "P_lower_from_p_only": 2,
+          "P_over_n": "2/11"
+        },
+        "Pasch": {
+          "n": 6,
+          "m": 4,
+          "p": 2,
+          "degrees": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "deg_ge_5": [],
+          "P_lower_from_p_only": 2,
+          "P_over_n": "1/3"
+        }
+      },
+      "note": "High-degree prune vacuous on A_base, O, Pasch"
+    },
+    {
+      "id": "H.saturated_CE_vacuous",
+      "status": "ESTABLISHED",
+      "note": "Phase XII: saturated min CE \u21d2 \u0394\u22644 \u21d2 no d\u22655 \u21d2 |B|/11 charge from high-deg prune is 0"
+    },
+    {
+      "id": "U.universal_Pn_refuted_for_p_only",
+      "status": "REFUTED",
+      "counterexample_class": "midpoint-saturated p=2, q=0, no high-deg credit",
+      "n": 6001,
+      "P": 2,
+      "P/n": "2/6001"
+    }
+  ],
+  "verdicts": {
+    "C.1_potential_inequality": "ESTABLISHED",
+    "C.2_threshold_Pn": "ESTABLISHED",
+    "C.3_universal_Pn_gt_1_3000": "REFUTED",
+    "H.1_charge_1_plus_2d_le_11_d_minus_4": "ESTABLISHED",
+    "H.2_factor_11_optimal_for_d_ge_5_closed_nbhd": "ESTABLISHED",
+    "H.3_improve_for_d_ge_6_to_13_over_2": "ESTABLISHED",
+    "H.4_prune_implies_alpha_bound": "CONDITIONAL",
+    "H.5_universal_constant_from_prune": "INCOMPLETE",
+    "X.OL46_47": "PRESERVED"
+  }
+}

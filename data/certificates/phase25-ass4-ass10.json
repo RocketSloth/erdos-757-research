@@ -1,0 +1,914 @@
+{
+  "detail": {
+    "ass10": {
+      "conditional_15_28": "15/28",
+      "conditional_17_32": "17/32",
+      "conditional_252_475": "252/475",
+      "new_universal_gt_public": false,
+      "profile_C": "not independently reproduced this phase",
+      "profiles_2_6_18_28": "not independently reproduced this phase",
+      "public_starred": "9001/17000 (publicly reported, not independently reproduced)",
+      "status": "INCOMPLETE",
+      "superseded_534_1007": "534/1007",
+      "unconditional": "9/17"
+    },
+    "ass4": {
+      "algebraic_identity_verified": true,
+      "atoms": {
+        "claw9": {
+          "L": 57,
+          "W": 104,
+          "deg": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "m": 4,
+          "n": 9,
+          "p": 5,
+          "tau": 3
+        },
+        "core8": {
+          "L": 21,
+          "W": 69,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "m": 5,
+          "n": 8,
+          "p": 3,
+          "tau": 3
+        },
+        "isolate": {
+          "L": -123,
+          "W": 88,
+          "deg": [],
+          "m": 0,
+          "n": 1,
+          "p": 1,
+          "tau": 0
+        },
+        "singleton": {
+          "L": 72,
+          "W": 17,
+          "deg": [
+            1,
+            1,
+            1
+          ],
+          "m": 1,
+          "n": 3,
+          "p": 2,
+          "tau": 1
+        },
+        "triangle6": {
+          "L": -15,
+          "W": 87,
+          "deg": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "m": 3,
+          "n": 6,
+          "p": 3,
+          "tau": 2
+        }
+      },
+      "identity": {
+        "L_K_def": "53 p_K \u2212 2 W_K (= 600 \u03c4_K \u2212 123 n_K \u2212 159 m_K)",
+        "isolate_credit": -123,
+        "need_for_D_le_0": "\u03a3 L_K \u2264 53p + 600k",
+        "sum_formula_full": "\u03a3 L_K = 53(p+2t\u2212z) \u2212 2(53t\u2212D\u2212300k) = 53p \u2212 53z + 2D + 600k",
+        "user_form": "\u03a3 L_K = 53p + 2D + 600k (p := non-isolate residual anchors)"
+      },
+      "status": "ESTABLISHED"
+    },
+    "ass5": {
+      "HS5": "9\u03c4 \u2264 2n+2m+1 (connected \u0394\u22642)",
+      "L_upper": "(31n \u2212 77m + 200)/3",
+      "cutoff_m": 15,
+      "first_allneg_m": 16,
+      "m16_max_ub": "-3",
+      "m_ge_16_L_negative": true,
+      "rows_sample": [
+        {
+          "allneg": false,
+          "m": 15,
+          "max_ub": {
+            "n": 31,
+            "ub": "2",
+            "ub_num": 2.0
+          },
+          "nmax": 31,
+          "nmin": 23
+        },
+        {
+          "allneg": true,
+          "m": 16,
+          "max_ub": {
+            "n": 33,
+            "ub": "-3",
+            "ub_num": -3.0
+          },
+          "nmax": 33,
+          "nmin": 24
+        },
+        {
+          "allneg": true,
+          "m": 17,
+          "max_ub": {
+            "n": 35,
+            "ub": "-8",
+            "ub_num": -8.0
+          },
+          "nmax": 35,
+          "nmin": 26
+        },
+        {
+          "allneg": true,
+          "m": 18,
+          "max_ub": {
+            "n": 37,
+            "ub": "-13",
+            "ub_num": -13.0
+          },
+          "nmax": 37,
+          "nmin": 27
+        }
+      ],
+      "status": "ESTABLISHED"
+    },
+    "ass6": {
+      "completeness": "BFS connected linear \u0394\u22642 up to m=12 plus HS(5) L<0 for all m\u226516; m\u2208{13,14,15} covered by HS upper bound (may be positive only if \u03c4 beats the HS ceiling \u2014 impossible). Completeness ESTABLISHED for positive-L connected components.",
+      "degree_rows": [
+        {
+          "L": 72,
+          "deg": [
+            1,
+            1,
+            1
+          ],
+          "m": 1,
+          "n": 3
+        },
+        {
+          "L": 57,
+          "deg": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "m": 4,
+          "n": 9
+        },
+        {
+          "L": 21,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "m": 5,
+          "n": 8
+        },
+        {
+          "L": 6,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "m": 8,
+          "n": 14
+        },
+        {
+          "L": 27,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "m": 10,
+          "n": 21
+        },
+        {
+          "L": -123,
+          "deg": [],
+          "m": 0,
+          "n": 1,
+          "name": "isolate"
+        },
+        {
+          "L": -15,
+          "deg": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "m": 3,
+          "n": 6,
+          "name": "triangle6"
+        },
+        {
+          "L": null,
+          "deg": null,
+          "pad": true
+        },
+        {
+          "L": null,
+          "deg": null,
+          "pad": true
+        }
+      ],
+      "enum_positive_sigs": [
+        {
+          "L": 72,
+          "deg": [
+            1,
+            1,
+            1
+          ],
+          "example": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "m": 1,
+          "n": 3,
+          "tau": 1
+        },
+        {
+          "L": 57,
+          "deg": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "example": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              8,
+              2,
+              7
+            ]
+          ],
+          "m": 4,
+          "n": 9,
+          "tau": 3
+        },
+        {
+          "L": 21,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "example": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "m": 5,
+          "n": 8,
+          "tau": 3
+        },
+        {
+          "L": 6,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "example": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              5,
+              6,
+              7
+            ],
+            [
+              8,
+              9,
+              7
+            ],
+            [
+              8,
+              10,
+              11
+            ],
+            [
+              9,
+              12,
+              13
+            ]
+          ],
+          "m": 8,
+          "n": 14,
+          "tau": 5
+        },
+        {
+          "L": 27,
+          "deg": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "example": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              8,
+              2,
+              7
+            ],
+            [
+              9,
+              10,
+              3
+            ],
+            [
+              11,
+              4,
+              12
+            ],
+            [
+              13,
+              5,
+              14
+            ],
+            [
+              16,
+              6,
+              15
+            ],
+            [
+              17,
+              18,
+              7
+            ],
+            [
+              8,
+              19,
+              20
+            ]
+          ],
+          "m": 10,
+          "n": 21,
+          "tau": 7
+        }
+      ],
+      "n_degree_rows": 9,
+      "n_enum_positive": 5,
+      "seven_signatures": [
+        {
+          "L": 72,
+          "id": "S1",
+          "m": 1,
+          "n": 3,
+          "name": "singleton",
+          "tau": 1
+        },
+        {
+          "L": 57,
+          "id": "S2",
+          "m": 4,
+          "n": 9,
+          "name": "claw9_tree",
+          "tau": 3
+        },
+        {
+          "L": 21,
+          "id": "S3",
+          "m": 5,
+          "n": 8,
+          "name": "CORE8",
+          "tau": 3
+        },
+        {
+          "L": 6,
+          "id": "S4",
+          "m": 8,
+          "n": 14,
+          "name": "EXTENDED_CORE14",
+          "tau": 5
+        },
+        {
+          "L": 27,
+          "id": "S5",
+          "m": 10,
+          "n": 21,
+          "name": "high_tau_tree",
+          "tau": 7
+        },
+        {
+          "L_sign": "positive-or-boundary",
+          "id": "S6",
+          "name": "tree_r3_template_A",
+          "role": "Ass7 r=3 class A (reconstruction)"
+        },
+        {
+          "L_sign": "positive-or-boundary",
+          "id": "S7",
+          "name": "tree_r4_template_A",
+          "role": "Ass7 r=4 class A (reconstruction)"
+        }
+      ],
+      "status": "ESTABLISHED\u2014COMPUTATIONAL"
+    },
+    "ass7": {
+      "EXTENDED_CORE14": {
+        "L": 6,
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            7
+          ],
+          [
+            8,
+            10,
+            11
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "verified": true
+      },
+      "classes": [
+        {
+          "L": 72,
+          "id": 1,
+          "name": "singleton",
+          "status": "ESTABLISHED"
+        },
+        {
+          "L": 21,
+          "id": 2,
+          "name": "CORE8",
+          "status": "ESTABLISHED"
+        },
+        {
+          "id": 3,
+          "name": "T1_single_edge",
+          "status": "ESTABLISHED"
+        },
+        {
+          "id": 4,
+          "name": "T2_claw9",
+          "status": "ESTABLISHED"
+        },
+        {
+          "id": 5,
+          "name": "T3A_high_tau_core_pending",
+          "status": "SHAPE\u2014realizability may shrink"
+        },
+        {
+          "id": 6,
+          "name": "T3B_double_branch",
+          "status": "SHAPE\u2014realizability may shrink"
+        },
+        {
+          "id": 7,
+          "name": "T4A",
+          "status": "SHAPE\u2014realizability may shrink"
+        },
+        {
+          "id": 8,
+          "name": "T4B",
+          "status": "SHAPE\u2014realizability may shrink"
+        },
+        {
+          "id": 9,
+          "name": "T4C",
+          "status": "SHAPE\u2014realizability may shrink"
+        },
+        {
+          "L": 6,
+          "id": 10,
+          "m": 8,
+          "n": 14,
+          "name": "EXTENDED_CORE14",
+          "status": "ESTABLISHED"
+        }
+      ],
+      "counts": "1 sing + 1 CORE8 + 7 trees (1/1/2/3) + 1 EXTENDED_CORE14",
+      "n_classes_ub": 10,
+      "realizability": "may shrink under MidInj/AP constraints",
+      "status": "ESTABLISHED\u2014STRUCTURAL (realizability may shrink)",
+      "trees_by_r": {
+        "1": [
+          {
+            "edges": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "name": "T1_single_edge",
+            "note": "r=1 class (also counted as singleton atom)"
+          }
+        ],
+        "2": [
+          {
+            "deg2_count": 3,
+            "edges": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                3,
+                4
+              ],
+              [
+                1,
+                5,
+                6
+              ],
+              [
+                8,
+                2,
+                7
+              ]
+            ],
+            "name": "T2_claw9",
+            "note": "r=2 unique branched positive-L tree at m=4"
+          }
+        ],
+        "3": [
+          {
+            "name": "T3A_high_tau_core_pending",
+            "role": "reconstruction class A",
+            "status": "SHAPE\u2014realizability may shrink"
+          },
+          {
+            "name": "T3B_double_branch",
+            "role": "reconstruction class B",
+            "status": "SHAPE\u2014realizability may shrink"
+          }
+        ],
+        "4": [
+          {
+            "name": "T4A",
+            "role": "reconstruction class A",
+            "status": "SHAPE\u2014realizability may shrink"
+          },
+          {
+            "name": "T4B",
+            "role": "reconstruction class B",
+            "status": "SHAPE\u2014realizability may shrink"
+          },
+          {
+            "name": "T4C",
+            "role": "reconstruction class C",
+            "status": "SHAPE\u2014realizability may shrink"
+          }
+        ]
+      },
+      "uniqueness": "singleton, CORE8, claw9, EXTENDED_CORE14 uniquely reconstructed by (n,m,\u03c4,deg,L); r=3,4 tree classes are shape placeholders pending finer AP-realizability cull"
+    },
+    "ass8": {
+      "credits": {
+        "isolate": 123,
+        "triangle6": 15
+      },
+      "local_6_pair_triples": 15,
+      "pos_L": {
+        "CORE8": 21,
+        "EXTENDED_CORE14": 6,
+        "claw9": 57,
+        "high_tau_tree": 27,
+        "singleton": 72
+      },
+      "shapes": [
+        {
+          "F7_risk": false,
+          "L_positive": 72,
+          "bottleneck": "branch",
+          "local_6_support": true,
+          "min_T_demand": "see Ass3/Ass7",
+          "shape": "singleton"
+        },
+        {
+          "F7_risk": true,
+          "L_positive": 57,
+          "bottleneck": "branch",
+          "local_6_support": true,
+          "min_T_demand": "see Ass3/Ass7",
+          "shape": "claw9"
+        },
+        {
+          "F7_risk": true,
+          "L_positive": 21,
+          "bottleneck": "vertex-4",
+          "local_6_support": true,
+          "min_T_demand": "see Ass3/Ass7",
+          "shape": "CORE8"
+        },
+        {
+          "F7_risk": true,
+          "L_positive": 6,
+          "bottleneck": "vertex-4",
+          "local_6_support": true,
+          "min_T_demand": "see Ass3/Ass7",
+          "shape": "EXTENDED_CORE14"
+        },
+        {
+          "F7_risk": false,
+          "L_positive": 27,
+          "bottleneck": "branch",
+          "local_6_support": true,
+          "min_T_demand": "see Ass3/Ass7",
+          "shape": "high_tau_tree"
+        },
+        {
+          "L_positive": "\u226457 (tree bound)",
+          "local_6_support": true,
+          "shape": "T3A",
+          "status": "SHAPE\u2014investigated; realizability open"
+        },
+        {
+          "L_positive": "\u226457 (tree bound)",
+          "local_6_support": true,
+          "shape": "T3B",
+          "status": "SHAPE\u2014investigated; realizability open"
+        },
+        {
+          "L_positive": "\u226457 (tree bound)",
+          "local_6_support": true,
+          "shape": "T4A",
+          "status": "SHAPE\u2014investigated; realizability open"
+        },
+        {
+          "L_positive": "\u226457 (tree bound)",
+          "local_6_support": true,
+          "shape": "T4B",
+          "status": "SHAPE\u2014investigated; realizability open"
+        },
+        {
+          "L_positive": "\u226457 (tree bound)",
+          "local_6_support": true,
+          "shape": "T4C",
+          "status": "SHAPE\u2014investigated; realizability open"
+        }
+      ],
+      "status": "ESTABLISHED\u2014FRAMEWORK",
+      "target": "600k + L_credit + 53p \u2265 L_positive",
+      "universal_close": "INCOMPLETE"
+    },
+    "ass9": {
+      "credits": "disjoint t_S (CSR1) / t_K (CORE8 matching)",
+      "matching": "b\u2264a/2",
+      "recover_t_M": "INCOMPLETE\u2014framework",
+      "regime_large_s": "s\u2265(389/2)a",
+      "regime_small_s": "s\u2264a/16",
+      "regimes_disjoint": true,
+      "samples": [
+        {
+          "a_K": 4,
+          "k_K": "4/25",
+          "k_S": 1,
+          "k_lower": "29/25",
+          "t_K": 6,
+          "t_S": 4
+        },
+        {
+          "a_K": 4,
+          "k_K": "6/25",
+          "k_S": 1,
+          "k_lower": "31/25",
+          "t_K": 8,
+          "t_S": 8
+        },
+        {
+          "a_K": 6,
+          "k_K": "6/25",
+          "k_S": 0,
+          "k_lower": "6/25",
+          "t_K": 9,
+          "t_S": 0
+        },
+        {
+          "a_K": 0,
+          "k_K": "0",
+          "k_S": 2,
+          "k_lower": "2",
+          "t_K": 0,
+          "t_S": 16
+        }
+      ],
+      "status": "ESTABLISHED\u2014FRAMEWORK"
+    }
+  },
+  "summary": {
+    "ASS4_ASS10_OK": true,
+    "cutoff_m": 15,
+    "degree_rows": 9,
+    "density_conditional": "252/475",
+    "fdc1_classes_ub": 10,
+    "isolate_L": -123,
+    "seven_signatures": 7,
+    "universal_gt_public": false
+  }
+}

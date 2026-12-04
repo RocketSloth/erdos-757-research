@@ -1,0 +1,533 @@
+{
+  "phase": "XIII",
+  "assignment": "Ass8",
+  "date": "2026-12-02",
+  "independence": "no OPL / Erdos-757-Research checkout",
+  "public_form": "17000 \u03c4 \u2264 4009n + 3990m + 983h (linear F7-free 3-uniform, no 3-regular subhypergraph)",
+  "public_source": "Tao optimization constants C_5b / teorth.github.io (OPL26, theorem nine001_le_sSup)",
+  "preserved": [
+    "OL-46",
+    "OL-47"
+  ],
+  "arith": "fractions.Fraction + integer ceil/floor",
+  "checks": [
+    {
+      "id": "R.identities",
+      "status": "ESTABLISHED",
+      "9001/17000-9/17": "1/17000",
+      "m_le_n-2_h0_floor": "(9001n+7980)/17000",
+      "anchor_form": "(9001n+3990p-983h)/17000"
+    },
+    {
+      "id": "R.dominates_classical_h0",
+      "status": "ESTABLISHED",
+      "identity": "5000n+3000m-(4009n+3990m)=990(n-m)+n",
+      "rows": [
+        {
+          "n": 1,
+          "m": 0,
+          "classical1000_minus_RH": 991
+        },
+        {
+          "n": 10,
+          "m": 0,
+          "classical1000_minus_RH": 9910
+        },
+        {
+          "n": 10,
+          "m": 8,
+          "classical1000_minus_RH": 1990
+        },
+        {
+          "n": 14,
+          "m": 12,
+          "classical1000_minus_RH": 1994
+        },
+        {
+          "n": 20,
+          "m": 18,
+          "classical1000_minus_RH": 2000
+        },
+        {
+          "n": 100,
+          "m": 50,
+          "classical1000_minus_RH": 49600
+        },
+        {
+          "n": 100,
+          "m": 98,
+          "classical1000_minus_RH": 2080
+        }
+      ],
+      "note": "For h=0 the public RH RHS is strictly smaller than classical HY\u00d71000 for every n\u22651 and every m; +983h can erase the gap when h is large."
+    },
+    {
+      "id": "R.beat_9001_threshold",
+      "status": "ESTABLISHED",
+      "asymp_need_h0": "Q/n > 0 with Q = p+q_eff growing; specifically Q/n \u2265 1/3990 to reach leading 9002/17000",
+      "compare_classical_to_reach_9001": "classical path needed Q/n > 1/3000 just to reach 9001/17000",
+      "rows": [
+        {
+          "n": 14,
+          "min_Q_for_ge_9002/17000": 1
+        },
+        {
+          "n": 100,
+          "min_Q_for_ge_9002/17000": 1
+        },
+        {
+          "n": 3990,
+          "min_Q_for_ge_9002/17000": 1
+        },
+        {
+          "n": 3991,
+          "min_Q_for_ge_9002/17000": 2
+        },
+        {
+          "n": 7980,
+          "min_Q_for_ge_9002/17000": 2
+        },
+        {
+          "n": 12000,
+          "min_Q_for_ge_9002/17000": 4
+        }
+      ]
+    },
+    {
+      "id": "R.vertex_breakeven",
+      "status": "ESTABLISHED",
+      "e_over_t_need": "12991/3990",
+      "classical_was": "4",
+      "note": "RH softens the Ass3 -4 ledger to -12991/3990 \u2248 3.2559; still requires e/t above that break-even."
+    },
+    {
+      "id": "R.ce_floors",
+      "status": "CONDITIONAL",
+      "hypothesis": "public RH with h=0 + MidInj m\u2264n-2",
+      "classical_impossible_n_le_500": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15,
+        17,
+        19,
+        24,
+        26,
+        28
+      ],
+      "rh_impossible_n_le_500": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15,
+        17,
+        19,
+        20,
+        22,
+        24,
+        26,
+        28,
+        35,
+        37
+      ],
+      "rh_only_new_kills": [
+        20,
+        22,
+        35,
+        37
+      ],
+      "rh_stricter_floor_count": 268,
+      "jump_residues_n_le_500": 278,
+      "detail_sample": [
+        {
+          "n": 1,
+          "tau_CE": 1,
+          "classical_L": 4,
+          "rh_L_h0": 4,
+          "cap": 0,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 2,
+          "tau_CE": 1,
+          "classical_L": 3,
+          "rh_L_h0": 3,
+          "cap": 0,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 4,
+          "tau_CE": 2,
+          "classical_L": 5,
+          "rh_L_h0": 5,
+          "cap": 2,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 6,
+          "tau_CE": 3,
+          "classical_L": 7,
+          "rh_L_h0": 7,
+          "cap": 4,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 8,
+          "tau_CE": 4,
+          "classical_L": 10,
+          "rh_L_h0": 10,
+          "cap": 6,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 10,
+          "tau_CE": 5,
+          "classical_L": 12,
+          "rh_L_h0": 12,
+          "cap": 8,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 11,
+          "tau_CE": 5,
+          "classical_L": 10,
+          "rh_L_h0": 11,
+          "cap": 9,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 13,
+          "tau_CE": 6,
+          "classical_L": 13,
+          "rh_L_h0": 13,
+          "cap": 11,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 15,
+          "tau_CE": 7,
+          "classical_L": 15,
+          "rh_L_h0": 15,
+          "cap": 13,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 17,
+          "tau_CE": 8,
+          "classical_L": 17,
+          "rh_L_h0": 18,
+          "cap": 15,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 19,
+          "tau_CE": 9,
+          "classical_L": 20,
+          "rh_L_h0": 20,
+          "cap": 17,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 20,
+          "tau_CE": 9,
+          "classical_L": 18,
+          "rh_L_h0": 19,
+          "cap": 18,
+          "classical_impossible": false,
+          "rh_impossible": true
+        },
+        {
+          "n": 22,
+          "tau_CE": 10,
+          "classical_L": 20,
+          "rh_L_h0": 21,
+          "cap": 20,
+          "classical_impossible": false,
+          "rh_impossible": true
+        },
+        {
+          "n": 24,
+          "tau_CE": 11,
+          "classical_L": 23,
+          "rh_L_h0": 23,
+          "cap": 22,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 26,
+          "tau_CE": 12,
+          "classical_L": 25,
+          "rh_L_h0": 26,
+          "cap": 24,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 28,
+          "tau_CE": 13,
+          "classical_L": 27,
+          "rh_L_h0": 28,
+          "cap": 26,
+          "classical_impossible": true,
+          "rh_impossible": true
+        },
+        {
+          "n": 29,
+          "tau_CE": 13,
+          "classical_L": 26,
+          "rh_L_h0": 27,
+          "cap": 27,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 31,
+          "tau_CE": 14,
+          "classical_L": 28,
+          "rh_L_h0": 29,
+          "cap": 29,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 33,
+          "tau_CE": 15,
+          "classical_L": 30,
+          "rh_L_h0": 31,
+          "cap": 31,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 35,
+          "tau_CE": 16,
+          "classical_L": 33,
+          "rh_L_h0": 34,
+          "cap": 33,
+          "classical_impossible": false,
+          "rh_impossible": true
+        },
+        {
+          "n": 37,
+          "tau_CE": 17,
+          "classical_L": 35,
+          "rh_L_h0": 36,
+          "cap": 35,
+          "classical_impossible": false,
+          "rh_impossible": true
+        },
+        {
+          "n": 38,
+          "tau_CE": 17,
+          "classical_L": 33,
+          "rh_L_h0": 35,
+          "cap": 36,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 40,
+          "tau_CE": 18,
+          "classical_L": 36,
+          "rh_L_h0": 37,
+          "cap": 38,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 42,
+          "tau_CE": 19,
+          "classical_L": 38,
+          "rh_L_h0": 39,
+          "cap": 40,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 44,
+          "tau_CE": 20,
+          "classical_L": 40,
+          "rh_L_h0": 42,
+          "cap": 42,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 46,
+          "tau_CE": 21,
+          "classical_L": 43,
+          "rh_L_h0": 44,
+          "cap": 44,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 47,
+          "tau_CE": 21,
+          "classical_L": 41,
+          "rh_L_h0": 43,
+          "cap": 45,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 49,
+          "tau_CE": 22,
+          "classical_L": 43,
+          "rh_L_h0": 45,
+          "cap": 47,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 51,
+          "tau_CE": 23,
+          "classical_L": 46,
+          "rh_L_h0": 47,
+          "cap": 49,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 53,
+          "tau_CE": 24,
+          "classical_L": 48,
+          "rh_L_h0": 50,
+          "cap": 51,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 55,
+          "tau_CE": 25,
+          "classical_L": 50,
+          "rh_L_h0": 52,
+          "cap": 53,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 56,
+          "tau_CE": 25,
+          "classical_L": 49,
+          "rh_L_h0": 51,
+          "cap": 54,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 58,
+          "tau_CE": 26,
+          "classical_L": 51,
+          "rh_L_h0": 53,
+          "cap": 56,
+          "classical_impossible": false,
+          "rh_impossible": false
+        },
+        {
+          "n": 60,
+          "tau_CE": 27,
+          "classical_L": 53,
+          "rh_L_h0": 55,
+          "cap": 58,
+          "classical_impossible": false,
+          "rh_impossible": false
+        }
+      ],
+      "note": "CONDITIONAL on RH. New kills 20,22,35,37 were classical saturated (m_min=n-2) survivors."
+    },
+    {
+      "id": "R.not_five_ninths",
+      "status": "ESTABLISHED",
+      "9001/17000_lt_5/9": "3991/153000",
+      "killed_by_alpha_floor_n_lt_200": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15,
+        17,
+        19,
+        20,
+        22,
+        24,
+        26,
+        28,
+        35,
+        37
+      ],
+      "survivors_n_lt_200_count": 93,
+      "first_survivors": [
+        29,
+        31,
+        33,
+        38,
+        40,
+        42,
+        44,
+        46,
+        47,
+        49,
+        51,
+        53
+      ],
+      "note": "Even granting RH+h=0+m\u2264n-2, large jump CEs remain arithmetically feasible."
+    },
+    {
+      "id": "R.combination_obstruction",
+      "status": "ESTABLISHED",
+      "A_base": {
+        "n": 14,
+        "m": 12,
+        "p": 2,
+        "alpha": 8,
+        "q_max": 0,
+        "rh_slack": 2006,
+        "classical_slack": 4
+      },
+      "claims": {
+        "m_ge_L_helps_alpha_floor": "REFUTED \u2014 larger m weakens RH \u03b1 lower bound",
+        "critical_core_beats_uniformly": "REFUTED \u2014 A_base has q_max=0 so core adds no edge credit",
+        "forced_P_beats_uniformly": "REFUTED \u2014 forced P=p\u22652 is O(1); need Q/n\u22651/3990 for leading 9002/17000",
+        "deg_profile_prune_on_saturated_CE": "vacuous \u2014 Phase XII \u0394\u22644 on saturated min CEs"
+      },
+      "note": "Same obstruction family as Phase XII Ass4 / Phase XIII Ass3: no universal linear credit."
+    },
+    {
+      "id": "R.rh_independently_proved",
+      "status": "INCOMPLETE",
+      "reason": "no OPL Lean checkout; coefficients 4009/3990/983 and parameter h not re-derived"
+    },
+    {
+      "id": "R.OL46_47",
+      "status": "PRESERVED",
+      "detail": "INCOMPLETE \u2014 no deg-1 ban; RH consequences do not force \u03b4\u22652"
+    }
+  ]
+}

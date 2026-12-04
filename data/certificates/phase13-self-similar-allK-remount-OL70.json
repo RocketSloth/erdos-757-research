@@ -1,0 +1,118 @@
+{
+  "O": [
+    0,
+    49,
+    75,
+    83,
+    98,
+    101,
+    117,
+    119,
+    121,
+    159,
+    269
+  ],
+  "auditor": "bc-8f5a97fd-7d47-52f7-a74a-f936209b2c02",
+  "certificate": "phase13-self-similar-allK-remount-OL70",
+  "checks": {
+    "AP_edge_through_exit_101_119": true,
+    "H_O_edge_count": 9,
+    "H_O_linear": true,
+    "O_is_45": true,
+    "O_is_weak_sidon": true,
+    "SK_le_8_rows": [
+      {
+        "K": 0,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 9,
+        "n": 11,
+        "ws": true
+      },
+      {
+        "K": 1,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 18,
+        "n": 20,
+        "ws": true
+      },
+      {
+        "K": 2,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 27,
+        "n": 29,
+        "ws": true
+      },
+      {
+        "K": 3,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 36,
+        "n": 38,
+        "ws": true
+      },
+      {
+        "K": 4,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 45,
+        "n": 47,
+        "ws": true
+      },
+      {
+        "K": 5,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 54,
+        "n": 56,
+        "ws": true
+      },
+      {
+        "K": 6,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 63,
+        "n": 65,
+        "ws": true
+      },
+      {
+        "K": 7,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 72,
+        "n": 74,
+        "ws": true
+      },
+      {
+        "K": 8,
+        "cross": 0,
+        "is45": true,
+        "lin": true,
+        "m": 81,
+        "n": 83,
+        "ws": true
+      }
+    ],
+    "inv251_mod269": 254,
+    "no_AP_edge_through_entry_0_269": true,
+    "no_distinct_nonboundary_a_b_c_with_a_plus_b_equiv_c_mod269": true,
+    "no_distinct_nonboundary_pair_sums_to_269": true,
+    "no_two_distinct_nonboundary_pairs_with_sum_equiv_mod269": true,
+    "u_mod_nonboundary_injective": true,
+    "u_mod_nonboundary_nonzero": true
+  },
+  "created_at_utc": "2026-12-02T20:39:08Z",
+  "scope": "Finite exact-arithmetic facts used in the remount auditor's repaired all-K weak-Sidon case analysis, plus hinge facts for glued linearity, plus S_K<=8 sanity. Does not by itself replace the written Lemma 7 text; see audit REMOUNT section.",
+  "sha256": "113453131f8bbed65072420138c55ae4a89fc23b085e70fda505ad78e6eb48a6",
+  "task": "OL-70"
+}

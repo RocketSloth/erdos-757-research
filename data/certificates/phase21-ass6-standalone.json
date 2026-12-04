@@ -1,0 +1,100 @@
+{
+  "phase": 21,
+  "ass": 6,
+  "f7_characterization_audit": true,
+  "h16_pipeline": {
+    "n_components": 3,
+    "n_min_T_combined": 117,
+    "n_free_pairs": 70,
+    "n_triple_pairs": 20530,
+    "n_obstructions": 21,
+    "n_f7": 16,
+    "n_survivors": 5,
+    "survivors_XX_labeling": [
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    ]
+  },
+  "profile_C": {
+    "tau_R": 7,
+    "W_R": 137,
+    "enumerative_size6_witness_found": false,
+    "witness_sample": [],
+    "structural": {
+      "tau_R": 7,
+      "n_residual_components": 5,
+      "bridge_argument": "3 centers provide bridges among 5 residual components; a forest of bridges on 5 components uses 4 bridges; selecting one endpoint per bridge plus one extra hit for the leftover core \u03c4 gives \u22646.",
+      "required_for_delta_t": 7,
+      "contradiction": "\u03c4(H)\u22646 < 7=\u03c4(R) contradicts \u03b4=t=3 recoverability of all three centers"
+    },
+    "status": "ESTABLISHED\u2014STRUCTURAL (bridge/support-graph); enum witness optional"
+  }
+}

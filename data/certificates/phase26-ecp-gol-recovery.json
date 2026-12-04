@@ -1,0 +1,1094 @@
+{
+  "global_identity": {
+    "identity": "\u03a3L_K=53p+2D+600k",
+    "sum_p": "\u03a3p_K=p+2t (includes isolates)",
+    "no_extra_minus_53z": true,
+    "isolate_L": -123,
+    "status": "ESTABLISHED"
+  },
+  "appendix_b": {
+    "vertices": "residual CORE8 components (NOT obstructed centers)",
+    "edges": "obstructed centers spanning two CORE8 components",
+    "cross_core_bottleneck": "vertex 4 both sides",
+    "conclusion": "B is a matching \u21d2 2b\u2264a (a=#CORE8 components, b=#cross obstructed centers)",
+    "F7_recognition": "exact F7 on five-edge subsets ONLY; one induced residual edge NOT valid F7",
+    "status": "ESTABLISHED\u2014STRUCTURAL"
+  },
+  "ass7_ecp1": {
+    "params": {
+      "n": 14,
+      "m": 8,
+      "tau": 5,
+      "p": 6,
+      "W": 156,
+      "L": 6
+    },
+    "delete_789_tau_remains_5": true,
+    "CORE8_cooccur_with_7": [
+      1,
+      2,
+      3,
+      5,
+      7
+    ],
+    "incompatible_with_7": [
+      0,
+      4,
+      6
+    ],
+    "degree_row": [
+      8,
+      2,
+      0,
+      6,
+      3
+    ],
+    "status": "ESTABLISHED"
+  },
+  "ass8_gol1": {
+    "bound": "b \u2264 (a+e)/2 + r + 2e = a/2 + r + 5e/2",
+    "a": "#CORE8 residual components",
+    "e": "#EXTENDED_CORE14 components",
+    "r": "total saturated-tree connecting edges \u03a3 r_K",
+    "b": "#localized obstructed centers",
+    "steps": {
+      "A": "CORE8 cross: vertex-4 matching \u21d2 \u2264a/2",
+      "B": "trees: TOL2 \u21d2 \u2264r",
+      "C": "EXT ports \u21d2 \u22642e, folded with (a+e)/2",
+      "D": "exact F7 + Hall; no graph-coloring substitute"
+    },
+    "status": "ESTABLISHED\u2014STRUCTURAL"
+  },
+  "signatures_hs": {
+    "seven_signatures": [
+      [
+        3,
+        1,
+        1,
+        17,
+        72
+      ],
+      [
+        8,
+        5,
+        3,
+        69,
+        21
+      ],
+      [
+        14,
+        8,
+        5,
+        156,
+        6
+      ],
+      [
+        9,
+        4,
+        3,
+        104,
+        57
+      ],
+      [
+        15,
+        7,
+        5,
+        191,
+        42
+      ],
+      [
+        21,
+        10,
+        7,
+        278,
+        27
+      ],
+      [
+        27,
+        13,
+        9,
+        365,
+        12
+      ]
+    ],
+    "user_degree_rows": [
+      [
+        4,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        1,
+        4,
+        2
+      ],
+      [
+        7,
+        4,
+        1,
+        2,
+        2
+      ],
+      [
+        8,
+        1,
+        2,
+        5,
+        3
+      ],
+      [
+        8,
+        2,
+        0,
+        6,
+        3
+      ],
+      [
+        10,
+        5,
+        2,
+        3,
+        3
+      ],
+      [
+        10,
+        6,
+        0,
+        4,
+        3
+      ],
+      [
+        13,
+        6,
+        3,
+        4,
+        4
+      ],
+      [
+        13,
+        7,
+        1,
+        5,
+        4
+      ]
+    ],
+    "realized_degree_rows": [
+      [
+        4,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        1,
+        4,
+        2
+      ],
+      [
+        7,
+        4,
+        1,
+        2,
+        2
+      ],
+      [
+        8,
+        2,
+        0,
+        6,
+        3
+      ],
+      [
+        10,
+        5,
+        2,
+        3,
+        3
+      ],
+      [
+        10,
+        6,
+        0,
+        4,
+        3
+      ],
+      [
+        13,
+        6,
+        3,
+        4,
+        4
+      ],
+      [
+        13,
+        7,
+        1,
+        5,
+        4
+      ]
+    ],
+    "unrealized_user_row": {
+      "row": [
+        8,
+        1,
+        2,
+        5,
+        3
+      ],
+      "reason": "Dual degseq [3^5,2^2,1] is the unique graphic sequence for (n1,n2,n\u22653)=(1,2,5); every such graph has matching number \u03bd=4, hence fifth component would be 4, not 3. Moreover \u03c4=4 \u21d2 L=\u2212594<0.",
+      "status": "UNREALIZABLE"
+    },
+    "corrected_nonsingleton_positive_rows": [
+      [
+        4,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        1,
+        4,
+        2
+      ],
+      [
+        7,
+        4,
+        1,
+        2,
+        2
+      ],
+      [
+        8,
+        2,
+        0,
+        6,
+        3
+      ],
+      [
+        10,
+        5,
+        2,
+        3,
+        3
+      ],
+      [
+        10,
+        6,
+        0,
+        4,
+        3
+      ],
+      [
+        13,
+        6,
+        3,
+        4,
+        4
+      ],
+      [
+        13,
+        7,
+        1,
+        5,
+        4
+      ]
+    ],
+    "n_corrected": 8,
+    "HS_cutoff_m16": {
+      "L_ub_negative": true,
+      "cutoff_edges": 15
+    },
+    "HS_all_five_used_for_m_2_to_15": [
+      {
+        "m": 2,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "1/2",
+              "2": "1/3",
+              "3": "0",
+              "4": "1/4",
+              "5": "1/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              2,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "1/2",
+              "2": "1/3",
+              "3": "0",
+              "4": "1/4",
+              "5": "1/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              2,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "1/2",
+              "2": "1/3",
+              "3": "0",
+              "4": "1/4",
+              "5": "1/3"
+            }
+          }
+        ]
+      },
+      {
+        "m": 3,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              1,
+              0
+            ],
+            "HS": {
+              "1": "1",
+              "2": "2/3",
+              "3": "1/2",
+              "4": "5/8",
+              "5": "2/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "1/4",
+              "4": "7/16",
+              "5": "5/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "1/4",
+              "4": "7/16",
+              "5": "5/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 4,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              2,
+              0
+            ],
+            "HS": {
+              "1": "3/2",
+              "2": "1",
+              "3": "1",
+              "4": "1",
+              "5": "1"
+            }
+          },
+          {
+            "n1n2n3": [
+              4,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "3/2",
+              "2": "5/3",
+              "3": "1/2",
+              "4": "5/8",
+              "5": "7/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              1
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "1/2",
+              "4": "7/8",
+              "5": "1"
+            }
+          }
+        ]
+      },
+      {
+        "m": 5,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              3,
+              0
+            ],
+            "HS": {
+              "1": "2",
+              "2": "4/3",
+              "3": "3/2",
+              "4": "11/8",
+              "5": "4/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              5,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "2",
+              "2": "7/3",
+              "3": "3/4",
+              "4": "13/16",
+              "5": "1"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              2
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "3/4",
+              "4": "21/16",
+              "5": "13/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 6,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              4,
+              0
+            ],
+            "HS": {
+              "1": "5/2",
+              "2": "5/3",
+              "3": "2",
+              "4": "7/4",
+              "5": "5/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              6,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "5/2",
+              "2": "3",
+              "3": "1",
+              "4": "1",
+              "5": "11/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              3
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "1",
+              "4": "7/4",
+              "5": "17/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 7,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              5,
+              0
+            ],
+            "HS": {
+              "1": "3",
+              "2": "2",
+              "3": "5/2",
+              "4": "17/8",
+              "5": "2"
+            }
+          },
+          {
+            "n1n2n3": [
+              7,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "3",
+              "2": "11/3",
+              "3": "5/4",
+              "4": "19/16",
+              "5": "13/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              4
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "5/4",
+              "4": "35/16",
+              "5": "7/3"
+            }
+          }
+        ]
+      },
+      {
+        "m": 8,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              6,
+              0
+            ],
+            "HS": {
+              "1": "7/2",
+              "2": "7/3",
+              "3": "3",
+              "4": "5/2",
+              "5": "7/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              8,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "7/2",
+              "2": "13/3",
+              "3": "3/2",
+              "4": "11/8",
+              "5": "5/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              5
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "3/2",
+              "4": "21/8",
+              "5": "25/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 9,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              7,
+              0
+            ],
+            "HS": {
+              "1": "4",
+              "2": "8/3",
+              "3": "7/2",
+              "4": "23/8",
+              "5": "8/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              9,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "4",
+              "2": "5",
+              "3": "7/4",
+              "4": "25/16",
+              "5": "17/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              6
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "7/4",
+              "4": "49/16",
+              "5": "29/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 10,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              8,
+              0
+            ],
+            "HS": {
+              "1": "9/2",
+              "2": "3",
+              "3": "4",
+              "4": "13/4",
+              "5": "3"
+            }
+          },
+          {
+            "n1n2n3": [
+              10,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "9/2",
+              "2": "17/3",
+              "3": "2",
+              "4": "7/4",
+              "5": "19/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              7
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "2",
+              "4": "7/2",
+              "5": "11/3"
+            }
+          }
+        ]
+      },
+      {
+        "m": 11,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              9,
+              0
+            ],
+            "HS": {
+              "1": "5",
+              "2": "10/3",
+              "3": "9/2",
+              "4": "29/8",
+              "5": "10/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              11,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "5",
+              "2": "19/3",
+              "3": "9/4",
+              "4": "31/16",
+              "5": "7/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              8
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "9/4",
+              "4": "63/16",
+              "5": "37/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 12,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              10,
+              0
+            ],
+            "HS": {
+              "1": "11/2",
+              "2": "11/3",
+              "3": "5",
+              "4": "4",
+              "5": "11/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              12,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "11/2",
+              "2": "7",
+              "3": "5/2",
+              "4": "17/8",
+              "5": "23/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              9
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "5/2",
+              "4": "35/8",
+              "5": "41/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 13,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              11,
+              0
+            ],
+            "HS": {
+              "1": "6",
+              "2": "4",
+              "3": "11/2",
+              "4": "35/8",
+              "5": "4"
+            }
+          },
+          {
+            "n1n2n3": [
+              13,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "6",
+              "2": "23/3",
+              "3": "11/4",
+              "4": "37/16",
+              "5": "25/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              10
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "11/4",
+              "4": "77/16",
+              "5": "5"
+            }
+          }
+        ]
+      },
+      {
+        "m": 14,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              12,
+              0
+            ],
+            "HS": {
+              "1": "13/2",
+              "2": "13/3",
+              "3": "6",
+              "4": "19/4",
+              "5": "13/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              14,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "13/2",
+              "2": "25/3",
+              "3": "3",
+              "4": "5/2",
+              "5": "3"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              11
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "3",
+              "4": "21/4",
+              "5": "49/9"
+            }
+          }
+        ]
+      },
+      {
+        "m": 15,
+        "samples": [
+          {
+            "n1n2n3": [
+              2,
+              13,
+              0
+            ],
+            "HS": {
+              "1": "7",
+              "2": "14/3",
+              "3": "13/2",
+              "4": "41/8",
+              "5": "14/3"
+            }
+          },
+          {
+            "n1n2n3": [
+              15,
+              0,
+              0
+            ],
+            "HS": {
+              "1": "7",
+              "2": "9",
+              "3": "13/4",
+              "4": "43/16",
+              "5": "29/9"
+            }
+          },
+          {
+            "n1n2n3": [
+              3,
+              0,
+              12
+            ],
+            "HS": {
+              "1": "1",
+              "2": "1",
+              "3": "13/4",
+              "4": "91/16",
+              "5": "53/9"
+            }
+          }
+        ]
+      }
+    ],
+    "cutoff_table_HS5": [
+      {
+        "m": 2,
+        "max_L_ub_HS5": "67",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 3,
+        "max_L_ub_HS5": "62",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 4,
+        "max_L_ub_HS5": "57",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 5,
+        "max_L_ub_HS5": "52",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 6,
+        "max_L_ub_HS5": "47",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 7,
+        "max_L_ub_HS5": "42",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 8,
+        "max_L_ub_HS5": "37",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 9,
+        "max_L_ub_HS5": "32",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 10,
+        "max_L_ub_HS5": "27",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 11,
+        "max_L_ub_HS5": "22",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 12,
+        "max_L_ub_HS5": "17",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 13,
+        "max_L_ub_HS5": "12",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 14,
+        "max_L_ub_HS5": "7",
+        "positive_possible_HS5": true
+      },
+      {
+        "m": 15,
+        "max_L_ub_HS5": "2",
+        "positive_possible_HS5": true
+      }
+    ],
+    "no_BFS_terminate_at_12": true,
+    "no_pad_trim": true,
+    "status": "ESTABLISHED"
+  },
+  "ass9": {
+    "W_ge_17_half_sum_p": true,
+    "k_ge_1_t_le_8_excludes_all_positive_deficit_CE": true,
+    "scope": "all-positive-deficit class only (sing+CORE8+sat trees+EXT)",
+    "not_claiming_arbitrary_residuals": true,
+    "status": "ESTABLISHED"
+  },
+  "ass10": {
+    "deficit_reduction_identity": "L_pos\u221253p=72t\u221217p\u221287a\u2212123R\u2212210e",
+    "closure_criterion": "600k+87a+123R+210e+17p\u226572t",
+    "credits": {
+      "CORE8": 87,
+      "tree_connecting_edge": 123,
+      "EXT": 210
+    },
+    "CSR1_closes_if_global_291": "If compressed conflict graph obeys 74|E|\u2264291|U|, then \u03c7\u22648 and weighted 53% holds on all-positive FDC1 residuals",
+    "remaining_gap": "Prove 74|E|\u2264291|U| (or \u03c7\u22648) for mixed CORE8/tree/EXT compressed assignment conflict graphs \u2014 local tripartite floor(L^2/3) holds per B-block; global 291-coefficient double-count is open for mixed types",
+    "identity_checks_passed": true,
+    "status": "ESTABLISHED\u2014PARTIAL (identity+credits); global \u03c7\u22648 mixed OPEN"
+  },
+  "ass11": {
+    "credits": {
+      "isolate": 123,
+      "triangle6": 15
+    },
+    "target": "600k+L_credit+53p\u2265L_positive",
+    "rechoose_T_tradeoff": "\u0394L_credit \u2265 600 \u0394k for safe swap",
+    "uniform_charging_status": "ESTABLISHED\u2014FRAMEWORK",
+    "status": "ESTABLISHED\u2014FRAMEWORK"
+  },
+  "ass12": {
+    "unconditional_in_store": "9/17",
+    "public_9001_17000": "publicly reported, not independently reproduced",
+    "conditional": {
+      "15/28": "15/28",
+      "17/32": "17/32",
+      "252/475": "252/475"
+    },
+    "new_universal": null,
+    "statement": "No new universal numerical lower bound was established in Phase XXVI.",
+    "do_not_call_universal": [
+      "17/32",
+      "252/475",
+      "15/28"
+    ],
+    "status": "INCOMPLETE"
+  }
+}

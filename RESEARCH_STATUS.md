@@ -1,21 +1,48 @@
-# Research status
+# Research status — Erdős #757 (independent, Rocket Sloth)
 
-**Status:** Public research infrastructure initialized; substantive research import pending review.
+**Updated:** 2026-12-03 (America/Chicago), Phase XXVI
+**Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
 
-**Target:** Establish whether the sharp constant for Erdős #757 is 5/9.
+## Universal bounds
 
-## Numerical ledger
+| Bound | Status |
+|---|---|
+| Unconditional in-store | \(9/17\) |
+| Public starred | \(9001/17000\) (publicly reported, not independently reproduced) |
+| Universal density \(>9001/17000\) | `INCOMPLETE` |
+| Universal \(300\tau\le 88n+53m\) | `INCOMPLETE` |
+| Conditional NRF2 \(15/28\) | `ESTABLISHED—CONDITIONAL` |
+| Conditional CSR2 \(17/32\) | `ESTABLISHED—CONDITIONAL` (not universal) |
+| Conditional CORE8 matching \(252/475\) | `ESTABLISHED—CONDITIONAL` (not universal) |
 
-| Item | Value | Status | Source |
-| --- | --- | --- | --- |
-| Target constant | 5/9 | Research target, not a new theorem | [Problem #757](https://www.erdosproblems.com/757) |
-| Best established lower bound | Pending source verification | Not asserted here | |
-| Project-specific improvement | None asserted in this repository | Pending proof audit | |
+## Completion
 
-## Open work
+| Tier | Status |
+|---|---|
+| **A** weighted 53% | **No** |
+| **B** density \(>9001/17000\) | **No** |
+| **C** realizable weighted CE | **No** |
+| **D** integrity + TCP/TOL/ECP/GOL + recovery identity | **Yes** |
 
-- Import owner-approved phase reports and exact executable verifiers.
-- Audit hypotheses, proof dependencies, and counterexamples.
-- Verify the current external literature before claiming an improvement.
+## Phase XXVI pack
 
-Update this ledger only when the supporting artifact and its status are recorded.
+| Item | Status |
+|---|---|
+| Verbatim Appendix A 104 | `ESTABLISHED` |
+| TCP1/TCP2 / TOL1/TOL2 | `ESTABLISHED` |
+| CLAW9 19/24/372/44/12/32 | `ESTABLISHED` |
+| ECP1 / GOL1 | `ESTABLISHED` |
+| ΣL=53p+2D+600k (no −53z) | `ESTABLISHED` |
+| Ass9 t≤8 all-positive exclusion | `ESTABLISHED` |
+| Ass10 deficit-reduction identity | `ESTABLISHED—PARTIAL` |
+| Mixed χ≤8 / 291 global | `INCOMPLETE` |
+| Degree row (8,1,2,5,3) | `UNREALIZABLE` |
+| OL-46 / OL-47 | `INCOMPLETE` |
+| Do not call \(17/32\) or \(252/475\) universal | policy |
+
+## Public constants
+
+| Constant | Notes |
+|---|---|
+| Public starred lower | \(9001/17000\) — do not call invalid |
+| Best unconditional | \(9/17\) |

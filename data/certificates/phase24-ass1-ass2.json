@@ -1,0 +1,163 @@
+{
+  "ass1": {
+    "A_circular_104": {
+      "d6_all_fail": true,
+      "method": "Product loop over capacity bounds a\u2208[0,1], b\u2208[0,3], c\u2208[0,2], g\u2208[0,2], \u2113\u2208[0,6\u2212a\u2212b\u2212c\u2212g]; THEN test 74\u230ad\u00b2/3\u230b \u2264 37a+88b+166c+97g+127\u2113.",
+      "n_capacity_signatures": 217,
+      "n_fail_inequality": 113,
+      "n_pass_inequality": 104,
+      "reason": "XXIII defined the 104-case class by filtering on the inequality itself, then claimed to prove the inequality on that class \u2014 circular. Capacity-first regeneration yields 217 signatures; inequality holds on 104 and fails on 113 (including every d=6 signature). Ass6 'all 104 satisfy' is therefore not a proof for the capacity class.",
+      "sample_fails": [
+        {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 6,
+          "g": 0,
+          "l": 6,
+          "lhs": 888,
+          "rhs": 762
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 6,
+          "g": 1,
+          "l": 5,
+          "lhs": 888,
+          "rhs": 732
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 5,
+          "g": 2,
+          "l": 3,
+          "lhs": 592,
+          "rhs": 575
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 6,
+          "g": 0,
+          "l": 6,
+          "lhs": 888,
+          "rhs": 762
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 6,
+          "g": 1,
+          "l": 5,
+          "lhs": 888,
+          "rhs": 732
+        }
+      ],
+      "status": "DEMOTED_CIRCULAR_FILTER; CAPACITY_FIRST_ENUM_ESTABLISHED",
+      "xxiii_circular_filter": "DEMOTED/INVALID"
+    },
+    "B_delta6_csr": {
+      "reason": "Coarse \u0394\u22646 bound for the ALL-centers CSR conflict graph is not justified by the typed G/S/P assignment network without re-proving the triple-cap degree bound under P/S/G typing. XXIII used it to bypass Ass6. Restore typed source\u2192pair(P/S/G)\u2192(center,triple)\u2192triple\u2192sink network; CSR1 must route through typed capacities + noncircular local inequalities.",
+      "status": "DEMOTED",
+      "typed_network_required": true,
+      "xxiii_coarse_claim": "\u0394(\u0393)\u22646 \u21d2 |E(U)|\u22643|U| \u21d2 74|E|\u2264222|U|\u2264291|U| \u21d2 \u03c7\u22648 \u21d2 k\u2265\u2308t/8\u2309"
+    },
+    "C_f7": {
+      "F7_ne_Fano": true,
+      "correct": "F7 = one center + two singletons with 3+3 partition of the six star endpoints",
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "status": "ESTABLISHED correction; XXIII two-center gloss DEMOTED",
+      "xxiii_wrong": "two centers each contributing three attachment endpoints (3+3=F7 as two-star)"
+    },
+    "D_mixed_k": {
+      "P_other": "NOT automatic credit \u2014 requires a separate recovery theorem",
+      "corrected": "k\u2265\u2308(t\u2212q)/8\u2309 only (CSR1 on remaining U-centers)",
+      "status": "DEMOTED unjustified +P_other; ESTABLISHED k\u2265\u2308(t\u2212q)/8\u2309 lower bound only",
+      "xxiii_formula": "k\u2265\u2308(t\u2212q)/8\u2309 + P_other"
+    },
+    "E_profile_C": {
+      "attachment_census": {
+        "centers": 3,
+        "residual_components": [
+          "x",
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "structural_size6_witness_uses_x": true
+      },
+      "every_size6_T_contains_x": false,
+      "need_for_k0": 7,
+      "note": "x is essential in the size-6 witness class arising from the support-matching construction; that does not imply every size-6 transversal of every Profile-C host contains x.",
+      "profile": "isolate + 4 singletons (NOT core8+4sing)",
+      "status": "ESTABLISHED\u2014STRUCTURAL for support-matching kill; DEMOTED claim that every size-6 transversal contains x",
+      "tau_R": 4
+    },
+    "status": "ESTABLISHED integrity demotions/corrections"
+  },
+  "ass2_csr1": {
+    "ass6_local_route": "INCOMPLETE (113 capacity counterexamples; circular 104 demoted)",
+    "avg_deg_bound": "291/37",
+    "coarse_delta6_bypass": "DEMOTED (Ass1B)",
+    "csr1_status": "INCOMPLETE as universal singleton theorem pending structural exclusion of Ass6 fails OR alternate non-\u0394\u22646 proof of 74|E|\u2264291|U|; arithmetic consequences CONDITIONAL on k\u2265\u2308t/8\u2309",
+    "csr2_17_32": {
+      "density_1_to_28": true,
+      "hypothesis": "MidInj s\u2265t+1 + k\u2265\u2308t/8\u2309 + singleton residual no isolates",
+      "status": "ESTABLISHED\u2014CONDITIONAL (not universal)"
+    },
+    "do_not_call_17_32_universal": true,
+    "status": "INCOMPLETE (CSR1 bound); CONDITIONAL arithmetic OK",
+    "theorem_form": "74|E(\u0393[U])|\u2264291|U| \u21d2 avg deg < 8 \u21d2 \u03c7\u22648 \u21d2 k\u2265\u2308t/8\u2309",
+    "typed_network": "ESTABLISHED restored",
+    "weighted_midinj_1_to_28": true
+  },
+  "ass2_noncircular_104": {
+    "ass6_status": "INCOMPLETE for full capacity class (113 counterexamples); 104 passers are exactly the inequality-filtered subset \u2014 cannot be used as a noncircular proof without structural exclusion of fails",
+    "capacity_count": 217,
+    "inequality_fail": 113,
+    "inequality_pass": 104,
+    "status": "ESTABLISHED capacity-first enum; Ass6 proof DEMOTED to INCOMPLETE",
+    "structural_exclusion_of_fails": "INCOMPLETE"
+  },
+  "ass2_typed_network": {
+    "caps": "pair demand 1; (c,e) upper 1 (G/P) / typed S; triple\u2192sink 3",
+    "simplified_csr_bypass": "DEMOTED",
+    "status": "ESTABLISHED typed network restored",
+    "topology": "source \u2192 pair(P/S/G) \u2192 (center,triple) \u2192 triple \u2192 sink",
+    "toy_max_flow": 9,
+    "toy_pairs": 9
+  }
+}

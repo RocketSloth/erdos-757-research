@@ -1,0 +1,155 @@
+# Research log — Erdős #757 (store)
+
+## 2026-12-03 (America/Chicago) — Phase XXV
+
+Worker `bc-15f98315-6b38-569e-bffc-05d95d454270` (OL-92).
+
+- **Ass1:** Restored user’s verbatim 104-case (104 pass, 4 tight); XXIV 217-substitution demotion of CSR1 marked INVALID; (0,0,0,0,6) etc. not CSR CEs.
+- **Ass2:** CSR1 restored ESTABLISHED via Ass6 local sum (no Δ≤6 shortcut); typed G/S/P preserved; CSR2 17/32 conditional.
+- **Ass3:** CORE8 MIN_T + censuses preserved; vertex-4 bottleneck ⇒ B matching (2b≤a); GCP1 P=max p_K; conditional α≥252n/475 (supersedes 534/1007).
+- **Ass4–5:** L_K=53p_K−2W_K identity; isolate L=−123; HS(5) ⇒ m≥16 ⇒ L<0 (cutoff 15).
+- **Ass6–7:** 7-signature enumerator + 9 degree_rows; FDC1 ≤10 iso classes (1 sing, 1 CORE8, 7 trees 1/1/2/3, 1 EXTENDED_CORE14).
+- **Ass8–10:** Charging framework; mixed regimes; no new universal >9001/17000. Profiles 2/6/18/28 + Profile C not re-run. Outcome **D**.
+
+**Artifacts:** `PHASE_XXV_COMPLETE_REPORT.md`; `docs/phase25-session-report.md`; `scripts/verify_phase25_*.py`; `data/certificates/phase25-*.json`.
+
+## 2026-12-03 (America/Chicago) — Phase XXIV
+
+Worker `bc-54f7815e-078f-533b-80b6-23de2394e7fc` (OL-91).
+
+- **Ass1:** DEMOTED XXIII circular 104-filter; coarse Δ≤6 CSR bypass; F7 two-center gloss; mixed +P_other; Profile C every-size6-contains-x. Capacity-first 217/104/113. F7 = one center + two sings 3+3.
+- **Ass2:** Restored typed G/S/P network; CSR1 → INCOMPLETE (pending Ass6 structural exclusion); CSR2 17/32 conditional retained.
+- **Ass3:** GCP1 capacity ≤3p_K; Δ≤9P−3; k≥⌈g/(9P−2)⌉.
+- **Ass4:** CORE8 census ESTABLISHED — 13 min T; two-core 90/169/51068/34/20/14 (4 cross); core+sing 37/39/2119/15/10/5 all core-only.
+- **Ass5–7:** CO1 MidInj/census/Hall; CO2 Δ≤2 k≥b−τ(B)≥(2b−a)/3; CO3 k≥(2t−a)/53; conditional α≥534n/1007 (not universal); weighted close under a≤(2/3)t.
+- **Ass8–11:** Mixed without +P_other; obstruction-net catalogue; profiles 2/6/18/28; no new universal >9001/17000. Outcome **D**.
+
+**Artifacts:** `PHASE_XXIV_COMPLETE_REPORT.md`; `docs/phase24-session-report.md`; `scripts/verify_phase24_*.py`; `data/certificates/phase24-*.json`.
+
+## 2026-12-03 (America/Chicago) — Phase XXIII
+
+Worker `bc-b55d836d-aa5f-5d16-8bea-ac7afdd524e4` (OL-90).
+
+- **Ass1:** DEMOTED XXII wrong NRF network / GOOD conflation / recovery reversal / faux-certs; restored definitions; exact recovery preserved.
+- **Ass2:** Restored NRF1 network (source–pair–(c,e)–triple–sink, caps 1/1/1/3, half-unit); re-established \(k\ge\lceil g/7\rceil\), conditional \(15/28\); 16% BAD optional.
+- **Ass3:** t=3 Profile C = isolate+4 sings (NOT core8+4); τ(R)=4 need 7; 216 survivors; size-6 essential \(x\); finite promotion \(|T|\notin\{1,2,3\}\).
+- **Ass4:** Types G/S/P; 3+3=F7; six endpoints distinct.
+- **Ass5:** Combined assignment network; block \(3a+2b+c+r+u\le6\); joint flow.
+- **Ass6:** Local 104-case; \(F=\lfloor d^2/3\rfloor\); \(74F\le37a+88b+166c+97g+127l\).
+- **Ass7:** **CSR1** ESTABLISHED — \(74|E|\le291|U|\Rightarrow\chi\le8\Rightarrow k\ge\lceil t/8\rceil\); no GOOD fraction; demote \(b\le4t/25\) optional.
+- **Ass8:** CSR2 conditional \(\alpha\ge17n/32\); weighted close; NOT universal.
+- **Ass9–10:** Mixed \(k\ge\lceil(t-q)/8\rceil\); component catalogue; 3-way warning.
+- **Ass11:** Adopt ChatGPT profiles 2/6/18/28 for \(t=2..5\).
+- **Ass12:** No new universal \(>9001/17000\). Outcome **D**.
+
+**Artifacts:** `PHASE_XXIII_COMPLETE_REPORT.md`; `docs/phase23-session-report.md`; `theory/lemmas/csr1_conflict_chromatic.md`, updated `nrf1_singleton_good.md`; `scripts/verify_phase23_*.py`; `data/certificates/phase23-*.json`.
+
+## 2026-12-03 (America/Chicago) — Phase XXII
+
+Worker `bc-c8c30185-dfb3-56b3-91c7-dea94c5ccc7c` (OL-89).
+
+- **Ass1:** DEMOTED XXI Profile C (\(\tau\) cannot drop); corrected support-graph kill \(U=C_X\cup 4\) reps \(\cup\{c^*\}\); census 19; A–F; F7 via (5,7,linear,\((3,2^6)\)) only; promotion conditional; NOT universal 53%.
+- **Ass2:** Exact recovery \(\tau(H)=\min_C[|C|+t-g(C)]\), \(k=\max[g-(|C|-\tau(R))]\) both directions; arbitrary \(t\); individual vs simultaneous.
+- **Ass3:** **NRF1** ESTABLISHED — flow \(3g\), conflict \(\Delta\le 6\Rightarrow\chi\le 7\), \(k\ge\lceil g/7\rceil\), \(\tau\le s+t-\lceil g/7\rceil\).
+- **Ass4:** NRF2 conditional \(\alpha\ge 15n/28\); weighted \(17s+300t/7>(419/7)t>53t\); \(b\le 4t/25\) sufficient arithmetically.
+- **Ass5:** BAD excess identity; structural \(b\le 4t/25\) INCOMPLETE.
+- **Ass6:** Boundary \(\sum W(K)\le 53|N(U)|-D\) template.
+- **Ass7:** Exact E1–E4; non-singleton NRF E5 INCOMPLETE.
+- **Ass8:** t=4/5 band 72/140; 28/28 necessary 15/28 checks; family kills preferred.
+- **Ass9:** No new universal \(>9001/17000\); public phrasing preserved; HY equality not invented. Outcome **D**.
+
+**Artifacts:** `PHASE_XXII_COMPLETE_REPORT.md`; `docs/phase22-session-report.md`; `theory/lemmas/exact_recovery_formula.md`, `nrf1_singleton_good.md`, `nrf2_fifteen_twenty_eight.md`, `profile_C_tau_drop_correction.md`; `scripts/verify_phase22_*.py`; `data/certificates/phase22-*.json`.
+
+## 2026-12-03 (America/Chicago) — Phase XXI
+
+Worker `bc-5dce96a2-5627-5e2f-8ec1-a5c50052a8dd` (OL-88).
+
+- **Ass1:** Hall fix for \(t=1\) \(q=3\) (replace 2-regular claim); \(2c\le p_{\mathrm{res}}\) by per-component MidInj anchors; \((15,12,1,1)\) **infeasible**; full executable enumerators required.
+- **Ass2:** Single-center obstruction lemma (`ESTABLISHED` \(k=0\)); \(k>0\) CONDITIONAL.
+- **Ass3:** \(t=2\) **ESTABLISHED** closed — H16 census 20530/21/16/5, all 5 survivors core-only, capacity \(9<12\); **no ALL×ALL**.
+- **Ass4:** \(W_i\ge(64n_i-41m_i-100)/3\); \(n<176t/17\); \(t\le7\) CE ⇒ \(J=0\); HY equality char. not in literature.
+- **Ass5:** \(t=3\) profiles A–F structural kills; promote \(|T|\ge4\) conditional; NOT universal 53%.
+- **Ass6:** Full standalone verifier embedded in COMPLETE_REPORT.
+- **Ass7–9:** Recoverable-centers mechanism; CM1/fragmentation link; no new density constant; \(h\) unresolved.
+- **Ass9:** Outcome **D** only. Primary handoff: `PHASE_XXI_COMPLETE_REPORT.md`.
+
+**Artifacts:** `PHASE_XXI_COMPLETE_REPORT.md`; `docs/phase21-session-report.md`; `theory/lemmas/single_center_obstruction.md`, `finite_residual_size.md`; updated t1/t2/anchor lemmas; `scripts/verify_phase21_*.py`; `data/certificates/phase21-*.json`.
+
+## 2026-12-03 (America/Chicago) — Phase XX
+
+Worker `bc-005278ed-97c2-52d8-a412-0283e931c2f3` (OL-87).
+
+- **Ass1:** Corrected residual anchors \(p_{\mathrm{res}}=n_{\mathrm{live}}-m_{\mathrm{res}}=p+2t-z\); XIX deg-1 formula **REFUTED** as anchors; keep \(2c\le p_{\mathrm{res}}\).
+- **Ass2:** CM1 \(49\tau\le 10n+13m+7c-10z-b_2-c_1\) from HS (3)+(5); sufficiency \(300(7c-10z-b_2-c_1)\le 9n+1303p\); \(c\le 1\Rightarrow\alpha\ge(26n+19)/49\).
+- **Ass3:** \(W=53t-D-300k\ge 0\); \(t\le 5\Rightarrow k=0\).
+- **Ass4:** Maximal \(|T|=1\) **ESTABLISHED** forbidden in min weighted CE (F7 / Hall).
+- **Ass5:** \(t=2\) band; H20 **ESTABLISHED**; H16 capacity + restricted census (117 min \(T\), 70 free pairs, 6 singleton-only survivors disconnect core); ALL×ALL **CONDITIONAL**.
+- **Ass6–8:** \(t=3,4,5\) framework only; connected-residual open; no new universal constant.
+- **Ass9:** Outcome **D** only. Primary handoff: `PHASE_XX_COMPLETE_REPORT.md`.
+
+**Artifacts:** `PHASE_XX_COMPLETE_REPORT.md`; `docs/phase20-session-report.md`; `theory/lemmas/residual_anchor_correction.md`, `cm1_convex_hs_combo.md`, `exact_residual_slack.md`, `maximal_star_pack_t1.md`, `maximal_star_pack_t2.md`; `scripts/verify_phase20_*.py`; `data/certificates/phase20-*.json`.
+
+## 2026-12-02 (America/Chicago) — Phase XIX
+
+Worker `bc-f04c567e-12e3-5ca8-ba92-1d395dbd16ab` (OL-86).
+
+- **Ass1:** Adversarial audit of XVIII 3-deg3-edge prohibition. Waste step fallacious; diagnostic \(A\) REFUTES general “min \(T\) cannot contain full edge.” CE-restricted ban demoted to **INCOMPLETE**. OT budget + full-drop containment kept **ESTABLISHED**.
+- **Ass2:** Connector credit \(G=88r-53t\); configs (2)(3)(4) forbidden; (1)⇒\(D\le18\).
+- **Ass3:** Connector graph on nonadj deg-3 = matching + isolates.
+- **Ass4:** Global stars: \(9\tau\le2n+2m+F\); weighted if \(100F\le64n-41m\).
+- **Ass5–6:** \(F\)-optimization open; \(p_{\mathrm{res}}\)/\(c\) combine regime-only.
+- **Ass7:** Small-deficit rigidity partial at \(D\le18\).
+- **Ass8:** No new constant \(>9001/17000\); \(h\) blocker documented.
+- **Ass9:** Outcome **D** only (not A/B/C). No new certified universal constant. OL-46/47 preserved.
+
+**Artifacts:** `docs/phase19-session-report.md`; `theory/lemmas/degree_two_connectors.md`, `connector_network_obstruction.md`, `global_star_elimination.md`, `small_deficit_residual_rigidity.md`; `theory/conjectures/optimal_star_selection.md`; updated OT flex / subcubic closure / subcubic reduction; `internal/phase19-*.md`.
+
+## 2026-12-02 (America/Chicago) — Phase XVIII
+
+Worker `bc-953f4cd0-fbc1-5513-b86d-9cfcc6f06637` (OL-85).
+
+- **Ass1:** Closed all linear \(\Delta\le 2\) (not just paths/cycles) via Haxell–Scott Thm 3 (5): \(9\tau\le 2n+2m+1\Rightarrow 300\tau\le 88n+53m\); \(\alpha/n\ge 3/5\); disconnected by additivity.
+- **Ass2:** Min-CE deficit \(1\le D\le 53\); \(\mathrm{slack}(H-v)=53-D\).
+- **Ass3/DRC1:** \(H-v\) edge-critical; no isolates; \(\tau(H-v-f)=\tau-2\); Sidon witnesses. Large-host close open.
+- **Ass4:** OT budget; no 3-deg3 edge in min CE; pair full-drop.
+- **Ass5:** Connected \(\Delta\le 2\), \(m\ge 2\Rightarrow\) slack \(>52\); forbids such residuals in \(H-v\).
+- **Ass6:** \(G=53(e+q)-212d+88r\); samples \(0,17,35,70\).
+- **Ass7:** \(17D=4n-m-300J\); CE \(\Rightarrow J<(4n-m)/300\).
+- **Ass8:** Abstract F7 CE (\(D=19\)) unrealizable; no realizable CE in search range.
+- **Ass9:** Outcome **D** only (not A/B/C). No new certified universal constant.
+
+**Artifacts:** `docs/phase18-session-report.md`; `theory/lemmas/maximum_degree_two_base.md`, `weighted_deficit.md`, `deletion_resilient_criticality.md`, `optimal_transversal_flexibility.md`, `combined_weighted_reductions.md`; `theory/conjectures/subcubic_irreducible_closure.md`; updated `henning_yeo_stability.md`; `internal/phase18-*.md`.
+
+## 2026-12-02 (America/Chicago) — Phase XVII
+
+Worker `bc-47f50672-83c3-544d-875a-17d6ebbd3f50` (OL-84).
+
+- Audited candidate \(300\tau\le 88n+53m\) (⇒ \(53\%\) under MidInj): no CE among \(A_{\mathrm{base}},O,\mathrm{Pasch},\mathrm{SMALL},A_{10},S_K\); slack on \(S_K\) is \(245+69K\). Distinguished weighted CE vs density CE; HY-tight saturated hosts would violate weighted (gap \((3n+2)/17\)) but are absent.
+- Proved family \(\tau\le(1-4c/3)n+(c/3)m\) with \(a+4b=1\); deg-≥4 reduction preserves for \(a+4b\ge 1\). Specializations HY / 53% / \(5/9\).
+- Exact credit \(G=53e-212d+88r\); deg4 \(G=0\); samples \(G=35,70\); leaf \(R=\emptyset\) fails \(G\ge 0\).
+- Partial reduction catalog; irreducible subcubic setup (not closed).
+- Maxdeg-2: \(\tau=m-\nu(L(H))\); 53% coeffs on paths/cycles; HS recorded for later lift.
+- HY slack: \(17\alpha=9n+3p+J\); 53% iff \(3p+J\ge n/100\); beat \(9001/17000\) via \(\ge n/1000\).
+- Rational LP: min \(a+b=5/11\) at \((3/11,2/11)\); 53% feasible; blocking \(A_{\mathrm{base}}\); **no universal cert**.
+- Public baseline: F7≠Fano; \(h\) still undefined on teorth page.
+- Completion **C+D** (not A/B). No new certified universal constant.
+
+**Artifacts:** `docs/phase17-session-report.md`; `internal/phase17-*.md`; `theory/conjectures/weighted_53_percent_bound.md`, `henning_yeo_stability.md`; `theory/lemmas/weighted_reduction_theorem.md`, `reduction_credit_catalog.md`, `subcubic_reduction.md`; `data/certificates/phase17-weighted-53.json`; `data/weighted_coefficient_constraints.json`; `scripts/verify_phase17_weighted_53.py`.
+
+## 2026-12-02 (America/Chicago) — Phase XVI
+
+Worker `bc-dc975ea2-230a-532b-936c-c2001a607044` (OL-83).
+
+- Audited **OT1**: max-weight ⇒ singleton-private owner largest private-AP endpoint; min-weight dual; A15 \(k=4\) shows arbitrary transversals need not obey.
+- Audited **OT2**: five-core outside-midpoint \(J_5\cong C_5\) + OT1 ⇒ \(k_x\le 3\) for max-weight; clarified vs Phase XV owner-only \(J\).
+- Verified **\(A_{10}\)** sharpness at three; preserved A15 multiplicity-four for non-max-weight \(T\).
+- Developed **OT3** private forest; **MC1** \(Q=p_I+e_{2,I}+E\); zero-surplus Type S/D; weighted exchanges.
+- **Ass8**: MC1 alone cannot force past \(S_K\) wall (`REFUTED` as density method).
+
+**Artifacts:** `docs/phase16-session-report.md`; `data/certificates/phase16-ot-mc1.json`; `scripts/verify_phase16_ot_mc1.py`.
+
+## Prior phases (pointers)
+
+- Phase XV: `docs/phase15-session-report.md` — EX1/EX2, QI, MR, FS, universal toolkit obstruction.
+- Phase XIV: `docs/phase14-session-report.md` — grouping ≡ τ, MD, residual matching, \(S_K\) census.
+- Phases VIII–XIII: `docs/phase8-session-report.md` … `docs/phase13-session-report.md`.

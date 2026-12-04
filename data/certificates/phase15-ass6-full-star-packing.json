@@ -1,0 +1,2102 @@
+{
+  "assignment": "Ass6",
+  "claims": {
+    "FS.10_universal_constant": {
+      "claim": "Universal Q\u2265n/9 / Q/n\u2265501/8500+\u03b4 from Ass6 full-star packing alone",
+      "note": "Do not claim universal constant from conditional packing",
+      "status": "INCOMPLETE"
+    },
+    "FS.1_centers_isolate": {
+      "claim": "Full deg-3/4 star packing \u21d2 every packed center is isolated in H_res",
+      "note": "Full star removes all incident edges; named hosts: 0 counterexamples",
+      "status": "ESTABLISHED"
+    },
+    "FS.2_p_live_identity": {
+      "claim": "p_live = p + 2t + 3u \u2212 z with z = n_iso \u2212 (t+u)",
+      "note": "Equivalent to Ass4 p+3t+4u\u2212n_iso under center isolation",
+      "status": "ESTABLISHED"
+    },
+    "FS.3_Q_lower_bound": {
+      "claim": "d_res \u2264 \u230ap_live/2\u230b \u21d2 Q \u2265 \u2308(p+u+z)/2\u2309",
+      "note": "Exact integer identity; equality when d_res = \u230ap_live/2\u230b",
+      "status": "ESTABLISHED"
+    },
+    "FS.4_maximize_z": {
+      "claim": "Larger z shrinks p_live and raises the guaranteed \u2308(p+u+z)/2\u2309 floor",
+      "note": "Moral: prioritize residual isolates / connectivity over raw (t,u)",
+      "status": "ESTABLISHED"
+    },
+    "FS.5_p2_single_deg4": {
+      "claim": "p=2, one full deg-4 star \u21d2 Q \u2265 \u2308(3+z)/2\u2309 \u2265 2",
+      "note": "A_base u=1,z=0: Q=2=Q_lb sharp (p_live=5,d_res=2)",
+      "status": "ESTABLISHED"
+    },
+    "FS.6_p2_tutte_plive_le5": {
+      "claim": "MidInj Tutte configs at p_live\u22645 classified; p_live=4 def=2 \u21d2 U=\u2205 only",
+      "note": "p_live=5 def=2 also allows MidInj U=1,odd=c=3 (not seen on named seeds)",
+      "status": "ESTABLISHED"
+    },
+    "FS.7_ap_forbid_U1_triple": {
+      "claim": "AP arithmetic forbids MidInj U=1 odd=3 at p_live=5 beyond MidInj",
+      "note": "Not attained on named seeds; no general AP exclusion proved",
+      "status": "INCOMPLETE"
+    },
+    "FS.8_multi_star": {
+      "claim": "Edge-disjoint multi-star packings obey the same identities",
+      "note": "A_base t=2 z=1; O t=1 u=1 z=3 both recover Q_opt",
+      "status": "ESTABLISHED"
+    },
+    "FS.9_quantitative_grouping": {
+      "claim": "Conditional: packing with given (u,z) \u21d2 Q\u2265\u2308(p+u+z)/2\u2309 grouping credit",
+      "note": "Justified whenever such a packing exists; host-dependent",
+      "status": "ESTABLISHED"
+    },
+    "OL-46/47": {
+      "claim": "Full \u03b4\u22652 / multi-pair B",
+      "note": "Preserved; Ass6 independent of OL-46",
+      "status": "INCOMPLETE"
+    }
+  },
+  "exact_arith": {
+    "Qn_for_5_9": "1/9",
+    "Qn_for_9001": "501/8500",
+    "c_9001_17000": "9001/17000",
+    "five_ninths": "5/9",
+    "identity": "Q = p+t+2u\u2212d_res \u2265 p+t+2u\u2212\u230a(p+2t+3u\u2212z)/2\u230b = \u2308(p+u+z)/2\u2309 (exact integer identity)",
+    "no_universal_from_conditional": "Existence of a packing with large u+z is host-dependent; Ass6 does not claim Q\u2265n/9 universally"
+  },
+  "highlighted": {
+    "A_base_full_deg4": {
+      "Q": 2,
+      "Q_ge_lb": true,
+      "Q_lb": 2,
+      "centers": [
+        0
+      ],
+      "centers_isolated": true,
+      "d_res": 2,
+      "formula_ok": true,
+      "ledger_fail": 0,
+      "m_res": 8,
+      "n_iso": 1,
+      "n_live": 13,
+      "odd_bound_fail": 0,
+      "p_live": 5,
+      "sharp_p_live": true,
+      "t": 0,
+      "tb_equals_d_res": true,
+      "tb_witnesses": [
+        {
+          "U_size": 0,
+          "c": 2,
+          "comp_sizes": [
+            1,
+            7
+          ],
+          "even": 0,
+          "odd": 2,
+          "val": 2
+        }
+      ],
+      "tutte_berge_res": 2,
+      "u": 1,
+      "z": 0
+    },
+    "A_base_two_deg3_z1": {
+      "Q": 2,
+      "Q_ge_lb": true,
+      "Q_lb": 2,
+      "centers": [
+        200,
+        246
+      ],
+      "centers_isolated": true,
+      "d_res": 2,
+      "formula_ok": true,
+      "ledger_fail": 0,
+      "m_res": 6,
+      "n_iso": 3,
+      "n_live": 11,
+      "odd_bound_fail": 0,
+      "p_live": 5,
+      "sharp_p_live": true,
+      "t": 2,
+      "tb_equals_d_res": true,
+      "tb_witnesses": [
+        {
+          "U_size": 0,
+          "c": 2,
+          "comp_sizes": [
+            1,
+            5
+          ],
+          "even": 0,
+          "odd": 2,
+          "val": 2
+        }
+      ],
+      "tutte_berge_res": 2,
+      "u": 0,
+      "z": 1
+    },
+    "O_max_z": {
+      "Q": 3,
+      "Q_ge_lb": true,
+      "Q_lb": 3,
+      "centers": [
+        49,
+        121
+      ],
+      "centers_isolated": true,
+      "d_res": 2,
+      "formula_ok": true,
+      "ledger_fail": 0,
+      "m_res": 2,
+      "n_iso": 5,
+      "n_live": 6,
+      "odd_bound_fail": 0,
+      "p_live": 4,
+      "sharp_p_live": true,
+      "t": 1,
+      "tb_equals_d_res": true,
+      "tb_witnesses": [
+        {
+          "U_size": 0,
+          "c": 2,
+          "comp_sizes": [
+            1,
+            1
+          ],
+          "even": 0,
+          "odd": 2,
+          "val": 2
+        }
+      ],
+      "tutte_berge_res": 2,
+      "u": 1,
+      "z": 3
+    }
+  },
+  "independence": "store Ass3\u2013Ass5 + Ass7 correction only; exact integers; no OPL",
+  "named": {
+    "A_base": {
+      "Delta": 4,
+      "Q_opt": 2,
+      "all_Q_ge_lb": true,
+      "all_centers_isolated": true,
+      "all_d_res_ok": true,
+      "all_formula_ok": true,
+      "all_sharp_implies_Qeq": true,
+      "all_z_nonneg": true,
+      "alpha": 8,
+      "best_Q": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [
+          200,
+          246
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 6,
+        "n_iso": 3,
+        "n_live": 11,
+        "odd_bound_fail": 0,
+        "p_live": 5,
+        "sharp_p_live": true,
+        "t": 2,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              5
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 0,
+        "z": 1
+      },
+      "best_Qlb": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [
+          200,
+          246
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 6,
+        "n_iso": 3,
+        "n_live": 11,
+        "odd_bound_fail": 0,
+        "p_live": 5,
+        "sharp_p_live": true,
+        "t": 2,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              5
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 0,
+        "z": 1
+      },
+      "best_z": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [
+          200,
+          246
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 6,
+        "n_iso": 3,
+        "n_live": 11,
+        "odd_bound_fail": 0,
+        "p_live": 5,
+        "sharp_p_live": true,
+        "t": 2,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              5
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 0,
+        "z": 1
+      },
+      "empty": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 12,
+        "n_iso": 0,
+        "n_live": 14,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              12
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              11
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "fullstar_cand_count": 7,
+      "fullstar_cands": [
+        {
+          "center": 0,
+          "deg": 4
+        },
+        {
+          "center": 200,
+          "deg": 3
+        },
+        {
+          "center": 246,
+          "deg": 3
+        },
+        {
+          "center": 249,
+          "deg": 3
+        },
+        {
+          "center": 272,
+          "deg": 3
+        },
+        {
+          "center": 298,
+          "deg": 3
+        },
+        {
+          "center": 400,
+          "deg": 3
+        }
+      ],
+      "ledger_fail_total": 0,
+      "m": 12,
+      "max_Q": 2,
+      "max_Qlb": 2,
+      "max_z": 1,
+      "n": 14,
+      "num_packings": 15,
+      "odd_bound_fail_total": 0,
+      "p": 2,
+      "recovers_Q_opt": true,
+      "rows": [
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 12,
+          "n_iso": 0,
+          "n_live": 14,
+          "odd_bound_fail": 0,
+          "p_live": 2,
+          "sharp_p_live": false,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                12
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                11
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            0
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 8,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 5,
+          "sharp_p_live": true,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                7
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 2
+            }
+          ],
+          "tutte_berge_res": 2,
+          "u": 1,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            0,
+            246
+          ],
+          "centers_isolated": true,
+          "d_res": 3,
+          "formula_ok": true,
+          "m_res": 5,
+          "n_iso": 2,
+          "n_live": 12,
+          "p_live": 7,
+          "sharp_p_live": true,
+          "t": 1,
+          "u": 1,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            0,
+            249
+          ],
+          "centers_isolated": true,
+          "d_res": 3,
+          "formula_ok": true,
+          "m_res": 5,
+          "n_iso": 2,
+          "n_live": 12,
+          "p_live": 7,
+          "sharp_p_live": true,
+          "t": 1,
+          "u": 1,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            200
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            200,
+            246
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 3,
+          "n_live": 11,
+          "odd_bound_fail": 0,
+          "p_live": 5,
+          "sharp_p_live": true,
+          "t": 2,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                5
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 2
+            }
+          ],
+          "tutte_berge_res": 2,
+          "u": 0,
+          "z": 1
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            200,
+            272
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "m_res": 6,
+          "n_iso": 2,
+          "n_live": 12,
+          "p_live": 6,
+          "sharp_p_live": false,
+          "t": 2,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            246
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            249
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            },
+            {
+              "U_size": 1,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                7
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            249,
+            272
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "m_res": 6,
+          "n_iso": 2,
+          "n_live": 12,
+          "p_live": 6,
+          "sharp_p_live": false,
+          "t": 2,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            249,
+            400
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 3,
+          "n_live": 11,
+          "odd_bound_fail": 0,
+          "p_live": 5,
+          "sharp_p_live": true,
+          "t": 2,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                5
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 2
+            }
+          ],
+          "tutte_berge_res": 2,
+          "u": 0,
+          "z": 1
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            272
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            298
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            298,
+            400
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "m_res": 6,
+          "n_iso": 2,
+          "n_live": 12,
+          "p_live": 6,
+          "sharp_p_live": false,
+          "t": 2,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            400
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 1,
+          "n_live": 13,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        }
+      ],
+      "tau": 6
+    },
+    "O": {
+      "Delta": 4,
+      "Q_opt": 3,
+      "all_Q_ge_lb": true,
+      "all_centers_isolated": true,
+      "all_d_res_ok": true,
+      "all_formula_ok": true,
+      "all_sharp_implies_Qeq": true,
+      "all_z_nonneg": true,
+      "alpha": 7,
+      "best_Q": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 3,
+        "centers": [
+          49,
+          121
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 5,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 4,
+        "sharp_p_live": true,
+        "t": 1,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              1
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 1,
+        "z": 3
+      },
+      "best_Qlb": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 3,
+        "centers": [
+          49,
+          121
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 5,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 4,
+        "sharp_p_live": true,
+        "t": 1,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              1
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 1,
+        "z": 3
+      },
+      "best_z": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 3,
+        "centers": [
+          49,
+          121
+        ],
+        "centers_isolated": true,
+        "d_res": 2,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 5,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 4,
+        "sharp_p_live": true,
+        "t": 1,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 2,
+            "comp_sizes": [
+              1,
+              1
+            ],
+            "even": 0,
+            "odd": 2,
+            "val": 2
+          }
+        ],
+        "tutte_berge_res": 2,
+        "u": 1,
+        "z": 3
+      },
+      "empty": {
+        "Q": 1,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 1,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 9,
+        "n_iso": 0,
+        "n_live": 11,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": true,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              9
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 1
+          }
+        ],
+        "tutte_berge_res": 1,
+        "u": 0,
+        "z": 0
+      },
+      "fullstar_cand_count": 6,
+      "fullstar_cands": [
+        {
+          "center": 49,
+          "deg": 4
+        },
+        {
+          "center": 75,
+          "deg": 3
+        },
+        {
+          "center": 83,
+          "deg": 3
+        },
+        {
+          "center": 117,
+          "deg": 3
+        },
+        {
+          "center": 121,
+          "deg": 3
+        },
+        {
+          "center": 159,
+          "deg": 3
+        }
+      ],
+      "ledger_fail_total": 0,
+      "m": 9,
+      "max_Q": 3,
+      "max_Qlb": 3,
+      "max_z": 3,
+      "n": 11,
+      "num_packings": 9,
+      "odd_bound_fail_total": 0,
+      "p": 2,
+      "recovers_Q_opt": true,
+      "rows": [
+        {
+          "Q": 1,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 9,
+          "n_iso": 0,
+          "n_live": 11,
+          "odd_bound_fail": 0,
+          "p_live": 2,
+          "sharp_p_live": true,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                9
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 3,
+          "centers": [
+            49
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 5,
+          "n_iso": 3,
+          "n_live": 8,
+          "odd_bound_fail": 0,
+          "p_live": 3,
+          "sharp_p_live": true,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 1,
+          "z": 2
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 3,
+          "centers": [
+            49,
+            121
+          ],
+          "centers_isolated": true,
+          "d_res": 2,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 2,
+          "n_iso": 5,
+          "n_live": 6,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": true,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                1
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 2
+            }
+          ],
+          "tutte_berge_res": 2,
+          "u": 1,
+          "z": 3
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            75
+          ],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 1,
+          "n_live": 10,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                6
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            },
+            {
+              "U_size": 2,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                3
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            75,
+            83
+          ],
+          "centers_isolated": true,
+          "d_res": 1,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 3,
+          "n_iso": 3,
+          "n_live": 8,
+          "odd_bound_fail": 0,
+          "p_live": 5,
+          "sharp_p_live": false,
+          "t": 2,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                2
+              ],
+              "even": 1,
+              "odd": 1,
+              "val": 1
+            },
+            {
+              "U_size": 1,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                1
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 1
+            }
+          ],
+          "tutte_berge_res": 1,
+          "u": 0,
+          "z": 1
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            83
+          ],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 1,
+          "n_live": 10,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                6
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            },
+            {
+              "U_size": 2,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                3
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            117
+          ],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 1,
+          "n_live": 10,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                6
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            },
+            {
+              "U_size": 2,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                3
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 0
+            },
+            {
+              "U_size": 3,
+              "c": 3,
+              "comp_sizes": [
+                1,
+                1,
+                1
+              ],
+              "even": 0,
+              "odd": 3,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [
+            121
+          ],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 1,
+          "n_live": 10,
+          "odd_bound_fail": 0,
+          "p_live": 4,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                6
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            },
+            {
+              "U_size": 2,
+              "c": 2,
+              "comp_sizes": [
+                1,
+                3
+              ],
+              "even": 0,
+              "odd": 2,
+              "val": 0
+            },
+            {
+              "U_size": 3,
+              "c": 3,
+              "comp_sizes": [
+                1,
+                1,
+                1
+              ],
+              "even": 0,
+              "odd": 3,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        },
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [
+            159
+          ],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 6,
+          "n_iso": 2,
+          "n_live": 9,
+          "odd_bound_fail": 0,
+          "p_live": 3,
+          "sharp_p_live": false,
+          "t": 1,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                6
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                5
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 1
+        }
+      ],
+      "tau": 4
+    },
+    "Pasch": {
+      "Delta": 2,
+      "Q_opt": 2,
+      "all_Q_ge_lb": true,
+      "all_centers_isolated": true,
+      "all_d_res_ok": true,
+      "all_formula_ok": true,
+      "all_sharp_implies_Qeq": true,
+      "all_z_nonneg": true,
+      "alpha": 4,
+      "best_Q": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 4,
+        "n_iso": 0,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              4
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              3
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "best_Qlb": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 4,
+        "n_iso": 0,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              4
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              3
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "best_z": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 4,
+        "n_iso": 0,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              4
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              3
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "empty": {
+        "Q": 2,
+        "Q_ge_lb": true,
+        "Q_lb": 1,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 4,
+        "n_iso": 0,
+        "n_live": 6,
+        "odd_bound_fail": 0,
+        "p_live": 2,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              4
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              3
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "fullstar_cand_count": 0,
+      "fullstar_cands": [],
+      "ledger_fail_total": 0,
+      "m": 4,
+      "max_Q": 2,
+      "max_Qlb": 1,
+      "max_z": 0,
+      "n": 6,
+      "num_packings": 1,
+      "odd_bound_fail_total": 0,
+      "p": 2,
+      "recovers_Q_opt": true,
+      "rows": [
+        {
+          "Q": 2,
+          "Q_ge_lb": true,
+          "Q_lb": 1,
+          "centers": [],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 4,
+          "n_iso": 0,
+          "n_live": 6,
+          "odd_bound_fail": 0,
+          "p_live": 2,
+          "sharp_p_live": false,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                4
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                3
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        }
+      ],
+      "tau": 2
+    },
+    "SMALL": {
+      "Delta": 2,
+      "Q_opt": 3,
+      "all_Q_ge_lb": true,
+      "all_centers_isolated": true,
+      "all_d_res_ok": true,
+      "all_formula_ok": true,
+      "all_sharp_implies_Qeq": true,
+      "all_z_nonneg": true,
+      "alpha": 4,
+      "best_Q": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 0,
+        "n_live": 5,
+        "odd_bound_fail": 0,
+        "p_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              2
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              1
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "best_Qlb": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 0,
+        "n_live": 5,
+        "odd_bound_fail": 0,
+        "p_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              2
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              1
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "best_z": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 0,
+        "n_live": 5,
+        "odd_bound_fail": 0,
+        "p_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              2
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              1
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "empty": {
+        "Q": 3,
+        "Q_ge_lb": true,
+        "Q_lb": 2,
+        "centers": [],
+        "centers_isolated": true,
+        "d_res": 0,
+        "formula_ok": true,
+        "ledger_fail": 0,
+        "m_res": 2,
+        "n_iso": 0,
+        "n_live": 5,
+        "odd_bound_fail": 0,
+        "p_live": 3,
+        "sharp_p_live": false,
+        "t": 0,
+        "tb_equals_d_res": true,
+        "tb_witnesses": [
+          {
+            "U_size": 0,
+            "c": 1,
+            "comp_sizes": [
+              2
+            ],
+            "even": 1,
+            "odd": 0,
+            "val": 0
+          },
+          {
+            "U_size": 1,
+            "c": 1,
+            "comp_sizes": [
+              1
+            ],
+            "even": 0,
+            "odd": 1,
+            "val": 0
+          }
+        ],
+        "tutte_berge_res": 0,
+        "u": 0,
+        "z": 0
+      },
+      "fullstar_cand_count": 0,
+      "fullstar_cands": [],
+      "ledger_fail_total": 0,
+      "m": 2,
+      "max_Q": 3,
+      "max_Qlb": 2,
+      "max_z": 0,
+      "n": 5,
+      "num_packings": 1,
+      "odd_bound_fail_total": 0,
+      "p": 3,
+      "recovers_Q_opt": true,
+      "rows": [
+        {
+          "Q": 3,
+          "Q_ge_lb": true,
+          "Q_lb": 2,
+          "centers": [],
+          "centers_isolated": true,
+          "d_res": 0,
+          "formula_ok": true,
+          "ledger_fail": 0,
+          "m_res": 2,
+          "n_iso": 0,
+          "n_live": 5,
+          "odd_bound_fail": 0,
+          "p_live": 3,
+          "sharp_p_live": false,
+          "t": 0,
+          "tb_equals_d_res": true,
+          "tb_witnesses": [
+            {
+              "U_size": 0,
+              "c": 1,
+              "comp_sizes": [
+                2
+              ],
+              "even": 1,
+              "odd": 0,
+              "val": 0
+            },
+            {
+              "U_size": 1,
+              "c": 1,
+              "comp_sizes": [
+                1
+              ],
+              "even": 0,
+              "odd": 1,
+              "val": 0
+            }
+          ],
+          "tutte_berge_res": 0,
+          "u": 0,
+          "z": 0
+        }
+      ],
+      "tau": 1
+    }
+  },
+  "p2_barrier_midinj_table": {
+    "0": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 0,
+          "odd": 0,
+          "val": 0
+        }
+      ],
+      "def2_requires_U_empty_only": null,
+      "floor_p_live_over_2": 0,
+      "note": ""
+    },
+    "1": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 0,
+          "odd": 0,
+          "val": 0
+        },
+        {
+          "U": 1,
+          "c": 1,
+          "odd": 1,
+          "val": 0
+        }
+      ],
+      "def2_requires_U_empty_only": null,
+      "floor_p_live_over_2": 0,
+      "note": ""
+    },
+    "2": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 1,
+          "odd": 1,
+          "val": 1
+        }
+      ],
+      "def2_requires_U_empty_only": null,
+      "floor_p_live_over_2": 1,
+      "note": "def=1 \u21d2 U=\u2205 odd=c=1"
+    },
+    "3": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 1,
+          "odd": 1,
+          "val": 1
+        },
+        {
+          "U": 1,
+          "c": 2,
+          "odd": 2,
+          "val": 1
+        }
+      ],
+      "def2_requires_U_empty_only": null,
+      "floor_p_live_over_2": 1,
+      "note": "def=1 \u21d2 U=\u2205 odd=c=1 OR U=1 odd=c=2"
+    },
+    "4": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 2,
+          "odd": 2,
+          "val": 2
+        }
+      ],
+      "def2_requires_U_empty_only": true,
+      "floor_p_live_over_2": 2,
+      "note": "def=2 \u21d2 only U=\u2205, odd=c=2 (Ass5 MR2 shape)"
+    },
+    "5": {
+      "attaining_configs": [
+        {
+          "U": 0,
+          "c": 2,
+          "odd": 2,
+          "val": 2
+        },
+        {
+          "U": 1,
+          "c": 3,
+          "odd": 3,
+          "val": 2
+        }
+      ],
+      "def2_requires_U_empty_only": false,
+      "floor_p_live_over_2": 2,
+      "note": "def=2 \u21d2 U=\u2205 odd=c=2 OR U=1 odd=c=3 (MidInj allows nonempty U)"
+    }
+  },
+  "phase": "XV",
+  "title": "Full-star packing / p_live = p+2t+3u\u2212z",
+  "verdicts": {
+    "FS.1": "ESTABLISHED",
+    "FS.10": "INCOMPLETE",
+    "FS.2": "ESTABLISHED",
+    "FS.3": "ESTABLISHED",
+    "FS.4": "ESTABLISHED",
+    "FS.5": "ESTABLISHED",
+    "FS.6": "ESTABLISHED",
+    "FS.7": "INCOMPLETE",
+    "FS.8": "ESTABLISHED",
+    "FS.9": "ESTABLISHED",
+    "OL-46/47": "INCOMPLETE"
+  }
+}

@@ -1,22 +1,78 @@
 # erdos-757-research
 
-Independent research into [Erdős Problem #757](https://www.erdosproblems.com/757), maintained by Rocket Sloth.
+Independent research into [Erdős Problem #757](https://www.erdosproblems.com/757) (Sidon / difference-set density for (4,5)-sets), maintained by Rocket Sloth.
 
-## Objective
+This repository is **independent of Open Problems Lab (OPL)**. Work uses **exact rational arithmetic** only. It is a research workspace, not a claim that the 5/9 conjecture is proved.
 
-Investigate the conjectured sharp constant 5/9 for the size of a Sidon subset of a (4,5)-set. This repository is a research workspace, not a claim that the conjecture has been proved.
+## Problem (plain English)
 
-In plain English, we seek a guarantee on how many numbers can be retained without repeating a positive pairwise distance, assuming the original set satisfies the (4,5) condition.
+Erdős #757 asks for the largest guaranteed density of a Sidon-type subset inside a (4,5)-set: how many points you can keep so that every positive pairwise distance appears at most once, under the (4,5) hypothesis. The conjectured sharp constant is \(5/9\).
 
-## Repository guide
+## Current numerical status
 
-- [Research status](RESEARCH_STATUS.md): numerical ledger and open questions.
-- [Research protocol](CONTRIBUTING.md): standards for proofs, evidence, and review.
-- [Agent instructions](AGENTS.md): shared instructions for research assistants.
-- [Phase reports](docs/phase-reports/README.md): reproducible handoffs.
-- [Theory](theory/README.md): lemmas, conjectures, and open problems.
-- [Proofs](proofs/README.md), [verifiers](verifiers/README.md), [experiments](experiments/README.md), [audits](audits/README.md), [counterexamples](counterexamples/README.md), and [references](references/README.md).
+| Item | Value | Status |
+| --- | --- | --- |
+| Independently reproduced unconditional bound (this project) | \(9/17\) | Established in-store |
+| Public starred lower bound | \(9001/17000\) | Publicly reported; **not independently reproduced** here — do not call it invalid |
+| Conditional densities \(17/32\), \(252/475\), etc. | — | **Not universal** — do not cite them as unconditional |
+| Target | \(5/9\) | Open research target |
+
+See [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md) and [`PROOF_DEPENDENCIES.md`](PROOF_DEPENDENCIES.md) for the full ledger. Open mathematical questions for humans: [`HUMAN_QUESTIONS.md`](HUMAN_QUESTIONS.md).
+
+## Primary handoffs (`PHASE_*_COMPLETE_REPORT.md`)
+
+Self-contained phase reports live at the **repository root** (ChatGPT-style handoffs). Latest:
+
+- [`PHASE_XXVI_COMPLETE_REPORT.md`](PHASE_XXVI_COMPLETE_REPORT.md) — integrity (verbatim Appendix A 104-case), TCP/TOL/ECP/GOL, Ass9–Ass10; no new universal bound
+
+Earlier complete reports: `PHASE_XX_COMPLETE_REPORT.md` … `PHASE_XXV_COMPLETE_REPORT.md`.
+
+Session inventories (supplements) are under [`docs/`](docs/) as `phase*-session-report.md`.
+
+## How to run verifiers
+
+Requires Python 3 (stdlib only for the core integrity checks; no third-party math stack required for Phase XXVI integrity).
+
+From the repository root:
+
+```bash
+# Phase XXVI integrity + TCP/TOL (includes verbatim Appendix A 104-case)
+python3 scripts/verify_phase26_integrity_tcp_tol.py
+
+# Phase XXVI ECP/GOL / recovery identity
+python3 scripts/verify_phase26_ecp_gol_recovery.py
+
+# Earlier phases (examples)
+python3 scripts/verify_phase25_ass1_ass2.py
+python3 scripts/verify_phase25_ass3_core8.py
+```
+
+Most verifiers write or refresh JSON under `data/certificates/` using paths relative to the repo root (`Path(__file__).resolve().parents[1]`). They assert exact rational identities and finite censuses; a clean exit (and printed PASS / ESTABLISHED summaries) means the check succeeded.
+
+Optional geometry HTML under `media/` may need Plotly if you regenerate visualizations (`scripts/plotly_ass8_anchor_viz.py`); the numerical verifiers do not require that.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `PHASE_*_COMPLETE_REPORT.md` | Primary phase handoffs (root) |
+| `scripts/` | Executable exact verifiers and related tools |
+| `data/` | Certificates and tables (JSON) |
+| `docs/` | Session reports and phase-report template |
+| `theory/lemmas/`, `theory/conjectures/` | Statement files |
+| `internal/` | Research notes, audits, failed-argument writeups |
+| `media/` | Optional structural / geometric HTML visualizations |
+| `workflows/`, `preferences.md` | Collaboration process |
+| `proofs/`, `audits/`, `counterexamples/`, `experiments/`, `references/`, `verifiers/` | Scaffold directories (verifiers live in `scripts/`) |
+
+## Collaboration notes
+
+- Follow [`CONTRIBUTING.md`](CONTRIBUTING.md) for claim labels, exact arithmetic, and review.
+- Agent / assistant conventions: [`AGENTS.md`](AGENTS.md).
+- Do not treat conditional densities (\(17/32\), \(252/475\), …) as universal.
+- Do not depend on OPL sources for proofs claimed here.
+- **Licensing is TBD.** No software or documentation license is selected yet (see also `CONTRIBUTING.md`). Do not invent a license claim.
 
 ## Publication policy
 
-This repository is public. Only material cleared for public release should be committed. Cite prior work, distinguish evidence from proof, retain corrections, and do not claim priority without independent verification. No completed proof or improved numerical bound is asserted by this initial scaffold.
+This repository is public. Only material cleared for public release should be committed. Cite prior work, distinguish evidence from proof, retain corrections, and do not claim priority without independent verification.

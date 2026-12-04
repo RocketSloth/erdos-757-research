@@ -1,0 +1,305 @@
+{
+  "ass": "1-3",
+  "claims": {
+    "Ass3_construction": "ESTABLISHED",
+    "EX1_naive_without_unique": "REFUTED",
+    "EX1_unique_private": "ESTABLISHED",
+    "EX2_k_le_4": "ESTABLISHED",
+    "EX2_sharp_for_45": "ESTABLISHED",
+    "EX2_sharp_for_WS": "ESTABLISHED",
+    "J_girth_ge_5": "ESTABLISHED",
+    "OL46_47": "INCOMPLETE",
+    "min_CE_incompatible": "ESTABLISHED",
+    "private_vs_grouping_assignment": "ESTABLISHED"
+  },
+  "construction": {
+    "A": [
+      0,
+      206,
+      330,
+      350,
+      362,
+      390,
+      412,
+      465,
+      470,
+      494,
+      518,
+      529,
+      570,
+      646,
+      1086
+    ],
+    "J_classification": "tree (path on 4 verts); girth infinite",
+    "J_outside_midpoint_edges": [
+      [
+        "C0",
+        "C3"
+      ],
+      [
+        "C0",
+        "C2"
+      ],
+      [
+        "C3",
+        "C1"
+      ]
+    ],
+    "Q": 7,
+    "T": [
+      206,
+      494,
+      518,
+      646
+    ],
+    "alpha": 11,
+    "is_45": true,
+    "k_x": 4,
+    "linear": true,
+    "m": 10,
+    "midinj": true,
+    "min_CE_incompatible": {
+      "ce_requires_alpha_le": 8,
+      "construction_alpha": 11,
+      "g_15": 9,
+      "reason": "alpha=11 > g(15)-1=8; p=5 not saturated p=2 band"
+    },
+    "n": 15,
+    "outsider_x": 412,
+    "p": 5,
+    "private_edges": {
+      "206": [
+        [
+          0,
+          206,
+          412
+        ]
+      ],
+      "494": [
+        [
+          330,
+          412,
+          494
+        ]
+      ],
+      "518": [
+        [
+          412,
+          465,
+          518
+        ]
+      ],
+      "646": [
+        [
+          412,
+          529,
+          646
+        ]
+      ]
+    },
+    "symbolic_5D": {
+      "ker_dim": 5,
+      "pair_choice": [
+        "Cj",
+        "Z",
+        "Z",
+        "Cj",
+        "Z",
+        "Cj"
+      ],
+      "priv_mid": [
+        "C",
+        "A",
+        "A",
+        "X"
+      ],
+      "projection_t": [
+        -6,
+        -5,
+        -3,
+        6,
+        1
+      ],
+      "rank": 10,
+      "weights": {
+        "A0": [
+          "-1/2",
+          "4",
+          "-1/2",
+          "-1",
+          "-1"
+        ],
+        "A1": [
+          "1/4",
+          "0",
+          "-1/20",
+          "9/10",
+          "-1/10"
+        ],
+        "A2": [
+          "1/4",
+          "0",
+          "1/4",
+          "1/2",
+          "0"
+        ],
+        "A3": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "C0": [
+          "0",
+          "2",
+          "-1/5",
+          "-2/5",
+          "-2/5"
+        ],
+        "C1": [
+          "0",
+          "0",
+          "-1/5",
+          "8/5",
+          "-2/5"
+        ],
+        "C2": [
+          "0",
+          "0",
+          "2/5",
+          "4/5",
+          "-1/5"
+        ],
+        "C3": [
+          "0",
+          "0",
+          "1/5",
+          "2/5",
+          "2/5"
+        ],
+        "X": [
+          "1/2",
+          "0",
+          "1/10",
+          "1/5",
+          "1/5"
+        ],
+        "Z01": [
+          "0",
+          "-2",
+          "-1/5",
+          "18/5",
+          "-2/5"
+        ],
+        "Z02": [
+          "0",
+          "1",
+          "1/10",
+          "1/5",
+          "-3/10"
+        ],
+        "Z03": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "Z12": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "Z13": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "Z23": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    },
+    "tau": 4,
+    "weak_sidon": true
+  },
+  "ex1_hosts": {
+    "A15_pairs_forced": 6,
+    "O": {
+      "essential_transversals": 15,
+      "m": 9,
+      "n": 11,
+      "naive_ex1_failures": 59,
+      "naive_witness": {
+        "T": [
+          49,
+          75,
+          83,
+          117
+        ],
+        "owners": [
+          75,
+          83
+        ],
+        "priv_a": [
+          [
+            75,
+            98,
+            121
+          ]
+        ],
+        "priv_b": [
+          [
+            83,
+            101,
+            119
+          ],
+          [
+            83,
+            121,
+            159
+          ]
+        ],
+        "unique_private": false,
+        "x": 121
+      },
+      "tau": 4,
+      "unique_private_ex1_fail": 0,
+      "unique_private_ex1_ok": 9
+    }
+  },
+  "ex2_aux": {
+    "c4_identity": {
+      "forces_ws_collision": true,
+      "identity": "Z01+Z23 = Z02+Z13 = (C0+C1+C2+C3)/2",
+      "pairs_distinct": true
+    },
+    "k5_c5": {
+      "colliding": 12,
+      "ok": 0
+    },
+    "k6_counting": {
+      "K33_has_C4": true,
+      "girth_ge_5_impossible": true,
+      "k": 6,
+      "max_mid_in_U": 6,
+      "min_J_edges": 9,
+      "pair_edges": 15,
+      "turan_T62": 9
+    },
+    "reduce_k_gt_5": "any 5-subset of U remains singleton-private sharing x; C5 case collides; any 6-subset hits counting",
+    "triangle_all_collide": true,
+    "triangle_configs_checked": 20
+  },
+  "ok": true,
+  "phase": 15
+}

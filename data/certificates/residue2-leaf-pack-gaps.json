@@ -1,0 +1,112 @@
+{
+  "title": "residue-2 leaf-pack ceiling gaps",
+  "created_utc": "2026-12-02T10:55:11Z",
+  "claims": {
+    "pack_T5_gap_formula": "For n\u22612 (mod 9), t\u22651, n\u22652t: g(n)-(g(n-2t)+t)=ceil(t/9) \u22651",
+    "status": "ESTABLISHED",
+    "consequence": "Disjoint leaf packs with T5 deletion never force alpha\u2265g(n) at residue 2"
+  },
+  "formula_check_range": {
+    "k_max": 199,
+    "failures": 0
+  },
+  "sample": [
+    {
+      "n": 11,
+      "t": 1,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 11,
+      "t": 2,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 11,
+      "t": 5,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 11,
+      "t": 9,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 11,
+      "t": 10,
+      "gap": 2,
+      "ceil_t_9": 2
+    },
+    {
+      "n": 20,
+      "t": 1,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 20,
+      "t": 2,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 20,
+      "t": 5,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 20,
+      "t": 9,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 20,
+      "t": 10,
+      "gap": 2,
+      "ceil_t_9": 2
+    },
+    {
+      "n": 29,
+      "t": 1,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 29,
+      "t": 2,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 29,
+      "t": 5,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 29,
+      "t": 9,
+      "gap": 1,
+      "ceil_t_9": 1
+    },
+    {
+      "n": 29,
+      "t": 10,
+      "gap": 2,
+      "ceil_t_9": 2
+    }
+  ],
+  "slack_identities_residue2": {
+    "slack_Hx": 4,
+    "after_one_essential": 0,
+    "if_beta_equals_alpha_minus_1": 5,
+    "if_beta_equals_alpha_minus_2": -4,
+    "n_values_checked": 56
+  }
+}

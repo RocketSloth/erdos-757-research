@@ -1,0 +1,354 @@
+{
+  "assignment": "Phase XV Ass4",
+  "title": "Quantitative exchange inequalities",
+  "independence": "store-only; exact integers/Fraction; no OPL",
+  "ex1_ex2_audit_present": true,
+  "ex1_ex2_audit_path": "/cursor/stores/bc-01a2351e-2815-787a-b8f0-267b562abab6/internal/phase15-private-edge-exchange-audit.md",
+  "claims": [
+    {
+      "id": "QI.1",
+      "claim": "\u03a3_x k_x = 2|P| for singleton-private system P",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "QI.3",
+      "claim": "e\u2081 \u2265 2|C| \u2212 |P|",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "QI.4",
+      "claim": "e\u2082 + e\u2083 \u2264 m \u2212 2|C| + |P|",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "QI.\u0394",
+      "claim": "\u0394\u22644 \u21d2 k_x \u2264 deg(x) \u2264 4",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "QI.2",
+      "claim": "\u03a3 binom(k_x,2) \u2264 e\u2082",
+      "status": "ESTABLISHED",
+      "prior": "EX1 Ass1 ESTABLISHED",
+      "finite_check": "0 failures on named + random linear (4,5) hosts"
+    },
+    {
+      "id": "QI.EX2",
+      "claim": "EX2 k_x\u22644 beyond \u0394\u22644 band",
+      "status": "ESTABLISHED",
+      "prior": "Ass2 ESTABLISHED",
+      "note": "In \u0394\u22644 band already implied by QI.\u0394"
+    },
+    {
+      "id": "QI.rigid4",
+      "claim": "Rigid k_x=4 attained",
+      "status": "ESTABLISHED",
+      "prior": "Ass3 sharp A_15; min-CE incompatible"
+    },
+    {
+      "id": "QI.Q_uniform",
+      "claim": "Uniform Q\u2265n/9 or Q/n\u2265501/8500+\u03b4 from QI alone",
+      "status": "INCOMPLETE",
+      "obstruction": "B\u2212s can equal \u2212s (all k_x=1); S_K has Q/n\u21921/9"
+    },
+    {
+      "id": "OL-46/47",
+      "claim": "OL-46/47",
+      "status": "INCOMPLETE"
+    }
+  ],
+  "named_hosts": [
+    {
+      "name": "A_base",
+      "n": 14,
+      "m": 12,
+      "p": 2,
+      "tau": 6,
+      "alpha": 8,
+      "Q": 2,
+      "Delta": 4,
+      "n_essential_T": 143,
+      "s_min": 2,
+      "s_max": 6,
+      "kmax_global": 2,
+      "e1_tight_count": 122,
+      "ex1_pairs_total": 201,
+      "ex1_fail_total": 0,
+      "qi2_fail_total": 0,
+      "sample": {
+        "tau": 6,
+        "s": 3,
+        "e1": 9,
+        "e2": 2,
+        "e3": 1,
+        "sum_k": 6,
+        "sum_binom": 1,
+        "kmax": 2,
+        "qi1": true,
+        "qi3": true,
+        "qi4": true,
+        "qi2": true,
+        "e1_tight": true,
+        "ex1_pairs": 1,
+        "ex1_fail": 0,
+        "forced_hits": {
+          "2": 1
+        },
+        "k_le_deg": true,
+        "priv_sizes": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "Q": 2
+      },
+      "all_qi1_qi3_qi4": true,
+      "delta_le_4": true
+    },
+    {
+      "name": "O",
+      "n": 11,
+      "m": 9,
+      "p": 2,
+      "tau": 4,
+      "alpha": 7,
+      "Q": 3,
+      "Delta": 4,
+      "n_essential_T": 15,
+      "s_min": 0,
+      "s_max": 3,
+      "kmax_global": 2,
+      "e1_tight_count": 10,
+      "ex1_pairs_total": 9,
+      "ex1_fail_total": 0,
+      "qi2_fail_total": 0,
+      "sample": {
+        "tau": 4,
+        "s": 2,
+        "e1": 6,
+        "e2": 2,
+        "e3": 1,
+        "sum_k": 4,
+        "sum_binom": 1,
+        "kmax": 2,
+        "qi1": true,
+        "qi3": true,
+        "qi4": true,
+        "qi2": true,
+        "e1_tight": true,
+        "ex1_pairs": 1,
+        "ex1_fail": 0,
+        "forced_hits": {
+          "2": 1
+        },
+        "k_le_deg": true,
+        "priv_sizes": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "Q": 3
+      },
+      "all_qi1_qi3_qi4": true,
+      "delta_le_4": true
+    },
+    {
+      "name": "Pasch",
+      "n": 6,
+      "m": 4,
+      "p": 2,
+      "tau": 2,
+      "alpha": 4,
+      "Q": 2,
+      "Delta": 2,
+      "n_essential_T": 3,
+      "s_min": 0,
+      "s_max": 0,
+      "kmax_global": 0,
+      "e1_tight_count": 3,
+      "ex1_pairs_total": 0,
+      "ex1_fail_total": 0,
+      "qi2_fail_total": 0,
+      "sample": {
+        "tau": 2,
+        "s": 0,
+        "e1": 4,
+        "e2": 0,
+        "e3": 0,
+        "sum_k": 0,
+        "sum_binom": 0,
+        "kmax": 0,
+        "qi1": true,
+        "qi3": true,
+        "qi4": true,
+        "qi2": true,
+        "e1_tight": true,
+        "ex1_pairs": 0,
+        "ex1_fail": 0,
+        "forced_hits": {},
+        "k_le_deg": true,
+        "priv_sizes": [
+          2,
+          2
+        ],
+        "Q": 2
+      },
+      "all_qi1_qi3_qi4": true,
+      "delta_le_4": true
+    },
+    {
+      "name": "small",
+      "n": 5,
+      "m": 2,
+      "p": 3,
+      "tau": 1,
+      "alpha": 4,
+      "Q": 3,
+      "Delta": 2,
+      "n_essential_T": 1,
+      "s_min": 0,
+      "s_max": 0,
+      "kmax_global": 0,
+      "e1_tight_count": 1,
+      "ex1_pairs_total": 0,
+      "ex1_fail_total": 0,
+      "qi2_fail_total": 0,
+      "sample": {
+        "tau": 1,
+        "s": 0,
+        "e1": 2,
+        "e2": 0,
+        "e3": 0,
+        "sum_k": 0,
+        "sum_binom": 0,
+        "kmax": 0,
+        "qi1": true,
+        "qi3": true,
+        "qi4": true,
+        "qi2": true,
+        "e1_tight": true,
+        "ex1_pairs": 0,
+        "ex1_fail": 0,
+        "forced_hits": {},
+        "k_le_deg": true,
+        "priv_sizes": [
+          2
+        ],
+        "Q": 3
+      },
+      "all_qi1_qi3_qi4": true,
+      "delta_le_4": true
+    }
+  ],
+  "affine_images": {
+    "n_hosts": 80,
+    "all_qi1_qi3_qi4": true,
+    "ex1_fail_total": 0,
+    "qi2_fail_total": 0,
+    "kmax_global": 2,
+    "s_ranges": [
+      [
+        11,
+        0,
+        3
+      ],
+      [
+        14,
+        2,
+        6
+      ]
+    ]
+  },
+  "random_linear_45": [
+    {
+      "n": 8,
+      "n_hosts": 20,
+      "n_essential_T": 58,
+      "kmax_global": 1,
+      "s_min": 0,
+      "s_max": 2,
+      "ex1_pairs": 0,
+      "ex1_fail": 0,
+      "qi2_fail": 0
+    },
+    {
+      "n": 9,
+      "n_hosts": 20,
+      "n_essential_T": 74,
+      "kmax_global": 1,
+      "s_min": 0,
+      "s_max": 3,
+      "ex1_pairs": 0,
+      "ex1_fail": 0,
+      "qi2_fail": 0
+    },
+    {
+      "n": 10,
+      "n_hosts": 20,
+      "n_essential_T": 58,
+      "kmax_global": 1,
+      "s_min": 0,
+      "s_max": 2,
+      "ex1_pairs": 0,
+      "ex1_fail": 0,
+      "qi2_fail": 0
+    },
+    {
+      "n": 11,
+      "n_hosts": 8,
+      "n_essential_T": 35,
+      "kmax_global": 1,
+      "s_min": 0,
+      "s_max": 3,
+      "ex1_pairs": 0,
+      "ex1_fail": 0,
+      "qi2_fail": 0
+    },
+    {
+      "n": 12,
+      "n_hosts": 0,
+      "n_essential_T": 0,
+      "kmax_global": 0,
+      "s_min": null,
+      "s_max": null,
+      "ex1_pairs": 0,
+      "ex1_fail": 0,
+      "qi2_fail": 0
+    }
+  ],
+  "obstruction_arith": {
+    "five_ninths_need_B_minus_s": "B - s >= (n-18)/9  (for p=2)",
+    "min_B_minus_s_all_k1": "\u2212s",
+    "worst_case_s": "s = \u03c4 \u21d2 B\u2212s = \u2212\u03c4",
+    "gap_1_9_vs_501_8500": "3991/76500",
+    "S_K_Q_over_n_limit": "1/9",
+    "uniform_margin_past_9001_17000_needs": "501/8500 + 2\u03b5",
+    "conclusion": "QI+\u0394\u22644 compatible with all-k_x\u22641 configurations (B=0); no forced linear density above constructions; S_K has Q/n\u21921/9"
+  },
+  "multi_vertex": {
+    "exchange_T_minus_owners_plus_x": "misses all binom(r,2) cd-edges (cd-edge cannot contain x by linearity vs private edges)",
+    "k4_forced_e2": 6,
+    "k3_forced_e2": 3,
+    "k2_forced_e2": 1,
+    "rigid_k4_status": "ESTABLISHED via Ass3 sharp A_15 host (min-CE incompatible)"
+  },
+  "max_min_P": {
+    "A_base_s_range": [
+      2,
+      6
+    ],
+    "O_s_range": [
+      0,
+      3
+    ],
+    "Pasch_s_range": [
+      0,
+      0
+    ],
+    "note": "|P|=# singleton-private owners on an essential min transversal"
+  }
+}

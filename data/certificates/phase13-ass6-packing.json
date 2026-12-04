@@ -1,0 +1,557 @@
+{
+  "title": "Phase XIII Ass6 source-component packing certificates",
+  "created_local_america_chicago": "2026-12-02",
+  "independence": "Store-only; no OPL / Erdos-757-Research checkout used",
+  "definitions": {
+    "g(n)": "ceil(5n/9)",
+    "S_CE": "9*(g(n)-1)-5n",
+    "budget": "4*|R|-5*|D|",
+    "spotlight": "4*4-5*3=1 for source C4 with |P|=3"
+  },
+  "global_slack_S_CE": {
+    "1": -5,
+    "2": -1,
+    "4": -2,
+    "6": -3,
+    "8": -4
+  },
+  "spotlight_budget_1": {
+    "r": 4,
+    "d": 3,
+    "budget": 1,
+    "exact_identity": "g(n-7)+4 = g(n) on all n mod 9 in {1,2,3,4,5,6,7,8}; = g(n)+1 on n\u22610",
+    "frac_kills_all_CE_residues": true,
+    "exact_kills_all_CE_residues": true
+  },
+  "ass6_catalog": [
+    {
+      "name": "C3_P3",
+      "r": 3,
+      "d": 3,
+      "budget": -3,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 300
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "C4_P2",
+      "r": 4,
+      "d": 2,
+      "budget": 6,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 300
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "C4_P3",
+      "r": 4,
+      "d": 3,
+      "budget": 1,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 300
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "C4_P4",
+      "r": 4,
+      "d": 4,
+      "budget": -4,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        }
+      }
+    },
+    {
+      "name": "C5_P3",
+      "r": 5,
+      "d": 3,
+      "budget": 5,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "C6_P2",
+      "r": 6,
+      "d": 2,
+      "budget": 14,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-2": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "two_C3_share0",
+      "r": 6,
+      "d": 6,
+      "budget": -6,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 298
+          },
+          "exact_always_kills_CE": false
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 298
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        }
+      }
+    },
+    {
+      "name": "two_C3_share1",
+      "r": 6,
+      "d": 5,
+      "budget": -1,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 298
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 298
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "two_C3_share2",
+      "r": 6,
+      "d": 4,
+      "budget": 4,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 298
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "two_C3_share3",
+      "r": 6,
+      "d": 3,
+      "budget": 9,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "-1": 299
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    },
+    {
+      "name": "closed4_iso",
+      "r": 2,
+      "d": 2,
+      "budget": -2,
+      "per_residue": {
+        "1": {
+          "S_CE": -5,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 299
+          },
+          "exact_always_kills_CE": true
+        },
+        "2": {
+          "S_CE": -1,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "4": {
+          "S_CE": -2,
+          "budget_gt_S": false,
+          "exact_gap_counter": {
+            "1": 299
+          },
+          "exact_always_kills_CE": false
+        },
+        "6": {
+          "S_CE": -3,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 300
+          },
+          "exact_always_kills_CE": true
+        },
+        "8": {
+          "S_CE": -4,
+          "budget_gt_S": true,
+          "exact_gap_counter": {
+            "0": 300
+          },
+          "exact_always_kills_CE": true
+        }
+      }
+    }
+  ],
+  "failures": 0
+}

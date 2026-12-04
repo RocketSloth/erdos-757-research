@@ -1,0 +1,108 @@
+{
+  "assignment": "phase10-ass6-strict-five-ninths",
+  "verdict": "OPEN_CANDIDATE",
+  "n9_no_tight": "ESTABLISHED_via_HY",
+  "checks": [
+    {
+      "name": "h_vs_g_mod9",
+      "n_range": "1..199",
+      "ok": true
+    },
+    {
+      "name": "equiv_9a_gt_5n_vs_h",
+      "ok": true
+    },
+    {
+      "name": "HY_proves_h_only_n9",
+      "rows": [
+        {
+          "n": 9,
+          "hy_alpha_lower": 6,
+          "g": 5,
+          "h": 6,
+          "hy_proves_h": true
+        },
+        {
+          "n": 18,
+          "hy_alpha_lower": 10,
+          "g": 10,
+          "h": 11,
+          "hy_proves_h": false
+        },
+        {
+          "n": 27,
+          "hy_alpha_lower": 15,
+          "g": 15,
+          "h": 16,
+          "hy_proves_h": false
+        },
+        {
+          "n": 36,
+          "hy_alpha_lower": 20,
+          "g": 20,
+          "h": 21,
+          "hy_proves_h": false
+        },
+        {
+          "n": 45,
+          "hy_alpha_lower": 25,
+          "g": 25,
+          "h": 26,
+          "hy_proves_h": false
+        },
+        {
+          "n": 54,
+          "hy_alpha_lower": 29,
+          "g": 30,
+          "h": 31,
+          "hy_proves_h": false
+        },
+        {
+          "n": 63,
+          "hy_alpha_lower": 34,
+          "g": 35,
+          "h": 36,
+          "hy_proves_h": false
+        },
+        {
+          "n": 72,
+          "hy_alpha_lower": 39,
+          "g": 40,
+          "h": 41,
+          "hy_proves_h": false
+        },
+        {
+          "n": 81,
+          "hy_alpha_lower": 44,
+          "g": 45,
+          "h": 46,
+          "hy_proves_h": false
+        },
+        {
+          "n": 90,
+          "hy_alpha_lower": 48,
+          "g": 50,
+          "h": 51,
+          "hy_proves_h": false
+        },
+        {
+          "n": 99,
+          "hy_alpha_lower": 53,
+          "g": 55,
+          "h": 56,
+          "hy_proves_h": false
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "self_similar_slack8_meets_h",
+      "ok": true
+    },
+    {
+      "name": "A_base_slack2",
+      "ok": true
+    }
+  ],
+  "certificate_sha256": "2d49764e9d3d9ef2e6695cd15d218f72d322d5f3255f40e5741e0fb3803f48de"
+}

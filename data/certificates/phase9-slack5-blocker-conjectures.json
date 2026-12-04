@@ -1,0 +1,63 @@
+{
+  "theorem": "Ass5 Conjectures A and B (t=1)",
+  "hereditary_g_n_le_7": [
+    {
+      "n": 4,
+      "g": 3,
+      "max_e": 1,
+      "nsets": 4,
+      "per_edge": 1,
+      "max_cover": 1,
+      "covers_all": false,
+      "forbids_alpha_le_g_minus_1": true
+    },
+    {
+      "n": 5,
+      "g": 3,
+      "max_e": 3,
+      "nsets": 10,
+      "per_edge": 1,
+      "max_cover": 3,
+      "covers_all": false,
+      "forbids_alpha_le_g_minus_1": true
+    },
+    {
+      "n": 6,
+      "g": 4,
+      "max_e": 4,
+      "nsets": 15,
+      "per_edge": 3,
+      "max_cover": 12,
+      "covers_all": false,
+      "forbids_alpha_le_g_minus_1": true
+    },
+    {
+      "n": 7,
+      "g": 4,
+      "max_e": 7,
+      "nsets": 35,
+      "per_edge": 4,
+      "max_cover": 28,
+      "covers_all": false,
+      "forbids_alpha_le_g_minus_1": true
+    }
+  ],
+  "ray_extension_lemma_samples": {
+    "ok": 500,
+    "bad": 0
+  },
+  "EE_constructive_coverage": {
+    "tested": 959,
+    "proved": 959
+  },
+  "ME_constructive_coverage": {
+    "tested": 909,
+    "proved": 909
+  },
+  "claims": {
+    "A": "ESTABLISHED",
+    "B_t1": "ESTABLISHED (from A)",
+    "B_general_t": "ESTABLISHED for t=1; for t>=2 in size-minimal CE: r=1 half ESTABLISHED, multi-edge CANDIDATE"
+  },
+  "sha256": "c382ad44ff7f0109cec5fb6188ab20f1f8fd2bf3626480277023dbffd8f83ee5"
+}

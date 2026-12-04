@@ -1,0 +1,875 @@
+{
+  "phase": "XII",
+  "assignments": [
+    "Ass3",
+    "Ass4"
+  ],
+  "date": "2026-12-02",
+  "independence": "no OPL / Erdos-757-Research checkout",
+  "preserved": [
+    "OL-46",
+    "OL-47"
+  ],
+  "checks": [
+    {
+      "id": "U.threshold",
+      "claim": "9001/17000 - 9/17 = 1/17000; need q/n > 1/3000 to beat via 3(q/n)/17",
+      "status": "ESTABLISHED",
+      "9001/17000 - 9/17": "1/17000",
+      "17/(3*17000)": "1/3000"
+    },
+    {
+      "id": "U.ce_kill_impossible",
+      "claim": "Plain HY on any alpha-preserving core cannot force alpha>=g(n) on jump CE survivors",
+      "status": "ESTABLISHED",
+      "survivors_n_lt_2000": 1097,
+      "kill_failures": 0,
+      "identity": "3L >= 12n - 17g(n) + 17 > 12n - 17g(n)"
+    },
+    {
+      "id": "C.A_base_fully_critical",
+      "claim": "Ma-Tang A_base is edge-critical: q_max=0, |H_crit|=m=12, all unique-AP witnesses",
+      "status": "ESTABLISHED",
+      "n": 14,
+      "m": 12,
+      "alpha": 8
+    },
+    {
+      "id": "C.O_joint_vs_individual",
+      "claim": "O: 4 indiv-removable but q_max=2; |H_crit|=5 < |core|=7; E_crit subseteq core",
+      "status": "ESTABLISHED",
+      "q_max": 2,
+      "n_crit": 5,
+      "core_size": 7
+    },
+    {
+      "id": "C.S_K_not_fully_critical",
+      "claim": "S_0,S_1,S_2 are not fully edge-critical; q_max_in_rem/n >> 1/3000 but q not universal",
+      "status": "ESTABLISHED",
+      "rows": [
+        {
+          "K": 0,
+          "n": 11,
+          "m": 9,
+          "alpha": 7,
+          "n_crit": 5,
+          "n_rem": 4,
+          "q_max_in_rem": 2,
+          "q_over_n": "2/11",
+          "beats_1_over_3000": true,
+          "fully_critical": false
+        },
+        {
+          "K": 1,
+          "n": 20,
+          "m": 18,
+          "alpha": 12,
+          "n_crit": 15,
+          "n_rem": 3,
+          "q_max_in_rem": 1,
+          "q_over_n": "1/20",
+          "beats_1_over_3000": true,
+          "fully_critical": false
+        },
+        {
+          "K": 2,
+          "n": 29,
+          "m": 27,
+          "alpha": 17,
+          "n_crit": 24,
+          "n_rem": 3,
+          "q_max_in_rem": 1,
+          "q_over_n": "1/29",
+          "beats_1_over_3000": true,
+          "fully_critical": false
+        }
+      ]
+    },
+    {
+      "id": "U.formula",
+      "claim": "Jointly removable q => alpha/n >= 9/17 + 3(q/n)/17 + 6/(17n) under m<=n-2",
+      "status": "ESTABLISHED",
+      "from": "Ass2 Theorem R"
+    },
+    {
+      "id": "U.reweight_public",
+      "claim": "Public asterisked form 17000 tau <= 4009n + 3990m + 983h (Tao C_5b / OPL26)",
+      "status": "INCOMPLETE",
+      "note": "Cited from teorth.github.io/optimizationproblems/constants/5b.html; no OPL Lean audit in this run",
+      "h0_m_n_minus_2": "If h=0 and m<=n-2 then alpha >= (9001n+7980)/17000"
+    }
+  ],
+  "constructions": {
+    "O": {
+      "n": 11,
+      "m": 9,
+      "alpha": 7,
+      "n_crit": 5,
+      "n_rem": 4,
+      "crit": [
+        [
+          75,
+          98,
+          121
+        ],
+        [
+          75,
+          117,
+          159
+        ],
+        [
+          83,
+          101,
+          119
+        ],
+        [
+          83,
+          121,
+          159
+        ],
+        [
+          117,
+          119,
+          121
+        ]
+      ],
+      "rem": [
+        [
+          0,
+          49,
+          98
+        ],
+        [
+          49,
+          75,
+          101
+        ],
+        [
+          49,
+          83,
+          117
+        ],
+        [
+          49,
+          159,
+          269
+        ]
+      ],
+      "q_max": 2,
+      "F_star": [
+        [
+          49,
+          83,
+          117
+        ],
+        [
+          49,
+          159,
+          269
+        ]
+      ],
+      "core": [
+        [
+          0,
+          49,
+          98
+        ],
+        [
+          49,
+          75,
+          101
+        ],
+        [
+          75,
+          98,
+          121
+        ],
+        [
+          75,
+          117,
+          159
+        ],
+        [
+          83,
+          101,
+          119
+        ],
+        [
+          83,
+          121,
+          159
+        ],
+        [
+          117,
+          119,
+          121
+        ]
+      ],
+      "core_size": 7,
+      "core_edge_critical": true,
+      "crit_subset_core": true,
+      "anchors": [
+        0,
+        269
+      ],
+      "p": 2,
+      "core_anchors": [
+        0,
+        83,
+        159,
+        269
+      ],
+      "p_core": 4,
+      "H_crit_anchors": [
+        0,
+        49,
+        75,
+        83,
+        159,
+        269
+      ],
+      "p_H_crit": 6,
+      "rank_full": 9,
+      "rank_core": 7,
+      "rank_H_crit": 5
+    },
+    "Pasch": {
+      "n": 6,
+      "m": 4,
+      "alpha": 4,
+      "n_crit": 0,
+      "n_rem": 4,
+      "crit": [],
+      "rem": [
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          7,
+          14
+        ],
+        [
+          4,
+          9,
+          14
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "q_max": 1,
+      "F_star": [
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "core": [
+        [
+          0,
+          7,
+          14
+        ],
+        [
+          4,
+          9,
+          14
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "core_size": 3,
+      "core_edge_critical": true,
+      "crit_subset_core": true,
+      "anchors": [
+        0,
+        14
+      ],
+      "p": 2,
+      "core_anchors": [
+        0,
+        4,
+        14
+      ],
+      "p_core": 3,
+      "H_crit_anchors": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        14
+      ],
+      "p_H_crit": 6,
+      "rank_full": 4,
+      "rank_core": 3,
+      "rank_H_crit": 0
+    },
+    "P3pair": {
+      "n": 5,
+      "m": 2,
+      "alpha": 4,
+      "n_crit": 0,
+      "n_rem": 2,
+      "crit": [],
+      "rem": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          2,
+          6,
+          10
+        ]
+      ],
+      "q_max": 1,
+      "F_star": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "core": [
+        [
+          2,
+          6,
+          10
+        ]
+      ],
+      "core_size": 1,
+      "core_edge_critical": true,
+      "crit_subset_core": true,
+      "anchors": [
+        0,
+        2,
+        10
+      ],
+      "p": 3,
+      "core_anchors": [
+        0,
+        2,
+        3,
+        10
+      ],
+      "p_core": 4,
+      "H_crit_anchors": [
+        0,
+        2,
+        3,
+        6,
+        10
+      ],
+      "p_H_crit": 5,
+      "rank_full": 2,
+      "rank_core": 1,
+      "rank_H_crit": 0
+    },
+    "S_K": [
+      {
+        "K": 0,
+        "n": 11,
+        "m": 9,
+        "alpha": 7,
+        "n_crit": 5,
+        "n_rem": 4,
+        "q_max_in_rem": 2,
+        "q_over_n": "2/11",
+        "beats_1_over_3000": true,
+        "fully_critical": false
+      },
+      {
+        "K": 1,
+        "n": 20,
+        "m": 18,
+        "alpha": 12,
+        "n_crit": 15,
+        "n_rem": 3,
+        "q_max_in_rem": 1,
+        "q_over_n": "1/20",
+        "beats_1_over_3000": true,
+        "fully_critical": false
+      },
+      {
+        "K": 2,
+        "n": 29,
+        "m": 27,
+        "alpha": 17,
+        "n_crit": 24,
+        "n_rem": 3,
+        "q_max_in_rem": 1,
+        "q_over_n": "1/29",
+        "beats_1_over_3000": true,
+        "fully_critical": false
+      }
+    ],
+    "A_base": {
+      "n": 14,
+      "m": 12,
+      "alpha": 8,
+      "n_crit": 12,
+      "n_rem": 0,
+      "crit": [
+        [
+          0,
+          136,
+          272
+        ],
+        [
+          0,
+          200,
+          400
+        ],
+        [
+          0,
+          298,
+          596
+        ],
+        [
+          0,
+          528,
+          1056
+        ],
+        [
+          136,
+          596,
+          1056
+        ],
+        [
+          200,
+          243,
+          286
+        ],
+        [
+          200,
+          249,
+          298
+        ],
+        [
+          243,
+          246,
+          249
+        ],
+        [
+          246,
+          272,
+          298
+        ],
+        [
+          246,
+          323,
+          400
+        ],
+        [
+          249,
+          286,
+          323
+        ],
+        [
+          272,
+          400,
+          528
+        ]
+      ],
+      "rem": [],
+      "q_max": 0,
+      "F_star": [],
+      "core": [
+        [
+          0,
+          136,
+          272
+        ],
+        [
+          0,
+          200,
+          400
+        ],
+        [
+          0,
+          298,
+          596
+        ],
+        [
+          0,
+          528,
+          1056
+        ],
+        [
+          136,
+          596,
+          1056
+        ],
+        [
+          200,
+          243,
+          286
+        ],
+        [
+          200,
+          249,
+          298
+        ],
+        [
+          243,
+          246,
+          249
+        ],
+        [
+          246,
+          272,
+          298
+        ],
+        [
+          246,
+          323,
+          400
+        ],
+        [
+          249,
+          286,
+          323
+        ],
+        [
+          272,
+          400,
+          528
+        ]
+      ],
+      "core_size": 12,
+      "core_edge_critical": true,
+      "crit_subset_core": true,
+      "anchors": [
+        0,
+        1056
+      ],
+      "p": 2,
+      "core_anchors": [
+        0,
+        1056
+      ],
+      "p_core": 2,
+      "H_crit_anchors": [
+        0,
+        1056
+      ],
+      "p_H_crit": 2,
+      "rank_full": 12,
+      "rank_core": 12,
+      "rank_H_crit": 12,
+      "witnesses": [
+        {
+          "edge": [
+            0,
+            136,
+            272
+          ],
+          "I": [
+            0,
+            136,
+            243,
+            272,
+            286,
+            298,
+            323,
+            400,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              0,
+              136,
+              272
+            ]
+          ]
+        },
+        {
+          "edge": [
+            0,
+            200,
+            400
+          ],
+          "I": [
+            0,
+            200,
+            246,
+            249,
+            272,
+            286,
+            400,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              0,
+              200,
+              400
+            ]
+          ]
+        },
+        {
+          "edge": [
+            0,
+            298,
+            596
+          ],
+          "I": [
+            0,
+            243,
+            272,
+            286,
+            298,
+            323,
+            400,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              0,
+              298,
+              596
+            ]
+          ]
+        },
+        {
+          "edge": [
+            0,
+            528,
+            1056
+          ],
+          "I": [
+            0,
+            243,
+            246,
+            272,
+            286,
+            323,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              0,
+              528,
+              1056
+            ]
+          ]
+        },
+        {
+          "edge": [
+            136,
+            596,
+            1056
+          ],
+          "I": [
+            136,
+            246,
+            249,
+            286,
+            298,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              136,
+              596,
+              1056
+            ]
+          ]
+        },
+        {
+          "edge": [
+            200,
+            243,
+            286
+          ],
+          "I": [
+            200,
+            243,
+            286,
+            298,
+            323,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              200,
+              243,
+              286
+            ]
+          ]
+        },
+        {
+          "edge": [
+            200,
+            249,
+            298
+          ],
+          "I": [
+            200,
+            246,
+            249,
+            286,
+            298,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              200,
+              249,
+              298
+            ]
+          ]
+        },
+        {
+          "edge": [
+            243,
+            246,
+            249
+          ],
+          "I": [
+            243,
+            246,
+            249,
+            286,
+            298,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              243,
+              246,
+              249
+            ]
+          ]
+        },
+        {
+          "edge": [
+            246,
+            272,
+            298
+          ],
+          "I": [
+            243,
+            246,
+            272,
+            286,
+            298,
+            323,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              246,
+              272,
+              298
+            ]
+          ]
+        },
+        {
+          "edge": [
+            246,
+            323,
+            400
+          ],
+          "I": [
+            243,
+            246,
+            286,
+            298,
+            323,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              246,
+              323,
+              400
+            ]
+          ]
+        },
+        {
+          "edge": [
+            249,
+            286,
+            323
+          ],
+          "I": [
+            243,
+            249,
+            286,
+            298,
+            323,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              249,
+              286,
+              323
+            ]
+          ]
+        },
+        {
+          "edge": [
+            272,
+            400,
+            528
+          ],
+          "I": [
+            243,
+            272,
+            286,
+            298,
+            323,
+            400,
+            528,
+            596,
+            1056
+          ],
+          "edges_in_I": [
+            [
+              272,
+              400,
+              528
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

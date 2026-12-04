@@ -1,0 +1,189 @@
+{
+  "theorem": "OL-47 multipair Lemma A/B repair-or-demote",
+  "claims": {
+    "lemma_A_statement": "CANDIDATE",
+    "lemma_A_proof": "INCOMPLETE",
+    "residual_tightness_minCE": "INCOMPLETE",
+    "lemma_B_step1_alpha_I0_ge_a0_plus_2_always": "REFUTED",
+    "lemma_B_step1_corrected_only_a0_le_4": "ESTABLISHED",
+    "lemma_B_base_R_eq_4": "ESTABLISHED",
+    "lemma_B_general_R_gt_4": "INCOMPLETE",
+    "lemma_B_statement_general": "CANDIDATE",
+    "r_ge_3_stabbing_reduction": "INCOMPLETE",
+    "multipair_half_B_minCE_t_ge_2": "INCOMPLETE",
+    "conjecture_B_minCE_all_t": "INCOMPLETE",
+    "full_delta_ge_2_minCE": "INCOMPLETE",
+    "do_not_reopen": [
+      "T5",
+      "Ass1_forward",
+      "single_pair_B",
+      "Conj_A_B_t1",
+      "no_deg1_n11"
+    ]
+  },
+  "step1_refutation_witness": {
+    "core": [
+      3,
+      6,
+      11,
+      22
+    ],
+    "J": [
+      -71,
+      -45,
+      -17,
+      40,
+      41,
+      83
+    ],
+    "ambient": [
+      -71,
+      -45,
+      -17,
+      0,
+      3,
+      6,
+      11,
+      22,
+      40,
+      41,
+      83
+    ],
+    "is_45": true,
+    "rays": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        11,
+        22
+      ]
+    ],
+    "alpha_J": 6,
+    "alpha_core_cup_J": 7,
+    "lift": 1,
+    "g_of_abs_J": 4,
+    "J_tight": false,
+    "edges_ambient": [
+      [
+        -71,
+        6,
+        83
+      ],
+      [
+        -45,
+        -17,
+        11
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        11,
+        22
+      ],
+      [
+        3,
+        22,
+        41
+      ]
+    ],
+    "note": "Refutes written Step-1 floor \u03b1(I0)>=a0+2; does not refute Lemma B under tightness",
+    "sha256": "944feb6d5b64c3bd55490947ba3e3e4cfbcf27550d4cd412f1fb4876ad14fe2b"
+  },
+  "corrected_step1": {
+    "from_8set_theorem": "\u03b1(core\u222aQ)>=6 for |Q|=4",
+    "valid_implication": "if a0<=4 then \u03b1(I0)>=6>=a0+2",
+    "invalid_extension": "extending size-6 witness by J\\Q does not preserve +2 net for a0>=5",
+    "status_a0_ge_5_without_tightness": "REFUTED",
+    "status_under_tightness": "CANDIDATE/INCOMPLETE"
+  },
+  "diophantine_t_1_to_40": [
+    {
+      "t": 1,
+      "a": 5,
+      "m": 8,
+      "R": 4,
+      "gR": 3,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 2,
+      "a": 10,
+      "m": 17,
+      "R": 13,
+      "gR": 8,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 3,
+      "a": 15,
+      "m": 26,
+      "R": 22,
+      "gR": 13,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 4,
+      "a": 20,
+      "m": 35,
+      "R": 31,
+      "gR": 18,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 5,
+      "a": 25,
+      "m": 44,
+      "R": 40,
+      "gR": 23,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 6,
+      "a": 30,
+      "m": 53,
+      "R": 49,
+      "gR": 28,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 7,
+      "a": 35,
+      "m": 62,
+      "R": 58,
+      "gR": 33,
+      "slack_tight_R": 7
+    },
+    {
+      "t": 8,
+      "a": 40,
+      "m": 71,
+      "R": 67,
+      "gR": 38,
+      "slack_tight_R": 7
+    }
+  ],
+  "diophantine_all_ok_through": 40,
+  "gap_summary": {
+    "A1": "MIS-extension of W unjustified when \u03b1(R)=|W|+1",
+    "A2": "midpoint-role branches not exhaustive for general a",
+    "A3": "certificates only |R|<=8; Ass1 needs |R|>=13",
+    "B1": "Step-1 floor REFUTED",
+    "B2": "at most two obstruction hits unjustified",
+    "B3": "t=1 constructions do not scale verbatim",
+    "B4": "tight-R certificates only small |R|",
+    "M1": "r>=3: two pairs need not stab; Lemma A hyp fails"
+  },
+  "easy_half_lemma_A": {
+    "claim": "\u03b1(R)<=a-1 under stabbed two-pair cover",
+    "status": "ESTABLISHED",
+    "note": "requires the chosen two pairs to stab; fails to apply automatically when r>=3"
+  }
+}

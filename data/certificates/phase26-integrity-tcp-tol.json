@@ -1,0 +1,726 @@
+{
+  "appendix_a": {
+    "n_rows": 104,
+    "tight": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "status": "ESTABLISHED",
+    "csr1_route": "74|E|\u2264291|U| via local floor(L^2/3) sum; \u03c7\u22648; k\u2265\u2308t/8\u2309",
+    "print_output": "104 [(0, 0, 0, 0, 0), (0, 0, 4, 1, 1), (1, 1, 0, 1, 0), (2, 0, 0, 0, 0)]"
+  },
+  "ass1_trees": {
+    "census_ordinary_trees": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3
+    },
+    "expected": "1/1/2/3",
+    "r0_singleton": {
+      "n": 3,
+      "m": 1,
+      "tau": 1,
+      "W": 17,
+      "L": 72
+    },
+    "params_formula": "n=6r+3,m=3r+1,\u03c4=2r+1,p=3r+2,W=87r+17,L=72-15r",
+    "trees_by_r": {
+      "1": [
+        {
+          "tree": [
+            [
+              0,
+              1
+            ]
+          ],
+          "deg_seq": [
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            4,
+            3,
+            0,
+            1,
+            1
+          ],
+          "params": {
+            "n": 9,
+            "m": 4,
+            "tau": 3,
+            "p": 5,
+            "W": 104,
+            "L": 57
+          }
+        }
+      ],
+      "2": [
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "deg_seq": [
+            2,
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            7,
+            4,
+            1,
+            2,
+            2
+          ],
+          "params": {
+            "n": 15,
+            "m": 7,
+            "tau": 5,
+            "p": 8,
+            "W": 191,
+            "L": 42
+          }
+        }
+      ],
+      "3": [
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "deg_seq": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            10,
+            6,
+            0,
+            4,
+            3
+          ],
+          "params": {
+            "n": 21,
+            "m": 10,
+            "tau": 7,
+            "p": 11,
+            "W": 278,
+            "L": 27
+          }
+        },
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "deg_seq": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            10,
+            5,
+            2,
+            3,
+            3
+          ],
+          "params": {
+            "n": 21,
+            "m": 10,
+            "tau": 7,
+            "p": 11,
+            "W": 278,
+            "L": 27
+          }
+        }
+      ],
+      "4": [
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "deg_seq": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "status": "EXCLUDED_DELTA4",
+          "degree_row": null,
+          "params": null
+        },
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "deg_seq": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            13,
+            7,
+            1,
+            5,
+            4
+          ],
+          "params": {
+            "n": 27,
+            "m": 13,
+            "tau": 9,
+            "p": 14,
+            "W": 365,
+            "L": 12
+          }
+        },
+        {
+          "tree": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "deg_seq": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "ESTABLISHED",
+          "degree_row": [
+            13,
+            6,
+            3,
+            4,
+            4
+          ],
+          "params": {
+            "n": 27,
+            "m": 13,
+            "tau": 9,
+            "p": 14,
+            "W": 365,
+            "L": 12
+          }
+        }
+      ]
+    },
+    "realized_degree_rows": [
+      [
+        4,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        7,
+        4,
+        1,
+        2,
+        2
+      ],
+      [
+        10,
+        6,
+        0,
+        4,
+        3
+      ],
+      [
+        10,
+        5,
+        2,
+        3,
+        3
+      ],
+      [
+        13,
+        7,
+        1,
+        5,
+        4
+      ],
+      [
+        13,
+        6,
+        3,
+        4,
+        4
+      ]
+    ],
+    "K14_excluded": true,
+    "status": "ESTABLISHED"
+  },
+  "ass2_tcp1": {
+    "audits": [
+      {
+        "r": 1,
+        "tree": [
+          [
+            0,
+            1
+          ]
+        ],
+        "n_MT": 19,
+        "blocks": 3,
+        "one_per_block": true
+      },
+      {
+        "r": 2,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "n_MT": 115,
+        "blocks": 5,
+        "one_per_block": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "n_MT": 675,
+        "blocks": 7,
+        "one_per_block": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "n_MT": 691,
+        "blocks": 7,
+        "one_per_block": true
+      },
+      {
+        "r": 4,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "n_MT": 4035,
+        "blocks": 9,
+        "one_per_block": true
+      },
+      {
+        "r": 4,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "n_MT": 4147,
+        "blocks": 9,
+        "one_per_block": true
+      }
+    ],
+    "status": "ESTABLISHED"
+  },
+  "ass3_tcp2": {
+    "results": [
+      {
+        "r": 1,
+        "tree": [
+          [
+            0,
+            1
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 8,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      },
+      {
+        "r": 2,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 16,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 24,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 24,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      },
+      {
+        "r": 4,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 32,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      },
+      {
+        "r": 4,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fail1": 0,
+        "fail2": 0,
+        "fail3": 32,
+        "all_fail3_explained_by_missed_connecting_edge": true
+      }
+    ],
+    "theorem": "\u22642 prescriptions always extend; 3 fail iff they completely miss one connecting edge",
+    "status": "ESTABLISHED"
+  },
+  "ass4_tol1": {
+    "reports": [
+      {
+        "r": 1,
+        "tree": [
+          [
+            0,
+            1
+          ]
+        ],
+        "n_obs": 44,
+        "n_f7": 12,
+        "n_surv": 32,
+        "all_surv_localized_to_connecting_claw": true
+      },
+      {
+        "r": 2,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "n_obs": 112,
+        "n_f7": 48,
+        "n_surv": 64,
+        "all_surv_localized_to_connecting_claw": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "n_obs": 204,
+        "n_f7": 108,
+        "n_surv": 96,
+        "all_surv_localized_to_connecting_claw": true
+      },
+      {
+        "r": 3,
+        "tree": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "n_obs": 204,
+        "n_f7": 108,
+        "n_surv": 96,
+        "all_surv_localized_to_connecting_claw": true
+      }
+    ],
+    "theorem": "After exact F7, every surviving tree obstruction has support in three B-blocks of one connecting edge (claw9)",
+    "status": "ESTABLISHED"
+  },
+  "ass5_claw9": {
+    "census": "19/24/372/44/12/32",
+    "min_T": 19,
+    "free_pairs": 24,
+    "triples": 372,
+    "obstructions": 44,
+    "exact_F7_kills": 12,
+    "survivors": 32,
+    "f7_ind1_NOT_used": true,
+    "survivors_realizability": "NOT CLAIMED \u2014 arithmetic/MidInj check required",
+    "status": "ESTABLISHED\u2014COMPUTATIONAL"
+  },
+  "ass6_tol2": {
+    "theorem": "b\u2264r for saturated tree of rank r (\u22641 obstruction per connecting edge)",
+    "hypothesis": "m\u2264n-2 (MidInj host)",
+    "checks": [
+      {
+        "r": 1,
+        "b_le_r": true
+      },
+      {
+        "r": 2,
+        "b_le_r": true
+      },
+      {
+        "r": 3,
+        "b_le_r": true
+      },
+      {
+        "r": 4,
+        "b_le_r": true
+      }
+    ],
+    "status": "ESTABLISHED\u2014STRUCTURAL"
+  }
+}

@@ -1,10 +1,21 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
 .venv/
 venv/
+env/
+.env/
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
 
 # Local configuration and credentials
 .env
@@ -12,14 +23,26 @@ venv/
 !.env.example
 *.pem
 *.key
+credentials*
+secrets*
 
 # Local scratch and unpublished work
 private/
 local-only/
 scratch/
+tmp/
+temp/
+*.tmp
+
+# Large / regenerated artifacts (keep committed media/ HTML unless local regen junk)
+*.plotly
+.cache/
 
 # Editor and OS files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+*~
+*.swp
+.cursor/

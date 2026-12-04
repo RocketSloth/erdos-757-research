@@ -1,0 +1,76 @@
+{
+  "note": "Ass2/Ass3 size consequences. Exact integer arithmetic. No OPL dependency. Ass1 inequality 27m>=23n-17S used as ESTABLISHED input.",
+  "auditor": "bc-9b2dfb65-4d34-5a05-8e03-2e5dc170821c",
+  "date_america_chicago": "2026-12-02",
+  "general_band": "2 <= p <= floor((4n+17S)/27)",
+  "hereditary_tight_band": "n=9k, S=0 => 2 <= p <= floor(4k/3)",
+  "listed_sizes": [
+    {
+      "n": 20,
+      "regime": "size_min_CE",
+      "residue_mod_9": 2,
+      "S": -1,
+      "alpha_CE": 11,
+      "g": 12,
+      "floor_p_max": 2,
+      "m_min": 18,
+      "m_cap": 18,
+      "p_band": [2, 2],
+      "verdict": "p=2 exactly"
+    },
+    {
+      "n": 22,
+      "regime": "size_min_CE",
+      "residue_mod_9": 4,
+      "S": -2,
+      "alpha_CE": 12,
+      "g": 13,
+      "floor_p_max": 2,
+      "m_min": 20,
+      "m_cap": 20,
+      "p_band": [2, 2],
+      "verdict": "p=2 exactly"
+    },
+    {
+      "n": 29,
+      "regime": "size_min_CE",
+      "residue_mod_9": 2,
+      "S": -1,
+      "alpha_CE": 16,
+      "g": 17,
+      "floor_p_max": 3,
+      "m_min": 26,
+      "m_cap": 27,
+      "p_band": [2, 3],
+      "verdict": "2<=p<=3"
+    },
+    {
+      "n": 18,
+      "regime": "hereditary_tight_k2",
+      "k": 2,
+      "S": 0,
+      "floor_p_max": 2,
+      "floor_4k_over_3": 2,
+      "p_band": [2, 2],
+      "verdict": "p=2 for any tight 18-set; CE at 18 HY-impossible separately",
+      "existence_tight": "INCOMPLETE"
+    },
+    {
+      "n": 27,
+      "regime": "hereditary_tight_k3",
+      "k": 3,
+      "S": 0,
+      "floor_p_max": 4,
+      "floor_4k_over_3": 4,
+      "p_band": [2, 4],
+      "verdict": "2<=p<=4 for any tight 27-set; CE at 27 HY-impossible separately",
+      "existence_tight": "INCOMPLETE"
+    }
+  ],
+  "hereditary_tight_k1_empty": {
+    "n": 9,
+    "k": 1,
+    "floor_4k_over_3": 1,
+    "note": "floor=1<2 empty band; matches HY impossibility of tight 9-set"
+  }
+}

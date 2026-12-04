@@ -1,0 +1,387 @@
+{
+  "ass1_integrity": {
+    "exact_recovery_preserved": {
+      "k": "k=max_C[g(C)\u2212(|C|\u2212\u03c4(R))]",
+      "status": "ESTABLISHED (both directions; arbitrary t)",
+      "tau": "\u03c4(H)=min_C[|C|+t\u2212g(C)]"
+    },
+    "faux_certificates": {
+      "rule": "Scripts that only check arithmetic identities, string equality, or JSON schema are NOT certificates of combinatorial claims. A certificate must encode the mathematical objects (flows, assignments, colorings, censuses) or a proof that a reader can re-derive. ESTABLISHED JSON without math is demoted.",
+      "status": "POLICY\u2014ESTABLISHED"
+    },
+    "good_definition": {
+      "correct": "A center c is GOOD iff for every residual triple e, the number of attachment endpoints of c that lie in e is \u22642. Separately, under \u0394(H)\u22643 and singleton residual, each residual triple receives \u22646 star incidences in total (3 verts \u00d7 \u22642 remaining degree).",
+      "xxii_conflation": {
+        "correct": "A center c is GOOD iff for every residual triple e, the number of attachment endpoints of c that lie in e is \u22642. Separately, under \u0394(H)\u22643 and singleton residual, each residual triple receives \u22646 star incidences in total (3 verts \u00d7 \u22642 remaining degree).",
+        "status": "DEMOTED/CONFLATED",
+        "xxii_claim": "\u22642 T-endpoints per residual triple (global)"
+      }
+    },
+    "recovery_definition": {
+      "individual_not_simultaneous": "Individual recoverability of every center does NOT imply that a single C recovers them simultaneously (k\u22651 at pack level).",
+      "obstruction": "The three attachment pairs form an obstruction \u21d4 no minimum transversal of R meets all three pairs.",
+      "recoverable": "Center v is individually recoverable \u21d4 \u2203 a minimum transversal C of R that meets all three attachment pairs of v (i.e. g_v(C)=1 with |C|=\u03c4(R)). Equivalently: obstruction = none.",
+      "xxii_reversal": "DEMOTED/INVALID"
+    },
+    "status": "ESTABLISHED",
+    "toy_recoverable_check": true,
+    "xxii_wrong_network": {
+      "caps": [
+        3,
+        1,
+        1,
+        2
+      ],
+      "reason": "XXII \u00a79 used source\u2192center\u2192endpoint\u2192triple with caps 3/1/1/2. That collapses pair-structure into a center-level 3-cap and uses a global triple-cap 2 tied to a conflated GOOD. The Ass2-restored network (pair nodes + (center,triple) nodes, caps 1/1/1/3) is the valid construction. XXII network is retained only as a demoted alt.",
+      "status": "DEMOTED/INVALID",
+      "topology": "source \u2192 center \u2192 endpoint \u2192 triple \u2192 sink"
+    }
+  },
+  "ass2_15_28_and_bad16": {
+    "bad_16_percent": {
+      "arithmetic": "sufficient for weighted close with NRF1 on g=t\u2212b",
+      "ass7_note": "demoted to OPTIONAL; prefer CSR1 size-independent \u03c7\u22648",
+      "checks": [
+        {
+          "b_max_4t_25": "4/25",
+          "closes": true,
+          "sharp_bound": "167/300",
+          "t": 1,
+          "weighted_at_4t_25": "70"
+        },
+        {
+          "b_max_4t_25": "8/25",
+          "closes": true,
+          "sharp_bound": "43/60",
+          "t": 2,
+          "weighted_at_4t_25": "123"
+        },
+        {
+          "b_max_4t_25": "12/25",
+          "closes": true,
+          "sharp_bound": "263/300",
+          "t": 3,
+          "weighted_at_4t_25": "176"
+        },
+        {
+          "b_max_4t_25": "112/25",
+          "closes": true,
+          "sharp_bound": "1463/300",
+          "t": 28,
+          "weighted_at_4t_25": "1501"
+        }
+      ],
+      "meaning": "b\u22644t/25 = 16% BAD centers",
+      "status": "ESTABLISHED\u2014ARITHMETIC\u2014OPTIONAL",
+      "structural_guarantee": "INCOMPLETE"
+    },
+    "fifteen_twenty_eight": {
+      "all_pass": true,
+      "checks_1_to_28": [
+        {
+          "alpha_over_n": "29/49",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 2,
+          "t": 1,
+          "weighted": "538/7"
+        },
+        {
+          "alpha_over_n": "4/7",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 3,
+          "t": 2,
+          "weighted": "957/7"
+        },
+        {
+          "alpha_over_n": "59/105",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 4,
+          "t": 3,
+          "weighted": "1376/7"
+        },
+        {
+          "alpha_over_n": "74/133",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 5,
+          "t": 4,
+          "weighted": "1795/7"
+        },
+        {
+          "alpha_over_n": "89/161",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 6,
+          "t": 5,
+          "weighted": "2214/7"
+        },
+        {
+          "alpha_over_n": "104/189",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 7,
+          "t": 6,
+          "weighted": "2633/7"
+        },
+        {
+          "alpha_over_n": "17/31",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 8,
+          "t": 7,
+          "weighted": "436"
+        },
+        {
+          "alpha_over_n": "134/245",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 9,
+          "t": 8,
+          "weighted": "3471/7"
+        },
+        {
+          "alpha_over_n": "149/273",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 10,
+          "t": 9,
+          "weighted": "3890/7"
+        },
+        {
+          "alpha_over_n": "164/301",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 11,
+          "t": 10,
+          "weighted": "4309/7"
+        },
+        {
+          "alpha_over_n": "179/329",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 12,
+          "t": 11,
+          "weighted": "4728/7"
+        },
+        {
+          "alpha_over_n": "194/357",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 13,
+          "t": 12,
+          "weighted": "5147/7"
+        },
+        {
+          "alpha_over_n": "19/35",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 14,
+          "t": 13,
+          "weighted": "5566/7"
+        },
+        {
+          "alpha_over_n": "32/59",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 15,
+          "t": 14,
+          "weighted": "855"
+        },
+        {
+          "alpha_over_n": "239/441",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 16,
+          "t": 15,
+          "weighted": "6404/7"
+        },
+        {
+          "alpha_over_n": "254/469",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 17,
+          "t": 16,
+          "weighted": "6823/7"
+        },
+        {
+          "alpha_over_n": "269/497",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 18,
+          "t": 17,
+          "weighted": "7242/7"
+        },
+        {
+          "alpha_over_n": "284/525",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 19,
+          "t": 18,
+          "weighted": "7661/7"
+        },
+        {
+          "alpha_over_n": "299/553",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 20,
+          "t": 19,
+          "weighted": "8080/7"
+        },
+        {
+          "alpha_over_n": "314/581",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 21,
+          "t": 20,
+          "weighted": "8499/7"
+        },
+        {
+          "alpha_over_n": "47/87",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 22,
+          "t": 21,
+          "weighted": "1274"
+        },
+        {
+          "alpha_over_n": "344/637",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 23,
+          "t": 22,
+          "weighted": "9337/7"
+        },
+        {
+          "alpha_over_n": "359/665",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 24,
+          "t": 23,
+          "weighted": "9756/7"
+        },
+        {
+          "alpha_over_n": "34/63",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 25,
+          "t": 24,
+          "weighted": "10175/7"
+        },
+        {
+          "alpha_over_n": "389/721",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 26,
+          "t": 25,
+          "weighted": "10594/7"
+        },
+        {
+          "alpha_over_n": "404/749",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 27,
+          "t": 26,
+          "weighted": "11013/7"
+        },
+        {
+          "alpha_over_n": "419/777",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 28,
+          "t": 27,
+          "weighted": "11432/7"
+        },
+        {
+          "alpha_over_n": "62/115",
+          "ge_15_28": true,
+          "gt_53t": true,
+          "s": 29,
+          "t": 28,
+          "weighted": "1693"
+        }
+      ],
+      "density": "\u03b1/n \u2265 15/28",
+      "hypothesis": "all-GOOD + singleton residual + MidInj s\u2265t+1 + restored NRF1",
+      "status": "ESTABLISHED\u2014CONDITIONAL (not universal)",
+      "weighted": "17s+300t/7 > (419/7)t > 53t"
+    }
+  },
+  "ass2_restored_nrf1": {
+    "conflict": {
+      "chi_bound": 7,
+      "delta_bound": 6,
+      "k_formula": "\u2308g/7\u2309",
+      "proof": "Conflict graph \u0393 on GOOD centers: edge when assigned triple-sets intersect. Each center uses \u22643 triples; each such triple has sink capacity 3 so \u22642 other assigned centers there; deg\u22646. \u03c7(\u0393)\u22647. Largest color class Rec has |Rec|\u2265\u2308g/7\u2309. Union of assignments plus fillers gives a transversal C of R with |C|=s and g(C)\u2265\u2308g/7\u2309. Ass2 \u21d2 \u03c4(H)\u2264s+t\u2212\u2308g/7\u2309 and k\u2265\u2308g/7\u2309."
+    },
+    "half_unit": {
+      "proof": "Half-unit fractional: for each pair, send 1/2 through each endpoint. GOOD \u21d2 per-center \u22642 endpoints in any triple \u21d2 load on (c,e) \u22641. \u0394\u22643 + singleton residual \u21d2 \u22646 star stubs into a triple \u21d2 half-unit load \u22643 on e\u2192sink. Value = 3g.",
+      "value": "6"
+    },
+    "integral_flow_instance": {
+      "g": 2,
+      "max_flow": 6,
+      "proof": "All capacities integer \u21d2 max-flow is integral. Existence of a fractional flow of value 3g \u21d2 max-flow \u22653g. Source-side capacity sums to 3g \u21d2 integral max-flow = 3g, yielding an assignment of one residual triple (hence one endpoint) per pair, with \u22641 selected endpoint per (center,triple).",
+      "s": 4,
+      "target": 6
+    },
+    "network": {
+      "caps": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "distinct_from_xxii": true,
+      "layers": [
+        "source",
+        "pair",
+        "(center,triple)",
+        "triple",
+        "sink"
+      ],
+      "proof": "Restored network N: source \u2192 pair-nodes (c,p) cap 1; pair (c,p) \u2192 (c,e) cap 1 whenever pair p has an endpoint in residual triple e; (c,e) \u2192 e cap 1; e \u2192 sink cap 3. Target value 3g."
+    },
+    "nrf1_checks": [
+      {
+        "g": 3,
+        "k_lb": 1,
+        "s": 8,
+        "t": 3,
+        "tau_ub": 10
+      },
+      {
+        "g": 7,
+        "k_lb": 1,
+        "s": 15,
+        "t": 7,
+        "tau_ub": 21
+      },
+      {
+        "g": 14,
+        "k_lb": 2,
+        "s": 20,
+        "t": 14,
+        "tau_ub": 32
+      },
+      {
+        "g": 4,
+        "k_lb": 1,
+        "s": 10,
+        "t": 5,
+        "tau_ub": 14
+      },
+      {
+        "g": 2,
+        "k_lb": 1,
+        "s": 4,
+        "t": 2,
+        "tau_ub": 5
+      }
+    ],
+    "status": "ESTABLISHED"
+  },
+  "phase": "XXIII"
+}

@@ -1,0 +1,2645 @@
+{
+  "ass": 6,
+  "date": "2026-12-02",
+  "hosts": [
+    {
+      "A": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        272,
+        286,
+        298,
+        323,
+        400,
+        528,
+        596,
+        1056
+      ],
+      "Delta": 4,
+      "Q": 2,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 2,
+      "Q_over_n": "1/7",
+      "alpha": 8,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "4/7",
+      "best_residual_packing": {
+        "Q": 2,
+        "chi": 0,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 12,
+        "n_live": 14,
+        "nu_res": 6,
+        "p_live": 2,
+        "t": 0,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 58,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 2,
+        "fully_critical": true,
+        "m_core": 12,
+        "n_crit": 12,
+        "n_rem": 0,
+        "p_core_live": 2,
+        "p_core_midinj_all_verts": 2,
+        "p_full_core": 2,
+        "q_max": 0
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 12,
+      "matching_method": "bitset",
+      "n": 14,
+      "n_deg_ge3": 7,
+      "n_deg_ge4": 1,
+      "n_packings_enumerated": 115,
+      "name": "A_base",
+      "nu_G": 6,
+      "optimal_grouping": {
+        "b": 2,
+        "centers": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "d": 2,
+        "k": 6,
+        "sizes": [
+          2,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "t": 2,
+        "u": 0
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [
+          {
+            "appears_in_patterns": 32,
+            "center_index": 1,
+            "center_value": 136,
+            "edge": [
+              136,
+              596,
+              1056
+            ]
+          },
+          {
+            "appears_in_patterns": 30,
+            "center_index": 3,
+            "center_value": 243,
+            "edge": [
+              243,
+              246,
+              249
+            ]
+          },
+          {
+            "appears_in_patterns": 14,
+            "center_index": 5,
+            "center_value": 249,
+            "edge": [
+              249,
+              286,
+              323
+            ]
+          },
+          {
+            "appears_in_patterns": 18,
+            "center_index": 6,
+            "center_value": 272,
+            "edge": [
+              272,
+              400,
+              528
+            ]
+          },
+          {
+            "appears_in_patterns": 31,
+            "center_index": 10,
+            "center_value": 400,
+            "edge": [
+              272,
+              400,
+              528
+            ]
+          },
+          {
+            "appears_in_patterns": 35,
+            "center_index": 11,
+            "center_value": 528,
+            "edge": [
+              272,
+              400,
+              528
+            ]
+          },
+          {
+            "appears_in_patterns": 43,
+            "center_index": 7,
+            "center_value": 286,
+            "edge": [
+              249,
+              286,
+              323
+            ]
+          },
+          {
+            "appears_in_patterns": 33,
+            "center_index": 9,
+            "center_value": 323,
+            "edge": [
+              249,
+              286,
+              323
+            ]
+          },
+          {
+            "appears_in_patterns": 32,
+            "center_index": 8,
+            "center_value": 298,
+            "edge": [
+              246,
+              272,
+              298
+            ]
+          },
+          {
+            "appears_in_patterns": 35,
+            "center_index": 12,
+            "center_value": 596,
+            "edge": [
+              136,
+              596,
+              1056
+            ]
+          },
+          {
+            "appears_in_patterns": 46,
+            "center_index": 13,
+            "center_value": 1056,
+            "edge": [
+              136,
+              596,
+              1056
+            ]
+          }
+        ],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 143,
+        "n_optimal_groupings_classified": 143,
+        "pattern_signatures": [
+          {
+            "b": 1,
+            "count": 72,
+            "d": 3,
+            "sizes": [
+              1,
+              1,
+              1,
+              2,
+              3,
+              4
+            ],
+            "t": 1,
+            "u": 1
+          },
+          {
+            "b": 2,
+            "count": 38,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "t": 2,
+            "u": 0
+          },
+          {
+            "b": 3,
+            "count": 24,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              4
+            ],
+            "t": 0,
+            "u": 1
+          },
+          {
+            "b": 4,
+            "count": 9,
+            "d": 1,
+            "sizes": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            "t": 1,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 2,
+      "tau": 6
+    },
+    {
+      "A": [
+        0,
+        49,
+        75,
+        83,
+        98,
+        101,
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 4,
+      "Q": 3,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 3,
+      "Q_over_n": "3/11",
+      "alpha": 7,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "7/11",
+      "best_residual_packing": {
+        "Q": 3,
+        "chi": 1,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 6,
+        "n_live": 10,
+        "nu_res": 3,
+        "p_live": 4,
+        "t": 1,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 1,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 3,
+        "fully_critical": false,
+        "m_core": 7,
+        "n_crit": 5,
+        "n_rem": 4,
+        "p_core_live": 3,
+        "p_core_midinj_all_verts": 4,
+        "p_full_core": 4,
+        "q_max": 2
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 9,
+      "matching_method": "bitset",
+      "n": 11,
+      "n_deg_ge3": 6,
+      "n_deg_ge4": 1,
+      "n_packings_enumerated": 75,
+      "name": "O",
+      "nu_G": 4,
+      "optimal_grouping": {
+        "b": 3,
+        "centers": [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            9,
+            2
+          ]
+        ],
+        "d": 0,
+        "k": 4,
+        "sizes": [
+          2,
+          2,
+          3,
+          2
+        ],
+        "t": 1,
+        "u": 0
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [
+          {
+            "appears_in_patterns": 1,
+            "center_index": 6,
+            "center_value": 117,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 7,
+            "center_value": 119,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 2,
+            "center_index": 8,
+            "center_value": 121,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 3,
+            "center_index": 5,
+            "center_value": 101,
+            "edge": [
+              83,
+              101,
+              119
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 9,
+            "center_value": 159,
+            "edge": [
+              83,
+              121,
+              159
+            ]
+          },
+          {
+            "appears_in_patterns": 2,
+            "center_index": 4,
+            "center_value": 98,
+            "edge": [
+              75,
+              98,
+              121
+            ]
+          }
+        ],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 15,
+        "n_optimal_groupings_classified": 15,
+        "pattern_signatures": [
+          {
+            "b": 2,
+            "count": 12,
+            "d": 1,
+            "sizes": [
+              1,
+              2,
+              2,
+              4
+            ],
+            "t": 0,
+            "u": 1
+          },
+          {
+            "b": 0,
+            "count": 2,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              3,
+              4
+            ],
+            "t": 1,
+            "u": 1
+          },
+          {
+            "b": 3,
+            "count": 1,
+            "d": 0,
+            "sizes": [
+              2,
+              2,
+              2,
+              3
+            ],
+            "t": 1,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 8,
+      "tau": 4
+    },
+    {
+      "A": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        14
+      ],
+      "Delta": 2,
+      "Q": 2,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 2,
+      "Q_over_n": "1/3",
+      "alpha": 4,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "2/3",
+      "best_residual_packing": {
+        "Q": 2,
+        "chi": 0,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 4,
+        "n_live": 6,
+        "nu_res": 2,
+        "p_live": 2,
+        "t": 0,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 0,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 2,
+        "fully_critical": false,
+        "m_core": 3,
+        "n_crit": 0,
+        "n_rem": 4,
+        "p_core_live": 3,
+        "p_core_midinj_all_verts": 3,
+        "p_full_core": 3,
+        "q_max": 1
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 4,
+      "matching_method": "bitset",
+      "n": 6,
+      "n_deg_ge3": 0,
+      "n_deg_ge4": 0,
+      "n_packings_enumerated": 1,
+      "name": "Pasch",
+      "nu_G": 2,
+      "optimal_grouping": {
+        "b": 2,
+        "centers": [
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "d": 0,
+        "k": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "t": 0,
+        "u": 0
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 3,
+        "n_optimal_groupings_classified": 3,
+        "pattern_signatures": [
+          {
+            "b": 2,
+            "count": 3,
+            "d": 0,
+            "sizes": [
+              2,
+              2
+            ],
+            "t": 0,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 6,
+      "tau": 2
+    },
+    {
+      "A": [
+        0,
+        2,
+        3,
+        6,
+        10
+      ],
+      "Delta": 2,
+      "Q": 3,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 3,
+      "Q_over_n": "3/5",
+      "alpha": 4,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "4/5",
+      "best_residual_packing": {
+        "Q": 3,
+        "chi": 0,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 2,
+        "n_live": 5,
+        "nu_res": 1,
+        "p_live": 3,
+        "t": 0,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 0,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 3,
+        "fully_critical": false,
+        "m_core": 1,
+        "n_crit": 0,
+        "n_rem": 2,
+        "p_core_live": 2,
+        "p_core_midinj_all_verts": 4,
+        "p_full_core": 4,
+        "q_max": 1
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 2,
+      "matching_method": "bitset",
+      "n": 5,
+      "n_deg_ge3": 0,
+      "n_deg_ge4": 0,
+      "n_packings_enumerated": 1,
+      "name": "SMALL",
+      "nu_G": 1,
+      "optimal_grouping": {
+        "b": 1,
+        "centers": [
+          [
+            3,
+            2
+          ]
+        ],
+        "d": 0,
+        "k": 1,
+        "sizes": [
+          2
+        ],
+        "t": 0,
+        "u": 0
+      },
+      "p": 3,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 1,
+        "n_optimal_groupings_classified": 1,
+        "pattern_signatures": [
+          {
+            "b": 1,
+            "count": 1,
+            "d": 0,
+            "sizes": [
+              2
+            ],
+            "t": 0,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 11,
+      "tau": 1
+    },
+    {
+      "A": [
+        0,
+        49,
+        75,
+        83,
+        98,
+        101,
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 4,
+      "Q": 3,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 3,
+      "Q_over_n": "3/11",
+      "alpha": 7,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "7/11",
+      "best_residual_packing": {
+        "Q": 3,
+        "chi": 1,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 6,
+        "n_live": 10,
+        "nu_res": 3,
+        "p_live": 4,
+        "t": 1,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 1,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 3,
+        "fully_critical": false,
+        "m_core": 7,
+        "n_crit": 5,
+        "n_rem": 4,
+        "p_core_live": 3,
+        "p_core_midinj_all_verts": 4,
+        "p_full_core": 4,
+        "q_max": 2
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 9,
+      "matching_method": "bitset",
+      "n": 11,
+      "n_deg_ge3": 6,
+      "n_deg_ge4": 1,
+      "n_packings_enumerated": 75,
+      "name": "S_0",
+      "nu_G": 4,
+      "optimal_grouping": {
+        "b": 2,
+        "centers": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "d": 1,
+        "k": 4,
+        "sizes": [
+          4,
+          2,
+          2,
+          1
+        ],
+        "t": 0,
+        "u": 1
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [
+          {
+            "appears_in_patterns": 1,
+            "center_index": 6,
+            "center_value": 117,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 7,
+            "center_value": 119,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 2,
+            "center_index": 8,
+            "center_value": 121,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 3,
+            "center_index": 5,
+            "center_value": 101,
+            "edge": [
+              83,
+              101,
+              119
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 9,
+            "center_value": 159,
+            "edge": [
+              83,
+              121,
+              159
+            ]
+          },
+          {
+            "appears_in_patterns": 2,
+            "center_index": 4,
+            "center_value": 98,
+            "edge": [
+              75,
+              98,
+              121
+            ]
+          }
+        ],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 15,
+        "n_optimal_groupings_classified": 15,
+        "pattern_signatures": [
+          {
+            "b": 2,
+            "count": 12,
+            "d": 1,
+            "sizes": [
+              1,
+              2,
+              2,
+              4
+            ],
+            "t": 0,
+            "u": 1
+          },
+          {
+            "b": 0,
+            "count": 2,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              3,
+              4
+            ],
+            "t": 1,
+            "u": 1
+          },
+          {
+            "b": 3,
+            "count": 1,
+            "d": 0,
+            "sizes": [
+              2,
+              2,
+              2,
+              3
+            ],
+            "t": 1,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 8,
+      "tau": 4
+    },
+    {
+      "A": [
+        0,
+        49,
+        75,
+        83,
+        98,
+        101,
+        "28051/269",
+        "28519/269",
+        "28663/269",
+        "28933/269",
+        "28987/269",
+        "29275/269",
+        "29311/269",
+        "29347/269",
+        "30031/269",
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 4,
+      "Q": 4,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 4,
+      "Q_over_n": "1/5",
+      "alpha": 12,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "3/5",
+      "best_residual_packing": {
+        "Q": 4,
+        "chi": 2,
+        "d_res": 4,
+        "live_bound_ok": true,
+        "m_res": 4,
+        "n_live": 12,
+        "nu_res": 0,
+        "p_live": 8,
+        "t": 2,
+        "u": 2
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": null,
+      "is_45": true,
+      "linear": true,
+      "m": 18,
+      "matching_method": "bitset",
+      "n": 20,
+      "n_deg_ge3": 14,
+      "n_deg_ge4": 2,
+      "n_packings_enumerated": 3,
+      "name": "S_1",
+      "nu_G": 9,
+      "optimal_grouping": {
+        "b": 4,
+        "centers": [
+          [
+            11,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "d": 2,
+        "k": 8,
+        "sizes": [
+          1,
+          2,
+          4,
+          4,
+          2,
+          1,
+          2,
+          2
+        ],
+        "t": 0,
+        "u": 2
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": null,
+      "slack_9alpha_minus_5n": 8,
+      "tau": 8
+    },
+    {
+      "A": [
+        0,
+        49,
+        75,
+        83,
+        98,
+        101,
+        "28051/269",
+        "28519/269",
+        "28663/269",
+        "28933/269",
+        "28987/269",
+        "7813379/72361",
+        "7821803/72361",
+        "7824395/72361",
+        "7829255/72361",
+        "7830227/72361",
+        "7835411/72361",
+        "7836059/72361",
+        "7836707/72361",
+        "7849019/72361",
+        "29275/269",
+        "29311/269",
+        "29347/269",
+        "30031/269",
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 4,
+      "Q": 5,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 5,
+      "Q_over_n": "5/29",
+      "alpha": 17,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "17/29",
+      "best_residual_packing": {
+        "Q": 5,
+        "chi": 3,
+        "d_res": 6,
+        "live_bound_ok": true,
+        "m_res": 6,
+        "n_live": 18,
+        "nu_res": 0,
+        "p_live": 12,
+        "t": 3,
+        "u": 3
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 1,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": null,
+      "is_45": true,
+      "linear": true,
+      "m": 27,
+      "matching_method": "ass3_p2_def_equals_m_mod_2",
+      "n": 29,
+      "n_deg_ge3": 22,
+      "n_deg_ge4": 3,
+      "n_packings_enumerated": 3,
+      "name": "S_2",
+      "nu_G": 13,
+      "optimal_grouping": {
+        "b": 6,
+        "centers": [
+          [
+            20,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        "d": 3,
+        "k": 12,
+        "sizes": [
+          1,
+          1,
+          2,
+          4,
+          4,
+          2,
+          4,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "t": 0,
+        "u": 3
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": null,
+      "slack_9alpha_minus_5n": 8,
+      "tau": 12
+    },
+    {
+      "A": [
+        0,
+        49,
+        75,
+        83,
+        98,
+        101,
+        "28051/269",
+        "28519/269",
+        "28663/269",
+        "28933/269",
+        "28987/269",
+        "7813379/72361",
+        "7821803/72361",
+        "7824395/72361",
+        "7829255/72361",
+        "7830227/72361",
+        "2106616831/19465109",
+        "2106768463/19465109",
+        "2106815119/19465109",
+        "2106902599/19465109",
+        "2106920095/19465109",
+        "2107013407/19465109",
+        "2107025071/19465109",
+        "2107036735/19465109",
+        "2107258351/19465109",
+        "7835411/72361",
+        "7836059/72361",
+        "7836707/72361",
+        "7849019/72361",
+        "29275/269",
+        "29311/269",
+        "29347/269",
+        "30031/269",
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 4,
+      "Q": 6,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 6,
+      "Q_over_n": "3/19",
+      "alpha": 22,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "11/19",
+      "best_residual_packing": {
+        "Q": 6,
+        "chi": 4,
+        "d_res": 8,
+        "live_bound_ok": true,
+        "m_res": 8,
+        "n_live": 24,
+        "nu_res": 0,
+        "p_live": 16,
+        "t": 4,
+        "u": 4
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": null,
+      "is_45": true,
+      "linear": true,
+      "m": 36,
+      "matching_method": "ass3_p2_def_equals_m_mod_2",
+      "n": 38,
+      "n_deg_ge3": 30,
+      "n_deg_ge4": 4,
+      "n_packings_enumerated": 3,
+      "name": "S_3",
+      "nu_G": 18,
+      "optimal_grouping": {
+        "b": 8,
+        "centers": [
+          [
+            29,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            33,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        "d": 4,
+        "k": 16,
+        "sizes": [
+          1,
+          1,
+          2,
+          4,
+          4,
+          4,
+          2,
+          4,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "t": 0,
+        "u": 4
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": null,
+      "slack_9alpha_minus_5n": 8,
+      "tau": 16
+    },
+    {
+      "A": [
+        0,
+        136,
+        200,
+        243,
+        246,
+        249,
+        272,
+        286,
+        298,
+        323,
+        400,
+        528,
+        596,
+        1056,
+        5000,
+        5408,
+        5600,
+        5729,
+        5738,
+        5747,
+        5816,
+        5858,
+        5894,
+        5969,
+        6200,
+        6584,
+        6788,
+        8168
+      ],
+      "Delta": 4,
+      "Q": 4,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 4,
+      "Q_over_n": "1/7",
+      "alpha": 16,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "4/7",
+      "best_residual_packing": {
+        "Q": 4,
+        "chi": 0,
+        "d_res": 6,
+        "live_bound_ok": true,
+        "m_res": 10,
+        "n_live": 24,
+        "nu_res": 2,
+        "p_live": 14,
+        "t": 2,
+        "u": 2
+      },
+      "blind_p_violations_among_packings": 2,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 2,
+      "edge_critical_twin": null,
+      "is_45": true,
+      "linear": true,
+      "m": 24,
+      "matching_method": "bitset",
+      "n": 28,
+      "n_deg_ge3": 14,
+      "n_deg_ge4": 2,
+      "n_packings_enumerated": 3,
+      "name": "A_base_scaled_join_3A_D5000",
+      "nu_G": 12,
+      "optimal_grouping": {
+        "b": 4,
+        "centers": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "d": 4,
+        "k": 12,
+        "sizes": [
+          2,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "t": 4,
+        "u": 0
+      },
+      "p": 4,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": null,
+      "slack_9alpha_minus_5n": 4,
+      "tau": 12
+    },
+    {
+      "A": [
+        1,
+        273,
+        401,
+        487,
+        493,
+        499,
+        545,
+        573,
+        597,
+        647,
+        801,
+        1057,
+        1193,
+        2113
+      ],
+      "Delta": 4,
+      "Q": 2,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 2,
+      "Q_over_n": "1/7",
+      "alpha": 8,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "4/7",
+      "best_residual_packing": {
+        "Q": 2,
+        "chi": 0,
+        "d_res": 0,
+        "live_bound_ok": true,
+        "m_res": 12,
+        "n_live": 14,
+        "nu_res": 6,
+        "p_live": 2,
+        "t": 0,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 58,
+      "deficiency": 0,
+      "deficiency_bound_floor_p_over_2": 1,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 2,
+        "fully_critical": true,
+        "m_core": 12,
+        "n_crit": 12,
+        "n_rem": 0,
+        "p_core_live": 2,
+        "p_core_midinj_all_verts": 2,
+        "p_full_core": 2,
+        "q_max": 0
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 12,
+      "matching_method": "bitset",
+      "n": 14,
+      "n_deg_ge3": 7,
+      "n_deg_ge4": 1,
+      "n_packings_enumerated": 115,
+      "name": "A_base_affine_2x_plus_1",
+      "nu_G": 6,
+      "optimal_grouping": {
+        "b": 2,
+        "centers": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "d": 2,
+        "k": 6,
+        "sizes": [
+          2,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "t": 2,
+        "u": 0
+      },
+      "p": 2,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [
+          {
+            "appears_in_patterns": 32,
+            "center_index": 1,
+            "center_value": 273,
+            "edge": [
+              273,
+              1193,
+              2113
+            ]
+          },
+          {
+            "appears_in_patterns": 30,
+            "center_index": 3,
+            "center_value": 487,
+            "edge": [
+              487,
+              493,
+              499
+            ]
+          },
+          {
+            "appears_in_patterns": 14,
+            "center_index": 5,
+            "center_value": 499,
+            "edge": [
+              499,
+              573,
+              647
+            ]
+          },
+          {
+            "appears_in_patterns": 18,
+            "center_index": 6,
+            "center_value": 545,
+            "edge": [
+              545,
+              801,
+              1057
+            ]
+          },
+          {
+            "appears_in_patterns": 31,
+            "center_index": 10,
+            "center_value": 801,
+            "edge": [
+              545,
+              801,
+              1057
+            ]
+          },
+          {
+            "appears_in_patterns": 35,
+            "center_index": 11,
+            "center_value": 1057,
+            "edge": [
+              545,
+              801,
+              1057
+            ]
+          },
+          {
+            "appears_in_patterns": 43,
+            "center_index": 7,
+            "center_value": 573,
+            "edge": [
+              499,
+              573,
+              647
+            ]
+          },
+          {
+            "appears_in_patterns": 33,
+            "center_index": 9,
+            "center_value": 647,
+            "edge": [
+              499,
+              573,
+              647
+            ]
+          },
+          {
+            "appears_in_patterns": 32,
+            "center_index": 8,
+            "center_value": 597,
+            "edge": [
+              493,
+              545,
+              597
+            ]
+          },
+          {
+            "appears_in_patterns": 35,
+            "center_index": 12,
+            "center_value": 1193,
+            "edge": [
+              273,
+              1193,
+              2113
+            ]
+          },
+          {
+            "appears_in_patterns": 46,
+            "center_index": 13,
+            "center_value": 2113,
+            "edge": [
+              273,
+              1193,
+              2113
+            ]
+          }
+        ],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 143,
+        "n_optimal_groupings_classified": 143,
+        "pattern_signatures": [
+          {
+            "b": 1,
+            "count": 72,
+            "d": 3,
+            "sizes": [
+              1,
+              1,
+              1,
+              2,
+              3,
+              4
+            ],
+            "t": 1,
+            "u": 1
+          },
+          {
+            "b": 2,
+            "count": 38,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "t": 2,
+            "u": 0
+          },
+          {
+            "b": 3,
+            "count": 24,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              4
+            ],
+            "t": 0,
+            "u": 1
+          },
+          {
+            "b": 4,
+            "count": 9,
+            "d": 1,
+            "sizes": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            "t": 1,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 2,
+      "tau": 6
+    },
+    {
+      "A": [
+        75,
+        83,
+        98,
+        101,
+        117,
+        119,
+        121,
+        159,
+        269
+      ],
+      "Delta": 3,
+      "Q": 3,
+      "Q_ge_beat_9001_threshold": true,
+      "Q_ge_n_over_9": true,
+      "Q_invariant_p_plus_m_minus_2tau": 3,
+      "Q_over_n": "1/3",
+      "alpha": 6,
+      "alpha_equals_n_plus_Q_over_2": true,
+      "alpha_over_n": "2/3",
+      "best_residual_packing": {
+        "Q": 3,
+        "chi": -1,
+        "d_res": 1,
+        "live_bound_ok": true,
+        "m_res": 5,
+        "n_live": 8,
+        "nu_res": 2,
+        "p_live": 3,
+        "t": 0,
+        "u": 0
+      },
+      "blind_p_violations_among_packings": 0,
+      "deficiency": 1,
+      "deficiency_bound_floor_p_over_2": 2,
+      "edge_critical_twin": {
+        "Q_invariant_under_edge_deletion": true,
+        "core_Q": 3,
+        "fully_critical": true,
+        "m_core": 5,
+        "n_crit": 5,
+        "n_rem": 0,
+        "p_core_live": 3,
+        "p_core_midinj_all_verts": 4,
+        "p_full_core": 4,
+        "q_max": 0
+      },
+      "is_45": true,
+      "linear": true,
+      "m": 5,
+      "matching_method": "bitset",
+      "n": 9,
+      "n_deg_ge3": 1,
+      "n_deg_ge4": 0,
+      "n_packings_enumerated": 3,
+      "name": "near_miss_n9_alpha6",
+      "nu_G": 2,
+      "optimal_grouping": {
+        "b": 2,
+        "centers": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "d": 1,
+        "k": 3,
+        "sizes": [
+          1,
+          2,
+          2
+        ],
+        "t": 0,
+        "u": 0
+      },
+      "p": 4,
+      "recovered_Q_opt_by_packing": true,
+      "singleton_witnesses": {
+        "critical_singleton_centers": [
+          {
+            "appears_in_patterns": 4,
+            "center_index": 4,
+            "center_value": 117,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 5,
+            "center_value": 119,
+            "edge": [
+              117,
+              119,
+              121
+            ]
+          },
+          {
+            "appears_in_patterns": 3,
+            "center_index": 0,
+            "center_value": 75,
+            "edge": [
+              75,
+              117,
+              159
+            ]
+          },
+          {
+            "appears_in_patterns": 3,
+            "center_index": 1,
+            "center_value": 83,
+            "edge": [
+              83,
+              101,
+              119
+            ]
+          },
+          {
+            "appears_in_patterns": 3,
+            "center_index": 3,
+            "center_value": 101,
+            "edge": [
+              83,
+              101,
+              119
+            ]
+          },
+          {
+            "appears_in_patterns": 4,
+            "center_index": 7,
+            "center_value": 159,
+            "edge": [
+              83,
+              121,
+              159
+            ]
+          },
+          {
+            "appears_in_patterns": 2,
+            "center_index": 2,
+            "center_value": 98,
+            "edge": [
+              75,
+              98,
+              121
+            ]
+          }
+        ],
+        "forced_singleton_edges": [],
+        "n_min_transversals_sampled": 14,
+        "n_optimal_groupings_classified": 14,
+        "pattern_signatures": [
+          {
+            "b": 0,
+            "count": 9,
+            "d": 2,
+            "sizes": [
+              1,
+              1,
+              3
+            ],
+            "t": 1,
+            "u": 0
+          },
+          {
+            "b": 2,
+            "count": 5,
+            "d": 1,
+            "sizes": [
+              1,
+              2,
+              2
+            ],
+            "t": 0,
+            "u": 0
+          }
+        ]
+      },
+      "slack_9alpha_minus_5n": 9,
+      "tau": 3
+    }
+  ],
+  "independence": "no OPL; exact Fraction / integer only",
+  "near_miss_n9_witnesses": [
+    {
+      "alpha": 6,
+      "is_45": true,
+      "n": 9,
+      "name": "O_delete_0_49",
+      "slack_9a5n": 9
+    },
+    {
+      "alpha": 6,
+      "is_45": true,
+      "n": 9,
+      "name": "O_delete_0_75",
+      "slack_9a5n": 9
+    },
+    {
+      "alpha": 6,
+      "is_45": true,
+      "n": 9,
+      "name": "O_delete_0_83",
+      "slack_9a5n": 9
+    }
+  ],
+  "phase": 14,
+  "preserved": "OL-46/47 INCOMPLETE",
+  "self_similar": {
+    "Delta_Q_per_layer": 1,
+    "Delta_n_per_layer": 9,
+    "Q_over_n_limit": "1/9",
+    "alpha_over_n_limit": "5/9",
+    "approaches_five_ninths_from_above": true,
+    "formula_Q": "3+K",
+    "formula_alpha": "7+5K",
+    "formula_m": "9(K+1)",
+    "formula_n": "11+9K",
+    "formula_p": "2 (constant)",
+    "formula_tau": "4+4K = 4(K+1)",
+    "net_Q_credit_per_9_vertices": 1,
+    "recurring_grouping_pattern": {
+      "O_seed_pattern_example": {
+        "b": 3,
+        "centers": [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            9,
+            2
+          ]
+        ],
+        "d": 0,
+        "k": 4,
+        "sizes": [
+          2,
+          2,
+          3,
+          2
+        ],
+        "t": 1,
+        "u": 0
+      },
+      "claim": "Each layer contributes +4 to \u03c4 and +1 to Q; ambient p stays 2",
+      "layer_Delta": {
+        "Q": 1,
+        "m": 9,
+        "tau": 4
+      },
+      "status": "ESTABLISHED_for_K_le_3_exact; all_K_by_localization_plus_gadget"
+    },
+    "rows": [
+      {
+        "K": 0,
+        "Q": 3,
+        "alpha": 7,
+        "best_residual": {
+          "Q": 3,
+          "chi": 1,
+          "d_res": 0,
+          "live_bound_ok": true,
+          "m_res": 6,
+          "n_live": 10,
+          "nu_res": 3,
+          "p_live": 4,
+          "t": 1,
+          "u": 0
+        },
+        "deficiency": 1,
+        "m": 9,
+        "n": 11,
+        "nu_G": 4,
+        "optimal_grouping": {
+          "b": 2,
+          "centers": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "d": 1,
+          "k": 4,
+          "sizes": [
+            4,
+            2,
+            2,
+            1
+          ],
+          "t": 0,
+          "u": 1
+        },
+        "p": 2,
+        "tau": 4
+      },
+      {
+        "K": 1,
+        "Q": 4,
+        "alpha": 12,
+        "best_residual": {
+          "Q": 4,
+          "chi": 2,
+          "d_res": 4,
+          "live_bound_ok": true,
+          "m_res": 4,
+          "n_live": 12,
+          "nu_res": 0,
+          "p_live": 8,
+          "t": 2,
+          "u": 2
+        },
+        "deficiency": 0,
+        "m": 18,
+        "n": 20,
+        "nu_G": 9,
+        "optimal_grouping": {
+          "b": 4,
+          "centers": [
+            [
+              11,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "d": 2,
+          "k": 8,
+          "sizes": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            1,
+            2,
+            2
+          ],
+          "t": 0,
+          "u": 2
+        },
+        "p": 2,
+        "tau": 8
+      },
+      {
+        "K": 2,
+        "Q": 5,
+        "alpha": 17,
+        "best_residual": {
+          "Q": 5,
+          "chi": 3,
+          "d_res": 6,
+          "live_bound_ok": true,
+          "m_res": 6,
+          "n_live": 18,
+          "nu_res": 0,
+          "p_live": 12,
+          "t": 3,
+          "u": 3
+        },
+        "deficiency": 1,
+        "m": 27,
+        "n": 29,
+        "nu_G": 13,
+        "optimal_grouping": {
+          "b": 6,
+          "centers": [
+            [
+              20,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          "d": 3,
+          "k": 12,
+          "sizes": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            2,
+            4,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "t": 0,
+          "u": 3
+        },
+        "p": 2,
+        "tau": 12
+      },
+      {
+        "K": 3,
+        "Q": 6,
+        "alpha": 22,
+        "best_residual": {
+          "Q": 6,
+          "chi": 4,
+          "d_res": 8,
+          "live_bound_ok": true,
+          "m_res": 8,
+          "n_live": 24,
+          "nu_res": 0,
+          "p_live": 16,
+          "t": 4,
+          "u": 4
+        },
+        "deficiency": 0,
+        "m": 36,
+        "n": 38,
+        "nu_G": 18,
+        "optimal_grouping": {
+          "b": 8,
+          "centers": [
+            [
+              29,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          "d": 4,
+          "k": 16,
+          "sizes": [
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            2,
+            4,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "t": 0,
+          "u": 4
+        },
+        "p": 2,
+        "tau": 16
+      }
+    ],
+    "slack_9alpha_minus_5n": 8
+  },
+  "summary": [
+    {
+      "Q": 2,
+      "Q_over_n": "1/7",
+      "alpha": 8,
+      "alpha_over_n": "4/7",
+      "b": 2,
+      "chi_best": 0,
+      "critical_singleton_centers": 11,
+      "d": 2,
+      "d_res_best": 0,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": true,
+      "m": 12,
+      "n": 14,
+      "name": "A_base",
+      "nu_G": 6,
+      "p": 2,
+      "slack_9a5n": 2,
+      "t": 2,
+      "tau": 6,
+      "u": 0
+    },
+    {
+      "Q": 3,
+      "Q_over_n": "3/11",
+      "alpha": 7,
+      "alpha_over_n": "7/11",
+      "b": 3,
+      "chi_best": 1,
+      "critical_singleton_centers": 6,
+      "d": 0,
+      "d_res_best": 0,
+      "deficiency": 1,
+      "forced_singleton_edges": 0,
+      "fully_critical": false,
+      "m": 9,
+      "n": 11,
+      "name": "O",
+      "nu_G": 4,
+      "p": 2,
+      "slack_9a5n": 8,
+      "t": 1,
+      "tau": 4,
+      "u": 0
+    },
+    {
+      "Q": 2,
+      "Q_over_n": "1/3",
+      "alpha": 4,
+      "alpha_over_n": "2/3",
+      "b": 2,
+      "chi_best": 0,
+      "critical_singleton_centers": 0,
+      "d": 0,
+      "d_res_best": 0,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": false,
+      "m": 4,
+      "n": 6,
+      "name": "Pasch",
+      "nu_G": 2,
+      "p": 2,
+      "slack_9a5n": 6,
+      "t": 0,
+      "tau": 2,
+      "u": 0
+    },
+    {
+      "Q": 3,
+      "Q_over_n": "3/5",
+      "alpha": 4,
+      "alpha_over_n": "4/5",
+      "b": 1,
+      "chi_best": 0,
+      "critical_singleton_centers": 0,
+      "d": 0,
+      "d_res_best": 0,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": false,
+      "m": 2,
+      "n": 5,
+      "name": "SMALL",
+      "nu_G": 1,
+      "p": 3,
+      "slack_9a5n": 11,
+      "t": 0,
+      "tau": 1,
+      "u": 0
+    },
+    {
+      "Q": 3,
+      "Q_over_n": "3/11",
+      "alpha": 7,
+      "alpha_over_n": "7/11",
+      "b": 2,
+      "chi_best": 1,
+      "critical_singleton_centers": 6,
+      "d": 1,
+      "d_res_best": 0,
+      "deficiency": 1,
+      "forced_singleton_edges": 0,
+      "fully_critical": false,
+      "m": 9,
+      "n": 11,
+      "name": "S_0",
+      "nu_G": 4,
+      "p": 2,
+      "slack_9a5n": 8,
+      "t": 0,
+      "tau": 4,
+      "u": 1
+    },
+    {
+      "Q": 4,
+      "Q_over_n": "1/5",
+      "alpha": 12,
+      "alpha_over_n": "3/5",
+      "b": 4,
+      "chi_best": 2,
+      "critical_singleton_centers": 0,
+      "d": 2,
+      "d_res_best": 4,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": null,
+      "m": 18,
+      "n": 20,
+      "name": "S_1",
+      "nu_G": 9,
+      "p": 2,
+      "slack_9a5n": 8,
+      "t": 0,
+      "tau": 8,
+      "u": 2
+    },
+    {
+      "Q": 5,
+      "Q_over_n": "5/29",
+      "alpha": 17,
+      "alpha_over_n": "17/29",
+      "b": 6,
+      "chi_best": 3,
+      "critical_singleton_centers": 0,
+      "d": 3,
+      "d_res_best": 6,
+      "deficiency": 1,
+      "forced_singleton_edges": 0,
+      "fully_critical": null,
+      "m": 27,
+      "n": 29,
+      "name": "S_2",
+      "nu_G": 13,
+      "p": 2,
+      "slack_9a5n": 8,
+      "t": 0,
+      "tau": 12,
+      "u": 3
+    },
+    {
+      "Q": 6,
+      "Q_over_n": "3/19",
+      "alpha": 22,
+      "alpha_over_n": "11/19",
+      "b": 8,
+      "chi_best": 4,
+      "critical_singleton_centers": 0,
+      "d": 4,
+      "d_res_best": 8,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": null,
+      "m": 36,
+      "n": 38,
+      "name": "S_3",
+      "nu_G": 18,
+      "p": 2,
+      "slack_9a5n": 8,
+      "t": 0,
+      "tau": 16,
+      "u": 4
+    },
+    {
+      "Q": 4,
+      "Q_over_n": "1/7",
+      "alpha": 16,
+      "alpha_over_n": "4/7",
+      "b": 4,
+      "chi_best": 0,
+      "critical_singleton_centers": 0,
+      "d": 4,
+      "d_res_best": 6,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": null,
+      "m": 24,
+      "n": 28,
+      "name": "A_base_scaled_join_3A_D5000",
+      "nu_G": 12,
+      "p": 4,
+      "slack_9a5n": 4,
+      "t": 4,
+      "tau": 12,
+      "u": 0
+    },
+    {
+      "Q": 2,
+      "Q_over_n": "1/7",
+      "alpha": 8,
+      "alpha_over_n": "4/7",
+      "b": 2,
+      "chi_best": 0,
+      "critical_singleton_centers": 11,
+      "d": 2,
+      "d_res_best": 0,
+      "deficiency": 0,
+      "forced_singleton_edges": 0,
+      "fully_critical": true,
+      "m": 12,
+      "n": 14,
+      "name": "A_base_affine_2x_plus_1",
+      "nu_G": 6,
+      "p": 2,
+      "slack_9a5n": 2,
+      "t": 2,
+      "tau": 6,
+      "u": 0
+    },
+    {
+      "Q": 3,
+      "Q_over_n": "1/3",
+      "alpha": 6,
+      "alpha_over_n": "2/3",
+      "b": 2,
+      "chi_best": -1,
+      "critical_singleton_centers": 7,
+      "d": 1,
+      "d_res_best": 1,
+      "deficiency": 1,
+      "forced_singleton_edges": 0,
+      "fully_critical": true,
+      "m": 5,
+      "n": 9,
+      "name": "near_miss_n9_alpha6",
+      "nu_G": 2,
+      "p": 4,
+      "slack_9a5n": 9,
+      "t": 0,
+      "tau": 3,
+      "u": 0
+    }
+  ],
+  "threshold_arith": {
+    "S_K_Qn": "1/9 limit",
+    "S_K_slack_constant": 8,
+    "beat_9001": "Q/n >= 501/8500 <=> alpha/n >= 9001/17000",
+    "five_ninths": "Q >= n/9 <=> alpha >= 5n/9"
+  },
+  "timezone_note": "America/Chicago",
+  "title": "Construction grouping census (conflict-grouping framework)",
+  "verdicts": {
+    "Ass6_A_base_Q_2_fully_critical": "ESTABLISHED",
+    "Ass6_S_K_approaches_5_9_from_above": "ESTABLISHED",
+    "Ass6_beat_9001_uniform_margin": "INCOMPLETE",
+    "Ass6_census_named_hosts": "ESTABLISHED",
+    "Ass6_critical_singleton_characterization": "INCOMPLETE",
+    "Ass6_one_net_Q_credit_per_9_vertices": "ESTABLISHED",
+    "Ass6_recurring_layer_grouping_budget": "ESTABLISHED",
+    "Ass6_scaled_join_Q_density": "ESTABLISHED",
+    "Ass6_self_similar_Q_equals_3_plus_K": "ESTABLISHED",
+    "Ass6_universal_Q_ge_n_over_9": "INCOMPLETE",
+    "OL_46_47": "INCOMPLETE"
+  }
+}

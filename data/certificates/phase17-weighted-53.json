@@ -1,0 +1,648 @@
+{
+  "phase": "XVII",
+  "date": "2026-12-02",
+  "timezone_label": "America/Chicago",
+  "worker": "bc-47f50672-83c3-544d-875a-17d6ebbd3f50",
+  "independence": "no OPL / Erdos-757-Research checkout",
+  "arith": "fractions.Fraction + integer",
+  "checks": [
+    {
+      "id": "Ass2.family",
+      "status": "ESTABLISHED",
+      "family": {
+        "HY": {
+          "c": "9/17",
+          "a": "5/17",
+          "b": "3/17",
+          "a_plus_4b": "1",
+          "on_deg4_boundary": true
+        },
+        "53pct": {
+          "c": "53/100",
+          "a": "22/75",
+          "b": "53/300",
+          "a_plus_4b": "1",
+          "on_deg4_boundary": true
+        },
+        "five_ninths": {
+          "c": "5/9",
+          "a": "7/27",
+          "b": "5/27",
+          "a_plus_4b": "1",
+          "on_deg4_boundary": true
+        },
+        "nine001": {
+          "c": "9001/17000",
+          "a": "3749/12750",
+          "b": "9001/51000",
+          "a_plus_4b": "1",
+          "on_deg4_boundary": true
+        }
+      },
+      "cleared_53": "300\u03c4 \u2264 88n+53m",
+      "m_le_n_minus_2_floor": "\u03b1 \u2265 53n/100 + 106/300",
+      "deg4_coeff_identity": "a+4b = 1 for every c in the family"
+    },
+    {
+      "id": "Ass2.deg4_reduction",
+      "status": "ESTABLISHED",
+      "statement": "If \u03c4(H\u2212v)\u2264a n'+b m' and deg(v)\u22654 with a+4b\u22651, a,b\u22650, then \u03c4(H)\u2264a n+b m",
+      "family_on_boundary": true
+    },
+    {
+      "id": "Ass1.construction_search",
+      "status": "ESTABLISHED",
+      "verdict": "No CE to 300\u03c4\u226488n+53m among listed realizable hosts",
+      "all_weighted_ok": true,
+      "rows": [
+        {
+          "name": "A_base",
+          "n": 14,
+          "m": 12,
+          "tau": 6,
+          "alpha": 8,
+          "alpha_over_n": "4/7",
+          "weighted_slack": 68,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 4,
+          "p": 2,
+          "three_p_plus_J": 10,
+          "n_over_100": "7/50",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "O",
+          "n": 11,
+          "m": 9,
+          "tau": 4,
+          "alpha": 7,
+          "alpha_over_n": "7/11",
+          "weighted_slack": 245,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 14,
+          "p": 2,
+          "three_p_plus_J": 20,
+          "n_over_100": "11/100",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "Pasch",
+          "n": 6,
+          "m": 4,
+          "tau": 2,
+          "alpha": 4,
+          "alpha_over_n": "2/3",
+          "weighted_slack": 140,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 8,
+          "p": 2,
+          "three_p_plus_J": 14,
+          "n_over_100": "3/50",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "SMALL",
+          "n": 5,
+          "m": 2,
+          "tau": 1,
+          "alpha": 4,
+          "alpha_over_n": "4/5",
+          "weighted_slack": 246,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 14,
+          "p": 3,
+          "three_p_plus_J": 23,
+          "n_over_100": "1/20",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "A10",
+          "n": 10,
+          "m": 6,
+          "tau": 3,
+          "alpha": 7,
+          "alpha_over_n": "7/10",
+          "weighted_slack": 298,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 17,
+          "p": 4,
+          "three_p_plus_J": 29,
+          "n_over_100": "1/10",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_0",
+          "n": 11,
+          "m": 9,
+          "tau": 4,
+          "alpha": 7,
+          "alpha_over_n": "7/11",
+          "weighted_slack": 245,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 14,
+          "p": 2,
+          "three_p_plus_J": 20,
+          "n_over_100": "11/100",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_1",
+          "n": 20,
+          "m": 18,
+          "tau": 8,
+          "alpha": 12,
+          "alpha_over_n": "3/5",
+          "weighted_slack": 314,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 18,
+          "p": 2,
+          "three_p_plus_J": 24,
+          "n_over_100": "1/5",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_2",
+          "n": 29,
+          "m": 27,
+          "tau": 12,
+          "alpha": 17,
+          "alpha_over_n": "17/29",
+          "weighted_slack": 383,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 22,
+          "p": 2,
+          "three_p_plus_J": 28,
+          "n_over_100": "29/100",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_3",
+          "n": 38,
+          "m": 36,
+          "tau": 16,
+          "alpha": 22,
+          "alpha_over_n": "11/19",
+          "weighted_slack": 452,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 26,
+          "p": 2,
+          "three_p_plus_J": 32,
+          "n_over_100": "19/50",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_4",
+          "n": 47,
+          "m": 45,
+          "tau": 20,
+          "alpha": 27,
+          "alpha_over_n": "27/47",
+          "weighted_slack": 521,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 30,
+          "p": 2,
+          "three_p_plus_J": 36,
+          "n_over_100": "47/100",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        },
+        {
+          "name": "S_5",
+          "n": 56,
+          "m": 54,
+          "tau": 24,
+          "alpha": 32,
+          "alpha_over_n": "4/7",
+          "weighted_slack": 590,
+          "weighted_ok": true,
+          "density_ge_53": true,
+          "J": 34,
+          "p": 2,
+          "three_p_plus_J": 40,
+          "n_over_100": "14/25",
+          "ge_n_over_100": true,
+          "ge_n_over_1000": true
+        }
+      ],
+      "S_K_slack_closed_form": "245+69K",
+      "distinction": {
+        "refute_weighted": "need host with 300\u03c4 > 88n+53m",
+        "refute_53_density": "need (4,5)-set with \u03b1/n < 53/100 (none known; S_K\u21925/9)",
+        "HY_tight_would_violate_weighted": "gap=(3n+2)/17 at m=n-2",
+        "hy_tight_gaps": {
+          "14": "44/17",
+          "20": "62/17",
+          "29": "89/17",
+          "100": "302/17",
+          "1000": "3002/17"
+        },
+        "note": "Known hosts have positive HY slack; none are HY-tight saturated"
+      }
+    },
+    {
+      "id": "Ass3.reduction_credit",
+      "status": "ESTABLISHED",
+      "formula": {
+        "G_c": "b e - (1-a)d + a r with a=1-4c/3, b=c/3",
+        "scaled_53": "G = 53e - 212d + 88r",
+        "reducibility": "G\u22650 \u21d2 configuration reducible in a putative min CE for the weighted inequality"
+      },
+      "catalog_samples": [
+        {
+          "config": "deg4_vertex_R_empty",
+          "d": 1,
+          "r": 0,
+          "e": 4,
+          "G": 0,
+          "status": "ESTABLISHED",
+          "restoration": "\u03c4\u2264\u03c4_K+1; n_K=n-1; m_K=m-4; boundary a+4b=1 \u21d2 G=0"
+        },
+        {
+          "config": "deg_ge5_R_empty",
+          "d": 1,
+          "r": 0,
+          "e": 5,
+          "G": 53,
+          "status": "ESTABLISHED",
+          "restoration": "same; e\u22655 \u21d2 G\u226553"
+        },
+        {
+          "config": "single_edge_D1_R2",
+          "d": 1,
+          "r": 2,
+          "e": 1,
+          "G": 17,
+          "status": "ESTABLISHED",
+          "restoration": "every edge hitting R hits D (only edge); \u03c4\u22641= d"
+        },
+        {
+          "config": "G35_d1_r1_e3",
+          "d": 1,
+          "r": 1,
+          "e": 3,
+          "G": 35,
+          "status": "ESTABLISHED",
+          "note": "arithmetic witness G=35; realizability as AP-gadget INCOMPLETE"
+        },
+        {
+          "config": "G70_d1_r2_e2",
+          "d": 1,
+          "r": 2,
+          "e": 2,
+          "G": 70,
+          "status": "ESTABLISHED",
+          "note": "arithmetic witness G=70; realizability as AP-gadget INCOMPLETE"
+        },
+        {
+          "config": "leaf_D1_R0",
+          "d": 1,
+          "r": 0,
+          "e": 1,
+          "G": -159,
+          "status": "ESTABLISHED",
+          "verdict": "G<0; leaf is NOT a nonnegative-credit D/R reduction at 53%"
+        },
+        {
+          "config": "isolate_as_D",
+          "d": 1,
+          "r": 0,
+          "e": 0,
+          "G": -212,
+          "status": "ESTABLISHED",
+          "verdict": "use separate a\u22650 mechanism (\u03c4'=\u03c4, n'=n-1), not G-credit"
+        }
+      ],
+      "boundary_extensions": "G=0 (deg4) permitted as exact boundary; inequality preserved with equality in the coefficient ledger"
+    },
+    {
+      "id": "Ass6.maxdeg2_base",
+      "status": "ESTABLISHED",
+      "identity": "linear \u0394(H)\u22642 \u21d2 L(H) paths/cycles \u21d2 \u03c4(H)=m\u2212\u03bd(L(H))",
+      "path_formula": "loose path k edges: n=2k+1, \u03c4=\u2308k/2\u2309",
+      "cycle_formula": "loose cycle k edges: n=2k, \u03c4=\u2308k/2\u2309",
+      "weighted_53_on_paths_cycles_k_le_20": true,
+      "path_rows": [
+        {
+          "k": 1,
+          "n": 3,
+          "tau": 1,
+          "slack": "17/300",
+          "ok": true
+        },
+        {
+          "k": 2,
+          "n": 5,
+          "tau": 1,
+          "slack": "41/50",
+          "ok": true
+        },
+        {
+          "k": 3,
+          "n": 7,
+          "tau": 2,
+          "slack": "7/12",
+          "ok": true
+        },
+        {
+          "k": 4,
+          "n": 9,
+          "tau": 2,
+          "slack": "101/75",
+          "ok": true
+        },
+        {
+          "k": 5,
+          "n": 11,
+          "tau": 3,
+          "slack": "111/100",
+          "ok": true
+        },
+        {
+          "k": 6,
+          "n": 13,
+          "tau": 3,
+          "slack": "281/150",
+          "ok": true
+        },
+        {
+          "k": 7,
+          "n": 15,
+          "tau": 4,
+          "slack": "491/300",
+          "ok": true
+        },
+        {
+          "k": 8,
+          "n": 17,
+          "tau": 4,
+          "slack": "12/5",
+          "ok": true
+        }
+      ],
+      "cycle_rows": [
+        {
+          "k": 3,
+          "n": 6,
+          "tau": 2,
+          "slack": "29/100",
+          "ok": true
+        },
+        {
+          "k": 4,
+          "n": 8,
+          "tau": 2,
+          "slack": "79/75",
+          "ok": true
+        },
+        {
+          "k": 5,
+          "n": 10,
+          "tau": 3,
+          "slack": "49/60",
+          "ok": true
+        },
+        {
+          "k": 6,
+          "n": 12,
+          "tau": 3,
+          "slack": "79/50",
+          "ok": true
+        },
+        {
+          "k": 7,
+          "n": 14,
+          "tau": 4,
+          "slack": "403/300",
+          "ok": true
+        },
+        {
+          "k": 8,
+          "n": 16,
+          "tau": 4,
+          "slack": "158/75",
+          "ok": true
+        },
+        {
+          "k": 9,
+          "n": 18,
+          "tau": 5,
+          "slack": "187/100",
+          "ok": true
+        },
+        {
+          "k": 10,
+          "n": 20,
+          "tau": 5,
+          "slack": "79/30",
+          "ok": true
+        }
+      ],
+      "haxell_scott": {
+        "arxiv": "1406.7227",
+        "role": "matching-number coefficient polyhedron for subcubic graphs; applies to L(H) when \u0394(H)\u22643",
+        "maxdeg2_case": "L(H) is \u0394\u22642 so \u03bd exact \u2014 HS not needed for \u0394(H)\u22642 base",
+        "status_for_subcubic_lift": "INCOMPLETE"
+      }
+    },
+    {
+      "id": "Ass7.HY_slack",
+      "status": "ESTABLISHED",
+      "identities": {
+        "J": "5n+3m\u221217\u03c4 \u2265 0 (HY)",
+        "17\u03b1": "9n+3p+J",
+        "53pct_iff": "3p+J \u2265 n/100",
+        "beat_9001_via": "3p+J \u2265 n/1000 \u21d2 \u03b1/n \u2265 9001/17000 (strict if >)"
+      },
+      "relation_to_weighted": {
+        "weighted_stronger_than_HY_near_sat": true,
+        "HY_tight_gap_at_m_n_minus_2": "(3n+2)/17",
+        "note": "Positive linear slack 3p+J = \u03a9(n) needed for 53%; forced MidInj p=2 only gives O(1)"
+      },
+      "construction_slack_rows": [
+        {
+          "name": "A_base",
+          "three_p_plus_J": 10,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "O",
+          "three_p_plus_J": 20,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "Pasch",
+          "three_p_plus_J": 14,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "SMALL",
+          "three_p_plus_J": 23,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "A10",
+          "three_p_plus_J": 29,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_0",
+          "three_p_plus_J": 20,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_1",
+          "three_p_plus_J": 24,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_2",
+          "three_p_plus_J": 28,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_3",
+          "three_p_plus_J": 32,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_4",
+          "three_p_plus_J": 36,
+          "ge_n_over_100": true
+        },
+        {
+          "name": "S_5",
+          "three_p_plus_J": 40,
+          "ge_n_over_100": true
+        }
+      ]
+    },
+    {
+      "id": "Ass8.rational_LP",
+      "status": "ESTABLISHED",
+      "objective": "minimize a+b s.t. a,b\u22650, a+4b\u22651, construction constraints",
+      "optimum": {
+        "a": "3/11",
+        "b": "2/11",
+        "a_plus_b": "5/11",
+        "leading_1_minus_a_minus_b": "6/11",
+        "achieved_at": "a+4b=1 \u2229 A_base (14a+12b=6)"
+      },
+      "blocking_constraint_for_smaller_a_plus_b": "A_base: 14a+12b\u22656 together with a+4b\u22651",
+      "targets": {
+        "53pct": {
+          "c": "53/100",
+          "T_max_a_plus_b": "47/100",
+          "feasible": true,
+          "num_vertices": 3
+        },
+        "9002": {
+          "c": "4501/8500",
+          "T_max_a_plus_b": "3999/8500",
+          "feasible": true,
+          "num_vertices": 3
+        },
+        "9003": {
+          "c": "9003/17000",
+          "T_max_a_plus_b": "7997/17000",
+          "feasible": true,
+          "num_vertices": 3
+        },
+        "9005": {
+          "c": "1801/3400",
+          "T_max_a_plus_b": "1599/3400",
+          "feasible": true,
+          "num_vertices": 3
+        },
+        "9001": {
+          "c": "9001/17000",
+          "T_max_a_plus_b": "7999/17000",
+          "feasible": true,
+          "num_vertices": 3
+        },
+        "nine_seventeenths": {
+          "c": "9/17",
+          "T_max_a_plus_b": "8/17",
+          "feasible": true,
+          "num_vertices": 3
+        }
+      },
+      "point_53_feasible_on_constructions": true,
+      "certification_caveat": "LP feasible \u2260 universal bound; irreducibles (Ass5) not closed",
+      "universal_bound_certified": false
+    },
+    {
+      "id": "Ass5.midinj_no_cubic_edge_sub",
+      "status": "ESTABLISHED",
+      "claim": "MidInj m\u2264n-2 \u21d2 H has no 3-regular edge-subhypergraph (needs \u2265n edges)",
+      "edge_critical_WLOG": {
+        "status": "ESTABLISHED",
+        "reason": "If \u03c4(H\u2212e)=\u03c4(H) then RHS shrinks by b\u22650 while LHS fixed, so bound on H\u2212e \u21d2 bound on H",
+        "caveat": "Edge-critical for the weighted inequality; not the same as \u03b1-critical for 5/9 CE"
+      },
+      "irreducible_subcubic_closed": false,
+      "status_irreducible_case": "INCOMPLETE"
+    },
+    {
+      "id": "Ass9.public_baseline",
+      "status": "ESTABLISHED",
+      "sources": {
+        "teorth_5b": "https://teorth.github.io/optimizationproblems/constants/5b.html",
+        "ma_tang": "arXiv:2602.23282v2",
+        "henning_yeo": "doi:10.1007/s00373-021-02285-x"
+      },
+      "F7_vs_Fano": {
+        "F7_MaTang": "5 edges on 7 verts: {012,034,056,135,246}; = AG(2,3) minus 2 vertices",
+        "Fano": "PG(2,2): 7 points 7 lines \u2014 DISTINCT from F7",
+        "HY_forbids": "AG(2,3)\u22122 (=F7), not the Fano plane"
+      },
+      "reweighted_h": {
+        "public_form": "17000\u03c4 \u2264 4009n+3990m+983h",
+        "h_defined_on_teorth_page": false,
+        "status": "INCOMPLETE",
+        "blocker": "Public page states inequality and Lean pointer but does not define h; Project does not re-derive OPL reweighting"
+      },
+      "attribution": {
+        "HY_17tau": "Henning\u2013Yeo 2021 Thm 7 (Ma\u2013Tang Thm 5.3)",
+        "nine_seventeenths": "Ma\u2013Tang 2026 via HY + MidInj",
+        "nine001": "OPL26 reweighting (Lean); starred on teorth page",
+        "five_ninths_upper": "self-similar S_K (EPD26/OPL26); forbids c*>5/9, does NOT refute \u22655/9 lower bound"
+      }
+    },
+    {
+      "id": "integrity",
+      "status": "ESTABLISHED",
+      "preserved": [
+        "OL-46 INCOMPLETE",
+        "OL-47 INCOMPLETE",
+        "strict 5/9 INCOMPLETE",
+        "self-similar does NOT refute 5/9 lower; only forbids >5/9 universal density",
+        "Phase XV/XVI toolkit\u21d2universal density REFUTED as method; bound INCOMPLETE"
+      ]
+    }
+  ],
+  "numerical_lower_bound_achieved": {
+    "unconditional_new_constant": null,
+    "best_proved_in_store": "9/17 (Ma\u2013Tang/HY; not re-proved this phase)",
+    "conditional_53pct": "INCOMPLETE \u2014 reductions+constructions compatible; irreducibles open",
+    "LP_optimistic_leading": "6/11 (NOT certified)"
+  }
+}
