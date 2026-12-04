@@ -1,0 +1,26 @@
+{
+  "source_head": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/independent_rs0003_proof_checks.py",
+    "audits/phase28-rs0003-proof-independent"
+  ],
+  "seconds": 5.922,
+  "sources": {
+    "scripts/independent_rs0003_proof_checks.py": {
+      "raw": "03c08c5fc203741e6f6e39569f0dc15fdbdff9b769da28ad52c4f873163de795",
+      "lf": "03c08c5fc203741e6f6e39569f0dc15fdbdff9b769da28ad52c4f873163de795"
+    }
+  },
+  "exit": 0,
+  "stdout": {
+    "raw": "db3d6297a06e84dcc5fac38f96159e95abb405cf164f3912e8ccce0a1f1641fd",
+    "lf": "e9d5458657fd6bc376c578a70ec5affb03e66328001d30490e9f639f82fcdabf"
+  },
+  "stderr": {
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

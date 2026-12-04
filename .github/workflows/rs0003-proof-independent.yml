@@ -1,0 +1,35 @@
+name: Independent later RS0003 proof checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  independent:
+    name: rs0003-proof-independent
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm inspected source bytes
+        run: |
+          sha256sum -c <<'PINS'
+          986b2de6f19d010b144a000d7e7458f1b85f01f0a837b70908d2e89bf8b9954a  scripts/verify_rs0003_forced_cover.py
+          e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae  scripts/verify_rs0003_spoke_forcing.py
+          c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268  scripts/verify_rs0003_short_loss.py
+          22911bd0024898e9ffb8ca0a2b711d93752c4fbb76bbb87c8115fd772bba18e8  scripts/verify_rs0003_joint_witness.py
+          f6d80010ecdb5d48d49a013fd7919434ba5d1e554e71604733ffec0432293a6d  scripts/independent_phase27_incidence.py
+          03c08c5fc203741e6f6e39569f0dc15fdbdff9b769da28ad52c4f873163de795  scripts/independent_rs0003_proof_checks.py
+          PINS
+      - name: Reproduce all three later source verifiers
+        run: |
+          for name in forced_cover spoke_forcing short_loss; do
+            python3 -I -B "scripts/verify_rs0003_${name}.py" > "$RUNNER_TEMP/${name}.txt"
+            diff -u "audits/phase28-rs0003-proof-independent/${name}.stdout.txt" "$RUNNER_TEMP/${name}.txt"
+          done
+      - name: Independent costs, states, integer hosts and retention
+        run: |
+          python3 -I -B scripts/independent_rs0003_proof_checks.py audits/phase28-rs0003-proof-independent > "$RUNNER_TEMP/independent-proof.txt"
+          diff -u audits/phase28-rs0003-proof-independent/independent.stdout.txt "$RUNNER_TEMP/independent-proof.txt"
