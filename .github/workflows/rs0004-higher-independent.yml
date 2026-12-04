@@ -1,0 +1,23 @@
+name: Independent higher EXT14 audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  independent:
+    name: rs0004-higher-independent
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Global cover-product and graph-count audit
+        run: |
+          python3 -I -B scripts/independent_rs0004_higher.py audits/phase28-rs0004 > "$RUNNER_TEMP/higher-independent.txt"
+          diff -u audits/phase28-rs0004-higher-independent/independent.stdout.txt "$RUNNER_TEMP/higher-independent.txt"
+      - name: Exhaustive hereditary matching controls
+        run: |
+          python3 -I -B scripts/test_rs0004_hereditary_matching.py > "$RUNNER_TEMP/matching-controls.txt"
+          diff -u audits/phase28-rs0004-higher-independent/matching-controls.stdout.txt "$RUNNER_TEMP/matching-controls.txt"

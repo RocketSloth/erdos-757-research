@@ -1,0 +1,72 @@
+{
+  "source_head": "79e39f8dc7502ca3a5ec708995ef56ad362a6e38",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "runs": [
+    {
+      "name": "rank3",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_tree_cross.py",
+        "3"
+      ],
+      "exit": 0,
+      "seconds": 14.156,
+      "stdout_raw": "2477ed64787526ee4d1bd41c597099cc30c311c4baeab1772e4295c4f124e56d",
+      "stdout_lf": "facc944c8199cf14e890da7ee773f5286871562ad3b3bc90e7c7380f34cd5ec5",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rank4",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_tree_cross.py",
+        "4"
+      ],
+      "exit": 0,
+      "seconds": 48.704,
+      "stdout_raw": "10b19e30e7c571e8c4abe52b08f4a7934201bc1588e418273ec45e0f83bb5364",
+      "stdout_lf": "9fe376b3b524714ac13ca8cb0312a727db1c1484ce75c3f45d9b04e0d2e25bcf",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pattern",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_cross_pattern.py",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 0.109,
+      "stdout_raw": "44aac4a7f04ce6af1f5b8ab82e94f2d1fe602d11414098150633c7ba14b22ae3",
+      "stdout_lf": "d751aa5cb9c0cd2888f85f5857838a7628daa078d7a5cf709446d6112ccc2006",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    },
+    {
+      "name": "low-ranks",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_core_tree_low_ranks.py",
+        "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+      ],
+      "exit": 0,
+      "seconds": 19.062,
+      "stdout_raw": "3e50ee2961ac3925e38bb26cb6ea5d7616c3654a1ffa51f2e2063f8eb71de728",
+      "stdout_lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    }
+  ]
+}

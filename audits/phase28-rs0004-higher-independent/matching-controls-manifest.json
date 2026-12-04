@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/test_rs0004_hereditary_matching.py"
+  ],
+  "exit": 0,
+  "source": {
+    "raw": "90224150c3c6dd0e5904da72d50057c0f8390629c82138b9ddd4c1c55f22f9ad",
+    "lf": "90224150c3c6dd0e5904da72d50057c0f8390629c82138b9ddd4c1c55f22f9ad"
+  },
+  "stdout": {
+    "raw": "1d7180525f581135c24e0f70f7cec649f8f7ee245b9be947859c1abb76318d8a",
+    "lf": "a348f553668c4dea087011308ec51445353a2e69b6597360f35961ce1b128e6b"
+  },
+  "stderr": {
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
