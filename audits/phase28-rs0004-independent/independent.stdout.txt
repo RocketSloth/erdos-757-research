@@ -1,0 +1,9 @@
+{"direct_census": {"all_direct_hereditary_flags_agree": true, "covers": 73, "free_pairs": 67, "obstructions": 67, "triples": 18083}}
+{"case": "ext", "recorded_rows_checked": 67}
+{"case": "ext-edge", "recorded_rows_checked": 79}
+{"case": "ext-core", "recorded_rows_checked": 86}
+{"case": "ext-ext", "recorded_rows_checked": 162}
+{"case": "ext-claw", "recorded_rows_checked": 147}
+{"case": "ext-rank2", "recorded_rows_checked": 239}
+{"capacity_triples_checked": 7140, "input_lf_sha256": {"capacity.jsonl": "3cabad1c134ededcd59a119010cadc3bf3bef14e4ad0c700b183267af55fcc7c", "direct.jsonl": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481", "extended.jsonl": "5578ad9931e2293a731146b329b33a445212af8e195d716aa585dc07ed4e70b2", "followup.jsonl": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01", "mixed.jsonl": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb", "rank2.jsonl": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"}, "isolated_host_four_subsets": 8783390, "packing_example": [[0, 4, 7], [6, 8, 10, 11, 12, 13]], "packing_max": 2, "pooled_patterns": 34, "positive_row_certificates": 416, "row_and_two_center_four_subsets": 6445732}
+INDEPENDENT RS0004 FINITE AUDIT PASS

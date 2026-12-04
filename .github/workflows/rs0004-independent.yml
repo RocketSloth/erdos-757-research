@@ -1,0 +1,19 @@
+name: Independent RS-0004 finite verification
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  independent:
+    name: rs0004-independent-finite
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Independently verify pinned finite certificates
+        run: |
+          python3 -I -B scripts/independent_rs0004_finite.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-independent.txt"
+          diff -u audits/phase28-rs0004-independent/independent.stdout.txt "$RUNNER_TEMP/rs0004-independent.txt"

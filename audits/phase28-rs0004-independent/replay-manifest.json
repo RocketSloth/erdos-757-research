@@ -1,0 +1,99 @@
+{
+  "source_head": "aeb52fa39789f7666c3b1e3907bfa03732acb716",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_lf": {
+    "scripts/check_rs0004_capacity.py": "f62971afb4bf5b29403d6f42b1c50f2c8613b57ab0c36a417d9fe11fcd7d33ba",
+    "scripts/check_rs0004_extended_interfaces.py": "84460b4afe0f6ec16e61e76c5e9379ecb98186bce3d67b170be6d92e3b964fc4",
+    "scripts/check_rs0004_followup.py": "961600cb822961fa3fd6aeb0fe238b17c1a652cf0f904f4e886e586e1a3017d5",
+    "scripts/check_rs0004_rank2.py": "b574792793ceafba933e8677d83a73fb0b330c2bb8276dce59be61765f2eaabe",
+    "scripts/record_rs0004_replay.py": "e80ff2b832bba5e65513f9f65a1c2d650e7274a3b6badbaa825058aeabc223d1",
+    "scripts/verify_rs0004_ext14.py": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37"
+  },
+  "runs": [
+    {
+      "name": "replay",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/record_rs0004_replay.py",
+        "--check",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 93.359,
+      "stdout_raw": "7261051efdedf59355345cd5d377ce9c03d8ee0fd14f0500699a26345b5f63c3",
+      "stdout_lf": "f2ae41805b90de345042d2168ffdfe3ab85801af34f8c167f095dadc7c256685",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "capacity",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_capacity.py",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 0.438,
+      "stdout_raw": "c78047f44d9a718e08f8984047c3bee7ece70c63e9fd81b4b0eeb123c9292c5b",
+      "stdout_lf": "3cabad1c134ededcd59a119010cadc3bf3bef14e4ad0c700b183267af55fcc7c",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    },
+    {
+      "name": "followup",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_followup.py",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 2.875,
+      "stdout_raw": "daae093aac09883662c1a44a8d15b34c071e0826cd6795b4c3cb4b65e6a86b29",
+      "stdout_lf": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    },
+    {
+      "name": "extended",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_extended_interfaces.py",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 0.532,
+      "stdout_raw": "80eb2969febd476fbc4977b11cc5e96e6ecbfb440c02a6eed6b870d98cf40269",
+      "stdout_lf": "5578ad9931e2293a731146b329b33a445212af8e195d716aa585dc07ed4e70b2",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    },
+    {
+      "name": "rank2",
+      "argv": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-I",
+        "-B",
+        "scripts/check_rs0004_rank2.py",
+        "audits/phase28-rs0004"
+      ],
+      "exit": 0,
+      "seconds": 66.531,
+      "stdout_raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f",
+      "stdout_lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "stderr_raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_committed_lf": true
+    }
+  ]
+}
