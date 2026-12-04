@@ -36,13 +36,18 @@ Requires Python 3 (stdlib only for the core integrity checks; no third-party mat
 From the repository root:
 
 ```bash
-# Phase XXVI integrity + TCP/TOL (includes verbatim Appendix A 104-case)
+# Active Phase XXVII corrections. Assertions required; do not pass -O.
+python3 -I -B scripts/verify_rs0001_incidence_trees.py
+python3 -I -B scripts/audit_rs0002_core8.py
+python3 -I -B scripts/audit_rs0002_core8.py --combinatorial-only
+
+# Archived Phase XXVI integrity + TCP/TOL (historical certificate; not the active tree census)
 python3 scripts/verify_phase26_integrity_tcp_tol.py
 
-# Phase XXVI ECP/GOL / recovery identity
+# Archived Phase XXVI ECP/GOL / recovery identity (mixed GOL1 is not re-established)
 python3 scripts/verify_phase26_ecp_gol_recovery.py
 
-# Earlier phases (examples)
+# Archived earlier phases (examples). The CORE8 script below uses the superseded shortcut.
 python3 scripts/verify_phase25_ass1_ass2.py
 python3 scripts/verify_phase25_ass3_core8.py
 ```

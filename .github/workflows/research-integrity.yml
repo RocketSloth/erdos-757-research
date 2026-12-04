@@ -1,0 +1,27 @@
+name: Research integrity
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity:
+    name: research-integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check reconciliation files and claim limits
+        run: |
+          set -eu
+          for f in docs/phase27-reconciliation.md docs/rs-0002-core8-audit.md PHASE_XXVII_COMPLETE_REPORT.md RESEARCH_STATUS.md PROOF_DEPENDENCIES.md scripts/verify_rs0001_incidence_trees.py scripts/audit_rs0002_core8.py scripts/verify_phase26_integrity_tcp_tol.py scripts/verify_phase25_ass3_core8.py data/certificates/phase26-integrity-tcp-tol.json data/certificates/phase25-ass3-core8.json; do
+            test -s "$f"
+          done
+          grep -q "not a theorem" RESEARCH_STATUS.md
+          grep -q "not established" docs/phase27-reconciliation.md
+          grep -F -q 'c\ge2t/3' PROOF_DEPENDENCIES.md
+          if grep -RIn -E "5/9 is proved|proved the conjecture|universal bound established" RESEARCH_STATUS.md docs/phase27-reconciliation.md PROOF_DEPENDENCIES.md; then
+            exit 1
+          fi

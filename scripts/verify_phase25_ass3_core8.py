@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Active CORE8 census claims use scripts/audit_rs0002_core8.py.
+# The f7_ind1 shortcut below is archived. Certificate: data/certificates/phase25-ass3-core8.json.
 """Phase XXV Ass3: CORE8 census + matching bottleneck + GCP1 + 252/475.
 
 Exact rationals. No OPL.

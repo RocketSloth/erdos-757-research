@@ -1,0 +1,25 @@
+name: Exact verification
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: exact-regression-audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm pinned verifier bytes
+        run: |
+          echo "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0  scripts/verify_rs0001_incidence_trees.py" | sha256sum -c -
+          echo "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c  scripts/audit_rs0002_core8.py" | sha256sum -c -
+      - name: RS-0001 incidence trees
+        run: python3 -I -B scripts/verify_rs0001_incidence_trees.py
+      - name: RS-0002 full CORE8 audit
+        run: python3 -I -B scripts/audit_rs0002_core8.py
+      - name: RS-0002 combinatorial audit
+        run: python3 -I -B scripts/audit_rs0002_core8.py --combinatorial-only
