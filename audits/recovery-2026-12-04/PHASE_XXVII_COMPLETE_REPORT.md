@@ -4,13 +4,15 @@ Date: December 4, 2026 (America/Chicago). Tasks RS-REC-A/B/C/D.
 Exact report path in repository: `audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md`.
 This completes the authorized recovery/audit batch, not the open mathematics of Phase XXVII or a Phase XXVIII launch.
 The original root `PHASE_XXVII_COMPLETE_REPORT.md` is preserved unchanged as the RS0001 submission; this separate combined report avoids overwriting it.
+Delivery state at report creation: recovery branch is local; public upload was blocked pending explicit owner release clearance. No new PR exists and no new-head remote CI result is claimed. The proposed PR preview and final delivery status are supplied separately.
+
 Publication scope: owner's standing authorization to audit already-public submissions, maintain records and submit review PRs. No unpublished outside research or private appointment text is included.
 
 ## 1. Executive summary
 
 We recovered the actual repository state, reproduced both proposed corrections, and checked their key finite conclusions using separate implementations. The missing tree really is included in the corrected classification, and the CORE8 counts agree when each filter is named precisely. These repairs support the limited tree/forest and pure-CORE8 claims. They do not prove our conjecture or the universal weighted inequality.
 
-Our handoff was behind the repository: PR8 already reconciles the submissions; issues9/10 already prepare the next phase. We reused those records. We also found that issues2/3 were closed while their latest comments said submitted/not closed. Both original PR1 review threads remain unresolved on the unchanged source. We are submitting a separate descendant recovery candidate for owner review; no PR is merged or self-approved. Phase XXVIII remains unlaunched and needs separate owner authorization.
+Our handoff was behind the repository: PR8 already reconciles the submissions; issues9/10 already prepare the next phase. We reused those records. We also found that issues2/3 were closed while their latest comments said submitted/not closed. Both original PR1 review threads remain unresolved on the unchanged source. We prepared a separate descendant recovery candidate for owner review; no PR is merged or self-approved. Phase XXVIII remains unlaunched and needs separate owner authorization.
 
 All three original verifier modes and two independently implemented checks exited0 with no stderr. Every historical stdout digest matched after LF normalization. The 27-point tree witness, its connected28-point maximal-center k0 host, and four two-core integer certificates were independently checked. These are AI audits and finite computations; no independent human mathematical review or Lean certificate is claimed.
 
@@ -159,7 +161,7 @@ PR4 governance documents are imported selectively with an explicit current local
 
 ## 11. Integration candidate and recommendation
 
-Prepared separate branch research/master-recovery based on PR8 head3365edd, which already contains the exact PR6/5 source bytes. This PR targets the existing reconciliation branch, preserving the original submissions and main. It adds only audit/reproduction/operating records and independent regression checks. Recommended order: review this recovery head and PR8 supersession, review governance amendments, then owner decides integration/merges. Do not auto-resolve old threads or merge any PR. Existing scopes retain all hypotheses. Review status and fresh CI for the submitted head are delivered in the PR conversation and local delivery status artifact; they are not retroactively implied by the snapshot.
+Prepared separate branch research/master-recovery based on PR8 head3365edd, which already contains the exact PR6/5 source bytes. The proposed PR targets the existing reconciliation branch, preserving the original submissions and main. It adds only audit/reproduction/operating records and independent regression checks. Recommended order: review this recovery head and PR8 supersession, review governance amendments, then owner decides integration/merges. Do not auto-resolve old threads or merge any PR. Existing scopes retain all hypotheses. Review status and fresh CI for the submitted head are delivered in the PR conversation and local delivery status artifact; they are not retroactively implied by the snapshot.
 
 ## 12. Phase XXVIII proposals — not launched
 
@@ -170,7 +172,7 @@ This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 
 | ID | Precise objective / inputs | Deliverable and acceptance | Dependencies / state / blockers |
 |---|---|---|---|
-| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; submitted for owner review with recovery PR. |
+| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; recovery PR prepared, public release clearance pending. |
 | RS-REC-B / RS-0001 | Audit PR #6 at 4a56d433fff14453005ee12ee483ad86226b09d6 against P1; tree, forest, FDC scope only. | Source inspection, full replay, independent counts/witness, completeness proof audit, exact hashes. | Reproduced and AI-audited; issue #2 was closed despite submitted/not-closed comment. Original PR1 thread remains open. Human/formal review absent. |
 | RS-REC-C / RS-0002 | Audit PR #5 at 14b80c5623412c26cf10b9d00abba878db75ff2d against P2; retain pure-core hypotheses. | Full + combinatorial replay, independent census/4 integer witnesses, matching/density proof audit. | Reproduced and AI-audited; issue #3 was closed despite submitted/not-closed comment. Original PR1 thread remains open. |
 | RS-REC-D | Reconcile on existing PR8 3365edd2dda8445b60376f3c76df69041c1fdacd without changing original submissions. | Separate descendant branch/PR, self-contained recovery report, reproducibility artifacts, green applicable CI. | Integration candidate prepared; no merges; current head needs distinct review. |
@@ -188,7 +190,7 @@ No technical blocker prevented this authorized recovery. Mathematical blockers a
 
 ## 14. Owner actions
 
-Review the complete report and exact recovery PR head; decide whether to accept the scoped repairs and integration sequence. We do not need permission to finish these authorized audits or submit their review PR. No Phase XXVIII work will start without your separate authorization after reconciliation review. No request to merge, contact anyone, buy workers or change visibility is made.
+Review the complete report and exact recovery PR head; decide whether to accept the scoped repairs and integration sequence. The authorized audits are finished. Automatic approval review requires explicit owner release clearance before the new research artifacts can be uploaded to this public repository; the review PR is prepared locally. No Phase XXVIII work will start without your separate authorization after reconciliation review. No request to merge, contact anyone, buy workers or change visibility is made.
 
 ## Self-audit checklist
 
