@@ -1,7 +1,14 @@
 # Research status — Erdős #757 (independent, Rocket Sloth)
 
-**Updated:** 2026-12-03 (America/Chicago), Phase XXVI
-**Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
+**Updated:** 2026-12-03 (America/Chicago), Phase XXVII RS-0001 submission
+**Handoffs:** [RS-0001 correction](PHASE_XXVII_COMPLETE_REPORT.md) (pending independent review), [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
+
+## RS-0001 audit update
+
+- The ordinary-tree construction was incomplete: it gives two eligible rank-four types. The general incidence-tree census gives three, including the \((27,13,9,365,12)\) witness. All seven signatures are retained, and the repaired \(L>0\) census has exactly ten standalone \((4,5)\)-realizable types under connectedness, linearity and maximum degree two.
+- The witness is also the entire residual of a connected subcubic \((4,5)\)-host with one maximal selected center, no residual isolates and \(k=0\). Its host slack is \(W=312>0\), not a weighted counterexample.
+- TCP1/2 and tree/forest TOL1 lift to the full tree class. TOL2 needs the local MidInj inequality or a connected subcubic host with the global count. The global count alone on disconnected hosts is insufficient.
+- Mixed GOL1 and simultaneous recovery are not re-established. The separate CORE8 obstruction audit and dependent conditional claims are outside the RS-0001 proof. No numerical bound changed.
 
 ## Universal bounds
 
@@ -13,7 +20,7 @@
 | Universal \(300\tau\le 88n+53m\) | `INCOMPLETE` |
 | Conditional NRF2 \(15/28\) | `ESTABLISHED—CONDITIONAL` |
 | Conditional CSR2 \(17/32\) | `ESTABLISHED—CONDITIONAL` (not universal) |
-| Conditional CORE8 matching \(252/475\) | `ESTABLISHED—CONDITIONAL` (not universal) |
+| Conditional CORE8 matching \(252/475\) | Previously reported; dependency audit pending (not universal) |
 
 ## Completion
 
@@ -22,9 +29,9 @@
 | **A** weighted 53% | **No** |
 | **B** density \(>9001/17000\) | **No** |
 | **C** realizable weighted CE | **No** |
-| **D** integrity + TCP/TOL/ECP/GOL + recovery identity | **Yes** |
+| **D** integrity + TCP/TOL/ECP/GOL + recovery identity | **Partial:** tree repair submitted; mixed GOL1 not re-established |
 
-## Phase XXVI pack
+## Phase XXVI pack (historical snapshot; see superseding audit above)
 
 | Item | Status |
 |---|---|

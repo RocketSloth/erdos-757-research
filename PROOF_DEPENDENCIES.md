@@ -1,9 +1,21 @@
 # Proof dependencies — Erdős #757 (Rocket Sloth store)
 
 Independent of OPL. Exact rational arithmetic only.  
-**Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
+**Handoffs:** [RS-0001 correction](PHASE_XXVII_COMPLETE_REPORT.md), [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
 
-## Phase XXVI (new)
+## Phase XXVII RS-0001 supersession (pending independent review)
+
+| Claim | Corrected dependency and scope |
+|---|---|
+| Saturated tree census | Dual tree and a tight minimum vertex cover force the connector/block incidence tree. Private-leaf restriction is false. |
+| FDC1 | Haxell–Scott cutoff and row screen, complete dual realizations, incidence-tree census. Exactly ten abstract types, each individually arithmetic. |
+| TCP1/2 | Disjoint block cover and Hall on the general incidence forest. |
+| Tree/forest TOL1 | Hall on the three pairs, TCP2, exact \(F_7\) exclusion. Does not cover endpoints spread between tree and non-tree types. |
+| Tree/forest TOL2 | TOL1, subcubic local capacity and hereditary MidInj (or connectedness plus global edge count). The global count alone fails in abstract disconnected hosts. |
+| All-positive deficit credits | Unchanged; depend on parameters and residual deletion identities, not the erroneous shape list. No mixed recovery or density improvement from this correction. |
+| Mixed GOL1 and conditional CORE8 matching | Not re-established in RS-0001; separate obstruction dependencies remain subject to audit. |
+
+## Phase XXVI (historical snapshot)
 
 ```
 Appendix A verbatim 104 ──► ESTABLISHED (104 / 4 tight)
