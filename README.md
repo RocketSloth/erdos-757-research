@@ -85,3 +85,7 @@ This repository is public. Only material cleared for public release should be co
 ## Master recovery handoff
 
 The Phase XXVII recovery audit, exact evidence and current classifications are in [RESEARCH_STATE.md](RESEARCH_STATE.md), [CLAIMS.md](CLAIMS.md), [QUEUE.md](QUEUE.md), [REPRODUCIBILITY.md](REPRODUCIBILITY.md), and the [self-contained MASTER RESEARCH RECOVERY REPORT](audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md). Start a fresh session with [HANDOFF.md](HANDOFF.md). Original phase submissions remain unchanged; mixed GOL1/EXT14/recovery are open.
+
+## Phase XXVIII and unattended coordination
+
+PR12 integrated the corrected recovery baseline. Current state: [RESEARCH_STATE.md](RESEARCH_STATE.md), [QUEUE.md](QUEUE.md), [HANDOFF.md](HANDOFF.md). RS0003 has a separately audited initial handoff; RS0004 is active on the existing Medium desktop seat. An hourly local Codex coordination heartbeat follows [the autonomy contract](docs/AUTONOMOUS_COORDINATION.md); check live GitHub claims rather than treating this snapshot as perpetual running status. No universal result is asserted.

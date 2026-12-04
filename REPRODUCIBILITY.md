@@ -38,3 +38,7 @@ Limits: independent non-tree graph enumeration and every TCP/TOL finite row were
 ## Source-export portability correction (RS-REC-F)
 
 PR12 finding discussion_r4802070960 identified a runtime dependency on historical non-ancestor Git objects. The harness no longer invokes Git. Run `python3 -I -B scripts/test_recovery_replay_portability.py` to reproduce all three modes in an export without .git and verify modified source is rejected before execution. The regression passed on Python3.12.16 and is required by CI. Earlier replay manifests remain unchanged historical records.
+
+## Phase XXVIII RS0003 initial audit
+
+Source commit9c430fb8e453303418c9a45d2294789ccd663c15; exact baseline7ff8dae. Fully inspect source before execution, stdlib only and assertions enabled. Commands: `python3 -I -B scripts/verify_rs0003_joint_witness.py` and `python3 -I -B scripts/independent_rs0003_routed_cost.py --source scripts/verify_rs0003_joint_witness.py`. Python3.12.16 replay exit0/empty stderr, original LF output c8e92ee919096c3d2383e691e4ace157d768c4db8ab11f55a5e02bbf2d3c8c98. Exact independent argv/version/source/output hashes and full outputs in audits/phase28-rs0003/. The separate implementation reads only a pinned literal coordinate certificate with ast.literal_eval, enumerates routed endpoint costs from all local covers, and checks arithmetic certificates; no source algorithm import. Results validate those two instances and elementary identities, not an unrestricted closure theorem.

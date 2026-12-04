@@ -1,0 +1,34 @@
+# Autonomous coordination contract — Phase XXVIII
+
+The owner requested that records stay current and authorized research continue without routine intervention. This contract implements that request within the existing phase, two-seat limit, reproducibility standards and scientific review rules. A scheduler or transport heartbeat is not evidence that a researcher is running.
+
+## Verified state at setup, December 4, 2026
+
+- Accepted baseline: main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, merged by PR12. Both original P1/P2 threads are resolved; original flawed scripts/certificates stay archived and superseded. TOL2 total-count needs F7-freeness. No universal bound or solution is established.
+- RS-0003/#9: initial High-seat deliverable9c430fb8e453303418c9a45d2294789ccd663c15 is saved; the assignment remains open for independent audit and further mixed-recovery obligations. Original output reproduced and separate routed-cost implementation checked both finite examples. This is not completion of Phase XXVIII.
+- RS-0004/#10: existing desktop chat is explicitly set to GPT-6.2 Sol Medium and has posted an ACTIVE claim. Check the latest issue comment before resuming or launching anything. The older detached background sessions are parked, not active seats.
+- GitHub issue histories are authoritative for worker/session claims and current heads. A closed issue whose only record says queued is inconsistent; investigate and reopen when its mathematical objective remains unfinished.
+
+## Persistent coordination
+
+Codex local thread heartbeat `erd-s-757-research-coordination` is ACTIVE, hourly, with failed-run-only notifications. The stored app automation prompt governs the recurring run; this file documents its operating contract. No duplicate hourly automation was found in the local Codex automation directory at setup. The previously described ChatGPT hourly monitor is not controlled by this automation and is not counted as a research worker.
+
+The heartbeat is local scheduled coordination, not continuous cloud execution or proof of worker availability. Desktop apps, authentication, network and an accessible Windows session must remain available for native Cursor actions. If they are not, continue safe local/connected-source work and record the exact limitation; never claim a task ran when only a message was queued. Do not disable locks, security controls or app permission barriers to keep it running.
+
+On each run:
+
+1. Refresh main and task issues9/10, recent PRs/findings and checks. Read current governance, handoff and claim limits. Compare actual live claims, outputs and commits; do not infer activity from a title, worktree or heartbeat.
+2. Advance bounded authorized work: inspect/reproduce submitted code, audit proofs adversarially, develop separate exact checks, fix defects, preserve counterexamples and open proof obligations. A first deliverable can be submitted while the broader assignment stays open.
+3. Use at most two concurrent research seats total, including mathematical/computational audit seats. Confirm actual model/session/base and no duplicate before dispatch. RS0003 requires gpt-6.2-sol-high; RS0004 requires gpt-6.2-sol-medium. Do not substitute models or provision extra paid/cloud workers.
+4. When a controller is detached, stop repeatedly waiting on it. Use an existing suitable desktop chat with its model explicitly selected, or process the two assignments sequentially. Save the current bounded deliverable and handoff before changing models. Do not relabel a High run as Medium.
+5. Routine reversible work, authorized continuation, reproducibility repair, current-state bookkeeping and review-PR preparation do not require another owner question. Routine verified Phase XXVIII artifacts may be proposed publicly under standing authorization, with exact classifications and release scope. New universal-bound/solution claims retain independent scientific-validation and release gates.
+6. Publish meaningful progress and exact source/output evidence through issues/commits/PRs, maintain current ledgers and docs/*-session-report.md, and leave a precise next task and acceptance criteria. Do not leave the only deliverable in an unpushed local checkout while reporting the task finished.
+7. Do not automatically merge or approve own work, change/bypass protection, delete research, expose credentials, contact OPL/outside researchers, incur unexpected costs, or start Phase XXIX/another unauthorized phase. The owner changed review settings for PR12; that is not standing permission to modify protection.
+
+## Exceptions requiring escalation
+
+Only request owner action when no authorized workaround exists for access/authentication, a genuinely unavailable model/capacity, new spending, an out-of-scope phase or research release/scientific-validation decision. Report what was completed, the exact blocker and the minimum needed action. Do not turn ordinary bookkeeping, switching between already-authorized local seats, or a failed approach into an approval gate.
+
+## Research acceptance remains separate
+
+Finite witnesses refuting shortcuts do not prove or refute the proposed universal weighted inequality. Independent AI audit is not human validation; CI checks only what it runs; the Lean starter proves a conditional algebra implication, not its weighted premise. Keep complete statements, hypotheses, code and reproducibility evidence with every deliverable. Preserve previous contributions and explicitly supersede errors.

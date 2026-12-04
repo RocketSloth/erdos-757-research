@@ -75,3 +75,7 @@ This branch adds an AI mathematical/computational audit of exact PR8/PR6/PR5 rev
 ## RS-REC-G — TOL2 total-count supersession
 
 The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
+
+## Current Phase XXVIII operational state
+
+PhaseXXVII is integrated at7ff8dae. RS0003 initial9c430fb has an independent AI/computational audit; mixed recovery remains open. RS0004 has an active Medium desktop claim. Hourly local coordination and current HANDOFF/QUEUE/RESEARCH_STATE supersede older candidate/launch labels above. Finite shortcut counterexamples do not solve or refute the universal conjecture.

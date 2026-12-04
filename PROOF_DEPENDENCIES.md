@@ -106,3 +106,7 @@ The active Phase XXVII claims above have been AI-audited and their exact verifie
 ## RS-REC-G — TOL2 total-count supersession
 
 The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
+
+## Phase XXVIII initial dependency update
+
+RS0003 exact cover-excess and accounting identities have elementary proofs plus separate AI audit. Two exact arithmetic fixtures falsify pairwise-only center compatibility and minimum-cover-only exact-saving shortcuts in their explicit domains. They do not settle mixed assignment-state graph bounds or weighted closure. EXT14 interfaces still depend on RS0004. Evidence: docs/phase-reports/RS-0003_INITIAL_HANDOFF.md, independent_rs0003_routed_cost.py and audits/phase28-rs0003/.

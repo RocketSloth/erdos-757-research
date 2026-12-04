@@ -29,3 +29,14 @@ No claim in this recovery receives the classification Independently human-review
 Full assumptions, proof texts, code, counters and evidence: audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md.
 
 | RS-C0018 | Total number of obstructed centers with endpoints in the tree/singleton forest is at most its connector count. | Unqualified statement refuted/superseded by F7. Conditional theorem only with explicit F7-free host plus all independent degree-three-center, linear/subcubic, tree-forest endpoint and hereditary-or-connected/global assumptions in docs/tol2-scope-correction.md. Localized-only RS-C0011 survives. Independent delta review requested; no human/formal validation. |
+
+## Phase XXVIII initial deliverable — AI audit of9c430fb
+
+| ID | Statement | Classification / limits |
+|---|---|---|
+| RS0003-JW1 | k=max over residual covers C of satisfied centers minus cover excess; equivalently optimize routed endpoint forced-cover costs. | General mathematical proof (elementary exact identity), AI-audited under every edge meeting T at most once and the stated finite-host definitions; not human/formally certified. |
+| RS0003-JW2 | All-positive arithmetic fixture has pairwise but not triple minimum-cover recovery, k2. | Finite computational result and counterexample to that specific pairwise-center shortcut; original replay and independent routed-cost/certificate checks agree. No refutation of a graph on concrete assignment states or mixed universal closure. |
+| RS0003-JW3 | Nonpositive fixture has zero minimum-cover recovery yet actual k1. | Finite computational result and counterexample to minimum-cover-only equality for arbitrary residuals; independent check agrees. No weighted counterexample. |
+| RS0003-JW4 | 2W=17p-72t+600k+sum(36pK-LK). | General mathematical proof (direct accounting identity), AI-audited under independent degree-three centers with at most one per edge. No closure inequality follows by identity alone. |
+
+All four retain the source handoff assumptions and open gaps. Original author ESTABLISHED wording is not independent human/formal validation. Source report and verifier are preserved; independent audit evidence is in audits/phase28-rs0003/.
