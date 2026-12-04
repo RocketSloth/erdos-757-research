@@ -1,0 +1,1 @@
+Desktop readiness infrastructure probe on DESKTOP-G77E434 at 2026-12-03 23:34:50 (America/Chicago). Safe to delete with probe branch/PR.
