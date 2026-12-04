@@ -169,3 +169,7 @@ Corrected PR12 clean-checkout harness defect; direct pinned-byte validation repl
 ## RS-REC-G — TOL2 total-count supersession
 
 The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
+
+## 2026-12-04 — owner-authorized integration and Phase XXVIII preparation
+
+Owner requested PR12 integration followed by both planned seats. Verified main requires three checks, one distinct approving review and latest-push approval, enforced for administrators. Added pinned reviewed Lean starter and honest conditional-only scope, prepared detailed launch contracts and superseding AGENTS/QUEUE status. Main merge and actual dispatch remain subject to these gates. No protection was weakened, own approval attempted, paid worker purchased or Phase XXVIII claim fabricated. See docs/phase28-launch-session-report.md and docs/phase28-launch-plan.md.
