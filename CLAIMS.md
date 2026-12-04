@@ -23,6 +23,9 @@ no mixed cross obstructions among 917,508 labeled cross triples; 64
 tree-internal rows pass combinatorial filters but were not tested
 arithmetically in the new hosts. Higher ranks, isolated endpoints and
 joint recovery remain outside scope.
+RS-0004-E13 is the finite [CORE8 rank-three check](docs/phase-reports/RS-0004_CORE_TREE_RANK3_HANDOFF.md):
+no mixed cross obstructions among 4,497,534 labeled cross triples
+for either representative. Rank four and internal arithmetic remain open.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
