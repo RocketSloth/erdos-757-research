@@ -35,3 +35,11 @@ PR14 hosted Codex code review hit a usage quota; it was not an approval and was
 not retried or bypassed. Local independent audit and review submissions
 continue. GitHub issue10 now records submitted versus active status accurately
 and preserves all prior assignment history. No merge or self-approval occurred.
+
+The same Medium seat continued without another prompt to the CORE8/rank1
+follow-on, submitted as ed96f0db930447a3f9e061bcd5cd206cc5a77d78 with
+comment7423074374. It records zero cross obstructions before filters and a
+successful pinned CORE8/one-edge control. This later source is not covered by
+the aeb52fa independent audit. The recorded next task is CORE8/rank2 after
+validating eight-vertex-left local masks against the low-rank controls.
+All four CI jobs on the independent audit PR16 head3eb967b passed.
