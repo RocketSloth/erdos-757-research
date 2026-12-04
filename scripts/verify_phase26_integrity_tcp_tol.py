@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Active FDC1/TCP/TOL claims use scripts/verify_rs0001_incidence_trees.py.
+# This file and data/certificates/phase26-integrity-tcp-tol.json are the archived Phase XXVI run.
 """Phase XXVI Ass1–Ass6: integrity Appendix A, saturated trees, TCP1/2, TOL1/2, CLAW9.
 
 Exact rationals. No OPL. Verbatim Appendix A 104-case verifier.

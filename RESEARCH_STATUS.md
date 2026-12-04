@@ -1,7 +1,27 @@
 # Research status — Erdős #757 (independent, Rocket Sloth)
 
-**Updated:** 2026-12-03 (America/Chicago), Phase XXVI
-**Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
+**Updated:** 2026-12-04 (America/Chicago), Phase XXVII reconciliation candidate
+**Handoffs:** [reconciliation index](docs/phase27-reconciliation.md); [RS-0001 report](PHASE_XXVII_COMPLETE_REPORT.md) (proof seat only); [RS-0002 audit](docs/rs-0002-core8-audit.md); [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
+
+This candidate does not resolve the review threads on PR #1, and it does not prove a new universal bound. The constant \(5/9\) remains the research target, not a theorem.
+
+## Active corrections
+
+### RS-0001 — incidence trees
+
+- Ordinary-tree enumeration is incomplete at rank four: its eligible counts are \(1/1/1/2/2\). The general incidence-tree census has rank \(0\)–\(4\) counts \(1/1/1/2/3\), including the witness \((n,m,\tau,W,L)=(27,13,9,365,12)\).
+- That witness is the whole residual of a connected subcubic \((4,5)\)-host with one maximal selected center and \(k=0\). The host slack is \(W=312>0\). It is not a weighted counterexample.
+- TCP1/2 and tree/forest TOL1 lift to the full tree/singleton-forest class. TOL2 needs hereditary MidInj, or connectedness together with the global edge count. The global count alone fails on an explicit disconnected host.
+- Active verifier: `scripts/verify_rs0001_incidence_trees.py`, source pinned at `4a56d433fff14453005ee12ee483ad86226b09d6`. `scripts/verify_phase26_integrity_tcp_tol.py` and `data/certificates/phase26-integrity-tcp-tol.json` stay archived.
+
+### RS-0002 — CORE8 census
+
+- Centered \(F_7\) exclusions/leftovers are \(6/9\) (CORE8 + singleton) and \(12/22\) (two CORE8s). Full-host \(F_7\) counts are \(10/5\) and \(20/14\). After the hereditary edge bound, \(0\) and \(4\) rows remain. The four cross rows have exact integer realizations and use vertex 4 in both cores.
+- The counts \(10/5\) and \(20/14\) match a different filter. They do not validate the archived single-induced-edge shortcut.
+- Under a linear subcubic 3-uniform host, degree-three centers that meet each edge at most once, hereditary \(m(S)\le|S|-2\) for \(|S|\ge2\), and a pure CORE8 residual, component matching gives \(k\ge(t-c/2)/25\). With \(n>0\) and \(m\le n\), this is the existing conditional \(\alpha\ge252n/475\). Here \(c\) counts CORE8 components. From \(m=3t+5c\le n=t+8c\), the relation is \(c\ge2t/3\). The archived dependency row \(a\le2t/3\) reverses that sign and is not the premise of this argument.
+- Active verifier: `scripts/audit_rs0002_core8.py`, source pinned at `14b80c5623412c26cf10b9d00abba878db75ff2d`. `scripts/verify_phase25_ass3_core8.py` and `data/certificates/phase25-ass3-core8.json` stay archived.
+
+Mixed GOL1, EXT14 ports, mixed simultaneous recovery, and a universal weighted inequality are not established by this candidate.
 
 ## Universal bounds
 
@@ -13,7 +33,8 @@
 | Universal \(300\tau\le 88n+53m\) | `INCOMPLETE` |
 | Conditional NRF2 \(15/28\) | `ESTABLISHED—CONDITIONAL` |
 | Conditional CSR2 \(17/32\) | `ESTABLISHED—CONDITIONAL` (not universal) |
-| Conditional CORE8 matching \(252/475\) | `ESTABLISHED—CONDITIONAL` (not universal) |
+| Target \(5/9\) | research target, not a theorem |
+| Conditional CORE8 matching \(252/475\) | `ESTABLISHED—CONDITIONAL` on the pure CORE8 hypotheses above (not universal) |
 
 ## Completion
 
@@ -22,16 +43,16 @@
 | **A** weighted 53% | **No** |
 | **B** density \(>9001/17000\) | **No** |
 | **C** realizable weighted CE | **No** |
-| **D** integrity + TCP/TOL/ECP/GOL + recovery identity | **Yes** |
+| **D** integrity + TCP/TOL/ECP/GOL + recovery identity | **Partial:** tree/forest TCP/TOL repaired; ECP1, mixed GOL1, and mixed recovery not re-established |
 
-## Phase XXVI pack
+## Phase XXVI pack (historical snapshot; these labels are not the active index)
 
 | Item | Status |
 |---|---|
 | Verbatim Appendix A 104 | `ESTABLISHED` |
-| TCP1/TCP2 / TOL1/TOL2 | `ESTABLISHED` |
-| CLAW9 19/24/372/44/12/32 | `ESTABLISHED` |
-| ECP1 / GOL1 | `ESTABLISHED` |
+| TCP1/TCP2 / TOL1/TOL2 | historical `ESTABLISHED`; active tree/forest scope is RS-0001 |
+| CLAW9 19/24/372/44/12/32 | `ESTABLISHED` (retained numerical tuple) |
+| ECP1 / GOL1 | historical label; not re-established |
 | ΣL=53p+2D+600k (no −53z) | `ESTABLISHED` |
 | Ass9 t≤8 all-positive exclusion | `ESTABLISHED` |
 | Ass10 deficit-reduction identity | `ESTABLISHED—PARTIAL` |
@@ -46,3 +67,11 @@
 |---|---|
 | Public starred lower | \(9001/17000\) — do not call invalid |
 | Best unconditional | \(9/17\) |
+
+## Recovery audit — December 4, 2026
+
+This branch adds an AI mathematical/computational audit of exact PR8/PR6/PR5 revisions. See RESEARCH_STATE.md and CLAIMS.md. Both repairs reproduced, including independent code for tree enumeration/witnesses and CORE8 finite counts/certificates; original PR1 threads stay open. Accepted main remains scaffold; no PR merged. Historical baseline wording is not a fresh full reproduction of all literature dependencies. No universal gain or formal/human certificate.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

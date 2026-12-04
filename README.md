@@ -36,13 +36,18 @@ Requires Python 3 (stdlib only for the core integrity checks; no third-party mat
 From the repository root:
 
 ```bash
-# Phase XXVI integrity + TCP/TOL (includes verbatim Appendix A 104-case)
+# Active Phase XXVII corrections. Assertions required; do not pass -O.
+python3 -I -B scripts/verify_rs0001_incidence_trees.py
+python3 -I -B scripts/audit_rs0002_core8.py
+python3 -I -B scripts/audit_rs0002_core8.py --combinatorial-only
+
+# Archived Phase XXVI integrity + TCP/TOL (historical certificate; not the active tree census)
 python3 scripts/verify_phase26_integrity_tcp_tol.py
 
-# Phase XXVI ECP/GOL / recovery identity
+# Archived Phase XXVI ECP/GOL / recovery identity (mixed GOL1 is not re-established)
 python3 scripts/verify_phase26_ecp_gol_recovery.py
 
-# Earlier phases (examples)
+# Archived earlier phases (examples). The CORE8 script below uses the superseded shortcut.
 python3 scripts/verify_phase25_ass1_ass2.py
 python3 scripts/verify_phase25_ass3_core8.py
 ```
@@ -76,3 +81,7 @@ Optional geometry HTML under `media/` may need Plotly if you regenerate visualiz
 ## Publication policy
 
 This repository is public. Only material cleared for public release should be committed. Cite prior work, distinguish evidence from proof, retain corrections, and do not claim priority without independent verification.
+
+## Master recovery handoff
+
+The Phase XXVII recovery audit, exact evidence and current classifications are in [RESEARCH_STATE.md](RESEARCH_STATE.md), [CLAIMS.md](CLAIMS.md), [QUEUE.md](QUEUE.md), [REPRODUCIBILITY.md](REPRODUCIBILITY.md), and the [self-contained MASTER RESEARCH RECOVERY REPORT](audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md). Start a fresh session with [HANDOFF.md](HANDOFF.md). Original phase submissions remain unchanged; mixed GOL1/EXT14/recovery are open.

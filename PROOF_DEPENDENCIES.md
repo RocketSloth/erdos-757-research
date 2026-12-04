@@ -1,9 +1,23 @@
 # Proof dependencies — Erdős #757 (Rocket Sloth store)
 
 Independent of OPL. Exact rational arithmetic only.  
-**Primary handoff:** `PHASE_XXVI_COMPLETE_REPORT.md`
+**Handoffs:** [reconciliation index](docs/phase27-reconciliation.md), [RS-0001 report](PHASE_XXVII_COMPLETE_REPORT.md), [RS-0002 audit](docs/rs-0002-core8-audit.md), [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
 
-## Phase XXVI (new)
+## Phase XXVII reconciliation (candidate; not a merge approval)
+
+Neither seat's ledger replaces the other. The fenced blocks below stay as the historical record. Active claims use this section.
+
+| Claim | Active dependency and scope |
+|---|---|
+| Saturated tree census | Dual tree and a tight minimum vertex cover force the connector/block incidence tree. The private-leaf restriction is false. Ranks \(0\)–\(4\) have \(1/1/1/2/3\) types. Source `4a56d433fff14453005ee12ee483ad86226b09d6`. |
+| FDC1 | Haxell–Scott cutoff, complete dual realizations, and the incidence-tree census. Exactly ten connected linear degree-at-most-two types with \(L>0\), each separately arithmetic. Not ten numerical signatures. |
+| TCP1/2 and tree/forest TOL1 | Hall on the general incidence forest, then exact \(F_7\) exclusion. Tree scope only, with the singleton counted as one edge. |
+| Tree/forest TOL2 | TOL1, plus a linear subcubic host and hereditary MidInj, or connectedness plus the global count. The global count alone has a disconnected counterexample. |
+| CORE8 census | Exact centered \(F_7\), full-host \(F_7\), and hereditary stages are separate: \(6/9\) and \(12/22\); \(10/5\) and \(20/14\); then \(0/4\). Source `14b80c5623412c26cf10b9d00abba878db75ff2d`. The archived \(10/5\) and \(20/14\) line is a different filter. |
+| Conditional \(252/475\) | Pure CORE8 residual, linear subcubic 3-uniform host, centers meeting each edge at most once, hereditary \(m(S)\le|S|-2\), \(n>0\), and \(m\le n\). If \(c\) counts cores, \(m=3t+5c\le n=t+8c\) gives \(c\ge2t/3\), and \(k\ge(t-c/2)/25\). The archived table row \(a\le2t/3\) reverses the sign. |
+| ECP1, mixed GOL1, mixed simultaneous recovery, universal weighted inequality | Not established. Do not read the historical `ESTABLISHED` labels below as active. |
+
+## Phase XXVI (historical snapshot)
 
 ```
 Appendix A verbatim 104 ──► ESTABLISHED (104 / 4 tight)
@@ -19,7 +33,9 @@ Degree row (8,1,2,5,3) ──► UNREALIZABLE
 Mixed χ≤8 / universal>9001/17000 ──► INCOMPLETE
 ```
 
-## Phase XXV (new)
+## Phase XXV (historical snapshot)
+
+The census line \(10/5\) and \(20/14\), and the later dependency row \(a\le2t/3\), are archived. The active CORE8 and density statements are in the Phase XXVII section.
 
 ```
 XXIV 217-capacity demotion of CSR1 ──► DEMOTED/INVALID
@@ -45,11 +61,11 @@ L-charging / mixed / universal>9001/17000 ──► FRAMEWORK / INCOMPLETE
 |---|---|---|
 | Verbatim 104 | typed type bounds | CSR1 |
 | CSR1 restored | Ass6 104 sum | CSR2; mixed t_S |
-| B matching | CO1; vertex-4; CORE8 census | 252/475 |
-| 252/475 | matching; MidInj a≤2t/3; (t−a/2)/25 | conditional density |
+| B matching | RS-0002; vertex-4 on both cores; exact census | conditional 252/475 |
+| 252/475 | component matching; hereditary bound \(c\ge2t/3\) (archived row \(a\le2t/3\) is reversed); \((t-c/2)/25\) | conditional density, pure CORE8 only |
 | L_K identity | W=53t−D−300k; p_res | Ass5–8 charging |
 | m≥16 L<0 | HS(5) 9τ≤2n+2m+1 | FDC1 finiteness |
-| FDC1 ≤10 | Ass6 enum; trees r=1..4 | Ass8 charging |
+| FDC1 ten types | RS-0001 incidence-tree census; the archived ordinary-tree enum is incomplete | tree/forest scope only |
 
 ## Phase XXIV (prior; CSR demotion reversed)
 
@@ -82,3 +98,11 @@ HS Thm3(5) / CM1 / XVIII disconnect / t∈{1,2} ban ──► preserved
 - Phase XXV: `data/certificates/phase25-ass1-ass2.json`, `phase25-ass3-core8.json`, `phase25-ass4-ass10.json`
 - Phase XXIV: `data/certificates/phase24-*.json`
 - Phase XXIII: `data/certificates/phase23-*.json`
+
+## Recovery evidence — December 4, 2026
+
+The active Phase XXVII claims above have been AI-audited and their exact verifiers replayed; independent tree/CORE8 checks are recorded in CLAIMS.md and REPRODUCIBILITY.md. This audit does not re-establish ECP1, mixed GOL1, CSR1 for arbitrary residuals, compensation or a universal weighted inequality. Primary Haxell–Scott Theorem3 statements were checked at https://arxiv.org/pdf/1406.7227, p3; external proofs are dependencies, not Lean-certified here.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
