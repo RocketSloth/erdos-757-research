@@ -12,3 +12,7 @@ Definitions: H is the complete AP hypergraph of a real (4,5)-set where applicabl
 - Universal 300τ≤88n+53m, mixed recovery/GOL1/EXT14, and equality c*=5/9 remain open. 9/17 is the historical reproduced project baseline, supported by external literature; 9001/17000 remains publicly reported but unreproduced here. 252/475, 17/32, 15/28 remain conditional.
 
 See CLAIMS.md (classifications), PROOF_DEPENDENCIES.md (mathematical dependencies), QUEUE.md (tasks), REPRODUCIBILITY.md (exact evidence), and audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md (complete recovery handoff). Older reports remain historical evidence with their original wording; current status is controlled by these explicit supersession records.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

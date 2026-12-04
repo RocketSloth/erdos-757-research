@@ -27,3 +27,5 @@ with independent code implementations where specified, not independent human rev
 
 No claim in this recovery receives the classification Independently human-reviewed result or Formally verified result.
 Full assumptions, proof texts, code, counters and evidence: audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md.
+
+| RS-C0018 | Total number of obstructed centers with endpoints in the tree/singleton forest is at most its connector count. | Unqualified statement refuted/superseded by F7. Conditional theorem only with explicit F7-free host plus all independent degree-three-center, linear/subcubic, tree-forest endpoint and hereditary-or-connected/global assumptions in docs/tol2-scope-correction.md. Localized-only RS-C0011 survives. Independent delta review requested; no human/formal validation. |

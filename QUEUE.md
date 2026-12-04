@@ -19,3 +19,5 @@ Research roles: proof development, discovery/falsification, adversarial audit, c
 RS-REC-E: existing Cursor worker assigned independent clean-checkout review, per docs/cursor-recovery-review-instructions.md. Exact SHA and worker claim must be recorded in the recovery PR; dispatch delivery is not assumed. No Phase XXVIII launch.
 
 RS-REC-F: repair PR12 discussion_r4802070960 on input ead83fe05cdc41caede1dbd791144344720a685d; deliver source-export regression, retained hash gate and updated provenance/docs. Acceptance: all three modes pass without .git; modified source rejected before execution; green CI and independent delta review. Local regression passed; remote/delta review pending. Depends on RS-REC-E for final reconciliation.
+
+RS-REC-G: independently confirm Cursor finding7416556472 on ead83fe05cdc41caede1dbd791144344720a685d, preserve original proof and explicitly qualify TOL2 total-count corollary with F7-freeness. Deliver exact finite counterexample regression and corrected deduction, updated active ledgers/report. Local proof/counterexample checked; independent delta review and CI pending. Depends on RS-REC-E for acceptance; no Phase XXVIII launch.

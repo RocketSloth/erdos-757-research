@@ -29,3 +29,5 @@ jobs:
           python3 -I -B scripts/independent_phase27_core8.py --witness-json audits/recovery-2026-12-04/rs0002-full.stdout.txt
       - name: Replay from source export without historical Git objects
         run: python3 -I -B scripts/test_recovery_replay_portability.py
+      - name: TOL2 scope counterexample
+        run: python3 -I -B scripts/check_tol2_scope.py

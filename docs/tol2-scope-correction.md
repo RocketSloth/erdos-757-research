@@ -1,0 +1,13 @@
+# TOL2 total-count qualification — RS-REC-G
+
+We confirmed Cursor's counterexample to one sentence in the preserved submission. The local connector-capacity theorem remains intact; its corollary counting all obstructed centers needs F7-freeness. This is a scope correction, not a new universal bound or an Erdős counterexample.
+
+**Explicit supersession:** the last sentence of the preserved TOL2 proof that bounds all obstructed centers with endpoints in the tree forest by the number of connectors is valid only after excluding TOL1's exact F7 alternative. Keep the original report text as historical submission; use the corrected corollary below. Hereditary edge bounds and connectedness/global counts alone do not exclude F7.
+
+**Counterexample (finite computational result and direct argument):** H has edges 012,034,056,135,246, with T={0}. It is linear, connected, subcubic and has m=5=n−2. For vertex-subset sizes2–7 its maximum induced edge counts are0,1,1,2,3,5, hence it satisfies the hereditary bound. The residual has two singleton triples135 and246 and zero connectors. Its minimum covers have size2; none can meet all three disjoint pairs12,34,56. Thus its one center is obstructed. This is F7 itself; it is not an AP host of a (4,5)-set.
+
+**Corrected corollary (conditional theorem, AI-audited):** let H be a linear subcubic F7-free 3-uniform host and T a set of degree-three centers with each edge meeting T at most once. Count only individually obstructed centers whose six endpoints lie in the saturated-tree/one-edge-singleton residual forest. Assume hereditary m(S)≤|S|−2 for |S|≥2, or connectedness and global m≤n−2. Then their number is at most the total number of connectors in that forest.
+
+Proof: TOL1 gives either recoverability, an exact F7 copy, or localization to a unique connector claw. Obstructed centers are not recoverable, and F7-freeness excludes the second alternative. Every counted center therefore localizes to a connector. The existing TOL2 capacity argument permits at most one such selected center per connector under the retained hereditary/connectedness hypotheses. Summing gives the claim. The localized-only capacity theorem RS-C0011 does not itself require F7-freeness; the total-count inference does. Mixed components remain outside this corollary.
+
+Verification: `python3 -I -B scripts/check_tol2_scope.py`, Python3.12.16 standard library, assertions enabled, no inputs/installs/network. Checks the exact finite counterexample and all vertex subsets; the conditional general deduction above is a proof argument using scoped TOL1/TOL2, not an inference from that finite test. Independent review is requested against the corrected head; human/formal validation is absent.

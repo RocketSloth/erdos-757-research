@@ -102,3 +102,7 @@ HS Thm3(5) / CM1 / XVIII disconnect / t∈{1,2} ban ──► preserved
 ## Recovery evidence — December 4, 2026
 
 The active Phase XXVII claims above have been AI-audited and their exact verifiers replayed; independent tree/CORE8 checks are recorded in CLAIMS.md and REPRODUCIBILITY.md. This audit does not re-establish ECP1, mixed GOL1, CSR1 for arbitrary residuals, compensation or a universal weighted inequality. Primary Haxell–Scott Theorem3 statements were checked at https://arxiv.org/pdf/1406.7227, p3; external proofs are dependencies, not Lean-certified here.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

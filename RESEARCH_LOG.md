@@ -165,3 +165,7 @@ The owner explicitly cleared public release and work on their behalf after the i
 ## 2026-12-04 — RS-REC-F reconciliation portability fix
 
 Corrected PR12 clean-checkout harness defect; direct pinned-byte validation replaces unavailable Git-object lookup. Source-export replay and tamper rejection passed; new regression added to CI. Original verifiers/proofs unchanged. Independent completion and delta review still required. See docs/reconciliation-review-session-report.md.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

@@ -206,6 +206,8 @@ Review the complete report and exact recovery PR head; decide whether to accept 
 
 ## Appendix A — preserved submission proofs and precise census
 
+**Current scope supersession:** the original TOL2 total-obstructed-center sentence below needs explicit F7-freeness. Its original wording is historical; the RS-REC-G addendum and docs/tol2-scope-correction.md give the authoritative correction and counterexample. The localized-only capacity theorem survives.
+
 Historical text below is reproduced from the public PR6/5 artifacts at the pinned revisions. Their original scope and attributions remain; the current classifications above control any older status language. The original code is supplied separately in AppendixD.
 
 ## 2. Claim ledger and conventions
@@ -6696,4 +6698,74 @@ def main():
 if __name__ == "__main__":
     main()
 
+```
+
+
+## Reconciliation addendum — RS-REC-G TOL2 scope correction
+
+# TOL2 total-count qualification — RS-REC-G
+
+We confirmed Cursor's counterexample to one sentence in the preserved submission. The local connector-capacity theorem remains intact; its corollary counting all obstructed centers needs F7-freeness. This is a scope correction, not a new universal bound or an Erdős counterexample.
+
+**Explicit supersession:** the last sentence of the preserved TOL2 proof that bounds all obstructed centers with endpoints in the tree forest by the number of connectors is valid only after excluding TOL1's exact F7 alternative. Keep the original report text as historical submission; use the corrected corollary below. Hereditary edge bounds and connectedness/global counts alone do not exclude F7.
+
+**Counterexample (finite computational result and direct argument):** H has edges 012,034,056,135,246, with T={0}. It is linear, connected, subcubic and has m=5=n−2. For vertex-subset sizes2–7 its maximum induced edge counts are0,1,1,2,3,5, hence it satisfies the hereditary bound. The residual has two singleton triples135 and246 and zero connectors. Its minimum covers have size2; none can meet all three disjoint pairs12,34,56. Thus its one center is obstructed. This is F7 itself; it is not an AP host of a (4,5)-set.
+
+**Corrected corollary (conditional theorem, AI-audited):** let H be a linear subcubic F7-free 3-uniform host and T a set of degree-three centers with each edge meeting T at most once. Count only individually obstructed centers whose six endpoints lie in the saturated-tree/one-edge-singleton residual forest. Assume hereditary m(S)≤|S|−2 for |S|≥2, or connectedness and global m≤n−2. Then their number is at most the total number of connectors in that forest.
+
+Proof: TOL1 gives either recoverability, an exact F7 copy, or localization to a unique connector claw. Obstructed centers are not recoverable, and F7-freeness excludes the second alternative. Every counted center therefore localizes to a connector. The existing TOL2 capacity argument permits at most one such selected center per connector under the retained hereditary/connectedness hypotheses. Summing gives the claim. The localized-only capacity theorem RS-C0011 does not itself require F7-freeness; the total-count inference does. Mixed components remain outside this corollary.
+
+Verification: `python3 -I -B scripts/check_tol2_scope.py`, Python3.12.16 standard library, assertions enabled, no inputs/installs/network. Checks the exact finite counterexample and all vertex subsets; the conditional general deduction above is a proof argument using scoped TOL1/TOL2, not an inference from that finite test. Independent review is requested against the corrected head; human/formal validation is absent.
+
+
+```python
+"""Exact counterexample to the unqualified total-obstruction corollary."""
+from collections import Counter
+from itertools import combinations
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError("Assertions must be enabled")
+    edges = ((0,1,2),(0,3,4),(0,5,6),(1,3,5),(2,4,6))
+    vertices = set(range(7))
+    assert max(Counter(v for e in edges for v in e).values()) == 3
+    assert all(len(set(a)&set(b)) <= 1 for a,b in combinations(edges,2))
+    seen = {0}
+    while True:
+        expanded = seen | set().union(*(set(e) for e in edges if seen & set(e)))
+        if expanded == seen:
+            break
+        seen = expanded
+    assert seen == vertices
+    maxima = []
+    for size in range(2,8):
+        maximum = max(sum(set(e) <= set(s) for e in edges)
+                      for s in combinations(range(7),size))
+        assert maximum <= size-2
+        maxima.append(maximum)
+    assert maxima == [0,1,1,2,3,5]
+    residual = tuple(e for e in edges if 0 not in e)
+    assert residual == ((1,3,5),(2,4,6))
+    covers = [set(c) for c in combinations(range(1,7),2)
+              if all(set(c)&set(e) for e in residual)]
+    assert len(covers) == 9
+    pairs = ((1,2),(3,4),(5,6))
+    assert not any(all(c & set(p) for p in pairs) for c in covers)
+    assert len(edges) <= len(vertices)-2
+    print("F7: linear connected subcubic; hereditary maxima", maxima)
+    print("T={0}; two singleton residuals; zero connectors; one obstructed center")
+    print("UNQUALIFIED TOTAL COROLLARY REFUTED; F7-FREE QUALIFICATION REQUIRED")
+
+
+if __name__ == "__main__":
+    main()
+
+```
+
+Exact local output (exit0; stderr empty):
+```text
+F7: linear connected subcubic; hereditary maxima [0, 1, 1, 2, 3, 5]
+T={0}; two singleton residuals; zero connectors; one obstructed center
+UNQUALIFIED TOTAL COROLLARY REFUTED; F7-FREE QUALIFICATION REQUIRED
 ```

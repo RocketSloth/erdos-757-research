@@ -7,3 +7,7 @@ Task RS-REC-F addresses PR12 discussion_r4802070960. The new regression exports 
 Artifacts: scripts/reproduce_phase27_recovery.py, scripts/test_recovery_replay_portability.py, REPRODUCIBILITY.md, audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md and its updated artifact inventory. The combined report explicitly supersedes its earlier harness description while retaining the earlier replay logs as historical evidence.
 
 The prior independent Cursor audit RS-REC-E targets ead83fe05cdc41caede1dbd791144344720a685d. Its completion and a review of this small harness delta must be recorded before marking reconciliation accepted. No human/formal certification, new universal bound, automatic merge or Phase XXVIII launch is claimed by the code fix.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.

@@ -11,3 +11,7 @@ This is an index of preserved failures, not a claim of a counterexample to Erdő
 | CE-SIGN-01 | Pure-core m≤n gives c≤2t/3. | n=t+8c,m=3t+5c gives c≥2t/3. Old reversed sign explicitly superseded. |
 
 Earlier failed approaches remain in internal/, phase reports and PROOF_DEPENDENCIES.md. This recovery found no new counterexample to the weighted inequality; host W312 is positive. No historical artifact was deleted or overwritten.
+
+## RS-REC-G — TOL2 total-count supersession
+
+The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
