@@ -118,3 +118,7 @@ PR16 checks E1-E7 at aeb52fa; PR17 checks E8-E11 at79e39f8. The higher nonisolat
 ## Scoped mixed count audit — PR18
 
 The E15 partition uses corrected F7-free tree-forest TOL2, absence of CORE8 internal/cross-tree and EXT14 cross-tree obstructions, CORE8 hub2x+y<=a and EXT14 cap w+y+2z<=2e. These yield b<=r+floor((a-y)/2)+2e-z. E17 uses mandatory EXT14 cross hubs4/7 (each residual degree2) to give y+2z<=e. PR18 checks exact finite inputs and proof restrictions at817c171f. It supplies no joint-cover premise, arbitrary residual extension or universal bound.
+
+## Exact costs and retained-pool reserve
+
+PR19 audits later1d760097. Degree-two edge-dual matching supplies FC1; Hall deficiency on the defined incidence tree supplies FC2; monotone integer cost layers give exact FC3 routing. Rank<=4 connector projections give at most one full/short defect unit. SL1 uses normalized monotone unit marginals, and SL2 bounds increasing leaf-hit events under fixed independent p_a<=1/2, without assuming the gap event is monotone. SL3 subtracts each short/long cost once from gamma. Universal existence of a good routed pool remains the missing dependency; nonpositive costs stay exact.

@@ -48,3 +48,7 @@ PR17 independently audits E8-E11 at source79e39f8dc7502ca3a5ec708995ef56ad362a6e
 ## E12-E17 independent audit checkpoint — December4,2026
 
 PR18 audits source817c171f: all eight CORE8/tree domains have independently reproduced complete obstruction sets and zero cross obstructions; all1,572 pair candidates agree. E15 b<=r+floor((a-y)/2)+2e-z and E17 y+2z<=e are AI-audited conditional counts under the exact linear/subcubic/F7-free/hereditary/nonisolated endpoint hypotheses. They do not bound joint recovery k or close unrestricted RS-C0014/global density. No arithmetic conclusion is added for32 mixed or16 prior internal cases. Human/formal review remains separate.
+
+## Later RS0003 proof audit — PR19
+
+Source1d760097 FC1-FC4/SF1-SF4/SL1-SL4 is AI-audited in PR19: exact forced-cost and layered encoding identities, incidence-tree blockers, bounded rank3/4 truncation, finite actual spoke forcing, normalized unit-marginal sponsor envelope,57/64 fixed-pool retention cap and173/8 expected rank3 reserve. The proof hypotheses and independent finite coverage are explicit in that report. This does not establish a universally certifying pool, joint/global closure, new density, human review or formal verification. Previous initial-source audits remain preserved.

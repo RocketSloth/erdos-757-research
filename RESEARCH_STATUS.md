@@ -87,3 +87,7 @@ The second hourly coordination submitted a separate E8-E11 audit as PR17, preser
 ## Third hourly checkpoint
 
 PR17 broad regression completed successfully. New PR18 independently audits E12-E17 at817c171f, including the scoped individual-obstruction count and pair-incidence refinement, with no numerical-ledger or global-recovery promotion. Original and separate verifiers pass locally. The32 mixed arithmetic candidates and prior16 internal undecided cases remain distinct. A specific browser-origin access denial blocks worker-status inspection; no bypass was attempted, and repository audit work continues. Additional worker dispatch remains held pending access approval and verified capacity.
+
+## Fourth hourly checkpoint
+
+All4 PR18 jobs completed successfully. PR19 independently audits later RS0003 source1d760097 and adds CI for its actual new verifiers, which the source inherited baseline jobs did not exercise. Source replays and separate cost/state/geometry/retention checks pass. The fixed-pool reserve is supported in its exact scope; host-wide existence and the universal weighted inequality remain open. The previously requested authentication-origin approval is still pending; no retry or unchanged notification was made, and repository audit work continued.
