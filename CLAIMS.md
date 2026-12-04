@@ -11,6 +11,8 @@ The cap requires exactly the stated endpoint component family; RS-C0014's
 unrestricted mixed obligations remain open.
 RS-0004-E5–E6 cover the [extended Hall interface and the isolated-endpoint sharp example](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md);
 they do not extend the cap of two to the larger tree interfaces.
+RS-0004-E7 [adds the rank-two tree only](docs/phase-reports/RS-0004_RANK2_HANDOFF.md),
+by excluding all admissible EXT14–rank-two cross obstructions.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|
