@@ -16,6 +16,8 @@ by excluding all admissible EXT14–rank-two cross obstructions.
 RS-0004-E8–E10 [add the rank-three and rank-four trees](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md):
 finite labeled cross classifications and the consequent scoped EXT14 cap of two,
 pending independent review. This does not cover isolated endpoints or joint recovery.
+RS-0004-E11 is the finite [CORE8 low-rank check](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md):
+no mixed cross obstructions at ranks zero and one; larger ranks remain open.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|

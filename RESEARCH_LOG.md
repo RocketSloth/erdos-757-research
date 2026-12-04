@@ -8,6 +8,7 @@
 - Follow-on: all eight pinned saturated-tree templates pass the single-vertex and two-free-pair tests. An exact connected integer host attains 18 individually obstructed centers touching one EXT14 when isolated endpoints are permitted. See the [extended interface handoff](docs/phase-reports/RS-0004_EXTENDED_INTERFACES_HANDOFF.md) for proof, input/output hashes and scope. Next: exact EXT14–rank-2 census, then revisit the projected capacity.
 - Rank-two batch: 239 obstructed rows among 5,010,463 disjoint triples; no cross survivor. Rank two can be added to the scoped cap of two; 16 internal tree arithmetic rows remain budget-undecided. [Proof, exact evidence, and rank-three next step](docs/phase-reports/RS-0004_RANK2_HANDOFF.md).
 - Rank-three/four batches: 185,343,846 labeled cross triples across five templates; 492 obstructions, all centered \(F_7\) between one EXT14 pendant and one tree block. The scoped cap of two survives across all eight nonisolated saturated-tree types. [Evidence, completeness and CORE8 next step](docs/phase-reports/RS-0004_HIGHER_RANK_HANDOFF.md).
+- CORE8 follow-on: exact agreement with the pinned one-edge table, followed by 59 rank-one obstructions among 95,737 disjoint triples; none spans both components. [Scope and next step](docs/phase-reports/RS-0004_CORE_TREE_LOW_RANKS_HANDOFF.md).
 
 ## 2026-12-03 (America/Chicago) — Phase XXV
 

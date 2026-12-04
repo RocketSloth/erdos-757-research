@@ -46,3 +46,5 @@ jobs:
           python3 -I -B scripts/replay_rs0004_tree_cross.py 4
           python3 -I -B scripts/check_rs0004_cross_pattern.py audits/phase28-rs0004 > "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"
           diff -u audits/phase28-rs0004/cross-pattern.jsonl "$RUNNER_TEMP/rs0004-cross-pattern.jsonl"
+          python3 -I -B scripts/check_rs0004_core_tree_low_ranks.py audits/recovery-2026-12-04/rs0002-full.stdout.txt > "$RUNNER_TEMP/rs0004-core-tree-low-ranks.jsonl"
+          diff -u audits/phase28-rs0004/core-tree-low-ranks.jsonl "$RUNNER_TEMP/rs0004-core-tree-low-ranks.jsonl"

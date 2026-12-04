@@ -1,0 +1,32 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/check_rs0004_core_tree_low_ranks.py",
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt"
+  ],
+  "exit": 0,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+      "lf": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+      "raw": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450"
+    },
+    "scripts/check_rs0004_core_tree_low_ranks.py": {
+      "lf": "1b273bbe2b9c7b7fd3ee9f90dcb3c8d9f472bae1f2326d6b294329f211d6d7a6",
+      "raw": "5eea5ad6864e24aa9672d85a36ba92537abcda0c2978b723351f7172150860d6"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0",
+    "raw": "3e50ee2961ac3925e38bb26cb6ea5d7616c3654a1ffa51f2e2063f8eb71de728"
+  }
+}
