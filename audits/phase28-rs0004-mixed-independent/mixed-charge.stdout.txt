@@ -1,0 +1,1 @@
+{"core_core_hub": 4, "core_core_rows": 4, "core_ext_hub": 4, "core_ext_rows": 4, "core_tree_templates": 8, "ext_support_triples_rejected": 7140, "ext_supports": 34, "ext_tree_cross_survivors_by_rank": [0, 0, 0, 0, 0]}

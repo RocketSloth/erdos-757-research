@@ -1,0 +1,26 @@
+{
+  "source_head": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/independent_rs0004_mixed.py",
+    "audits/phase28-rs0004"
+  ],
+  "seconds": 27.265,
+  "sources": {
+    "scripts/independent_rs0004_mixed.py": {
+      "raw": "814b9e0ba9d7b28882f5d480c6037871d1650e549049a27bb053c3ba3b205daf",
+      "lf": "814b9e0ba9d7b28882f5d480c6037871d1650e549049a27bb053c3ba3b205daf"
+    }
+  },
+  "exit": 0,
+  "stdout": {
+    "raw": "1cf07f03a68e88d876b106e2728f1595db3cc9be7e74911e3bb91de0aee45e82",
+    "lf": "c4635f3b4340f0c9e3a435df1efadd0a26f69a5362e4ccbc84b12877c764b8c1"
+  },
+  "stderr": {
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
