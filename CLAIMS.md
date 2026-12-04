@@ -25,7 +25,11 @@ arithmetically in the new hosts. Higher ranks, isolated endpoints and
 joint recovery remain outside scope.
 RS-0004-E13 is the finite [CORE8 rank-three check](docs/phase-reports/RS-0004_CORE_TREE_RANK3_HANDOFF.md):
 no mixed cross obstructions among 4,497,534 labeled cross triples
-for either representative. Rank four and internal arithmetic remain open.
+for either representative; internal arithmetic is not covered.
+RS-0004-E14 is the finite [CORE8 rank-four check](docs/phase-reports/RS-0004_CORE_TREE_RANK4_HANDOFF.md):
+no mixed cross obstructions among 15,185,418 labeled cross triples per
+representative, before filtering. Internal arithmetic, mixed charging
+and joint recovery are outside scope.
 
 | ID | Statement and exact scope | Classification / audit outcome |
 |---|---|---|

@@ -50,3 +50,5 @@ jobs:
           diff -u audits/phase28-rs0004/core-tree-low-ranks.jsonl "$RUNNER_TEMP/rs0004-core-tree-low-ranks.jsonl"
       - name: RS-0004 CORE8 with both rank-three trees
         run: python3 -I -B scripts/replay_rs0004_core_tree_rank3.py
+      - name: RS-0004 CORE8 with all three rank-four trees
+        run: python3 -I -B scripts/replay_rs0004_core_tree_rank4.py

@@ -1,0 +1,85 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "runs": {
+    "block-branch": {
+      "argv_after_python": [
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank4.py",
+        "--emit",
+        "block-branch"
+      ],
+      "exit": 0,
+      "stderr": {
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "lf": "99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c",
+        "raw": "1a2bd1ab3cb294dcd911fe53e7cc8ddefb88710dafca6e1e7635518670d55aef"
+      }
+    },
+    "connector-path": {
+      "argv_after_python": [
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank4.py",
+        "--emit",
+        "connector-path"
+      ],
+      "exit": 0,
+      "stderr": {
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "lf": "7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3",
+        "raw": "fec94a5eb79145d5c61b4f19f722f83c7440f154812df23197386c0fb28eb638"
+      }
+    },
+    "connector-star": {
+      "argv_after_python": [
+        "-I",
+        "-B",
+        "scripts/replay_rs0004_core_tree_rank4.py",
+        "--emit",
+        "connector-star"
+      ],
+      "exit": 0,
+      "stderr": {
+        "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "lf": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b",
+        "raw": "d6d2e94bba63c51f5d77af475336148c9d117b8f217fb9b2d5baa1f9f9e18825"
+      }
+    }
+  },
+  "sources": {
+    "scripts/check_rs0004_core_tree_rank2.py": {
+      "lf": "32fe6fd6c0d21cf0b55a9a39b08296ae3b5b1fdf6efab3a7754a01583c98db4a",
+      "raw": "13ed7eb8bc6a68103e22472df1caa78afe04fe9ca37f5931dc4e7415e48cf08a"
+    },
+    "scripts/check_rs0004_tree_cross.py": {
+      "lf": "6305891ec78019279ebf18eb95d1a2f99616c6932c5d0ecd128b144eec378e10",
+      "raw": "b7454b45b07d35802e9555a541bf7f037bb2a35ba9e9757b950c20fc36397af7"
+    },
+    "scripts/replay_rs0004_core_tree_rank3.py": {
+      "lf": "a1b732dc6c6c74ce981759ed070f23847496b303175a323152f2e10b52d73f6e",
+      "raw": "e998d03fc78cf0de39457ed155631689feb075e9d6281aaf94a7a0ac7fad4b6c"
+    },
+    "scripts/replay_rs0004_core_tree_rank4.py": {
+      "lf": "d287fc9a2757aee72b6565f5151e7424cb0c7e6e9d0abb01db9312064dbfc8c1",
+      "raw": "9a4511f64b356a16e419ca5ab2716bc07882c21ebf84d863b50992dd2bb996d6"
+    },
+    "scripts/verify_rs0001_incidence_trees.py": {
+      "lf": "e1ade22e61fdb81b68c51396d2da0569d700df4cf5937384a6642cdd1faee5d0",
+      "raw": "8dd5f9dad1a697b45027938d3d29ce36033cd18c1522e8089e6437ee0fbc2d33"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  }
+}
