@@ -5,7 +5,7 @@ This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 
 | ID | Precise objective / inputs | Deliverable and acceptance | Dependencies / state / blockers |
 |---|---|---|---|
-| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; recovery PR prepared, public release clearance pending. |
+| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; owner cleared public release; recovery PR submission authorized. |
 | RS-REC-B / RS-0001 | Audit PR #6 at 4a56d433fff14453005ee12ee483ad86226b09d6 against P1; tree, forest, FDC scope only. | Source inspection, full replay, independent counts/witness, completeness proof audit, exact hashes. | Reproduced and AI-audited; issue #2 was closed despite submitted/not-closed comment. Original PR1 thread remains open. Human/formal review absent. |
 | RS-REC-C / RS-0002 | Audit PR #5 at 14b80c5623412c26cf10b9d00abba878db75ff2d against P2; retain pure-core hypotheses. | Full + combinatorial replay, independent census/4 integer witnesses, matching/density proof audit. | Reproduced and AI-audited; issue #3 was closed despite submitted/not-closed comment. Original PR1 thread remains open. |
 | RS-REC-D | Reconcile on existing PR8 3365edd2dda8445b60376f3c76df69041c1fdacd without changing original submissions. | Separate descendant branch/PR, self-contained recovery report, reproducibility artifacts, green applicable CI. | Integration candidate prepared; no merges; current head needs distinct review. |
@@ -15,3 +15,5 @@ This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 The initialization proposal assigned EXT14 to RS0003 and mixed recovery to RS0004; already-created issues #9/#10 use the reverse assignment. We preserve the issue IDs and flag the mismatch instead of duplicating or renumbering tasks. The older PR4 meanings of RS0003/4 are retained only in that historical branch, superseded here by live issues. No new IDs reuse reserved RS0005–8.
 
 Research roles: proof development, discovery/falsification, adversarial audit, computation/formal verification. Maximum two concurrent research seats total. This recovery used coordinator + one audit agent; no additional paid workers, Cursor dispatch, scheduling or external contact. Audit roles and shared model/context limits must be disclosed.
+
+RS-REC-E: existing Cursor worker assigned independent clean-checkout review, per docs/cursor-recovery-review-instructions.md. Exact SHA and worker claim must be recorded in the recovery PR; dispatch delivery is not assumed. No Phase XXVIII launch.

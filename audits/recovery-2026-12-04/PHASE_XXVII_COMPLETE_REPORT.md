@@ -4,7 +4,7 @@ Date: December 4, 2026 (America/Chicago). Tasks RS-REC-A/B/C/D.
 Exact report path in repository: `audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md`.
 This completes the authorized recovery/audit batch, not the open mathematics of Phase XXVII or a Phase XXVIII launch.
 The original root `PHASE_XXVII_COMPLETE_REPORT.md` is preserved unchanged as the RS0001 submission; this separate combined report avoids overwriting it.
-Delivery state at report creation: recovery branch is local; public upload was blocked pending explicit owner release clearance. No new PR exists and no new-head remote CI result is claimed. The proposed PR preview and final delivery status are supplied separately.
+Release update: the owner explicitly cleared public release after the initial upload gate. Branch upload and a review PR are authorized; final publication/CI status and the exact head are recorded in the PR conversation. The earlier gate is historical, not a current request for clearance. Cursor clean-checkout review is assigned through docs/cursor-recovery-review-instructions.md; receipt is not assumed.
 
 Publication scope: owner's standing authorization to audit already-public submissions, maintain records and submit review PRs. No unpublished outside research or private appointment text is included.
 
@@ -172,7 +172,7 @@ This file supersedes the stale PR #4 queued rows; it does not dispatch workers.
 
 | ID | Precise objective / inputs | Deliverable and acceptance | Dependencies / state / blockers |
 |---|---|---|---|
-| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; recovery PR prepared, public release clearance pending. |
+| RS-REC-A | Reconcile every branch/PR/issue/review/check against historical handoff; inputs all SHAs in recovery report. | Timestamped GitHub snapshot, state/claim ledger, stale assignment corrections; no inferred review or merge. | Completed local audit; owner cleared release; recovery PR submission authorized. |
 | RS-REC-B / RS-0001 | Audit PR #6 at 4a56d433fff14453005ee12ee483ad86226b09d6 against P1; tree, forest, FDC scope only. | Source inspection, full replay, independent counts/witness, completeness proof audit, exact hashes. | Reproduced and AI-audited; issue #2 was closed despite submitted/not-closed comment. Original PR1 thread remains open. Human/formal review absent. |
 | RS-REC-C / RS-0002 | Audit PR #5 at 14b80c5623412c26cf10b9d00abba878db75ff2d against P2; retain pure-core hypotheses. | Full + combinatorial replay, independent census/4 integer witnesses, matching/density proof audit. | Reproduced and AI-audited; issue #3 was closed despite submitted/not-closed comment. Original PR1 thread remains open. |
 | RS-REC-D | Reconcile on existing PR8 3365edd2dda8445b60376f3c76df69041c1fdacd without changing original submissions. | Separate descendant branch/PR, self-contained recovery report, reproducibility artifacts, green applicable CI. | Integration candidate prepared; no merges; current head needs distinct review. |
@@ -190,7 +190,7 @@ No technical blocker prevented this authorized recovery. Mathematical blockers a
 
 ## 14. Owner actions
 
-Review the complete report and exact recovery PR head; decide whether to accept the scoped repairs and integration sequence. The authorized audits are finished. Automatic approval review requires explicit owner release clearance before the new research artifacts can be uploaded to this public repository; the review PR is prepared locally. No Phase XXVIII work will start without your separate authorization after reconciliation review. No request to merge, contact anyone, buy workers or change visibility is made.
+Review the complete report and exact recovery PR head; decide whether to accept the scoped repairs and integration sequence. The authorized audits are finished and the owner has explicitly cleared public release of the review package. Independent review and the separate Phase XXVIII decision remain outstanding. No Phase XXVIII work will start without your separate authorization after reconciliation review. No request to merge, contact anyone, buy workers or change visibility is made.
 
 ## Self-audit checklist
 

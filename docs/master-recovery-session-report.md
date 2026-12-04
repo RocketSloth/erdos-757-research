@@ -16,3 +16,7 @@ End-of-session inventory:
 - No original reports or certificates deleted; no PR merge, own approval, Phase XXVIII work, external contact or new universal result.
 
 This is an AI audit with a shared-context second agent and independently written code, not independent human validation. Review must target the exact submitted recovery head. Hand the complete report to ChatGPT oversight through the shared repository; no direct communication connection has been established.
+
+## Public-release authorization and Cursor review
+
+The owner explicitly cleared public release and work on their behalf after the initial upload gate. Recovery branch publication and a review PR are authorized. Prepared RS-REC-E instructions for the existing waiting Cursor worker; exact SHA assignment and receipt must be recorded publicly. Phase XXVIII stays unlaunched; no automatic merge or own approval.
