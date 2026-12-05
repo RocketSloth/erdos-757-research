@@ -4,8 +4,8 @@ We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06
 
 1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.
 2. RS0003 later source1d760097 is independently audited in PR19 (2bcbeb0), with all3 source replays and separate cost/state/geometry/retention checks passing. The dedicated new CI job runs the actual changed verifiers; inherited baseline CI alone did not cover them. Next assigned High research is a low-slack routed pool with adequate |U0|-I and small J, or sharper exact higher-order losses. Preserve nonpositive costs, the28-point regression and the distinction between a sufficient fixed-pool criterion and universal existence.
-3. RS0004 research817c171f retains earlier E1-E17/lower-rank/mixed/II/path/star/block-branch/connector-path audits. PR27 headdf35f47c5b9fcd078dfbe8cde4d8170847ee97e1 now classifies128 connector-star internal rows:96 full36-point certificates and32 checked forbidden-pattern exclusions. Literal labels, local28/full36 dimensions,3072 automorphisms and every source row/map/geometry/graph minimum are checked anew. The graph values tauR12,tauH13,k0 do not make excluded graphs arithmetic witnesses. Local checks pass; all11 PR27 CI jobs pass at exact headdf35f47, including new connector-star certificates/obstruction embeddings and full source regression. Next: build the census-wide coverage ledger from the18-file/58-record frozen inventory below, reconcile labeled identities and list gaps; do not infer complete coverage or assignment/global/universal closure.
-4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the twelfth checkpoint. Existing coordinator exact construction/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
+3. RS0004 research817c171f and prior classifications remain unchanged. PR28 head5b61dea2f002d09826ec3281d6852a0f67b65e25 reconciles 18 source files/58 records,27 canonical top-level row tables and4488 row instances:3264 filtered,1224 admitted;952 integer links,176 prior exclusion links and96 unmapped instances (32 CORE8+rank1 tree,64 CORE8+rank2 tree). All36 input pins, exact labeled source/audit joins and actual mandatory-edge maps pass. Local replay passes; final-head CI pending at this entry. This is provenance/identity reconciliation, not new geometry/kernel proofs, an all-domain arithmetic completion or assignment/global/universal closure. Next96 CORE8+tree coverage gaps require actual18/24-point positive restrictions or directly checked local forbidden maps, with every labeled source correspondence verified. Never infer smaller-host exclusion merely from an excluded EXT14 union.
+4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the thirteenth checkpoint. Existing coordinator audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
 5. Owner standing authorization covers ordinary phase28 development, audits, bookkeeping, verified scope-limited artifact release and review-PR preparation. No automatic merges, own approval, new paid workers, protection bypass, outside/OPL contact, unexpected spending, unsupported scientific claims or unapproved later phases. Human/formal/scientific-validation gates remain distinct.
 6. Update current ledgers and docs/*-session-report.md after bounded batches; publish meaningful progress through GitHub. Close assignments only when their stated acceptance criteria and review are met, not because a first local file exists. Preserve historical reports and failures; old statuses remain in Git history and should not override this current index.
 
@@ -66,10 +66,20 @@ arithmetic_tested0. Block connectors012,034,156,278 differ from connector-path.
 Verify literal27-point expansion, local28/full36 dimensions, maps and all source
 rows anew. Preserve earlier classifications/failures and all global obligations.
 
-Next bounded coverage pin: `audits/phase28-rs0004-rank4-star-arithmetic/next-coverage-inputs.json`
+Historical coverage input pin, reconciled in PR28: `audits/phase28-rs0004-rank4-star-arithmetic/next-coverage-inputs.json`
 at PR27 df35f47c5b9fcd078dfbe8cde4d8170847ee97e1, LF849e4607709d53f23b4091d2a919c30f7929a1260658e5692a9ab05de268f46b.
 It lists18 source JSONL files/58 records at817c171f. Check all hashes, classify
 record/domain types, and key applicable claims by source path, record index,
 raw row index and labeled pairs. Reconcile original statuses with subsequent
 certificate/exclusion maps, avoid duplicate/graph-only counts and list gaps.
 Input inventory alone proves no full coverage or global recovery.
+
+Next finite arithmetic coverage pin: `audits/phase28-rs0004-coverage/gaps.jsonl`
+at PR28 5b61dea2f002d09826ec3281d6852a0f67b65e25, LFc883ae7261e9775421a35ea3faaa7e0d497b1fb7dacdc4c8d50187c9c4204b29.
+It lists32 CORE8+rank1 and64 CORE8+rank2 internal rows, with exact labeled pairs,
+raw row hashes and source references. Source `audits/phase28-rs0004/core-tree-rank2.jsonl`
+at817c171f, LFaffa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597, records1/2 respectively. Persist actual18/24-point
+positive restrictions (remove EXT14 extension vertices8..13, verify label shifts)
+or embed proved local forbidden patterns directly for negatives. Recheck full
+geometry and every source correspondence; a larger excluded host alone cannot
+exclude its smaller restriction. Leave unknown verdicts explicit if necessary.

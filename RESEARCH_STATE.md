@@ -9,7 +9,7 @@ PR12 merged as main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, with tree identical
 ## Current bounded work
 
 - RS0003/#9: later source1d760097 is now independently proof/computationally audited in PR19 (2bcbeb0), preserving initial PR14 audit separately. All3 changed verifiers reproduce exact published hashes; independent code checks16,682 forced subsets,20,545 Hall states,519,840 marginals, three integer hosts and fixed-route probabilities. FC/SF/SL arguments check out in their exact scope, including57/64 and173/8. A sufficiently good routed pool for every low-slack host remains unproved; no joint/global recovery or universal density result. No new High execution/model is inferred from a footer; the prior specific worker-status approval remains pending.
-- RS0004/#10: research817c171f remains unchanged; earlier classifications are preserved. PR27 atdf35f47c5b9fcd078dfbe8cde4d8170847ee97e1 classifies all128 rank-four connector-star internal rows:96 full36-point integer certificates,32 checked forbidden-pattern exclusions, zero unknowns in this template. Literal012,034,156,278 labels, local28/full36 dimensions,3072 automorphisms and11 orbits are verified anew. Separate checks cover5,654,880 full/163,800 local four-point subsets, all128 source rows/maps/hypotheses and graph tauR12,tauH13,k0. All778 trials/three cutoffs remain preserved; complete282-case obstruction plus explicit embeddings supplies exclusion. Local checks pass; all11 PR27 CI jobs pass at exact headdf35f47, including new connector-star certificates/obstruction embeddings and full source regression. Next: reconcile census-wide raw-row arithmetic coverage using the frozen18-file/58-record inventory below; coverage completeness is not yet established. General/global recovery stays open. Existing coordinator audit only; specific access request unanswered, no retry/bypass, additional dispatch/model claim or spending.
+- RS0004/#10: research817c171f and all earlier finite classifications remain preserved. PR28 at5b61dea2f002d09826ec3281d6852a0f67b65e25 reconciles 18 source files/58 records,27 canonical top-level row tables and4488 row instances:3264 filtered,1224 admitted;952 integer links,176 prior exclusion links and96 unmapped instances (32 CORE8+rank1 tree,64 CORE8+rank2 tree). These are stored row-instance/evidence counts, not distinct graph classes or new arithmetic proofs. Unmapped is a coverage status, not mathematical undecidability. All36 frozen inputs, exact labeled joins, dimensions and mandatory-edge maps check. Local replay passes; final-head CI pending at this entry. Next: persist actual18/24-point restricted certificates or local forbidden maps for the96 gaps at the pin below. A larger excluded EXT14 union alone does not exclude a smaller CORE8 union. General/global recovery stays open. Existing coordinator audit only; specific access request unanswered, no retry/bypass, additional dispatch/model claim or spending.
 - PR14 hosted Codex review reported a usage quota limit. No approval is inferred; no repeated request, credit purchase or protection change was used. Separate exact local audits and ordinary review submissions continue.
 - The two issues were found closed despite unfinished objectives and were reopened. Current title/state must reflect actual active/submitted/queued/audited status, with history preserved.
 
@@ -26,10 +26,20 @@ arithmetic_tested0. Block connectors012,034,156,278 differ from connector-path.
 Verify literal27-point expansion, local28/full36 dimensions, maps and all source
 rows anew. Preserve earlier classifications/failures and all global obligations.
 
-Next bounded coverage pin: `audits/phase28-rs0004-rank4-star-arithmetic/next-coverage-inputs.json`
+Historical coverage input pin, reconciled in PR28: `audits/phase28-rs0004-rank4-star-arithmetic/next-coverage-inputs.json`
 at PR27 df35f47c5b9fcd078dfbe8cde4d8170847ee97e1, LF849e4607709d53f23b4091d2a919c30f7929a1260658e5692a9ab05de268f46b.
 It lists18 source JSONL files/58 records at817c171f. Check all hashes, classify
 record/domain types, and key applicable claims by source path, record index,
 raw row index and labeled pairs. Reconcile original statuses with subsequent
 certificate/exclusion maps, avoid duplicate/graph-only counts and list gaps.
 Input inventory alone proves no full coverage or global recovery.
+
+Next finite arithmetic coverage pin: `audits/phase28-rs0004-coverage/gaps.jsonl`
+at PR28 5b61dea2f002d09826ec3281d6852a0f67b65e25, LFc883ae7261e9775421a35ea3faaa7e0d497b1fb7dacdc4c8d50187c9c4204b29.
+It lists32 CORE8+rank1 and64 CORE8+rank2 internal rows, with exact labeled pairs,
+raw row hashes and source references. Source `audits/phase28-rs0004/core-tree-rank2.jsonl`
+at817c171f, LFaffa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597, records1/2 respectively. Persist actual18/24-point
+positive restrictions (remove EXT14 extension vertices8..13, verify label shifts)
+or embed proved local forbidden patterns directly for negatives. Recheck full
+geometry and every source correspondence; a larger excluded host alone cannot
+exclude its smaller restriction. Leave unknown verdicts explicit if necessary.
