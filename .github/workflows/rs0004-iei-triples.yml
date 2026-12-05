@@ -1,0 +1,24 @@
+name: RS0004 shared EXT14 triple checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  iei:
+    name: full-labeled-triple-geometry-and-recovery
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin all new executable sources
+        run: |
+          echo "f2e845207fd8058a0254d121bc4e4f6816a6404bf50ee5476c2d572a95721247  scripts/construct_rs0004_iei.py" | sha256sum -c -
+          echo "324e0e08a4848011f0d733ad28559af888405a4b1bbb933b6105fae8e6ed9884  scripts/verify_rs0004_iei.py" | sha256sum -c -
+          echo "3bf025a93622533270f1e1e9c66b1b0c86c1341dd62ff1fce73e66f9968d2dd2  scripts/rs0004_iei_io.py" | sha256sum -c -
+      - name: Reproduce full labeled census and actual triple coordinates
+        run: python3 -I -B scripts/construct_rs0004_iei.py
+      - name: Independently check full geometry, filters and joint recovery
+        run: python3 -I -B scripts/verify_rs0004_iei.py
