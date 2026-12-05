@@ -1,0 +1,25 @@
+name: RS0004 refined equality family checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refined:
+    name: six-atoms-refined-parameters-and-mixed-geometry
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and all new executable sources
+        run: |
+          echo "aa6e9425251d89ff01750d0d2ace1ac4ce51d0ec0eb5a3ae24d56574e9af6e4d  audits/phase28-rs0004-refined-families/PROOF.md" | sha256sum -c -
+          echo "3e00fff1dd1b69f77a52d71df5eea1fd6cb5ff5276227959d1ac1b672281f95b  scripts/construct_rs0004_refined.py" | sha256sum -c -
+          echo "41a12b4a0ba31b5c80aba8271468a068131224c4376d843afc005b9a32f7f684  scripts/verify_rs0004_refined.py" | sha256sum -c -
+          echo "3e0e6ed8545fbb585073bdb322d2d0a32fe58cf795785fd474f550c5e7ac289c  scripts/rs0004_refined_io.py" | sha256sum -c -
+      - name: Construct six atoms and actual positive-y/z examples
+        run: python3 -I -B scripts/construct_rs0004_refined.py
+      - name: Independently audit atom minima, mixed geometry and count identities
+        run: python3 -I -B scripts/verify_rs0004_refined.py
