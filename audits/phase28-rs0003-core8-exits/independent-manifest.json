@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_core8_exits.py",
+    "--emit"
+  ],
+  "evidence_base": "9f231c182fc31ff7a67d2f44ba12d3e8496b6c8c",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-core8-exits/PROOF.md": {
+      "lf": "c4b2a951ada0b71299fd285d6c4146e8e66853b1cddcab2752eb39bac161bd3c",
+      "raw": "c4b2a951ada0b71299fd285d6c4146e8e66853b1cddcab2752eb39bac161bd3c"
+    },
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": {
+      "lf": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+      "raw": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92"
+    },
+    "audits/phase28-rs0003-gap-attainment/PROOF.md": {
+      "lf": "92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c",
+      "raw": "a5a31f8ad92260a46f4c8d8dd4fdda0c5fd3a192ec78375e36687d9ab0f9ebc4"
+    },
+    "audits/phase28-rs0003-gap-attainment/certificates.jsonl": {
+      "lf": "71bcfd08830fc9a6033ddf7ca7d98a9f3a60f515b59038eb1a056c158c1a1e7f",
+      "raw": "29c2be9abdfe75c603314662a990a7fc1ea70e91d09672e0faf2f608965b33f6"
+    },
+    "audits/phase28-rs0003-gap-attainment/independent.jsonl": {
+      "lf": "6c8511a2291b6f47c0298995c1ced07fe5f19c56e5fa73c1e9609baed7da31e9",
+      "raw": "5d5505bb9dbc60f55435671cc3d2261b399ccee1da0fbf8f9356567b681f310c"
+    },
+    "audits/phase28-rs0003-gap-attainment/next-coupled-exit-inputs.json": {
+      "lf": "613649f6fa8c8c910a88618075cb6b3c9b77fe4ea3ea3ee5851bad23cf5a6a9d",
+      "raw": "702dd3953fdc9d8fa4644f377a827955d3709cfad8cf39932d08ad25f03de508"
+    },
+    "audits/phase28-rs0003-hybrid/PROOF.md": {
+      "lf": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+      "raw": "e841851e80fbc82e2fabddc8c2874070574a9dcb3334fa0f24820b3c2f7457be"
+    },
+    "scripts/audit_rs0002_core8.py": {
+      "lf": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    "scripts/construct_rs0003_gap_attainment.py": {
+      "lf": "ebdbba01c5f1eba08ab5b6760ed361c15e870ce583e4e8e7e906cffd288a3ccc",
+      "raw": "071509977bacadffcd9ca5a18355711fda66ee540c2ae9dc90122fbb89b180b3"
+    },
+    "scripts/rs0003_core8_exit_io.py": {
+      "lf": "0f871dbe69163d486ccc6a507af5d4eaa9fccde79dfd8c8908e86f15c2c8b2ac",
+      "raw": "0f871dbe69163d486ccc6a507af5d4eaa9fccde79dfd8c8908e86f15c2c8b2ac"
+    },
+    "scripts/verify_rs0003_core8_exits.py": {
+      "lf": "d39316fcc0d431c7d8e13be7357ee3b9e8515f5e19db44e388c36e89a94d5fb5",
+      "raw": "d39316fcc0d431c7d8e13be7357ee3b9e8515f5e19db44e388c36e89a94d5fb5"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "674418106a395efb0b647afd5d99cec3a5d2013ba96d7d1a43b1f3bda84ac5ba",
+    "raw": "59927df752c07cfa4780887dee04224cf9ce915bb9d5c5fa8dc711aa67469c23"
+  }
+}
