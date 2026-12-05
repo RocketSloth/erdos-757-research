@@ -1,0 +1,24 @@
+name: RS0004 rank3 path arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  path-arithmetic:
+    name: rank3-path-certificates-and-obstruction-embeddings
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "6c576f2dfacf57ebb7263e6ab36e00a1b7eb9d11ba756ab3b9fbec252f082943  scripts/rs0004_rank3_path_data.py" | sha256sum -c -
+          echo "d63cccc7aacc11e0cc89bee0a837090c4309194b609a660e4b5a810c68bb3003  scripts/replay_rs0004_rank3_path_arithmetic.py" | sha256sum -c -
+          echo "757210d76660ad27c22c0e479cfd461e1805d025f7a66b2c05dda94197abe16c  scripts/independent_rs0004_rank3_path_arithmetic.py" | sha256sum -c -
+      - name: Replay bounded orbit construction and full union certificates
+        run: python3 -I -B scripts/replay_rs0004_rank3_path_arithmetic.py
+      - name: Independently validate all96 hosts and the complete minimal obstruction
+        run: python3 -I -B scripts/independent_rs0004_rank3_path_arithmetic.py
