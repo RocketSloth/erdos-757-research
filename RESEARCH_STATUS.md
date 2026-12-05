@@ -107,3 +107,7 @@ Advanced beyond the initial72-positive/8-unknown pass, preserving it in full. Th
 ## Seventh hourly checkpoint
 
 No new research/main heads, claims or inline findings were found; prior checks remain green. PR22 resolves the16 older rank-two internal arithmetic rows by a complete independent4149-orientation obstruction with checked maps and positive controls, preserving failed128/4096 bounded attempts. Local checks pass; all6 PR22 CI jobs pass at exact head eb58272, including the complete rank-two obstruction and full source regression. Next finite target is the96 admissible internal rank-three-path rows with arithmetic untested. No human/formal/universal promotion or merge. Existing worker-status approval remains unanswered and was not retried or re-notified; additional desktop dispatch stays held while coordinator computation continues.
+
+## Eighth hourly checkpoint
+
+No new main/research heads, claims or inline findings; previous CI stays green. PR23 classifies the96 internal rank-three-path rows with72 full integer certificates and24 complete forbidden-pattern exclusions. Separate geometry, complete minimal obstruction, explicit maps and graph-cover checks pass locally; final-head CI pending at this entry. The next distinct96 rank-three-star rows are inventoried, arithmetic untested. No assignment/global/universal completion or human/formal promotion. Prior specific worker-status approval remains unanswered; no retry or repeated alert, no additional desktop dispatch/model claim.

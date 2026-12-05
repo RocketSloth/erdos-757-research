@@ -68,3 +68,7 @@ The initial512-budget checkpoint is preserved and superseded for its8 unknown ro
 ## Complete finite rank-two arithmetic backlog — PR22
 
 At research817c171f the16 older ext-rank2 tree-internal rows (raw152,153,159,160,168,169,175,176,183,184,187,188,191,192,195,196) are excluded from any(4,5) realization. Independent complete enumeration of4149 local middle assignments gives432 coordinate and3717 pair-sum obstructions, all rank10, and explicit checked maps cover all16 full source hosts. Three actual positive certificates pass geometry/algebra controls. The initial128 and4096 cutoffs are preserved but are not the proof. This closes that finite backlog; prior96 positive ext-rank2 certificates are unchanged. General recovery, higher-rank internal arithmetic, human/formal certification and the universal numerical ledger are unchanged.
+
+## Finite rank-three-path arithmetic classification — PR23
+
+At research817c171f, all96 admissible tree-internal path rows are classified:72 full30-point integer realizations,24 excluded by explicitly verified embeddings of a7-edge/10-point AP obstruction. Independent geometry checks1,973,160 full and73,150 local four-point subsets; all96 graph minima tauR10,tauH11,k0 are checked. The282-case minimal obstruction is complete;1037 bounded construction trials/24 then-unknown records remain preserved, not used as nonexistence proof. The distinct96 rank-three-star rows remain arithmetic-untested. This is finite computation/AI audit, not global closure, universal numerical improvement, human review or formal certification.

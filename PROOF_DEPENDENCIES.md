@@ -138,3 +138,7 @@ Distinct pair sums of distinct-index pairs are necessary for a(4,5) set: a disjo
 ## Rank-two restriction obstruction — PR22
 
 The16 older cases restrict to a16-point tree+center host with10 mandatory AP edges. The pinned independent PR21 algebra library exhausts all4149 injective middle choices without component filtering; complete6-dimensional kernels of rank10 force coordinate/pair-sum equality in every case. Checked local maps extend by identity on EXT14 to full30-point source maps. A global(4,5) realization would restrict to the forbidden subset, so no positive extension argument is required. This is a finite obstruction, not a global allocation/weighted closure theorem.
+
+## Small forbidden-pattern lifting — PR23
+
+The claw-plus-center pattern036,012,345,678,{1,4,9},{2,7,9},{5,8,9} has no(4,5) realization: all282 injective middle assignments force coordinate(30) or pair-sum(252) equality in a complete rank7 kernel. The prior16-coordinate independent algebra is used only on this10-point system with six checked isolate directions, then projected to its complete3-dimensional kernel; it is never truncated onto a22-point host. Checked injective7-edge maps into each of24 path hosts transfer the obstruction by restriction. The other72 have independently validated actual30-point certificates, so no arbitrary prescribed-global extension premise is used. General allocation and weighted closure remain separate open dependencies.
