@@ -1,0 +1,24 @@
+name: RS0004 rank3 star arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  star-arithmetic:
+    name: rank3-star-certificates-and-obstruction-embeddings
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "4ec644f6d9f1a11e7c826244256f80b5220f395b06761ca3939d1128984f5630  scripts/rs0004_rank3_star_data.py" | sha256sum -c -
+          echo "27d4408ab19bf7aaaec79c15300baf1c6fdcf36e2939fc1f8d4c957928a75cd0  scripts/replay_rs0004_rank3_star_arithmetic.py" | sha256sum -c -
+          echo "116c2578ad37fb6d8fca5dec7705bed57b14dabe505a84c42a2ba7d77e909201  scripts/independent_rs0004_rank3_star_arithmetic.py" | sha256sum -c -
+      - name: Replay star-specific construction and full union certificates
+        run: python3 -I -B scripts/replay_rs0004_rank3_star_arithmetic.py
+      - name: Independently check all96 rows, geometry and forbidden embeddings
+        run: python3 -I -B scripts/independent_rs0004_rank3_star_arithmetic.py
