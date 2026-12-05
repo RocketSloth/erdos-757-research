@@ -1,0 +1,24 @@
+name: RS0004 scoped E15 equality witness
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  equality:
+    name: full-arithmetic-host-and-independent-count-cover-audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check new executable sources before execution
+        run: |
+          echo "a34a111b5ac3c4f5dfd5a5083c9a217222fc831754927248242733b066b2c960  scripts/rs0004_e15_io.py" | sha256sum -c -
+          echo "8d9379958575d87e4724955148b91ba7ca64aa9fe6e4047346c9e7bac2ee0229  scripts/construct_rs0004_e15_equality.py" | sha256sum -c -
+          echo "739e0faa52e30066066db80013851f3a02e208f32e883eb6adc12069e82cec04  scripts/verify_rs0004_e15_equality.py" | sha256sum -c -
+      - name: Reconstruct one simultaneous43-point integer realization
+        run: python3 -I -B scripts/construct_rs0004_e15_equality.py
+      - name: Separately verify full geometry, hypotheses, count equality and tau-k
+        run: python3 -I -B scripts/verify_rs0004_e15_equality.py
