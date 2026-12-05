@@ -1,0 +1,12 @@
+{
+  "evidence_base": "1e156c832863b6d6650f651a847932433281f9d7",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sha256_lf": {
+    "audits/phase28-rs0004-core-low-arithmetic/certificates.jsonl": "b3351f67852df58e0d77836e098978c56fd34efd575dcf5b32a7386c9b806e04",
+    "audits/phase28-rs0004-internal-pairs/arithmetic.jsonl": "05d80110d7cfd43dcacbd0561ce231e9ef9bea89207cc0b8eec7939af3e9a910",
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+    "docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md": "c41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a",
+    "scripts/audit_rs0002_core8.py": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+    "scripts/independent_rs0004_mixed_arithmetic.py": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8"
+  }
+}

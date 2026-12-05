@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0004_e15_equality.py",
+    "--emit"
+  ],
+  "evidence_base": "1e156c832863b6d6650f651a847932433281f9d7",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004-core-low-arithmetic/certificates.jsonl": {
+      "lf": "b3351f67852df58e0d77836e098978c56fd34efd575dcf5b32a7386c9b806e04",
+      "raw": "64e1a9304768fad5f9aa5782797116aac7d37112c2cabcb201f37b9ee2e83cb3"
+    },
+    "audits/phase28-rs0004-e15-equality/construction.jsonl": {
+      "lf": "f0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e",
+      "raw": "f0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e"
+    },
+    "audits/phase28-rs0004-e15-equality/input-pins.json": {
+      "lf": "34c181f699356038a25f091e607bcb25d8f47360c24a3c73045e449dca9384df",
+      "raw": "5306fedff65553bef819108dcb5dacbd74739cd9c77794a237a0c58368bfd2e9"
+    },
+    "audits/phase28-rs0004-internal-pairs/arithmetic.jsonl": {
+      "lf": "05d80110d7cfd43dcacbd0561ce231e9ef9bea89207cc0b8eec7939af3e9a910",
+      "raw": "b2c59e5f38b9d1f740200b186be60a6f31f9f8470a47623d8163c3aeb0246ab1"
+    },
+    "audits/recovery-2026-12-04/rs0002-full.stdout.txt": {
+      "lf": "3dc2ba2df687a8b77628e98fc0f1fa0830460b9e51bee26360ebe7abaeba12cd",
+      "raw": "1a1b78aa35827d341009871167e8f65eb1899e0c18a8377d4a9b6e1580525450"
+    },
+    "docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md": {
+      "lf": "c41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a",
+      "raw": "55b84d41622b27a4989d170d8d977f86fe39e7da22d9c785b8c4089dd9ec6952"
+    },
+    "scripts/audit_rs0002_core8.py": {
+      "lf": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    "scripts/independent_rs0004_mixed_arithmetic.py": {
+      "lf": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+      "raw": "c1eb790ca10695951666bfd7d8838467232eab9bc56033138b153d76cecfb541"
+    },
+    "scripts/rs0004_e15_io.py": {
+      "lf": "a34a111b5ac3c4f5dfd5a5083c9a217222fc831754927248242733b066b2c960",
+      "raw": "a34a111b5ac3c4f5dfd5a5083c9a217222fc831754927248242733b066b2c960"
+    },
+    "scripts/verify_rs0004_e15_equality.py": {
+      "lf": "739e0faa52e30066066db80013851f3a02e208f32e883eb6adc12069e82cec04",
+      "raw": "739e0faa52e30066066db80013851f3a02e208f32e883eb6adc12069e82cec04"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48",
+    "raw": "175ed800529d14803c5ab9ff959c43c244e6317e9fad05ca710ef130925230ff"
+  }
+}
