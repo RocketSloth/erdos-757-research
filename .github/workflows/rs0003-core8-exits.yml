@@ -1,0 +1,25 @@
+name: RS0003 shared CORE8 exit census
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core8-exits:
+    name: complete-graph-cover-and-fixed-source-arithmetic
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "c4b2a951ada0b71299fd285d6c4146e8e66853b1cddcab2752eb39bac161bd3c  audits/phase28-rs0003-core8-exits/PROOF.md" | sha256sum -c -
+          echo "4071f6601378c949d0ed84a439e78aaeee98b98801ac489fabb1c6c9ea07b58d  scripts/construct_rs0003_core8_exits.py" | sha256sum -c -
+          echo "d39316fcc0d431c7d8e13be7357ee3b9e8515f5e19db44e388c36e89a94d5fb5  scripts/verify_rs0003_core8_exits.py" | sha256sum -c -
+          echo "0f871dbe69163d486ccc6a507af5d4eaa9fccde79dfd8c8908e86f15c2c8b2ac  scripts/rs0003_core8_exit_io.py" | sha256sum -c -
+      - name: Reproduce all336 couplings and81648 arithmetic cells
+        run: python3 -I -B scripts/construct_rs0003_core8_exits.py
+      - name: Independently check covers, maximum nine-sets and exact Cramer systems
+        run: python3 -I -B scripts/verify_rs0003_core8_exits.py
