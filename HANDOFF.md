@@ -1,5 +1,7 @@
 # Resume unattended Phase XXVIII research
 
+Owner autonomy reconfirmation (December5,16:42UTC): existing hourly automation updated in place and verified ACTIVE; it must advance bounded permitted work, publish checked scope-limited review artifacts and update records without routine owner prompts. All 183 listed Actions runs across 23 open PR heads passed at the snapshot. Separate desktop High/Medium execution remains unattested and the specific access hold is unchanged. Continue existing coordinator proof/audit. Clean branch `audit/rs0003-hybrid-retention` is prepared at PR35 `6cede1f`; do not recreate it, discard work or claim a completed hybrid proof. Full [operational checkpoint](docs/phase28-autonomy-reconfirmation-session-report.md). The research target below remains current.
+
 We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06904443f896085ba1aa87e5ef28cc8cf. Original P1/P2 threads are resolved. Universal weighted closure and equality at5/9 remain open.
 
 1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.

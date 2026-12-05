@@ -2,7 +2,13 @@
 
 The owner requested that records stay current and authorized research continue without routine intervention. This contract implements that request within the existing phase, two-seat limit, reproducibility standards and scientific review rules. A scheduler or transport heartbeat is not evidence that a researcher is running.
 
-## Verified state at setup, December 4, 2026
+## Current operating checkpoint — December 5, 2026
+
+The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
+
+At 16:42 UTC all 183 listed Actions runs across the 23 current open PR heads passed. Separate Cursor High/Medium execution remains unattested; their old claims below are historical setup records. The worker-status access/extra-dispatch hold remains unchanged, without retry or bypass. The clean hybrid-retention worktree is prepared from PR35, not a completed new proof. See [operational evidence and next handoff](phase28-autonomy-reconfirmation-session-report.md). This is scheduled local execution, not a guarantee of continuous execution or active workers.
+
+## Verified state at setup, December 4, 2026 (historical)
 
 - Accepted baseline: main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, merged by PR12. Both original P1/P2 threads are resolved; original flawed scripts/certificates stay archived and superseded. TOL2 total-count needs F7-freeness. No universal bound or solution is established.
 - RS-0003/#9: initial High-seat deliverable9c430fb8e453303418c9a45d2294789ccd663c15 is saved; the assignment remains open for independent audit and further mixed-recovery obligations. Original output reproduced and separate routed-cost implementation checked both finite examples. This is not completion of Phase XXVIII.

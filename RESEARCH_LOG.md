@@ -1,5 +1,9 @@
 # Research log — Erdős #757 (store)
 
+## Owner-requested autonomous continuation — 2026-12-05, 16:42UTC
+
+Reconfirmed and updated the existing hourly local automation in place: ACTIVE, failed-run-only notifications, no duplicate scheduler. Its prompt requires bounded authorized research/audit progress, checked scope-limited review PRs, current records and exact next inputs without routine owner reminders. All183 listed Actions runs across23 current open PR heads passed at the snapshot; main remains7ff8dae. Issues9/10 remain open with7/19 unchanged comments. Separate Cursor High/Medium activity remains unattested; no access retry, bypass or extra dispatch. Existing coordinator continues. Hybrid-retention worktree is clean at6cede1f and its target remains prospective. Full evidence and acceptance criteria: docs/phase28-autonomy-reconfirmation-session-report.md and audits/coordination-2026-12-05/autonomy-reconfirmation.json. This is an operational update, not a new mathematical result, human/formal review, approval or merge.
+
 ## 2026-12-03 (America/Chicago) — Phase XXV
 
 Worker `bc-15f98315-6b38-569e-bffc-05d95d454270` (OL-92).
