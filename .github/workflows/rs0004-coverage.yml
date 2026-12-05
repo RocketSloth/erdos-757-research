@@ -1,0 +1,21 @@
+name: RS0004 finite coverage ledger
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coverage:
+    name: labeled-row-evidence-reconciliation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check reconciliation source and input inventory bytes
+        run: |
+          echo "98495cc23a4494c7fb8ef78232516344f84956ed89999a26c2cde91d0bc75aed  scripts/reconcile_rs0004_coverage.py" | sha256sum -c -
+          echo "dae6772c98a8e211f2ea57ac9c2a0607e0d9910de3275959786205a23f70c788  audits/phase28-rs0004-coverage/input-pins.json" | sha256sum -c -
+      - name: Reconcile all stored canonical row tables and reproduce exact gaps
+        run: python3 -I -B scripts/reconcile_rs0004_coverage.py
