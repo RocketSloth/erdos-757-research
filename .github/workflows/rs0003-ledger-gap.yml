@@ -1,0 +1,25 @@
+name: RS0003 exact ledger interval and alignment
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ledger:
+    name: rational-interval-and-complete-retention-box
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and all new executable sources
+        run: |
+          echo "f949ce2f39636124cfb398af629e4b435bc63155b4e9ef9ee607d6c724b9bf42  audits/phase28-rs0003-ledger-gap/PROOF.md" | sha256sum -c -
+          echo "987fb12818bd6a6bc5b1878b543be5476f4d16e8a0270cecff0dd32dd51dd081  scripts/construct_rs0003_ledger_gap.py" | sha256sum -c -
+          echo "7296be40ea162a8f0c1bf62f11eb6afe9ec23ccd2a7cb9d4c1ed980bf297b166  scripts/verify_rs0003_ledger_gap.py" | sha256sum -c -
+          echo "15bbc909f3e0b8bd4f84dd9bbb42c2f0e897d256a579178b2cdda805947f09ad  scripts/rs0003_ledger_io.py" | sha256sum -c -
+      - name: Reproduce exact interval and all alignment certificates
+        run: python3 -I -B scripts/construct_rs0003_ledger_gap.py
+      - name: Independently verify polynomial identities and every cube corner
+        run: python3 -I -B scripts/verify_rs0003_ledger_gap.py
