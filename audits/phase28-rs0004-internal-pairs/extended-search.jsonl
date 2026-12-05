@@ -1,0 +1,1 @@
+{"arithmetic": {"failures": {"collision": 660, "pair_sum": 2540}, "status": "impossible", "tried": 3200}, "budget": 4096, "first_pairs": [[0, 8], [10, 12], [11, 13]], "index": 45, "roles": "II", "second_pairs": [[4, 9], [10, 13], [11, 12]]}

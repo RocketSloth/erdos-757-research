@@ -1,0 +1,28 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/prove_rs0004_internal_pair_obstruction.py",
+    "--emit"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004-internal-pairs/arithmetic.jsonl": {
+      "lf": "05d80110d7cfd43dcacbd0561ce231e9ef9bea89207cc0b8eec7939af3e9a910",
+      "raw": "05d80110d7cfd43dcacbd0561ce231e9ef9bea89207cc0b8eec7939af3e9a910"
+    },
+    "scripts/prove_rs0004_internal_pair_obstruction.py": {
+      "lf": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f",
+      "raw": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "93310df2c42faea3515dc5bc6a3a73fb900b9a007cf4f92016d72719597843ce",
+    "raw": "a6ae3b39de2db815bdfd57a0fc5ce9fd64b0dc7dc6817567248d513563245b7c"
+  }
+}

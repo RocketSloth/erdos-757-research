@@ -1,9 +1,11 @@
-# Bounded arithmetic validation of all80 submitted EXT14 internal pairs
+# Exact finite arithmetic classification of all80 EXT14 internal pairs
 
-Of the80 two-center internal-pair candidates,72 now have joint integer-coordinate
-certificates. Eight remain undecided after512 full-host midpoint trials each.
-Every one of the80 underlying graphs has exact recovery k=1. For the eight
-undecided rows, this is a graph calculation, not a certificate of integer realization.
+Of the80 two-center internal-pair candidates,72 have joint integer-coordinate
+certificates. The other8 have an independently exhaustive exact obstruction
+to any(4,5) integer realization. Every underlying graph has exact recovery k=1;
+only the72 realizable ones supply arithmetic hosts. The initial512-trial pass
+is preserved below, including its8 then-undecided statuses; the complete
+obstruction in the final section supersedes those arithmetic-unknown verdicts.
 
 ## Scope and provenance
 
@@ -26,7 +28,7 @@ obstructed at every minimum residual cover. This list is distinct from the
 16 older undecided individual/internal arithmetic rows and from PR20's32
 IC/IE mixed-pair hosts. None of those older rows is silently reclassified here.
 
-## Exact results and limits
+## Initial512-trial pass, preserved
 
 | Domain | Graphs | Integer certificates | Undecided at512 | n | m | tau(R) | tau(H) | k |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -38,8 +40,8 @@ endpoints. Routing both stars jointly costs only one extra residual cover
 vertex. Thus tau(H)=tau(R)+1 and k=tau(R)+2-tau(H)=1. This finite result does
 not justify a general count-to-recovery rule or global packing theorem.
 
-The eight undecided indices are45,55,65,75,76,77,78,79. Each exhausted512
-full-host orientations in the pinned order; there is no nonrealizability claim.
+The eight initially undecided indices are45,55,65,75,76,77,78,79. Each exhausted512
+full-host orientations in the pinned order; that budget alone gives no nonrealizability claim.
 The bounded pass tested4540 full-host orientations in total:72 successes and
 4468 failed trials, with each row's failure-category counts retained. Component
 viability precomputation is separate from that full-host trial count.
@@ -111,11 +113,76 @@ raw/LF stdout/stderr hashes. Files are stored as canonical LF. Key LF hashes:
 | Separate stdout |38e7663cdc4a2c04588d7a0dd7e405d61574fda46707af636cf65454a1608bde|
 | Prior independent library |22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8|
 
-## Next bounded task
+## Complete independent obstruction for the remaining8
 
-Analyze the eight unresolved II rows at the same pin, retaining this512-budget
-pass as history. A larger bounded pass must retain failures and classify
-exhaustion as undecided; nonexistence requires complete orientation coverage
-and a separately audited exact obstruction/certificate. Keep the older16
-individual/internal undecided rows distinct. General joint recovery, the
-universally good routed pool and the universal weighted inequality remain open.
+All8 rows are in one orbit under residual EXT14 automorphisms and optional
+center exchange. The independent verifier explicitly checks a full16-vertex
+edge-preserving permutation from each to row45; these maps are recorded in
+the final line of `orientation-obstructions.jsonl`. Thus one representative
+suffices. An attempted shortcut transporting a positive certificate from the72
+failed: these8 form their own orbit. No unproved symmetry cut is used in the
+orientation enumeration for row45.
+
+Row45 has pairs((0,8),(10,12),(11,13)) at14 and
+((4,9),(10,13),(11,12)) at15, in addition to EXT14. In any realization each
+of its14 AP edges has one of its3 vertices as middle. A(4,5) set has distinct
+coordinates and distinct sums of distinct-index pairs: a collision between
+disjoint pair sums makes the four ordered points satisfy u+z=v+w, giving at
+most4 different positive distances among them. Shared-index pair-sum equality
+already makes two coordinates equal. Two different APs cannot share a middle,
+since their endpoint sums would then be equal. Consequently all injective
+middle choices must be considered, and no other choice can yield a(4,5) set.
+
+`scripts/prove_rs0004_internal_pair_obstruction.py` imports no submitted solver
+or arithmetic routines. It recursively enumerates *all3232* injective middle
+choices directly on the full14-edge host, without component viability filters.
+For each it uses primitive-integer elimination in descending columns, followed
+by rational back-substitution, to construct a complete nullspace basis of the
+AP equations x_a+x_b-2x_m=0. Free-coordinate identity, all original equations
+and echelon rank are checked; every rank is14, so each solution space has
+dimension2. Every assignment forces either a coordinate collision(692 cases)
+or a distinct-pair-sum collision(2540 cases). These identities hold for every
+real solution of the respective equations, and hence exclude any integer
+(4,5) realization. Every orientation, rank, reason and offending vertex/pair
+indices is retained, rather than merely a final counter.
+
+The complete-basis argument is elementary: nonzero echelon pivots give14
+independent equations; the2 free coordinates and back-substituted vectors
+parametrize every solution. Equal coefficient vectors therefore imply equal
+linear forms on the entire solution space. The collision tests are sufficient
+obstructions, so no claim about extra APs or a search-radius cutoff is needed.
+Three previously certified positive orientations(II indices0,1,20) pass the
+same independent algebra routine as controls.
+
+The distinct submitted rational-kernel code also exhausts row45 in a4096-budget
+replay, stopping after3200 viable-component full-host orientations:660
+collision and2540 pair-sum failures, with no witness. Its component filter
+excludes the additional32 collisions seen by the independent full enumeration.
+The independent3232 enumeration is the nonexistence justification. The extended
+source replay and manifests are retained separately from the initial512 pass.
+
+Reproduce the final stage with:
+
+```sh
+python3 -I -B scripts/replay_rs0004_internal_pair45.py
+python3 -I -B scripts/prove_rs0004_internal_pair_obstruction.py
+```
+
+Both commands exit0 with empty stderr. CI pins their source and compares full
+golden outputs, including all3232 obstruction rows and the8 explicit maps.
+Exact raw/LF hashes, Python version, argv and exits are retained in
+`extended-manifest.json` and `obstruction-manifest.json`.
+
+| Final-stage artifact | SHA256 of LF bytes |
+| --- | --- |
+| Extended source replay |02affb91524a38b1f0de78251ba59b5ac0e14c8fd16663edd0481222ab4c9dec|
+| Extended source stdout |2aac860afc5a6b83dc6f720746fdd747feec1cbbdba50e3a1df8dfa6e1a6c4e2|
+| Independent exhaustive verifier |1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f|
+| Full independent obstruction stdout |93310df2c42faea3515dc5bc6a3a73fb900b9a007cf4f92016d72719597843ce|
+
+This completes this80-row finite arithmetic list:72 realizable,8 excluded.
+Next inventory and analyze the separate16 older individual/internal undecided
+rows at their exact source pins. They are not reclassified by this two-center
+result. General joint recovery, universally good routed pools and the universal
+weighted inequality remain open. This is exact finite computation and AI audit,
+not independent human or formal certification.
