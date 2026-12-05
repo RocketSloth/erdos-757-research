@@ -1,0 +1,41 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/independent_rs0004_rank4_star_arithmetic.py",
+    "--emit"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_commit": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004-rank4-star-arithmetic/search.jsonl": {
+      "lf": "9c95023186fb192e9ed075b7cd46a1bfb33f396daad3c7b9db6a7f5b114ef7d8",
+      "raw": "9c95023186fb192e9ed075b7cd46a1bfb33f396daad3c7b9db6a7f5b114ef7d8"
+    },
+    "audits/phase28-rs0004/core-tree-rank4-connector-star.jsonl": {
+      "lf": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b",
+      "raw": "d6d2e94bba63c51f5d77af475336148c9d117b8f217fb9b2d5baa1f9f9e18825"
+    },
+    "scripts/independent_rs0004_mixed_arithmetic.py": {
+      "lf": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+      "raw": "c1eb790ca10695951666bfd7d8838467232eab9bc56033138b153d76cecfb541"
+    },
+    "scripts/independent_rs0004_rank4_star_arithmetic.py": {
+      "lf": "a6425ce394379913d456307470349af6ca17363789d9a8645ef908311a44df62",
+      "raw": "0b9bd8ee641595fbe826f51afbbc29ec14753a6e802105b78bec3f70e1312515"
+    },
+    "scripts/prove_rs0004_internal_pair_obstruction.py": {
+      "lf": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f",
+      "raw": "cf935879dc91178c8748ea9f9e6a224beabd0351c25b2acaa18f61bbaaa47bea"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "3552c4e324ac7520302de910a872fec9f97a7f93ce2192f0b9ee3643cc1c59be",
+    "raw": "16ce726345eac95135712e2a1712c32cc86873f15d621ef47ae1b9faaf672023"
+  }
+}
