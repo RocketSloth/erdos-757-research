@@ -4,8 +4,8 @@ We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06
 
 1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.
 2. RS0003 later source1d760097 is independently audited in PR19 (2bcbeb0), with all3 source replays and separate cost/state/geometry/retention checks passing. The dedicated new CI job runs the actual changed verifiers; inherited baseline CI alone did not cover them. Next assigned High research is a low-slack routed pool with adequate |U0|-I and small J, or sharper exact higher-order losses. Preserve nonpositive costs, the28-point regression and the distinction between a sufficient fixed-pool criterion and universal existence.
-3. RS0004 research817c171f has preserved E1-E17, lower-rank, mixed/II and path audits. PR24 head f839a44 now classifies96 distinct rank-three-star internal rows:72 full30-point integer certificates,24 checked forbidden-pattern exclusions. Star-specific3072 automorphisms/maps are recomputed; no blind path transfer. Graph tauR10,tauH11,k0 does not make excluded graphs arithmetic witnesses. Local checks pass; all8 PR24 CI jobs pass at exact head f839a44, including new star certificates/obstruction embeddings and full source regression. Next128 internal rank-four block-branch cases at the pin below, arithmetic untested, with local28/full36 dimensions. Both assignments and global/universal closure remain open.
-4. The local heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the ninth checkpoint. Local coordinator exact construction/audit continued; no assigned Medium/High desktop execution is inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
+3. RS0004 research817c171f has preserved E1-E17/lower-rank/mixed/II/path/star audits. PR25 head1bae463 now classifies128 rank-four block-branch internal rows:96 full36-point certificates,32 checked forbidden-pattern exclusions. Local28/full36 labels and new2048 automorphisms/maps are verified. Graph tauR12,tauH13,k0 does not make excluded graphs arithmetic witnesses. Local checks pass; final-head CI pending at this entry. Next128 distinct rank-four connector-path rows at the pin below, arithmetic untested; verify012,034,156,378 labels/maps/dimensions anew. Both assignments/global/universal closure remain open.
+4. The local heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the tenth checkpoint. Local coordinator exact construction/audit continued; no assigned Medium/High desktop execution is inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
 5. Owner standing authorization covers ordinary phase28 development, audits, bookkeeping, verified scope-limited artifact release and review-PR preparation. No automatic merges, own approval, new paid workers, protection bypass, outside/OPL contact, unexpected spending, unsupported scientific claims or unapproved later phases. Human/formal/scientific-validation gates remain distinct.
 6. Update current ledgers and docs/*-session-report.md after bounded batches; publish meaningful progress through GitHub. Close assignments only when their stated acceptance criteria and review are met, not because a first local file exists. Preserve historical reports and failures; old statuses remain in Git history and should not override this current index.
 
@@ -42,7 +42,7 @@ path automorphisms or conclusions without actual certificates/checked embeddings
 Local tree+center dimension22, full CORE8 union dimension30. Preserve all lower
 rank, mixed/II, failure and conditional-host records; global closure stays open.
 
-Next finite arithmetic pin: `audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl`
+Historical rank-four block-branch pin, resolved in PR25: `audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl`
 at817c171f, LF99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c.
 It has335 obstruction rows and128 admitted tree-internal survivors (left0,cross0,right128),
 arithmetic_tested0. Block connectors012,034,056,178 define a27-point tree;
@@ -50,3 +50,11 @@ CORE8 on0..7 plus tree on8..34 and center35 give a full36-point host,
 local tree+center dimension28. Verify literal labels, dimensions and maps anew;
 do not transfer rank-three coordinates/automorphisms or truncate a system.
 Preserve all completed lower-rank/mixed/II records and global open obligations.
+
+Next finite arithmetic pin: `audits/phase28-rs0004/core-tree-rank4-connector-path.jsonl`
+at817c171f, LF7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3.
+It has335 obstruction rows,128 admitted tree-internal survivors (left0,cross0,right128),
+arithmetic_tested0. Block connectors012,034,156,378 differ from block-branch.
+Verify the27-point expansion, local28/full36 dimensions and every source row/map
+anew. Do not transfer block-branch coordinates/automorphisms or truncate a system.
+Preserve prior classifications/failures and all general/global open obligations.

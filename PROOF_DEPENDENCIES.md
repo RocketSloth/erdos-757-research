@@ -146,3 +146,7 @@ The claw-plus-center pattern036,012,345,678,{1,4,9},{2,7,9},{5,8,9} has no(4,5) 
 ## Star-specific certificates and minimal-obstruction maps — PR24
 
 The rank-three-star case has independently checked labels, raw-row coverage and3072 point automorphisms, distinct from the path group. Positive construction uses exact22/30-point systems and independent full geometry; the24 negatives have explicit injective maps of the complete282-orientation10-point obstruction. The prior16-point algebra is used only on that small graph with six checked isolates, not a truncated22-point system. Logical restriction transfers a forbidden mandatory-edge pattern; no arbitrary prescribed-global extension or global count-to-recovery rule is assumed. Rank-four domains require new dimensions/label checks.
+
+## Dimension-checked block-branch arithmetic — PR25
+
+Literal expansion of012,034,056,178 gives27 tree points, local28 and full CORE8-union36. Positive certificates are constructed/checked in those actual dimensions. All32 negatives have checked injective10-to28 maps of the complete282-case forbidden AP pattern, so restriction supplies exclusion irrespective of added edges/components. The fixed16-coordinate prior algebra remains confined to the10-point pattern with six checked isolates; no28/36-point truncation is used. Each of128 raw cases is individually certified or mapped. General allocation/weighted closure is still a separate open dependency.
