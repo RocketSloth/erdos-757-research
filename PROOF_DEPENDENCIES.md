@@ -178,3 +178,7 @@ PROOF.md proves nonzero proper signed forms, coefficient l1<=4(M+1), distinct su
 ## Shared EXT14 triple dependency — PR32
 
 Finite source pool817c171f (48 direct I,4 cross E rows), prior PR20 IE orientations used only as bounded seeds, and fresh31-variable solves produce64 actual hosts from9216 labeled choices. Separate geometry/graph/individual-cover tests and complete forced-cost routing plus uncovered-edge tau recursion validate e2,z1,b3,tauR10,tauH12,k1. Full F7/hereditary/linearity/subcubic/selected-center hypotheses are checked. Neither pair certificates nor affine gluing is used to infer triple feasibility. Next family inference must separately combine verified IC/I-E-I atoms with prior supplied gluing proof and prove all host/count/cover identities. No new dependency closes RS-C0003/4/14 or human/formal gates.
+
+## Refined-family dependency — PR33
+
+Exact proof LFaa6e9425251d89ff01750d0d2ace1ac4ce51d0ec0eb5a3ae24d56574e9af6e4d re-proves the required uniform affine separation and combines PR31 A-D,PR20 IC record0 and PR32 I-E-I record3531. Separate literal atomic geometry/host/full residual minimum-cover products and exact host minima support the finite premises. Disjoint AP decomposition,hereditary/F7/selected-center preservation and cover additivity prove the constructed-family identity k=e-z. No claim for arbitrary hosts. Next singleton short-loss source1d760097/pinned6 files will address an exact local term in existing SL3,not presume global pool existence or omit nonpositive costs.

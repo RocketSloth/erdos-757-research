@@ -108,3 +108,7 @@ Classification: written proof supplied/AI proof audit,pending distinct review; n
 ## Shared EXT14 triple classification — PR32
 
 All9216 labeled I-E-I choices on two EXT14s from source817c171f are checked.64 pass graph hypotheses and all64 are connected31-point integer(4,5) hosts; remaining9152 fail degree capacity. Exact tauR10,tauH12,k1, all eight extra costs[0,1,1,2,1,1,1,2], E15 equality at e2,z1,b3 and slack453 are independently checked. Finite computation/AI audit pending distinct review; a positive-z connected count-equality point, not arbitrary connected sharpness/global recovery/universal density. Positive-y/z all-parameter construction remains prospective. Prior source1224-row coverage unchanged; no human/formal promotion or own approval.
+
+## Refined E15 equality families — PR33
+
+Scoped mathematical proof supplied,AI audit/checks,pending distinct review: every nonnegative r,a,e,y,z with a>=y,e>=y+2z,r+a+e>0 is attained by a positive integer(4,5) host with exact E15 b=t=r+floor((a-y)/2)+2e-z and actual k=e-z. Six literal atoms and uniform gluing,host/cover/obstruction proofs are supplied. Generally disconnected; positive slack and even positive pre-recovery ledger show this does not test low-slack pool existence.15 actual examples/9,754,613 fours and fresh six-atom minima checks support finite premises,not arbitrary-M/parameter extrapolation. No universal/human/formal/novelty/approval/merge promotion. Global recovery remains open; next singleton exact-loss target is prospective only.
