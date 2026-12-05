@@ -1,11 +1,12 @@
 # Research status — Erdős #757 (independent, Rocket Sloth)
 
-**Updated:** 2026-12-04 (America/Chicago), Phase XXVII reconciliation candidate
-**Handoffs:** [reconciliation index](docs/phase27-reconciliation.md); [RS-0001 report](PHASE_XXVII_COMPLETE_REPORT.md) (proof seat only); [RS-0002 audit](docs/rs-0002-core8-audit.md); [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
+**Updated:** 2026-12-05 (America/Chicago), Phase XXVIII coordination
+**Current records:** [research state](RESEARCH_STATE.md), [handoff](HANDOFF.md), [queue](QUEUE.md).
+**Historical handoffs:** [reconciliation index](docs/phase27-reconciliation.md); [RS-0001 report](PHASE_XXVII_COMPLETE_REPORT.md) (proof seat only); [RS-0002 audit](docs/rs-0002-core8-audit.md); [Phase XXVI archive](PHASE_XXVI_COMPLETE_REPORT.md)
 
-This candidate does not resolve the review threads on PR #1, and it does not prove a new universal bound. The constant \(5/9\) remains the research target, not a theorem.
+Phase XXVII corrections were integrated through PR12 at main7ff8dae06904443f896085ba1aa87e5ef28cc8cf; the original P1/P2 review threads are resolved. Phase XXVIII research and audit PRs remain under review. The constant \(5/9\) remains the research target, not a theorem. Current worker execution is described in RESEARCH_STATE.md; historical checkpoints below are not live activity claims.
 
-## Active corrections
+## Integrated corrections
 
 ### RS-0001 — incidence trees
 
@@ -21,7 +22,7 @@ This candidate does not resolve the review threads on PR #1, and it does not pro
 - Under a linear subcubic 3-uniform host, degree-three centers that meet each edge at most once, hereditary \(m(S)\le|S|-2\) for \(|S|\ge2\), and a pure CORE8 residual, component matching gives \(k\ge(t-c/2)/25\). With \(n>0\) and \(m\le n\), this is the existing conditional \(\alpha\ge252n/475\). Here \(c\) counts CORE8 components. From \(m=3t+5c\le n=t+8c\), the relation is \(c\ge2t/3\). The archived dependency row \(a\le2t/3\) reverses that sign and is not the premise of this argument.
 - Active verifier: `scripts/audit_rs0002_core8.py`, source pinned at `14b80c5623412c26cf10b9d00abba878db75ff2d`. `scripts/verify_phase25_ass3_core8.py` and `data/certificates/phase25-ass3-core8.json` stay archived.
 
-Mixed GOL1, EXT14 ports, mixed simultaneous recovery, and a universal weighted inequality are not established by this candidate.
+Mixed GOL1, general EXT14 port recovery, mixed simultaneous recovery, and a universal weighted inequality are not established by these corrections.
 
 ## Universal bounds
 
@@ -76,7 +77,7 @@ This branch adds an AI mathematical/computational audit of exact PR8/PR6/PR5 rev
 
 The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
 
-## Current Phase XXVIII operational state
+## Historical Phase XXVIII launch snapshot
 
 PhaseXXVII is integrated at7ff8dae. RS0003 initial9c430fb has an independent AI/computational audit; mixed recovery remains open. RS0004 has an active Medium desktop claim. Hourly local coordination and current HANDOFF/QUEUE/RESEARCH_STATE supersede older candidate/launch labels above. Finite shortcut counterexamples do not solve or refute the universal conjecture.
 
@@ -122,4 +123,4 @@ Main/research heads, claims and inline findings are unchanged; previous checks g
 
 ## Eleventh hourly checkpoint — December 5, 2026
 
-Accepted main7ff8dae and research1d760097/817c171f remain unchanged. PR26 classifies all128 rank-four connector-path internal rows:96 full36-point integer certificates and32 checked forbidden-pattern exclusions. Literal labels, dimensions,512 automorphisms/21 orbits, all128 raw rows/maps/hypotheses/minima and direct geometry pass locally; final-head CI pending at this entry. All1299 trials and five cutoffs are preserved separately from complete exclusion proof. Next128 connector-star rows remain arithmetic-untested. Both assignments, global/universal closure and scientific review gates stay open. No assigned desktop model/worker is attested; existing access/dispatch hold remains unchanged without retry or repeated alert.
+Accepted main7ff8dae and research1d760097/817c171f remain unchanged. PR26 classifies all128 rank-four connector-path internal rows:96 full36-point integer certificates and32 checked forbidden-pattern exclusions. Literal labels, dimensions,512 automorphisms/21 orbits, all128 raw rows/maps/hypotheses/minima and direct geometry pass locally; all10 PR26 CI jobs pass at exact head5e4f862, including new connector-path certificates/obstruction embeddings and full source regression. All1299 trials and five cutoffs are preserved separately from complete exclusion proof. Next128 connector-star rows remain arithmetic-untested. Both assignments, global/universal closure and scientific review gates stay open. No assigned desktop model/worker is attested; existing access/dispatch hold remains unchanged without retry or repeated alert.
