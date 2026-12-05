@@ -1,0 +1,28 @@
+name: RS0004 rank2 arithmetic closure
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rank2-remaining:
+    name: rank2-complete-arithmetic-obstruction
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "7797be10f5cbd2bfbad144dcc0b95d98248555ca034529fd1be4c915243d995a  scripts/replay_rs0004_rank2_remaining.py" | sha256sum -c -
+          echo "517fcd7cf2c95644dfbb960cd9ca02030f07f2a1abd2721c2a9257078ca741c4  scripts/prove_rs0004_rank2_remaining.py" | sha256sum -c -
+          echo "244cf2bf12365ce6085a530af7d5b3170caae5eeed1d1a89868c0436b49a01ba  scripts/probe_rs0004_rank2_4096.py" | sha256sum -c -
+      - name: Preserve the failed larger bounded probe
+        run: |
+          python3 -I -B scripts/probe_rs0004_rank2_4096.py > "$RUNNER_TEMP/rank2-partial.jsonl"
+          diff -u audits/phase28-rs0004-rank2-arithmetic/partial-4096.jsonl "$RUNNER_TEMP/rank2-partial.jsonl"
+      - name: Replay the complete representative and independent obstruction
+        run: |
+          python3 -I -B scripts/replay_rs0004_rank2_remaining.py
+          python3 -I -B scripts/prove_rs0004_rank2_remaining.py

@@ -1,0 +1,33 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/prove_rs0004_rank2_remaining.py",
+    "--emit"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_commit": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f"
+    },
+    "scripts/prove_rs0004_internal_pair_obstruction.py": {
+      "lf": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f",
+      "raw": "cf935879dc91178c8748ea9f9e6a224beabd0351c25b2acaa18f61bbaaa47bea"
+    },
+    "scripts/prove_rs0004_rank2_remaining.py": {
+      "lf": "517fcd7cf2c95644dfbb960cd9ca02030f07f2a1abd2721c2a9257078ca741c4",
+      "raw": "517fcd7cf2c95644dfbb960cd9ca02030f07f2a1abd2721c2a9257078ca741c4"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "b752c267eb095925edbfae74e48f5091c0d18059541995096d52a79d6377280f",
+    "raw": "b330adbb62e68f2aaf85da59fde326b6f6fd42298f3d1bc9f5ce73d1f225a0a7"
+  }
+}
