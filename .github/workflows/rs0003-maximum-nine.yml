@@ -1,0 +1,25 @@
+name: RS0003 maximum-nine residual and cover lifting
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  maximum-nine:
+    name: complete-components-covers-pools-and-geometry
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "84ede06d30c112b429ec94d25ffbf761d92bad9cc74f427f2729ca4b00ac5fd5  audits/phase28-rs0003-maximum-nine/PROOF.md" | sha256sum -c -
+          echo "b9a9709458d03d220fb1eaa66ba302cd3fcb1462e50d6079d2f52609dd419bbf  scripts/construct_rs0003_maximum_nine.py" | sha256sum -c -
+          echo "b8b46692601837b173ef890a6e090bbe0e05faa9ba28eb95d8539ae135e6c53c  scripts/verify_rs0003_maximum_nine.py" | sha256sum -c -
+          echo "34072ab8e4230c89b1536e034d8668fca4c79da975ef26511bf0d85d6c6189f0  scripts/rs0003_maximum_io.py" | sha256sum -c -
+      - name: Reproduce maximum-nine residuals and lifted routes
+        run: python3 -I -B scripts/construct_rs0003_maximum_nine.py
+      - name: Independently enumerate all component covers and routed pools
+        run: python3 -I -B scripts/verify_rs0003_maximum_nine.py
