@@ -1,0 +1,25 @@
+name: RS0003 remaining-leaf reserve checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  leaf:
+    name: complete-four-leaf-domain-and-sharp-reserve
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and new executable sources
+        run: |
+          echo "bebe86bb82cb266f539f150cb28fbc7992774850e02f5e6173d021395a49454e  audits/phase28-rs0003-leaf-reserve/PROOF.md" | sha256sum -c -
+          echo "f33dd151c2e0edcf312a99fa64a4118b3846f46d6764c70f18422202d38884be  scripts/construct_rs0003_leaf_reserve.py" | sha256sum -c -
+          echo "2d03becae533789b59e965c33ffb470384543448a32f96f2db391eaad0d0fceb  scripts/verify_rs0003_leaf_reserve.py" | sha256sum -c -
+          echo "db41fd4de636063b6b4ef673a3e9081b83dc4ce8577618e3136bdad531d14d1b  scripts/rs0003_leaf_io.py" | sha256sum -c -
+      - name: Reproduce every saturated four-leaf certificate
+        run: python3 -I -B scripts/construct_rs0003_leaf_reserve.py
+      - name: Independently count the domain and check all exact probabilities
+        run: python3 -I -B scripts/verify_rs0003_leaf_reserve.py
