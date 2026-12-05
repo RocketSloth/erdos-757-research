@@ -1,0 +1,15 @@
+{
+  "coverage_base": "5b61dea2f002d09826ec3281d6852a0f67b65e25",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sha256_lf": {
+    "audits/phase28-rs0004-coverage/gaps.jsonl": "c883ae7261e9775421a35ea3faaa7e0d497b1fb7dacdc4c8d50187c9c4204b29",
+    "audits/phase28-rs0004-coverage/ledger.jsonl": "0b046745e846d78b07c017dc79668eba969a7c1c83c5c46c4396acf6583b1eb2",
+    "audits/phase28-rs0004-rank2-arithmetic/orientation-obstructions.jsonl": "b752c267eb095925edbfae74e48f5091c0d18059541995096d52a79d6377280f",
+    "audits/phase28-rs0004/core-tree-rank2.jsonl": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597",
+    "audits/phase28-rs0004/followup.jsonl": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01",
+    "audits/phase28-rs0004/mixed.jsonl": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb",
+    "audits/phase28-rs0004/rank2.jsonl": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+    "scripts/independent_rs0004_mixed_arithmetic.py": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+    "scripts/prove_rs0004_internal_pair_obstruction.py": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f"
+  }
+}
