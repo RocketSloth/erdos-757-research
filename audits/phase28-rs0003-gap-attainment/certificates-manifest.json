@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_gap_attainment.py",
+    "--emit"
+  ],
+  "evidence_base": "f4182fb21e9a7e04cc46500d14d46cab37a6beca",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-gap-attainment/PROOF.md": {
+      "lf": "92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c",
+      "raw": "92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c"
+    },
+    "audits/phase28-rs0003-hybrid/PROOF.md": {
+      "lf": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+      "raw": "e841851e80fbc82e2fabddc8c2874070574a9dcb3334fa0f24820b3c2f7457be"
+    },
+    "audits/phase28-rs0003-hybrid/certificates.jsonl": {
+      "lf": "3247a963aa6024362fabb90082fa670ea7786953f093d299c81d2b986e5bcdc8",
+      "raw": "6a9ff86fd78afb1153f91bce75838a43b7d579cbd7ed6063f1ab8fc5ce374efc"
+    },
+    "audits/phase28-rs0003-leaf-reserve/PROOF.md": {
+      "lf": "bebe86bb82cb266f539f150cb28fbc7992774850e02f5e6173d021395a49454e",
+      "raw": "0d7beee03a72bd0a14a4c7f4d2958dd50008e633430a45cc5c9c988f0cf66f4b"
+    },
+    "audits/phase28-rs0003-leaf-reserve/certificates.jsonl": {
+      "lf": "4de6e15c90ebb4cd0c9c83d4681352663cc5d83ac8409c68f883822be892bec8",
+      "raw": "e65ea91ea61d379c676bab03a90e8de9a08030178bf0629562ead493fe3aa85e"
+    },
+    "audits/phase28-rs0003-leaf-reserve/independent.jsonl": {
+      "lf": "5d310651146306e9468c554f3261bd108406aadb035024b145f77128d75d690c",
+      "raw": "c655361db5eb61364e4bb0b6c98119de5b861e80048114264e37b77ac757e8af"
+    },
+    "audits/phase28-rs0003-leaf-reserve/next-attainment-inputs.json": {
+      "lf": "554f955519e13df1764610ae7973a7fa4ef794881c513468111cb1167105c3d8",
+      "raw": "64040e607ddb02e61c14a66cdcb8db5f501e27fabf6f7d29345ee6f26f6d105c"
+    },
+    "scripts/construct_rs0003_gap_attainment.py": {
+      "lf": "ebdbba01c5f1eba08ab5b6760ed361c15e870ce583e4e8e7e906cffd288a3ccc",
+      "raw": "ebdbba01c5f1eba08ab5b6760ed361c15e870ce583e4e8e7e906cffd288a3ccc"
+    },
+    "scripts/rs0003_attainment_io.py": {
+      "lf": "4ff0eecdf1b85dea0ffd05a0e9bbb52caf88cc1043767084879a4716ec832af4",
+      "raw": "4ff0eecdf1b85dea0ffd05a0e9bbb52caf88cc1043767084879a4716ec832af4"
+    },
+    "scripts/verify_rs0003_spoke_forcing.py": {
+      "lf": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae",
+      "raw": "4dd41f54c8d846563afffa7e05c51cf7b6f185b86503a2b15f837ba9cff81572"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "71bcfd08830fc9a6033ddf7ca7d98a9f3a60f515b59038eb1a056c158c1a1e7f",
+    "raw": "29c2be9abdfe75c603314662a990a7fc1ea70e91d09672e0faf2f608965b33f6"
+  }
+}
