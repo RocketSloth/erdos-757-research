@@ -1,0 +1,24 @@
+name: RS0004 rank4 connector-star arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connector-star-arithmetic:
+    name: rank4-connector-star-certificates-and-forbidden-maps
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "2a536575f10d56611fdb9aa28b45cc64fe82066578ee825c4a4ea177f942aa95  scripts/rs0004_rank4_star_data.py" | sha256sum -c -
+          echo "228f9b6d8ea220f3a7a71a68de1b4bd913ae77dba9eaf933abb883f40a448f8b  scripts/replay_rs0004_rank4_star_arithmetic.py" | sha256sum -c -
+          echo "a6425ce394379913d456307470349af6ca17363789d9a8645ef908311a44df62  scripts/independent_rs0004_rank4_star_arithmetic.py" | sha256sum -c -
+      - name: Replay connector-star-specific coordinates and maps
+        run: python3 -I -B scripts/replay_rs0004_rank4_star_arithmetic.py
+      - name: Independently check all128 cases and complete minimal obstruction
+        run: python3 -I -B scripts/independent_rs0004_rank4_star_arithmetic.py

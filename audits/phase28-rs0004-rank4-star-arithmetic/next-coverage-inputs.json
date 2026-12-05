@@ -1,0 +1,96 @@
+{
+  "inputs": [
+    {
+      "jsonl_records": 6,
+      "path": "audits/phase28-rs0004/capacity.jsonl",
+      "sha256_lf": "3cabad1c134ededcd59a119010cadc3bf3bef14e4ad0c700b183267af55fcc7c"
+    },
+    {
+      "jsonl_records": 2,
+      "path": "audits/phase28-rs0004/core-tree-low-ranks.jsonl",
+      "sha256_lf": "535d39554eea76cde62e990e4130920a6a550c0281e71378b50171bc5cedf6c0"
+    },
+    {
+      "jsonl_records": 3,
+      "path": "audits/phase28-rs0004/core-tree-rank2.jsonl",
+      "sha256_lf": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/core-tree-rank3-path.jsonl",
+      "sha256_lf": "8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/core-tree-rank3-star.jsonl",
+      "sha256_lf": "d87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl",
+      "sha256_lf": "99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/core-tree-rank4-connector-path.jsonl",
+      "sha256_lf": "7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/core-tree-rank4-connector-star.jsonl",
+      "sha256_lf": "b69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b"
+    },
+    {
+      "jsonl_records": 6,
+      "path": "audits/phase28-rs0004/cross-pattern.jsonl",
+      "sha256_lf": "d751aa5cb9c0cd2888f85f5857838a7628daa078d7a5cf709446d6112ccc2006"
+    },
+    {
+      "jsonl_records": 2,
+      "path": "audits/phase28-rs0004/direct.jsonl",
+      "sha256_lf": "3567ef2748cfec853476cfa28cbaa5328355ca4e19a12e22524d9f904445e481"
+    },
+    {
+      "jsonl_records": 8,
+      "path": "audits/phase28-rs0004/ext14-pairs.jsonl",
+      "sha256_lf": "7cf0c15313a54bdecd36196a3c21e2e0c8e161d21f2adce91286b246b07c8f68"
+    },
+    {
+      "jsonl_records": 9,
+      "path": "audits/phase28-rs0004/extended.jsonl",
+      "sha256_lf": "5578ad9931e2293a731146b329b33a445212af8e195d716aa585dc07ed4e70b2"
+    },
+    {
+      "jsonl_records": 2,
+      "path": "audits/phase28-rs0004/followup.jsonl",
+      "sha256_lf": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01"
+    },
+    {
+      "jsonl_records": 1,
+      "path": "audits/phase28-rs0004/mixed-charge.jsonl",
+      "sha256_lf": "0d0535b8e8d4e790564c17f2facb3e1fdf6bc92eaabc5f352243cb63454aadef"
+    },
+    {
+      "jsonl_records": 3,
+      "path": "audits/phase28-rs0004/mixed.jsonl",
+      "sha256_lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb"
+    },
+    {
+      "jsonl_records": 2,
+      "path": "audits/phase28-rs0004/rank2.jsonl",
+      "sha256_lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a"
+    },
+    {
+      "jsonl_records": 4,
+      "path": "audits/phase28-rs0004/rank3-cross.jsonl",
+      "sha256_lf": "2cc2734bc5949bf964b47e406323eb79d311960322e73e7ccc49ba1b22dca094"
+    },
+    {
+      "jsonl_records": 5,
+      "path": "audits/phase28-rs0004/rank4-cross.jsonl",
+      "sha256_lf": "570b88419f1133f7cef52a80dec8f0e2d7e977874fe049cb123847c3ca0baa65"
+    }
+  ],
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "scope": "Frozen source input inventory only; coverage reconciliation not performed."
+}
