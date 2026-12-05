@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_singleton_loss.py",
+    "--emit"
+  ],
+  "evidence_base": "2bcbeb0647722cd2e866fe21c4830ce8522b8ce2",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-singleton-loss/PROOF.md": {
+      "lf": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f",
+      "raw": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f"
+    },
+    "audits/phase28-rs0003-singleton-loss/input-pins.json": {
+      "lf": "078a5ef61643c139780b4684cc300ff2843ead51682e0314b698da35479edd4f",
+      "raw": "b6e38c7ce839ef3cdbebaf234e761a5e9e9fd4ee13835dfbe4c6c04538086b42"
+    },
+    "docs/phase-reports/RS-0003_FORCED_COVER_HANDOFF.md": {
+      "lf": "1c563916859552a48528187ca5a2cf753a7cf28a0774286a12bdbb991c4c9ef0",
+      "raw": "f173ae8e7966b1df5985099dcb267b9fe258639b8e48698c5311da8636e303ed"
+    },
+    "docs/phase-reports/RS-0003_SHORT_LOSS_HANDOFF.md": {
+      "lf": "48accbe2679e70ea3d8a149897c99105d659a63d086c22dd8866503a9da0978b",
+      "raw": "2d6970805b1b8318f5fba40d0528b8e520d5bae1a00d3717e075344df62e91f2"
+    },
+    "docs/phase-reports/RS-0003_SPOKE_FORCING_HANDOFF.md": {
+      "lf": "0580d1d4b630a1b2c495c5f8521b8e61c276f3f5ef19e3e350452b6c0219cf25",
+      "raw": "6e87e9cc9988d9679987a50dbeb632a6552e842f5f547fa19e90766f6ac34899"
+    },
+    "scripts/construct_rs0003_singleton_loss.py": {
+      "lf": "fa0aa8b7c8cda980aea2f005c8357585aae259115debfa0008ce7a7632c8bd92",
+      "raw": "fa0aa8b7c8cda980aea2f005c8357585aae259115debfa0008ce7a7632c8bd92"
+    },
+    "scripts/rs0003_singleton_io.py": {
+      "lf": "bb17859301187e74afd06adae453a8f3add1073ee65ce08186e82e4eceac5e2a",
+      "raw": "bb17859301187e74afd06adae453a8f3add1073ee65ce08186e82e4eceac5e2a"
+    },
+    "scripts/verify_rs0003_forced_cover.py": {
+      "lf": "986b2de6f19d010b144a000d7e7458f1b85f01f0a837b70908d2e89bf8b9954a",
+      "raw": "a84458082d121729a3248a3f7239c2613a78da3be4d91e130230f509c91a6bec"
+    },
+    "scripts/verify_rs0003_short_loss.py": {
+      "lf": "c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268",
+      "raw": "601b3b8185319e7b0f5ea96edfbdb62e5b5e75706e8ea97aacd68b91b5714e07"
+    },
+    "scripts/verify_rs0003_spoke_forcing.py": {
+      "lf": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae",
+      "raw": "4dd41f54c8d846563afffa7e05c51cf7b6f185b86503a2b15f837ba9cff81572"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "81bfbc86d46c27550bae19eb8ae3ba7bb6adccacefd29c814a9578610211c21d",
+    "raw": "f890ff207dd7311ad0953e34ad853e496296934b66c1f00ae3329c6442a28975"
+  }
+}
