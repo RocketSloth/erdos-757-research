@@ -1,0 +1,37 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/replay_rs0004_internal_pairs.py",
+    "--emit"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_commit": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/ext14-pairs.jsonl": {
+      "lf": "7cf0c15313a54bdecd36196a3c21e2e0c8e161d21f2adce91286b246b07c8f68",
+      "raw": "7143578dbd0c54a1222831da03746b467c877b2a5f82d4c71d292203d50adab3"
+    },
+    "scripts/audit_rs0002_core8.py": {
+      "lf": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    "scripts/replay_rs0004_internal_pairs.py": {
+      "lf": "9fc5fa467ffdca06d1920d57436a05693bd309d3a4bd435ea99958c1f8c8972b",
+      "raw": "719b70dfa5d04ef4c8e5cb89ada4bcbf5c6b5f2fb9a90f497ce9a0f3a2db9893"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "05d80110d7cfd43dcacbd0561ce231e9ef9bea89207cc0b8eec7939af3e9a910",
+    "raw": "b2c59e5f38b9d1f740200b186be60a6f31f9f8470a47623d8163c3aeb0246ab1"
+  }
+}
