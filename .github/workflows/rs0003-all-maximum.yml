@@ -1,0 +1,25 @@
+name: RS0003 all maximum-nine selections
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-maximum:
+    name: complete-maxima-products-and-dual-matching
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "75abf2d9ae7a5aa5444b7736f7473a848633cd23a695be4e80fc32ef1696260e  audits/phase28-rs0003-all-maximum/PROOF.md" | sha256sum -c -
+          echo "f13feed69627e6797f6b266b54566d49a891025e75a2c6f14d6f69478af2f155  scripts/construct_rs0003_all_maximum.py" | sha256sum -c -
+          echo "31e7b15d9df3b5d6aa6956f911a8d8eefc3a1c3484b2caf40da2a2b97ec3a83c  scripts/verify_rs0003_all_maximum.py" | sha256sum -c -
+          echo "1430cb6e4ffc63da2c158b61819749407b243fb0194289046de7bedb69638bfd  scripts/rs0003_all_maximum_io.py" | sha256sum -c -
+      - name: Reproduce every maximum-set product and direct cover lift
+        run: python3 -I -B scripts/construct_rs0003_all_maximum.py
+      - name: Independently check complete local subsets and dual matching minima
+        run: python3 -I -B scripts/verify_rs0003_all_maximum.py
