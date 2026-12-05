@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/independent_rs0004_mixed_arithmetic.py"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source": "scripts/independent_rs0004_mixed_arithmetic.py",
+  "source_sha256": {
+    "lf": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+    "raw": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8"
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "f95a6c6648e6db3a422ae8c7562292bdf62c240bc8b873aa2e965585ddfcf38d",
+    "raw": "6731a5923a2ff6bc9ef2f24c51be7d1d77218e5f2a4dda3742ab3764b8e9bdcd"
+  }
+}
