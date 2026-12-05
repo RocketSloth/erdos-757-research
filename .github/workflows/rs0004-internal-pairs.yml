@@ -1,0 +1,31 @@
+name: RS0004 internal pair audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  internal-pairs:
+    name: internal-pair-certificates-and-limits
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm audit verifier bytes before execution
+        run: |
+          echo "9fc5fa467ffdca06d1920d57436a05693bd309d3a4bd435ea99958c1f8c8972b  scripts/replay_rs0004_internal_pairs.py" | sha256sum -c -
+          echo "a4b5ceb074cc926a6fd2aed573b0c43cf384b41e020050b1455f3d08a067aeb4  scripts/independent_rs0004_internal_pairs.py" | sha256sum -c -
+          echo "02affb91524a38b1f0de78251ba59b5ac0e14c8fd16663edd0481222ab4c9dec  scripts/replay_rs0004_internal_pair45.py" | sha256sum -c -
+          echo "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f  scripts/prove_rs0004_internal_pair_obstruction.py" | sha256sum -c -
+      - name: Replay bounded arithmetic search with all failures retained
+        run: python3 -I -B scripts/replay_rs0004_internal_pairs.py
+      - name: Independently validate certificates, graph minima and unresolved rows
+        run: |
+          python3 -I -B scripts/independent_rs0004_internal_pairs.py > "$RUNNER_TEMP/internal-pairs-independent.jsonl"
+          diff -u audits/phase28-rs0004-internal-pairs/independent.jsonl "$RUNNER_TEMP/internal-pairs-independent.jsonl"
+      - name: Complete the remaining orbit with independent exhaustive obstruction
+        run: |
+          python3 -I -B scripts/replay_rs0004_internal_pair45.py
+          python3 -I -B scripts/prove_rs0004_internal_pair_obstruction.py
