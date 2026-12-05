@@ -1,0 +1,25 @@
+name: RS0003 actual sharp-gap integer hosts
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  attainment:
+    name: complete-host-geometry-covers-and-gap
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c  audits/phase28-rs0003-gap-attainment/PROOF.md" | sha256sum -c -
+          echo "ebdbba01c5f1eba08ab5b6760ed361c15e870ce583e4e8e7e906cffd288a3ccc  scripts/construct_rs0003_gap_attainment.py" | sha256sum -c -
+          echo "749c507a4d43e4c141ccb73eba562e61bb400dc4074dafc26292d480a91f4051  scripts/verify_rs0003_gap_attainment.py" | sha256sum -c -
+          echo "4ff0eecdf1b85dea0ffd05a0e9bbb52caf88cc1043767084879a4716ec832af4  scripts/rs0003_attainment_io.py" | sha256sum -c -
+      - name: Reproduce all four actual integer hosts and exact covers
+        run: python3 -I -B scripts/construct_rs0003_gap_attainment.py
+      - name: Independently verify full geometry, degree-three stars and all routed outcomes
+        run: python3 -I -B scripts/verify_rs0003_gap_attainment.py
