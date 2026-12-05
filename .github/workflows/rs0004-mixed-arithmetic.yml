@@ -1,0 +1,25 @@
+name: RS0004 mixed arithmetic audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mixed-arithmetic:
+    name: mixed-arithmetic-certificates
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm audit verifier bytes before execution
+        run: |
+          echo "247738776c0f5ca00233cdba4cda2fb663ecbf647141fc7264563e3e6da8348d  scripts/replay_rs0004_mixed_arithmetic.py" | sha256sum -c -
+          echo "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8  scripts/independent_rs0004_mixed_arithmetic.py" | sha256sum -c -
+      - name: Replay pinned joint arithmetic search
+        run: python3 -I -B scripts/replay_rs0004_mixed_arithmetic.py
+      - name: Independently validate integer hosts and exact recovery
+        run: |
+          python3 -I -B scripts/independent_rs0004_mixed_arithmetic.py > "$RUNNER_TEMP/mixed-arithmetic-independent.jsonl"
+          diff -u audits/phase28-rs0004-mixed-arithmetic/independent.jsonl "$RUNNER_TEMP/mixed-arithmetic-independent.jsonl"
