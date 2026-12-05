@@ -1,0 +1,34 @@
+{
+  "status": "Prospective construction only; positive-y/z parameterwise proof and new mixed examples not established by this inventory.",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "gluing_evidence_base": "693e1cefc0b2fdc0367b9acc1c11ff071f1c8b70",
+  "sha256_lf": {
+    "audits/phase28-rs0004-affine-gluing/PROOF.md": "2c7a6ba44b762b9c570da71c7ad3d1668cfbbcb526d383b7078e72ed22b8b8d7",
+    "audits/phase28-rs0004-affine-gluing/construction.jsonl": "60d99c246e5c4d5fb5924644542a0b1c6f94e3ceb9f90a3f0b5fbe5a5209f5f1",
+    "audits/phase28-rs0004-affine-gluing/independent.jsonl": "6dcd198be952beac10e73947c66232375ac8c1ed29cee214aa1bf7b19e0c96c1",
+    "audits/phase28-rs0004-mixed-arithmetic/arithmetic.jsonl": "087a4d5315fcfb3ee1b3ecbfaf5d1240dc91f7ea1141537dd7a62385eb1c44d3",
+    "audits/phase28-rs0004-mixed-arithmetic/independent.jsonl": "f95a6c6648e6db3a422ae8c7562292bdf62c240bc8b873aa2e965585ddfcf38d",
+    "audits/phase28-rs0004-iei-triples/construction.jsonl": "7702449c81b28024b2c0592f4025d87b0a8e938e02fda62a545da251f31af0f3",
+    "audits/phase28-rs0004-iei-triples/independent.jsonl": "d004839d1d921aa26cdad407420c73dab40d5bea11035a5647f4fea89364a134"
+  },
+  "parameters": "nonnegative integers r,a,e,y,z with a>=y, e>=y+2z, r+a+e>0",
+  "candidate_atom_multiplicities": {
+    "tree_rank1_plus_center": "r",
+    "core_pair_plus_center": "floor((a-y)/2)",
+    "ext14_plus_two_centers": "e-y-2z",
+    "IC": "y",
+    "IEI": "z",
+    "bare_core8": "(a-y) mod 2"
+  },
+  "candidate_equalities": {
+    "b": "t = r+floor((a-y)/2)+2e-z",
+    "k": "e-z"
+  },
+  "required_checks": [
+    "Pin literal IC and IEI records and independently recheck both atoms.",
+    "Reaudit all arbitrary-block affine-gluing proof cases; preserve supplied/pending-distinct-review status.",
+    "Prove graph hypotheses, component counts, minimum-cover additivity, all individual obstructions and exact k for every parameter.",
+    "Construct actual positive-y, positive-z and simultaneous-positive-y/z examples with complete direct geometry checks.",
+    "Keep general prescribed-host extension, connected-parameter sharpness, global recovery and universal density separate."
+  ]
+}
