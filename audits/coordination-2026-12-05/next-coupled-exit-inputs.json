@@ -1,0 +1,68 @@
+{
+  "acceptance": [
+    "For all336 injections, classify linear/subcubic/selected-center/connected/full-F7/hereditary constraints. Check F7 at every degree-three vertex; selected T need not contain them all. Verify any maximality/maximum-size requirement separately.",
+    "Compute exact CORE8 forced/ban profiles on the three port vertices, full/residual cover minima and joint routed saving. Preserve original t and every short/exact/nonpositive/long charge; a local port obstruction is not unrestricted pool failure.",
+    "Distinguish graph-only classification from actual integer(4,5) extension. First state whether old source coordinates/port values are fixed; a reconstructed whole-host realization is a different claim.",
+    "If searching arithmetic orientations, inspect code and pin complete domains/actual certificates or exact exclusions; a trial cutoff never proves impossibility.",
+    "Use an independent implementation and preserve source/data/commands/versions/exits/raw+LF hashes and failed rules."
+  ],
+  "audit_input_commit": "9f231c182fc31ff7a67d2f44ba12d3e8496b6c8c",
+  "controls": [
+    "Source completed-star private half ledger-2491/16 is negative while same-route one-center subpool gives1124 and alternative all-center exit route gives5324=2W.",
+    "Prior actual m0 preload gap1/9746-versus10346 control and28-point t1,k0 regression stay intact.",
+    "Repeated leaf matching gives a concrete bad four-point midpoint realization; missing path third spokes violate degree3. Neither failure is a general graph/arithmetic impossibility claim."
+  ],
+  "evidence_base": "f4182fb21e9a7e04cc46500d14d46cab37a6beca",
+  "expected_counts_to_verify": {
+    "m": 60,
+    "n": 100,
+    "status": "Prospective counts only; verify from each literal substituted graph.",
+    "t": 8,
+    "tau_R": 31
+  },
+  "finite_domain": "Fix the three source ports29,32,35. Enumerate all336 labeled injections of these ports into three distinct CORE8 vertices0..7, no unjustified symmetry cut. CORE8 edges012,234,145,356,067 must be verified against the pinned audit script before use.",
+  "reason": "Actual225/256 gap attainment is now supplied, but the completed hosts have free singleton exits and strong alternative certificates. Test a bounded actual coupling of several such exits instead of confusing poor half retention with all-pool failure.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Both assignments, full-host certifying-pool existence, universal300tau<=88n+53m and sharp5/9 stay open; no model/access/cost/review gates moved.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-gap-attainment/PROOF.md": "92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c",
+    "audits/phase28-rs0003-gap-attainment/certificates.jsonl": "71bcfd08830fc9a6033ddf7ca7d98a9f3a60f515b59038eb1a056c158c1a1e7f",
+    "audits/phase28-rs0003-gap-attainment/independent.jsonl": "6c8511a2291b6f47c0298995c1ced07fe5f19c56e5fa73c1e9609baed7da31e9",
+    "audits/phase28-rs0003-hybrid/PROOF.md": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+    "scripts/audit_rs0002_core8.py": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+    "scripts/construct_rs0003_gap_attainment.py": "ebdbba01c5f1eba08ab5b6760ed361c15e870ce583e4e8e7e906cffd288a3ccc"
+  },
+  "source_host": {
+    "certificate": "audits/phase28-rs0003-gap-attainment/certificates.jsonl",
+    "completed": true,
+    "m": 58,
+    "n": 101,
+    "port_spoke_centers": [
+      21,
+      22,
+      23
+    ],
+    "ports": [
+      29,
+      32,
+      35
+    ],
+    "record_index": 1,
+    "selected_centers": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "t": 8,
+    "template": "star"
+  },
+  "source_input_path": "audits/phase28-rs0003-gap-attainment/next-coupled-exit-inputs.json",
+  "source_input_sha256_lf": "613649f6fa8c8c910a88618075cb6b3c9b77fe4ea3ea3ee5851bad23cf5a6a9d",
+  "status": "Prospective three-port CORE8 coupling audit; no substituted host verdict, arithmetic extension or global pool result supplied here",
+  "substitution": "Remove each selected port's two attached residual leaf vertices and its completion triple; preserve the original tree spoke and port. Identify the three ports with the chosen CORE8 labels and add five new CORE8 vertices/its five edges. Give every source/new vertex a literal map; no collisions or disconnected omissions."
+}

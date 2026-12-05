@@ -1,0 +1,2 @@
+{"nonpositive": {"best_minimum_cover_saving": 0, "excess_by_omitted_set": [[[], 0], [[7], 1], [[8], 1], [[7, 8], 1]], "k": 1, "m": 16, "n": 28, "tau_H": 8, "tau_R": 7}, "positive": {"best_minimum_cover_saving": 2, "excess_by_omitted_set": [[[], 0], [[6], 0], [[7], 0], [[8], 0], [[6, 7], 0], [[6, 8], 0], [[7, 8], 0], [[6, 7, 8], 1]], "k": 2, "m": 24, "n": 41, "tau_H": 14, "tau_R": 13}}
+INDEPENDENT ROUTED-COST AUDIT PASS

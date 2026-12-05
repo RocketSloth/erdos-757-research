@@ -1,0 +1,34 @@
+{
+  "acceptance": [
+    "Prove/falsify the hybrid fixed-route ledger and exact singleton expectation with no double counting or dropped initial cost.",
+    "State/verify precise reserve hypotheses after deterministic preloading, keeping unsafe cases exact rather than silently extending probability bounds.",
+    "Provide separate exact checks and complete bounded domains, preserve failures/source/output/version/exit/raw+LF evidence, and keep general pool existence/universal bounds open."
+  ],
+  "audit_input_commit": "6cede1f31a7c81c63b5a7c7cff5b58382ec8db17",
+  "candidate_safe_rank3_cases": [
+    "No deterministic request in K: test whether the original p_a<=1/2 reserve applies unchanged to the random sponsors.",
+    "A deterministic request hits a connector of K: test whether the rank-three truncation gap vanishes for every retained subset.",
+    "Private-vertex deterministic requests without a connector: do not presume57/64; compute exact gap and preserve a counterexample if necessary."
+  ],
+  "candidate_setup": "Disjoint fixed deterministic center set D0 and random candidate set U; keep original t=|T|. All routes are fixed first. In component K, preload A0_K from D0 and add the union of independently retained random requests.",
+  "candidate_singleton_formula": "E e_K(A0 union A(D)) = sum_v[1-1_(v not in A0)*product_(a:v in P_a)(1-p_a)] -1 +1_(A0 empty)*product_a(1-p_a)",
+  "evidence_base": "28188a17755208ac633e9f8ab1e5371537c1b7cf",
+  "reason": "The pure singleton model has a deterministic one-candidate outside-box ledger202, so half-box failure is not a weighted counterexample. In mixed hosts, deterministic requests can affect the rank-three long-gap reserve and require a separate argument.",
+  "required_controls": [
+    "All singleton preload subsets and all seven random sponsor groups within explicit total vertex/spoke capacity, with complete sponsor-subset checks.",
+    "Pinned rank-three spoke-forcing host/gap source, including the all-center deterministic retained case; no new arithmetic host is assumed from a local mask.",
+    "Original nonpositive exact costs, original t, designated tree long increments and28-point regression remain separate."
+  ],
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sha256_lf": {
+    "audits/phase28-rs0003-ledger-gap/PROOF.md": "f949ce2f39636124cfb398af629e4b435bc63155b4e9ef9ee607d6c724b9bf42",
+    "audits/phase28-rs0003-ledger-gap/certificates.jsonl": "bd3394e79d1fe05d074113ab4e10baabde3a4c50bf4c41b7aeb2d2351c0b0ebd",
+    "audits/phase28-rs0003-ledger-gap/independent.jsonl": "b2f930453bb2ea82457983ebb196a95d55062307249beccc4935f89e2e05638b",
+    "audits/phase28-rs0003-singleton-loss/PROOF.md": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f",
+    "scripts/verify_rs0003_short_loss.py": "c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268",
+    "scripts/verify_rs0003_spoke_forcing.py": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae"
+  },
+  "source_input_path": "audits/phase28-rs0003-ledger-gap/next-hybrid-ledger-inputs.json",
+  "source_input_sha256_lf": "bbefcd88f723593ddad5b57aef85ca26b3fd566367ea83e5cf7420d5a453eb42",
+  "status": "Prospective hybrid-ledger proof/audit; no new general hybrid theorem or reserve extension supplied here."
+}

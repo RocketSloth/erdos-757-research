@@ -1,0 +1,43 @@
+{
+  "acceptance": [
+    "Rebuild H from literal maps and use the stored maximum-nine witness, not original T8. Verify all centers degree3, independence, maximum property and exact removal of27 distinct incident edges.",
+    "Compute every residual component including isolates, edges and original labels. Verify degree<=2, exact minima/optimal covers and applicable positive/nonpositive classification against the pinned definitions; do not assume only old tree+CORE8+singletons remain.",
+    "Independently check tau_R and k=9-(31-tau_R), retain original t9 throughout new credit/short/exact/nonpositive/long/initial terms. Never silently subtract isolates or reuse T8 costs.",
+    "Use supplied full31-cover and independently computed residual minima to find compatible cover/endpoint routes and exact pool certificates where possible. State unresolved obligations precisely; a bad route or finite obstruction is not all-host pool failure.",
+    "Classify realized294 and graph-only42 separately. Preserve arithmetic42 exclusions as fixed-source only, all earlier controls, exact command/source/output hashes and failed attempts. Use a separate implementation and scope the finite result."
+  ],
+  "audit_input_commit": "6e4a6fcbce01ca46a1b6a2f5ad713dc12fb2750d",
+  "evidence_base": "9f231c182fc31ff7a67d2f44ba12d3e8496b6c8c",
+  "expected_to_verify": {
+    "m_H": 60,
+    "m_R": 33,
+    "max_degree_R": 2,
+    "maximum_t": 9,
+    "n_H": 100,
+    "n_R": 91,
+    "status": "Counts for the new residual are prospective; tau_R and its components/charges are not supplied.",
+    "tau_H": 31
+  },
+  "finite_domain": "All336 literal case graphs, one supplied maximum nine-set per case. Separate294 realized cases from42 graph-only fixed-source exclusions; do not assert arbitrary nonrealizability.",
+  "realizations": "For realized cases select chosen_chart (integral if available, otherwise first valid orientation), append five new values to95 old_values; multiply ALL100 values by the stored scale. Verify maps and full arithmetic graph before using realization.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Both assignments, unrestricted certifying pools, universal300tau<=88n+53m and sharp5/9 stay open; worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-core8-exits/PROOF.md": "c4b2a951ada0b71299fd285d6c4146e8e66853b1cddcab2752eb39bac161bd3c",
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "audits/phase28-rs0003-core8-exits/independent.jsonl": "674418106a395efb0b647afd5d99cec3a5d2013ba96d7d1a43b1f3bda84ac5ba",
+    "audits/phase28-rs0003-hybrid/PROOF.md": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+    "scripts/construct_rs0003_core8_exits.py": "4071f6601378c949d0ed84a439e78aaeee98b98801ac489fabb1c6c9ea07b58d",
+    "scripts/verify_rs0003_core8_exits.py": "d39316fcc0d431c7d8e13be7357ee3b9e8515f5e19db44e388c36e89a94d5fb5"
+  },
+  "source": {
+    "arithmetic_choice_field": "chosen_chart",
+    "case_records": "1..336 inclusive",
+    "certificate": "audits/phase28-rs0003-core8-exits/certificates.jsonl",
+    "maximum_witness_field": "max_degree3_set",
+    "setup_record": 0
+  },
+  "source_input_path": "audits/phase28-rs0003-core8-exits/next-maximum-nine-inputs.json",
+  "source_input_sha256_lf": "e7c4d69f4a893a846fa9bbf3ad5283e6bf51b2c8998966bd19d12125f1d3ea0a",
+  "status": "Prospective maximum-T9 residual and ledger audit; not yet supplied"
+}

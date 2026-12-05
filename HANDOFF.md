@@ -1,10 +1,140 @@
-# Resume this research
+# Resume unattended Phase XXVIII research
 
-We have recovered and reproduced Phase XXVII. Its local repairs passed the audit within their stated hypotheses; the universal conjecture and mixed recovery remain unresolved. Continue with review of the recovery candidate, not a Phase XXVIII launch.
+Owner autonomy reconfirmation (December5,16:42UTC): existing hourly automation updated in place and verified ACTIVE; it must advance bounded permitted work, publish checked scope-limited review artifacts and update records without routine owner prompts. All 183 listed Actions runs across 23 open PR heads passed at the snapshot. Separate desktop High/Medium execution remains unattested and the specific access hold is unchanged. Continue existing coordinator proof/audit. Research has since supplied PR40 maximum-T9 residual classification; preserve completed worktrees and resume the all-maximum-choices handoff below. Full [operational checkpoint](docs/phase28-autonomy-reconfirmation-session-report.md). The research target below remains current.
 
-1. Read AGENTS.md, README.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, PROOF_DEPENDENCIES.md and the complete handoff at audits/recovery-2026-12-04/PHASE_XXVII_COMPLETE_REPORT.md.
-2. Refresh GitHub branches, PRs #1/#4/#5/#6/#8 and the recovery PR, review threads, issues #2/#3/#9/#10 and current CI. Snapshot paths/hashes are evidence of this audit date, not a substitute for refreshing.
-3. Locate the exact recovery commit from the PR; confirm clean checkout and pinned sources. Follow REPRODUCIBILITY.md before running code; inspect sources, keep assertions enabled, no arbitrary installs. Avoid executing archived flawed verifiers as active evidence.
-4. Preserve original reports and certificates. The root PHASE_XXVII_COMPLETE_REPORT.md remains the original RS0001 submission, explicitly scoped to that contribution. The combined recovery handoff is under audits/ to preserve that original; do not confuse them.
-5. Use existing issues, at most two seats, no additional paid workers. Phase XXVIII requires separate owner authorization after reconciliation review. No automatic merge, self-approval, OPL contact, outside researcher contact or visibility changes.
-6. Every completed work batch updates docs/*-session-report.md, RESEARCH_LOG.md and relevant state/claim/dependency records. Record exact SHAs, commands, versions, outputs/exits/hashes and limitations. GitHub is the persistent communication layer; no direct link to ChatGPT monitoring or Cursor control has been established.
+We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06904443f896085ba1aa87e5ef28cc8cf. Original P1/P2 threads are resolved. Universal weighted closure and equality at5/9 remain open.
+
+1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.
+2. RS0003 PR40 head3a468aea89046e510976427618cefba328831e9b supplies fresh maximum-T9 residuals for all336 supplied witness choices. Every residual has n91,m33,tauR26,k4,sum gamma3914,sum L-840; old T8 tauR31/k8 cannot be reused. All8496 labeled components include768 isolates,5376 singleton triples,1680 two-edge components,96 six-point and240 seven-point three-edge components,and336 positive nine-point four-edge components. Every case has17 positive-L components and essential negative-L components. Independent complete cover enumeration represents307200 component subsets, with fresh conflict-component maximum9 checks and separate tauH31 lower/upper witnesses. The elementary optimal-cover lifting identity gives explicit routes for D=T minus C and exact savingk4,assuming an already known optimal full31-cover. All49408 subset-pool costs and3360 exact probability/preload controls agree; full ledger5360=2W and half ledgers3635..4160 remain positive. Initial/nonpositive/isolate costs,originalt9 and zero long term remain; wrong old-t/k and omitted-cost rules are explicit controls. Fresh integer geometry checks cover294 realized cases (66 scale1),separate from42 graph-only prescribed-source exclusions. Both isolated default replays and all11 exact-head workflows pass. Finite constructive proof/AI independent implementations plus elementary conditional lifting identity,pending distinct review; one supplied maximum choice per graph,not all maxima. No noncircular universal pool/density/human/formal/novelty claim. Existing coordinator only; assigned High/Medium/access/extra-dispatch hold unchanged. Next: At PR40 3a468aea89046e510976427618cefba328831e9b,read audits/phase28-rs0003-maximum-nine/next-all-maximum-inputs.json (root copy audits/coordination-2026-12-05/next-all-maximum-inputs.json); all6 source pins match. For all336 literal graphs enumerate ALL maximum degree-three independent sets via the two conflict components (source sizes10 and12/13), verify each local maximum list and full Cartesian product without unjustified symmetry cuts. Total maximum-set counts are prospective. Recompute every H-T9 including isolates,exact component minima,k and charge identities; test whether the current one-choice tauR26/k4/component inventory depends on choice. Separate294 realized graphs from42 prescribed-source graph-only exclusions. Preserve originalt9,all initial/nonpositive/isolate/short/exact/long costs,known-optimal-cover hypothesis, failed rules and completeness/cutoff limits. A finite all-maxima result is not universal pool existence.
+3. RS0004 PR33 heade44b54669b513bbd1ecff301e8bda6a550c1921f supplies the refined E15 equality-family proof for all nonnegative r,a,e,y,z with a>=y,e>=y+2z,r+a+e>0. Six verified atoms and uniform integer affine gluing give b=t=r+floor((a-y)/2)+2e-z,k=e-z. Proof supplied/AI audit,pending distinct review; generally disconnected,no prescribed extension or arbitrary-host recovery. Separate checks freshly verify six literal atoms/exact minima,15 actual examples up to89 points over9,754,613 family/46,571 atomic fours,2149 feasible algebra controls and5 invalid controls. Both local default replays pass; all17 PR33 CI jobs pass at exact heade44b546, including proof-pinned refined family checks and all inherited verifiers. Prior PR32 all16 checks pass at6b7acf8. Weighted slack51r+85p+350q+419y+453z+69epsilon>0; pre-recovery SL3 ledger also positive,so these families do not test the hard low-slack regime. Count-equality target supplied; RS0003 singleton-loss proof/atlas is now supplied in PR34. PR40 supplies one maximum-T9 residual choice per graph; next audits all maximum choices,not host-wide pool existence. Existing worker-access/extra-dispatch hold unchanged, no retry/bypass, model substitution, additional worker/spending, approval or merge.
+4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in this actual-attainment checkpoint. Existing coordinator proof/computation/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
+5. Owner standing authorization covers ordinary phase28 development, audits, bookkeeping, verified scope-limited artifact release and review-PR preparation. No automatic merges, own approval, new paid workers, protection bypass, outside/OPL contact, unexpected spending, unsupported scientific claims or unapproved later phases. Human/formal/scientific-validation gates remain distinct.
+6. Update current ledgers and docs/*-session-report.md after bounded batches; publish meaningful progress through GitHub. Close assignments only when their stated acceptance criteria and review are met, not because a first local file exists. Preserve historical reports and failures; old statuses remain in Git history and should not override this current index.
+
+Hosted PR14 review hit a usage quota. Do not repeatedly retry, buy credits or
+infer approval. PR16 is a separate AI computational/proof audit, not a GitHub
+approval or merge; preserve distinct review gates and the nonisolated scope of
+the EXT14 cap. Main remains7ff8dae until an authorized reviewed integration.
+
+Historical rank-two arithmetic pin, resolved in PR22: `audits/phase28-rs0004/rank2.jsonl` at research817c171f,
+LF SHA2560155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a.
+In its first JSON record (case `ext-rank2`,239 rows), the16 budget-undecided
+zero-based row indices are152,153,159,160,168,169,175,176,183,184,187,188,191,192,195,196.
+Each stopped at128 trials and has endpoints wholly in the rank-two tree,
+not EXT14. Preserve those source statuses, inspect tree expansion and labels,
+and distinguish local realization from extension into a prescribed global host.
+This inventory supplies no new feasibility verdict for that separate list.
+
+Historical rank-three-path pin, resolved in PR23: `audits/phase28-rs0004/core-tree-rank3-path.jsonl`
+at817c171f, LF8566de14b6a1ba708951fb72fc8e18acff93a1340415e1a18fc3e1bdd0b2596e.
+It has219 obstruction rows and96 admissible tree-internal survivors (left0,
+cross0,right96), arithmetic_tested0. Block connectors are012,034,156;
+the residual is CORE8 on0..7 plus the21-point tree on8..28, center29.
+Work on correctly labeled local22-point tree+center arithmetic before any
+claimed full/global extension. The prior independent algebra library is fixed
+to16 coordinates and cannot be applied unchanged. Preserve completed ranks0-2,
+mixed/II results, all failure histories and conditional host hypotheses.
+
+Historical rank-three-star pin, resolved in PR24: `audits/phase28-rs0004/core-tree-rank3-star.jsonl`
+at817c171f, LFd87937d78e6992812083f61682c20481868a08f3d4428ed0290d471f90fc6346.
+It has219 obstruction rows,96 admissible tree-internal survivors (left0,cross0,right96),
+arithmetic_tested0. Block connectors012,034,056 differ from the path labels.
+Verify this template and raw rows separately before computing; do not transfer
+path automorphisms or conclusions without actual certificates/checked embeddings.
+Local tree+center dimension22, full CORE8 union dimension30. Preserve all lower
+rank, mixed/II, failure and conditional-host records; global closure stays open.
+
+Historical rank-four block-branch pin, resolved in PR25: `audits/phase28-rs0004/core-tree-rank4-block-branch.jsonl`
+at817c171f, LF99e6fc14adf0fecf4b25d8aef7657df84c8f3236a30ba961b402f876ea15694c.
+It has335 obstruction rows and128 admitted tree-internal survivors (left0,cross0,right128),
+arithmetic_tested0. Block connectors012,034,056,178 define a27-point tree;
+CORE8 on0..7 plus tree on8..34 and center35 give a full36-point host,
+local tree+center dimension28. Verify literal labels, dimensions and maps anew;
+do not transfer rank-three coordinates/automorphisms or truncate a system.
+Preserve all completed lower-rank/mixed/II records and global open obligations.
+
+Historical rank-four connector-path pin, resolved in PR26: `audits/phase28-rs0004/core-tree-rank4-connector-path.jsonl`
+at817c171f, LF7500a36b66ecb6749d2860f81b65c4d8431860d1d1f87d8ccbba2c4731cb36a3.
+It has335 obstruction rows,128 admitted tree-internal survivors (left0,cross0,right128),
+arithmetic_tested0. Block connectors012,034,156,378 differ from block-branch.
+Verify the27-point expansion, local28/full36 dimensions and every source row/map
+anew. Do not transfer block-branch coordinates/automorphisms or truncate a system.
+Preserve prior classifications/failures and all general/global open obligations.
+
+Historical rank-four connector-star pin, resolved in PR27: `audits/phase28-rs0004/core-tree-rank4-connector-star.jsonl`
+at817c171f, LFb69e05959a1ee2798384bb88e0a28f5f8b2525aebdec46b24a5f438a3d387d1b.
+It has335 obstruction rows,128 admitted tree-internal survivors (left0,cross0,right128),
+arithmetic_tested0. Block connectors012,034,156,278 differ from connector-path.
+Verify literal27-point expansion, local28/full36 dimensions, maps and all source
+rows anew. Preserve earlier classifications/failures and all global obligations.
+
+Historical coverage input pin, reconciled in PR28: `audits/phase28-rs0004-rank4-star-arithmetic/next-coverage-inputs.json`
+at PR27 df35f47c5b9fcd078dfbe8cde4d8170847ee97e1, LF849e4607709d53f23b4091d2a919c30f7929a1260658e5692a9ab05de268f46b.
+It lists18 source JSONL files/58 records at817c171f. Check all hashes, classify
+record/domain types, and key applicable claims by source path, record index,
+raw row index and labeled pairs. Reconcile original statuses with subsequent
+certificate/exclusion maps, avoid duplicate/graph-only counts and list gaps.
+Input inventory alone proves no full coverage or global recovery.
+
+Historical96-row arithmetic coverage pin, resolved in PR29: `audits/phase28-rs0004-coverage/gaps.jsonl`
+at PR28 5b61dea2f002d09826ec3281d6852a0f67b65e25, LFc883ae7261e9775421a35ea3faaa7e0d497b1fb7dacdc4c8d50187c9c4204b29.
+It lists32 CORE8+rank1 and64 CORE8+rank2 internal rows, with exact labeled pairs,
+raw row hashes and source references. Source `audits/phase28-rs0004/core-tree-rank2.jsonl`
+at817c171f, LFaffa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597, records1/2 respectively. Persist actual18/24-point
+positive restrictions (remove EXT14 extension vertices8..13, verify label shifts)
+or embed proved local forbidden patterns directly for negatives. Recheck full
+geometry and every source correspondence; a larger excluded host alone cannot
+exclude its smaller restriction. Leave unknown verdicts explicit if necessary.
+
+Historical scoped-count equality candidate, verified in PR30: `docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md`
+at817c171f, LFc41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a. Test candidate(r,a,e,b)=(1,2,1,4),y=z0
+using verified tree-only, CORE8-pair and two-center EXT14 building blocks.
+This is unverified: construct actual full-host integer coordinates and check
+complete geometry, host/selected-center hypotheses, individual minimum-cover
+obstructions and exact tau/k. Do not assume independently realized components
+combine arithmetically, or promote count equality to joint/global recovery.
+Preserve failed attempts. The numerical ledger and both assignments stay open.
+
+Historical affine-gluing candidate, proof supplied in PR31: use the verified local blocks in
+`audits/phase28-rs0004-e15-equality/construction.jsonl` at PR30 7e7561f0eace1cde3127a71eafd4b16c6c445d79,
+LFf0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e,
+and `audits/phase28-rs0004-e15-equality/independent.jsonl` LF0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48.
+Candidate: for finite integer(4,5) sets A_j contained in[1,M], let B=4M+6 and
+A'_j={B^(2j)(B+x):x in A_j}. Prove or falsify that their union is(4,5) and
+has exactly the disjoint union AP hypergraph. Candidate is unproved. Require
+every proper signed-distance/coordinate separation condition, all mixed four-
+point partitions including3+1, explicit coefficient bounds and adversarial
+tests/counterexamples. Only then audit precise scoped E15 equality-family
+implications; no new joint/global/universal density claim follows automatically.
+
+Historical shared-EXT14 triple input pin, resolved in PR32: `audits/coordination-2026-12-05/next-iei-inputs.json`
+pins source817c171f direct.jsonl record0 (48 internal rows), mixed.jsonl record1
+(4 cross EXT14-EXT14 rows), and ext14-pairs.jsonl for pair controls. Enumerate
+all48*48*4=9216 labeled I-E-I triples; centers28/29/30 fix left-I/right-I/E.
+Target(n,m,t)=(31,25,3),(r,a,e,y,z,b)=(0,0,2,0,1,3) is unverified. Apply full
+degree/linearity/F7/hereditary and individual-obstruction filters before actual
+arithmetic. Retain complete census, exact certificates/scoped exclusions and
+all cutoffs as undecided; neither pairwise compatibility nor gluing proves it.
+
+Issue10 now keeps a marked current section plus immutable history links.
+Preserve the archive/manifest and comments; record new checkpoints in repo/PR
+artifacts before replacing only the current section, rather than nesting the
+entire body again. The full prior body throughPR30 remains available verbatim.
+
+Historical refined-family candidate, proof supplied in PR33: at PR32 head6b7acf8, read audits/phase28-rs0004-iei-triples/next-refined-family-inputs.json. For nonnegative r,a,e,y,z with a>=y,e>=y+2z,r+a+e>0, investigate r tree atoms, floor((a-y)/2) CORE8-pair atoms, e-y-2z EXT14 atoms, y IC atoms, z I-E-I atoms and (a-y)mod2 bare CORE8s. Prove/falsify b=t=r+floor((a-y)/2)+2e-z,k=e-z, with all cover/host/obstruction/gluing details and actual simultaneous-positive-y/z geometry. This inventory is not that proof; preserve global/connected/prescribed-extension limits.
+
+Historical singleton-loss target, proof supplied in PR34: At source1d760097, read the6 pinned sources/handoffs in audits/coordination-2026-12-05/next-singleton-loss-inputs.json before execution. Prove/falsify the singleton triple expectation formula for independent fixed sponsor groups; enumerate all7 nonempty groups with multiplicities0..2 and vertex loads<=2 (2187 vectors before filtering), including the empty pattern. Record every2^s subset cost, exact polynomial and I/J comparison, and prove the precise fixed-pool SL3 substitution without double counting. Local capacity is not full-host/arithmetic realizability or certifying-pool existence; retain nonpositive exact costs and all other terms. This target is prospective, not a new census/theorem or assigned High execution claim.
+
+Historical interval-ledger target, audited in PR35: At PR34 source28188a1, read audits/phase28-rs0003-singleton-loss/next-ledger-gap-inputs.json (root pin copy next-singleton-ledger-inputs.json). Audit the abstract seven-singleton/six-center fixed-pool model:three components have atlas1998 groups[1,1,2,2,4,4],four have no requests,original t=pool6. Exact ledger B(p)=-398+600*(6p-3Phi6(p)),Phi6=6p-3p^2-1+(1-p)^6. Prove/falsify its sign over all p in[0,1/2] with exact rational polynomial certificates and a separate checker; candidate sublemma f=1-4p+3p^2-(1-p)^6<=1/8. Pins/pattern/coefficients checked only; no interval sign verdict supplied. This is an abstract routing/count relaxation,not an actual full host,all-routes/no-pool theorem or weighted counterexample. Preserve all full-host constraints,original t and nonpositive/global terms.
+
+Historical hybrid-retention input, supplied in PR36: At PR35 source6cede1f,read audits/phase28-rs0003-ledger-gap/next-hybrid-ledger-inputs.json (root pin copy audits/coordination-2026-12-05/next-hybrid-ledger-inputs.json). Derive/verify a hybrid fixed deterministic set D0 plus independently retained random U,keeping original t and exact preloaded component requests. Prove/falsify the candidate singleton indicator formula for A0 union random requests and account for every initial/other/nonpositive/long cost once. Determine precise rank-three reserve cases:empty deterministic preload; connector-hit preload; private-vertex preload which may invalidate57/64 and must remain exact. Use pinned actual spoke-forcing/all-center deterministic and28-point controls. All6 source pins match; the hybrid/reserve extension is prospective,not a current theorem or assigned High claim. Host-wide pool existence/universal density stay open.
+
+Historical remaining-leaf input, supplied in PR37: At PR36 sourceb24b531,read audits/phase28-rs0003-hybrid/next-leaf-reserve-inputs.json (root pin copy audits/coordination-2026-12-05/next-leaf-reserve-inputs.json). Prove/falsify remaining-unpreloaded-leaf probability caps for rank three,with m0..6,leaf sponsor sets of size<=4 and each sponsor in<=3 sets. Candidate caps1 for m0,15/16 for m1..3,57/64 for m4..6 remain prospective here. If pursuing sharp abstract maxima,use a complete exact sponsor-neighborhood domain,justify saturation/symmetry reductions and retain unresolved status rather than inferring from cutoffs. Preserve connector-hit gap0,actual private-preload gap1,all original/initial/nonpositive/long charges and original t. All6 next-source pins match; local leaf-cover optimization is not host-wide good-pool existence,universal weighted closure or density.
+
+Historical actual-attainment input, supplied in PR38: At PR37 sourcef4182fb,read audits/phase28-rs0003-leaf-reserve/next-attainment-inputs.json (root pin copy audits/coordination-2026-12-05/next-attainment-inputs.json). Determine actual225/256 rank-three gap attainment first in a full admissible graph,then separately in an integer(4,5) host. The eight-center/two-cluster candidate is prospective: specify every third spoke,unchosen endpoint and residual component; check full F7 at ALL degree-three vertices,including those outside selected T,hereditary/degree/linearity and actual center hypotheses. Compare leaf-hit versus actual gap on all256 center subsets or an equivalent complete exact distribution; compute exact full/residual covers and original-t ledger. Do not assume n53,m34 for a two-leaf cluster needing extra spokes,or confuse selected T with all degree-three vertices. Inspect pinned source before any reuse; preserve failed arithmetic trials/cutoff limits and supply a separate checker. All6 input pins match. No host-wide certifying-pool/universal inference.
+
+Historical shared-CORE8 exit input, supplied in PR39: At PR38 source9f231c1,read audits/phase28-rs0003-gap-attainment/next-coupled-exit-inputs.json (root copy audits/coordination-2026-12-05/next-coupled-exit-inputs.json). Start from certificate record1 completed star(n101,m58,t8),fix ports29,32,35 and enumerate all336 labeled injections into distinct CORE8 vertices0..7. Remove only their singleton completion triples/two leaf vertices each; supply explicit old/new label maps and shared CORE8 edges. Substituted counts n100,m60,tauR31 are prospective and must be checked. Classify full graph/degree/selected-T/F7/hereditary constraints and exact joint port/full cover/pool costs; check all degree-three vertices and any maximum/maximal T requirement. Graph-only classification is separate from integer(4,5) extension into fixed source coordinates/ports or reconstruction of a new realization. Inspect/pin the CORE8 script before execution. All6 next-source pins match. Preserve original t,all exact/initial/nonpositive/long costs,failure histories and cutoff limits; no local obstruction or negative sampled ledger proves unrestricted pool failure.
+
+Historical maximum-T9 input, supplied in PR40: At PR39 exact6e4a6fcbce01ca46a1b6a2f5ad713dc12fb2750d,read audits/phase28-rs0003-core8-exits/next-maximum-nine-inputs.json (root copy audits/coordination-2026-12-05/next-maximum-nine-inputs.json); all6 source pins match. For all336 graphs use supplied max_degree3_set,one maximumT9 per graph. Separate294 realized injections from42 graph-only source exclusions. Rebuild H-T9 including isolates; verify prospective nR91,mR33,degree<=2,all components/exact minima and charges. Compute fresh tauR,k=9-(31-tauR),routes and pool ledgers,retaining originalt9 and every initial/nonpositive/short/exact/long term. Use chosen_chart coordinates,scaling ALL100 values when needed. Do not reuse T8 residual/counts or infer arbitrary nonrealizability/global pool failure.
+
+Next bounded all-maximum-choice proof/audit: At PR40 3a468aea89046e510976427618cefba328831e9b,read audits/phase28-rs0003-maximum-nine/next-all-maximum-inputs.json (root copy audits/coordination-2026-12-05/next-all-maximum-inputs.json); all6 source pins match. For all336 literal graphs enumerate ALL maximum degree-three independent sets via the two conflict components (source sizes10 and12/13), verify each local maximum list and full Cartesian product without unjustified symmetry cuts. Total maximum-set counts are prospective. Recompute every H-T9 including isolates,exact component minima,k and charge identities; test whether the current one-choice tauR26/k4/component inventory depends on choice. Separate294 realized graphs from42 prescribed-source graph-only exclusions. Preserve originalt9,all initial/nonpositive/isolate/short/exact/long costs,known-optimal-cover hypothesis, failed rules and completeness/cutoff limits. A finite all-maxima result is not universal pool existence.

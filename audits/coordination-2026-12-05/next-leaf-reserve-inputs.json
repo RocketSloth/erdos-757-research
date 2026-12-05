@@ -1,0 +1,37 @@
+{
+  "acceptance": [
+    "Prove or falsify the proposed coarse remaining-leaf probability caps; retain the m0 actual-host pi1 control and connector-hit pi0 case.",
+    "If optimizing sharp abstract caps, provide a complete exact certificate or explicitly retain unresolved status; no finite cutoff implies optimality/nonexistence.",
+    "Keep H1 full initial short/exact and long charges, original t and all nonpositive costs. State every probability/conditioning hypothesis.",
+    "Use a separate exact implementation and pinned code/output/proof evidence; explain why a local leaf-cover relaxation is not host-wide certifying-pool existence."
+  ],
+  "audit_input_commit": "b24b5311a6bcc1bbf12fec8339e8f18caf47826e",
+  "candidate_bounds_to_prove_or_falsify": {
+    "m0": "1",
+    "m1_to_3": "15/16",
+    "m4_to_6": "57/64"
+  },
+  "evidence_base": "6cede1f31a7c81c63b5a7c7cff5b58382ec8db17",
+  "finite_model": "For each m, represent sponsors by nonempty subsets of the m leaf labels of size at most3. Multiplicities are0..4, each leaf load at most4, and total sponsors at most4m. All leaf-hit probability at half retention is a safe upper bound for the gap. Full host/F7/AP realizability and zero-connector-hit conditions are separate, not certified by this relaxation.",
+  "reason": "The hybrid ledger is now supplied, but a private deterministic preload can make the actual rank-three gap identically1. Quantify the remaining unhit leaf constraints rather than reusing the old empty-preload cap.",
+  "required_controls": [
+    "Pinned246-point full integer host and1024 preload outcomes, including all-center true ledger9746 versus incorrect initial-gap-dropped10346.",
+    "Complete461-pattern singleton preload atlas and21266 tree hit states; no drift in label maps or definitions.",
+    "Original28-point t1,k0 arithmetic regression and previous failures remain."
+  ],
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "saturation_obligation": "Justify any reduction to leaf loads exactly4 by adding singleton-neighborhood sponsors; justify all symmetry cuts and exact domain completeness before using them.",
+  "scientific_scope": "Both assignments, full-host pool selection, universal300tau<=88n+53m and sharp5/9 remain open.",
+  "setup": "Fix D0 and routes before independent retention. If a connector is preloaded the gap is0. Otherwise let m=0..6 be the number of rank-three leaf blocks not hit by A0. Each has at most four random candidate sponsors of its two private vertices; each sponsor belongs to at most three leaf sets.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-hybrid/PROOF.md": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+    "audits/phase28-rs0003-hybrid/certificates.jsonl": "3247a963aa6024362fabb90082fa670ea7786953f093d299c81d2b986e5bcdc8",
+    "audits/phase28-rs0003-hybrid/independent.jsonl": "9de7ee223e41721910d2d354ccb4a02f76d4ca9bf631609988c3c0ef71ab5cd3",
+    "audits/phase28-rs0003-singleton-loss/PROOF.md": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f",
+    "scripts/verify_rs0003_short_loss.py": "c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268",
+    "scripts/verify_rs0003_spoke_forcing.py": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae"
+  },
+  "source_input_path": "audits/phase28-rs0003-hybrid/next-leaf-reserve-inputs.json",
+  "source_input_sha256_lf": "5c1ac9466b65a09545928eacdbd90f19ea430c0e9ea3bfd1c8c630c571f0ce4c",
+  "status": "Prospective remaining-leaf reserve proof/optimization; no sharp cap or global pool theorem supplied here"
+}
