@@ -4,8 +4,8 @@ We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06
 
 1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.
 2. RS0003 later source1d760097 is independently audited in PR19 (2bcbeb0), with all3 source replays and separate cost/state/geometry/retention checks passing. The dedicated new CI job runs the actual changed verifiers; inherited baseline CI alone did not cover them. Next assigned High research is a low-slack routed pool with adequate |U0|-I and small J, or sharper exact higher-order losses. Preserve nonpositive costs, the28-point regression and the distinction between a sufficient fixed-pool criterion and universal existence.
-3. RS0004 research817c171f and all prior evidence stay preserved. PR29 head1e156c832863b6d6650f651a847932433281f9d7 classifies all96 CORE8+rank1/2 gaps:72 actual integer restrictions and24 checked local exclusions. Separate geometry583,488 fours and complete282/4149 pattern proofs pass; actual18/24 dimensions, labels/maps/hypotheses and graph tauR6/H7 or8/H9,k0 are checked. Updated ledger links1224 admitted row instances:1024 integer,200 excluded, zero unmapped in27 stored canonical tables. Three local replays pass; all13 PR29 CI jobs pass at exact head1e156c8, including the new restriction/local-proof/coverage pipeline and all inherited checks. This does not complete the broader assignment or global/universal theorem. Next finite E15 scoped-count equality candidate(r,a,e,b)=(1,2,1,4),y=z0 is unverified: construct actual full coordinates and check geometry, selected-center/host hypotheses, individual minimum-cover obstructions and tau/k. Do not assume independently realized components combine automatically.
-4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the fourteenth checkpoint. Existing coordinator computation/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
+3. RS0004 research817c171f and prior table coverage remain preserved. PR30 head7e7561f0eace1cde3127a71eafd4b16c6c445d79 supplies an actual43-point/34-edge disconnected arithmetic equality witness for E15: four individually obstructed selected centers,(r,a,e,b)=(1,2,1,4),y=z0,count bound4. Separate complete geometry/hypothesis/cover checks give tauR14,tauH17,k1,weighted slack486. Full integer coordinates, residual minimum-cover families, individual hit masks and all16 shared-cost profiles/6561 endpoint routes are retained. Two local replays pass; final-head CI pending at this entry. This is one parameter point, not general sharpness, a joint/global theorem or assignment completion. Next unproved affine disjoint-union candidate is pinned below; prove every mixed signed-distance/coordinate condition and the3+1 four-point split before any family claim.
+4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the fifteenth checkpoint. Existing coordinator computation/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
 5. Owner standing authorization covers ordinary phase28 development, audits, bookkeeping, verified scope-limited artifact release and review-PR preparation. No automatic merges, own approval, new paid workers, protection bypass, outside/OPL contact, unexpected spending, unsupported scientific claims or unapproved later phases. Human/formal/scientific-validation gates remain distinct.
 6. Update current ledgers and docs/*-session-report.md after bounded batches; publish meaningful progress through GitHub. Close assignments only when their stated acceptance criteria and review are met, not because a first local file exists. Preserve historical reports and failures; old statuses remain in Git history and should not override this current index.
 
@@ -84,7 +84,7 @@ or embed proved local forbidden patterns directly for negatives. Recheck full
 geometry and every source correspondence; a larger excluded host alone cannot
 exclude its smaller restriction. Leave unknown verdicts explicit if necessary.
 
-Next bounded scoped-count audit pin: `docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md`
+Historical scoped-count equality candidate, verified in PR30: `docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md`
 at817c171f, LFc41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a. Test candidate(r,a,e,b)=(1,2,1,4),y=z0
 using verified tree-only, CORE8-pair and two-center EXT14 building blocks.
 This is unverified: construct actual full-host integer coordinates and check
@@ -92,3 +92,15 @@ complete geometry, host/selected-center hypotheses, individual minimum-cover
 obstructions and exact tau/k. Do not assume independently realized components
 combine arithmetically, or promote count equality to joint/global recovery.
 Preserve failed attempts. The numerical ledger and both assignments stay open.
+
+Next bounded affine-gluing proof audit: use the verified local blocks in
+`audits/phase28-rs0004-e15-equality/construction.jsonl` at PR30 7e7561f0eace1cde3127a71eafd4b16c6c445d79,
+LFf0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e,
+and `audits/phase28-rs0004-e15-equality/independent.jsonl` LF0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48.
+Candidate: for finite integer(4,5) sets A_j contained in[1,M], let B=4M+6 and
+A'_j={B^(2j)(B+x):x in A_j}. Prove or falsify that their union is(4,5) and
+has exactly the disjoint union AP hypergraph. Candidate is unproved. Require
+every proper signed-distance/coordinate separation condition, all mixed four-
+point partitions including3+1, explicit coefficient bounds and adversarial
+tests/counterexamples. Only then audit precise scoped E15 equality-family
+implications; no new joint/global/universal density claim follows automatically.

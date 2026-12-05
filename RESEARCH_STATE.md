@@ -9,7 +9,7 @@ PR12 merged as main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, with tree identical
 ## Current bounded work
 
 - RS0003/#9: later source1d760097 is now independently proof/computationally audited in PR19 (2bcbeb0), preserving initial PR14 audit separately. All3 changed verifiers reproduce exact published hashes; independent code checks16,682 forced subsets,20,545 Hall states,519,840 marginals, three integer hosts and fixed-route probabilities. FC/SF/SL arguments check out in their exact scope, including57/64 and173/8. A sufficiently good routed pool for every low-slack host remains unproved; no joint/global recovery or universal density result. No new High execution/model is inferred from a footer; the prior specific worker-status approval remains pending.
-- RS0004/#10: research817c171f and earlier artifacts remain unchanged. PR29 at1e156c832863b6d6650f651a847932433281f9d7 closes all96 PR28 arithmetic coverage gaps:72 actual18/24-point integer restrictions and24 direct local forbidden-pattern exclusions. Separate checks verify583,488 four-point subsets, all source/parent maps/host hypotheses and graph tauR6/H7 or tauR8/H9,k0. Complete282+4149 exact midpoint proofs are rerun with correctly scoped10/16-point kernels. Updated stored-domain coverage links all1224 admitted row instances in27 canonical tables:1024 integer,200 excluded, zero unmapped;3264 filtered/4488 total. This is finite declared-table coverage, not arbitrary-rank/assignment/global/universal completion. Three local replays pass; all13 PR29 CI jobs pass at exact head1e156c8, including the new restriction/local-proof/coverage pipeline and all inherited checks. Next audit an actual E15 count-equality candidate(r,a,e,b)=(1,2,1,4),y=z0, with all geometry/hypotheses/individual-cover and tau/k checks; candidate unverified. Existing coordinator audit only; access/dispatch hold unchanged, no retry/bypass, additional worker/model claim or spending.
+- RS0004/#10: research817c171f and stored finite coverage1024 integer/200 excluded among1224 admitted row instances remain unchanged. PR30 at7e7561f0eace1cde3127a71eafd4b16c6c445d79 verifies the scoped E15 equality candidate: an actual disconnected43-point integer(4,5) host with34 AP edges,T-size4,(r,a,e,b)=(1,2,1,4),y=z0 achieves count bound4. Separate geometry123,410 fours,278,256 F7 tests,903 hereditary Hall checks and all selected-center hypotheses pass. Complete component minimum-cover enumeration and16 omitted-center profiles/6561 routes give tauR14,tauH17,k1; weighted slack486>0. This is one equality point, not general sharpness/joint/global/universal recovery. Two local replays pass; final-head CI pending at this entry. Next prove/falsify affine gluing candidate B=4M+6,A_j transformed to B^(2j)(B+A_j), preserving(4,5) and exact disjoint AP hypergraphs; unproved. Existing coordinator audit only; access/dispatch hold unchanged, no retry/bypass, additional model/worker claim or spending.
 - PR14 hosted Codex review reported a usage quota limit. No approval is inferred; no repeated request, credit purchase or protection change was used. Separate exact local audits and ordinary review submissions continue.
 - The two issues were found closed despite unfinished objectives and were reopened. Current title/state must reflect actual active/submitted/queued/audited status, with history preserved.
 
@@ -44,7 +44,7 @@ or embed proved local forbidden patterns directly for negatives. Recheck full
 geometry and every source correspondence; a larger excluded host alone cannot
 exclude its smaller restriction. Leave unknown verdicts explicit if necessary.
 
-Next bounded scoped-count audit pin: `docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md`
+Historical scoped-count equality candidate, verified in PR30: `docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md`
 at817c171f, LFc41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a. Test candidate(r,a,e,b)=(1,2,1,4),y=z0
 using verified tree-only, CORE8-pair and two-center EXT14 building blocks.
 This is unverified: construct actual full-host integer coordinates and check
@@ -52,3 +52,15 @@ complete geometry, host/selected-center hypotheses, individual minimum-cover
 obstructions and exact tau/k. Do not assume independently realized components
 combine arithmetically, or promote count equality to joint/global recovery.
 Preserve failed attempts. The numerical ledger and both assignments stay open.
+
+Next bounded affine-gluing proof audit: use the verified local blocks in
+`audits/phase28-rs0004-e15-equality/construction.jsonl` at PR30 7e7561f0eace1cde3127a71eafd4b16c6c445d79,
+LFf0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e,
+and `audits/phase28-rs0004-e15-equality/independent.jsonl` LF0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48.
+Candidate: for finite integer(4,5) sets A_j contained in[1,M], let B=4M+6 and
+A'_j={B^(2j)(B+x):x in A_j}. Prove or falsify that their union is(4,5) and
+has exactly the disjoint union AP hypergraph. Candidate is unproved. Require
+every proper signed-distance/coordinate separation condition, all mixed four-
+point partitions including3+1, explicit coefficient bounds and adversarial
+tests/counterexamples. Only then audit precise scoped E15 equality-family
+implications; no new joint/global/universal density claim follows automatically.
