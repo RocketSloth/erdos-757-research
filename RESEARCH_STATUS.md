@@ -95,3 +95,7 @@ All4 PR18 jobs completed successfully. PR19 independently audits later RS0003 so
 ## Fifth hourly checkpoint
 
 No new research source/main commits or issue comments were found at refresh. The existing coordinator advanced exact validation of the submitted32 IC/IE pair candidates, published in PR20: all jointly integer-realizable, all exact k=1, with separate geometry/cover checks. All4 PR20 CI jobs pass at the exact audit head. This does not resume or attest an assigned desktop model; the prior specific worker-status approval remains pending and was not retried or re-notified. Next finite target is80 II survivors, with16 older internal rows kept undecided. Global recovery and the universal weighted inequality remain open.
+
+## Sixth hourly checkpoint
+
+Refreshed main/PRs/issues/comments/findings: no new research source or main commits, no inline findings, prior checks green. PR21 adds bounded arithmetic validation of all80 II graphs at817c171f:72 integer certificates,8 undecided at512 trials each,4540 trials total. Separate actual geometry checks and exact cover computations pass; all80 graphs have k1, without certifying arithmetic for8 unknown rows. CI pending at this entry. Next:8 unresolved II rows, keeping the older16 separate. The existing access request remains unanswered and was not retried or re-notified; additional desktop dispatch remains held while coordinator repository work continues.

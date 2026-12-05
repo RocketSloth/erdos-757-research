@@ -56,3 +56,7 @@ Source1d760097 FC1-FC4/SF1-SF4/SL1-SL4 is AI-audited in PR19: exact forced-cost 
 ## Finite joint arithmetic and recovery — PR20
 
 At submitted RS0004 source817c171f, all16 IC and16 IE combinatorial survivors now have joint integer-coordinate realizations. Independent full geometry/host checks and exact cover computations give forced extras(0,1,1,1) by kept-out center mask and recovery k=1 for each host; IC has(n,m,tauH)=(24,19,9), IE=(30,22,11). This is a finite candidate-list result, not a general packing/closure theorem.80 II pair survivors and the separate16 older undecided internal rows are untested/unresolved here. No universal ledger, human review or formal certification change.
+
+## Finite internal-pair arithmetic limits — PR21
+
+At source817c171f, the80 II combinatorial survivor graphs all have independently computed tauR5,tauH6,k1 and forced-extra profiles(0,1,1,1). Within512 full-host midpoint trials each,72 now have exact joint integer-coordinate certificates and8 remain undecided; zero impossible results. The8 unknown graphs are not certified arithmetic hosts. This is a finite list result, separate from PR20 mixed pairs and the older16 undecided individual/internal rows. No global packing/weighted closure, universal numerical bound, human review or formal certification follows.

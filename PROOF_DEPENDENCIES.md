@@ -126,3 +126,7 @@ PR19 audits later1d760097. Degree-two edge-dual matching supplies FC1; Hall defi
 ## Joint two-center finite validation — PR20
 
 PR20 verifies actual integer certificates for all32 IC/IE candidates at817c171f, rather than inferring joint arithmetic from individual stars. Superset minima over all residual covers, including larger covers, and all endpoint routes give c(K) for each kept-out center subset K; tauH=tauR+minK(2-|K|+c(K)). A separate branch-on-edge hitting-set solver agrees for every host. All profiles are(0,1,1,1), so k=1. Extending this to arbitrary interacting hosts requires a general joint allocation argument; individual count bounds remain insufficient.
+
+## Internal-pair exact cover table and arithmetic gap — PR21
+
+The pinned independent PR20 audit library, not the submitted rational solver, supplies all-cover superset minima and a separate direct host hitting-set oracle for all80 II graphs. Every profile(0,1,1,1) gives tauH=5+minK(2-|K|+c(K))=6. This graph identity is independently verified whether or not arithmetic realization is known.72 actual integer certificates pass full AP/difference checks;8 remain undecided at512. Extending finite shared-cost behavior to arbitrary simultaneous centers or completing their arithmetic/nonexistence proof remains separate work.
