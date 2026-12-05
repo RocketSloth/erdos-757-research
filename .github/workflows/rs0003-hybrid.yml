@@ -1,0 +1,25 @@
+name: RS0003 hybrid preload and reserve checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hybrid:
+    name: exact-preloads-and-actual-host-reserve
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and new executable sources
+        run: |
+          echo "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a  audits/phase28-rs0003-hybrid/PROOF.md" | sha256sum -c -
+          echo "f919eeaae6769a947d7a10b031995022cab7c1eb2c879c4a24eb37c7f2be2583  scripts/construct_rs0003_hybrid.py" | sha256sum -c -
+          echo "ce079edf194728bbffd6e2b581932c7f82b0c6b72a62daa8987a4b70308e4217  scripts/verify_rs0003_hybrid.py" | sha256sum -c -
+          echo "3e5de245d4f676a8af4f6e0bb25ebe291586074796ba4dfac830a0f5d978afa3  scripts/rs0003_hybrid_io.py" | sha256sum -c -
+      - name: Reproduce full preload atlas and pinned host certificate
+        run: python3 -I -B scripts/construct_rs0003_hybrid.py
+      - name: Independently verify covers, states and full-host controls
+        run: python3 -I -B scripts/verify_rs0003_hybrid.py
