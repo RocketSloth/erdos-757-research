@@ -1,0 +1,24 @@
+name: RS0004 rank4 block arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  block-arithmetic:
+    name: rank4-block-certificates-and-obstruction-embeddings
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "38916ce18e8b646f358093d03f511e3cea998017d024cf2998877d7d224307d0  scripts/rs0004_rank4_block_data.py" | sha256sum -c -
+          echo "98d912fed6dc4b180f27fda65879b41db454f7c32fa9dda22a163cf2a2795b99  scripts/replay_rs0004_rank4_block_arithmetic.py" | sha256sum -c -
+          echo "0b072f40a2222e40ccbd8d92d9726feeb93c154a3827f1956b0af7fc549b2748  scripts/independent_rs0004_rank4_block_arithmetic.py" | sha256sum -c -
+      - name: Replay correctly dimensioned local/full certificates
+        run: python3 -I -B scripts/replay_rs0004_rank4_block_arithmetic.py
+      - name: Independently check all128 rows, graph minima and forbidden maps
+        run: python3 -I -B scripts/independent_rs0004_rank4_block_arithmetic.py
