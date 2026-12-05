@@ -130,3 +130,7 @@ PR20 verifies actual integer certificates for all32 IC/IE candidates at817c171f,
 ## Internal-pair exact cover table and arithmetic gap — PR21
 
 The pinned independent PR20 audit library, not the submitted rational solver, supplies all-cover superset minima and a separate direct host hitting-set oracle for all80 II graphs. Every profile(0,1,1,1) gives tauH=5+minK(2-|K|+c(K))=6. This graph identity is independently verified whether or not arithmetic realization is known.72 actual integer certificates pass full AP/difference checks;8 remain undecided at512. Extending finite shared-cost behavior to arbitrary simultaneous centers or completing their arithmetic/nonexistence proof remains separate work.
+
+## Independent arithmetic exclusion of the exceptional II orbit
+
+Distinct pair sums of distinct-index pairs are necessary for a(4,5) set: a disjoint-pair equality gives at most4 positive differences on those4 points; a shared index gives point collision. Hence different AP edges cannot share a midpoint. The new verifier enumerates all3232 injective midpoint assignments on the full representative45 host. Descending-column primitive-integer elimination and rational back-substitution give a checked complete kernel basis for every rank14 system; equal coordinate or pair-sum coefficient vectors force equality in every real solution. All assignments fail. Explicit full-edge permutations map all8 exceptions to45. This justification does not rely on the submitted solver/component filter or budget cutoff. General simultaneous allocation remains open.

@@ -99,3 +99,7 @@ No new research source/main commits or issue comments were found at refresh. The
 ## Sixth hourly checkpoint
 
 Refreshed main/PRs/issues/comments/findings: no new research source or main commits, no inline findings, prior checks green. PR21 adds bounded arithmetic validation of all80 II graphs at817c171f:72 integer certificates,8 undecided at512 trials each,4540 trials total. Separate actual geometry checks and exact cover computations pass; all80 graphs have k1, without certifying arithmetic for8 unknown rows. CI pending at this entry. Next:8 unresolved II rows, keeping the older16 separate. The existing access request remains unanswered and was not retried or re-notified; additional desktop dispatch remains held while coordinator repository work continues.
+
+## Sixth checkpoint completion of the exceptional orbit
+
+Advanced beyond the initial72-positive/8-unknown pass, preserving it in full. The8 exceptional rows form one verified edge-isomorphism orbit. A distinct exact algebra implementation checks all3232 injective full-host midpoint assignments and proves a forced coordinate or pair-sum collision in every case. Final PR21 therefore classifies this80-row list as72 realizable and8 excluded from(4,5) integer realization, with full evidence and controls. Local checks pass; final-head CI pending at this entry. The older16 undecided rows remain a separate next target; global closure and scientific review gates remain open.

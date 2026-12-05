@@ -60,3 +60,7 @@ At submitted RS0004 source817c171f, all16 IC and16 IE combinatorial survivors no
 ## Finite internal-pair arithmetic limits — PR21
 
 At source817c171f, the80 II combinatorial survivor graphs all have independently computed tauR5,tauH6,k1 and forced-extra profiles(0,1,1,1). Within512 full-host midpoint trials each,72 now have exact joint integer-coordinate certificates and8 remain undecided; zero impossible results. The8 unknown graphs are not certified arithmetic hosts. This is a finite list result, separate from PR20 mixed pairs and the older16 undecided individual/internal rows. No global packing/weighted closure, universal numerical bound, human review or formal certification follows.
+
+## Completed finite II classification — final PR21
+
+The initial512-budget checkpoint is preserved and superseded for its8 unknown rows. Final audit7ec3904 independently exhausts all3232 injective full-host midpoint choices of representative45, without the submitted component filter. Complete exact kernel bases force692 coordinate and2540 pair-sum collisions. These violate necessary(4,5) conditions. Explicit verified16-vertex edge maps transfer the obstruction to all8 exceptional rows. Thus the80-row II list has72 exact integer realizations and8 excluded cases. Three actual positive orientations pass as controls. This is a finite exhaustive computational result/AI audit, not human/formal certification, general closure or a universal numerical bound. The separate16 older individual/internal rows remain undecided.
