@@ -1,0 +1,51 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_ledger_gap.py",
+    "--emit"
+  ],
+  "evidence_base": "28188a17755208ac633e9f8ab1e5371537c1b7cf",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-ledger-gap/PROOF.md": {
+      "lf": "f949ce2f39636124cfb398af629e4b435bc63155b4e9ef9ee607d6c724b9bf42",
+      "raw": "f949ce2f39636124cfb398af629e4b435bc63155b4e9ef9ee607d6c724b9bf42"
+    },
+    "audits/phase28-rs0003-singleton-loss/PROOF.md": {
+      "lf": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f",
+      "raw": "e171d8f074967d7cac6dbbb4625fafc7e4ccc5127c7e8b2c0b469222bf9f0cb1"
+    },
+    "audits/phase28-rs0003-singleton-loss/atlas.jsonl": {
+      "lf": "81bfbc86d46c27550bae19eb8ae3ba7bb6adccacefd29c814a9578610211c21d",
+      "raw": "f890ff207dd7311ad0953e34ad853e496296934b66c1f00ae3329c6442a28975"
+    },
+    "audits/phase28-rs0003-singleton-loss/independent.jsonl": {
+      "lf": "a467df87726d3d0986c5651a9ba64e11e1026b765d8097906dbde0dfde28d398",
+      "raw": "579ca19d66a18352d4d3d93bf2e284cb4b5116a326902d1803c45b537661cb3f"
+    },
+    "audits/phase28-rs0003-singleton-loss/next-ledger-gap-inputs.json": {
+      "lf": "82bbd958ca6658ef57df388e3e1e1b4ad42bcd87944aa1ebe1daf38cc2ecd051",
+      "raw": "da177ea7c18c966d04b2b6faa5b6310d501dcab702a2521812e2baeaf9f12461"
+    },
+    "scripts/construct_rs0003_ledger_gap.py": {
+      "lf": "987fb12818bd6a6bc5b1878b543be5476f4d16e8a0270cecff0dd32dd51dd081",
+      "raw": "987fb12818bd6a6bc5b1878b543be5476f4d16e8a0270cecff0dd32dd51dd081"
+    },
+    "scripts/rs0003_ledger_io.py": {
+      "lf": "15bbc909f3e0b8bd4f84dd9bbb42c2f0e897d256a579178b2cdda805947f09ad",
+      "raw": "15bbc909f3e0b8bd4f84dd9bbb42c2f0e897d256a579178b2cdda805947f09ad"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "bd3394e79d1fe05d074113ab4e10baabde3a4c50bf4c41b7aeb2d2351c0b0ebd",
+    "raw": "597d246f82469a78c6d4999a1c3b94df568dd9158a3e5f0a1b49ff39caca9cf4"
+  }
+}
