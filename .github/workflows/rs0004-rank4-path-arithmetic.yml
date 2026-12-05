@@ -1,0 +1,24 @@
+name: RS0004 rank4 connector-path arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connector-path-arithmetic:
+    name: rank4-connector-path-certificates-and-forbidden-maps
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm new source bytes before execution
+        run: |
+          echo "e791ce15a9a319b1d38456d850f3bf942caea38ef42a5e15d2c978e0ac3d6a0c  scripts/rs0004_rank4_path_data.py" | sha256sum -c -
+          echo "d9234ab34a0ca2ff91b75dcab6542e9e6c22be02b470d0f72d3a54ce87f24c0a  scripts/replay_rs0004_rank4_path_arithmetic.py" | sha256sum -c -
+          echo "88817f31e782aaa50e3d36893317791c2941c92457e789d0e8f699bfe1b040d9  scripts/independent_rs0004_rank4_path_arithmetic.py" | sha256sum -c -
+      - name: Replay connector-path-specific coordinates and maps
+        run: python3 -I -B scripts/replay_rs0004_rank4_path_arithmetic.py
+      - name: Independently check all128 cases and complete minimal obstruction
+        run: python3 -I -B scripts/independent_rs0004_rank4_path_arithmetic.py
