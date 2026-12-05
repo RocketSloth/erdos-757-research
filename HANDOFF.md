@@ -4,8 +4,8 @@ We integrated the reviewed Phase XXVII corrections through PR12 as main7ff8dae06
 
 1. Read AGENTS.md, RESEARCH_STATE.md, CLAIMS.md, QUEUE.md, REPRODUCIBILITY.md, docs/phase28-launch-plan.md and docs/AUTONOMOUS_COORDINATION.md. Refresh live GitHub issue9/10 claims, main/PR heads, findings and checks before work.
 2. RS0003 later source1d760097 is independently audited in PR19 (2bcbeb0), with all3 source replays and separate cost/state/geometry/retention checks passing. The dedicated new CI job runs the actual changed verifiers; inherited baseline CI alone did not cover them. Next assigned High research is a low-slack routed pool with adequate |U0|-I and small J, or sharper exact higher-order losses. Preserve nonpositive costs, the28-point regression and the distinction between a sufficient fixed-pool criterion and universal existence.
-3. RS0004 research817c171f and prior table coverage remain preserved. PR30 head7e7561f0eace1cde3127a71eafd4b16c6c445d79 supplies an actual43-point/34-edge disconnected arithmetic equality witness for E15: four individually obstructed selected centers,(r,a,e,b)=(1,2,1,4),y=z0,count bound4. Separate complete geometry/hypothesis/cover checks give tauR14,tauH17,k1,weighted slack486. Full integer coordinates, residual minimum-cover families, individual hit masks and all16 shared-cost profiles/6561 endpoint routes are retained. Two local replays pass; all14 PR30 CI jobs pass at exact head7e7561f, including the full equality-witness audit and all inherited checks. This is one parameter point, not general sharpness, a joint/global theorem or assignment completion. Next unproved affine disjoint-union candidate is pinned below; prove every mixed signed-distance/coordinate condition and the3+1 four-point split before any family claim.
-4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the fifteenth checkpoint. Existing coordinator computation/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
+3. RS0004 research817c171f/table coverage preserved. PR31 head693e1cefc0b2fdc0367b9acc1c11ff071f1c8b70 supplies the affine gluing proof with C=4M+4,B=C+2 leading-term domination and every proper signed-distance/mixed-four case. It preserves exact disjoint AP graphs and(4,5) iff inputs satisfy it. Proof supplied/pending distinct review;513,144 forms/74,292 small-domain fours and13 examples/3,551,767 family fours pass separately. Verified atom/disjoint-cover arguments give all-parameter scoped E15 equality at y=z0,a=2p+epsilon,b=t=r+p+2e,k=e; generally disconnected, no density/global credit theorem. Two local replays pass; final-head CI pending at this entry. Next finite I-E-I input pool48*48*4=9216 is pinned below; target31-point e2,z1,b3 unverified. Pairwise compatibility and gluing cannot certify shared-component triples.
+4. The local hourly heartbeat remains ACTIVE. Specific access approval for the earlier authenticator.cursor.sh worker-status redirect remains unanswered. No browser/worker-status retry, alternate surface or repeated notification was attempted in the sixteenth checkpoint. Existing coordinator proof/computation/audit continued; assigned Medium/High desktop execution is not inferred or claimed. Additional desktop dispatch remains held until actual capacity/model is verified through authorized access. Preserve dirty work, pins and the already-asked access boundary.
 5. Owner standing authorization covers ordinary phase28 development, audits, bookkeeping, verified scope-limited artifact release and review-PR preparation. No automatic merges, own approval, new paid workers, protection bypass, outside/OPL contact, unexpected spending, unsupported scientific claims or unapproved later phases. Human/formal/scientific-validation gates remain distinct.
 6. Update current ledgers and docs/*-session-report.md after bounded batches; publish meaningful progress through GitHub. Close assignments only when their stated acceptance criteria and review are met, not because a first local file exists. Preserve historical reports and failures; old statuses remain in Git history and should not override this current index.
 
@@ -93,7 +93,7 @@ obstructions and exact tau/k. Do not assume independently realized components
 combine arithmetically, or promote count equality to joint/global recovery.
 Preserve failed attempts. The numerical ledger and both assignments stay open.
 
-Next bounded affine-gluing proof audit: use the verified local blocks in
+Historical affine-gluing candidate, proof supplied in PR31: use the verified local blocks in
 `audits/phase28-rs0004-e15-equality/construction.jsonl` at PR30 7e7561f0eace1cde3127a71eafd4b16c6c445d79,
 LFf0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e,
 and `audits/phase28-rs0004-e15-equality/independent.jsonl` LF0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48.
@@ -104,3 +104,17 @@ every proper signed-distance/coordinate separation condition, all mixed four-
 point partitions including3+1, explicit coefficient bounds and adversarial
 tests/counterexamples. Only then audit precise scoped E15 equality-family
 implications; no new joint/global/universal density claim follows automatically.
+
+Next bounded shared-EXT14 audit: `audits/coordination-2026-12-05/next-iei-inputs.json`
+pins source817c171f direct.jsonl record0 (48 internal rows), mixed.jsonl record1
+(4 cross EXT14-EXT14 rows), and ext14-pairs.jsonl for pair controls. Enumerate
+all48*48*4=9216 labeled I-E-I triples; centers28/29/30 fix left-I/right-I/E.
+Target(n,m,t)=(31,25,3),(r,a,e,y,z,b)=(0,0,2,0,1,3) is unverified. Apply full
+degree/linearity/F7/hereditary and individual-obstruction filters before actual
+arithmetic. Retain complete census, exact certificates/scoped exclusions and
+all cutoffs as undecided; neither pairwise compatibility nor gluing proves it.
+
+Issue10 now keeps a marked current section plus immutable history links.
+Preserve the archive/manifest and comments; record new checkpoints in repo/PR
+artifacts before replacing only the current section, rather than nesting the
+entire body again. The full prior body throughPR30 remains available verbatim.

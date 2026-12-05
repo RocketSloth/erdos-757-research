@@ -36,3 +36,7 @@ Finite witnesses refuting shortcuts do not prove or refute the proposed universa
 ## Specific worker-status access boundary
 
 At the third hourly checkpoint the public worker URL redirected to authenticator.cursor.sh. Browser automatic review denied origin observation because it could expose/manipulate session material and specific authority was absent. Do not bypass through another browser/native surface or raw requests. Specific owner approval is requested once for that read-only inspection; while pending, do not repeatedly notify about the unchanged block. Continue local/connected repository audits and preserve the additional-dispatch hold until actual model/activity/capacity is verified. This does not pause the overall research automation or authorize credential/permission changes.
+
+## Compact current issue records
+
+Issue10's previous49452-character public body throughPR30 is preserved under audits/coordination-2026-12-05 as issue10-through-PR30.md, the exact JSON body snapshot and a hash/equality manifest. Its comments remain on GitHub. Current issue status uses marked current-checkpoint boundaries and immutable archive links rather than recursively nesting the whole old body. Before replacing a marked current section, push its research evidence/review PR and append repository log/session/claim records. Preserve the history section and original artifacts. This is record formatting under existing authority, not a new permission/model/activity claim.

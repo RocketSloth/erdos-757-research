@@ -9,7 +9,7 @@ PR12 merged as main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, with tree identical
 ## Current bounded work
 
 - RS0003/#9: later source1d760097 is now independently proof/computationally audited in PR19 (2bcbeb0), preserving initial PR14 audit separately. All3 changed verifiers reproduce exact published hashes; independent code checks16,682 forced subsets,20,545 Hall states,519,840 marginals, three integer hosts and fixed-route probabilities. FC/SF/SL arguments check out in their exact scope, including57/64 and173/8. A sufficiently good routed pool for every low-slack host remains unproved; no joint/global recovery or universal density result. No new High execution/model is inferred from a footer; the prior specific worker-status approval remains pending.
-- RS0004/#10: research817c171f and stored finite coverage1024 integer/200 excluded among1224 admitted row instances remain unchanged. PR30 at7e7561f0eace1cde3127a71eafd4b16c6c445d79 verifies the scoped E15 equality candidate: an actual disconnected43-point integer(4,5) host with34 AP edges,T-size4,(r,a,e,b)=(1,2,1,4),y=z0 achieves count bound4. Separate geometry123,410 fours,278,256 F7 tests,903 hereditary Hall checks and all selected-center hypotheses pass. Complete component minimum-cover enumeration and16 omitted-center profiles/6561 routes give tauR14,tauH17,k1; weighted slack486>0. This is one equality point, not general sharpness/joint/global/universal recovery. Two local replays pass; all14 PR30 CI jobs pass at exact head7e7561f, including the full equality-witness audit and all inherited checks. Next prove/falsify affine gluing candidate B=4M+6,A_j transformed to B^(2j)(B+A_j), preserving(4,5) and exact disjoint AP hypergraphs; unproved. Existing coordinator audit only; access/dispatch hold unchanged, no retry/bypass, additional model/worker claim or spending.
+- RS0004/#10: research817c171f and stored finite coverage1024 integer/200 excluded among1224 admitted row instances remain unchanged. PR31 at693e1cefc0b2fdc0367b9acc1c11ff071f1c8b70 supplies a written integer-polynomial proof of explicit affine gluing B=4M+6,f_j(x)=B^(2j)(B+x), preserving exact disjoint AP graphs and(4,5) iff every input block is(4,5). Proof supplied/AI audit,pending distinct review; finite checks are not the arbitrary-M proof.513,144 signed forms/74,292 small-domain fours and13 actual family examples/3,551,767 fours pass. Verified atoms and disjoint-union proofs give parameterwise E15 equality at y=z0: a=2p+epsilon,b=t=r+p+2e,k=e. Generally disconnected; no universal-density/joint-global result. Two local replays pass; final-head CI pending at this entry. Next9216 labeled I-E-I triples on two EXT14s,target e2,z1,b3,n31 remains unverified; pool pins/indices below. Existing coordinator proof audit only; access/dispatch hold unchanged, no retry/bypass, extra worker/model/spending.
 - PR14 hosted Codex review reported a usage quota limit. No approval is inferred; no repeated request, credit purchase or protection change was used. Separate exact local audits and ordinary review submissions continue.
 - The two issues were found closed despite unfinished objectives and were reopened. Current title/state must reflect actual active/submitted/queued/audited status, with history preserved.
 
@@ -53,7 +53,7 @@ obstructions and exact tau/k. Do not assume independently realized components
 combine arithmetically, or promote count equality to joint/global recovery.
 Preserve failed attempts. The numerical ledger and both assignments stay open.
 
-Next bounded affine-gluing proof audit: use the verified local blocks in
+Historical affine-gluing candidate, proof supplied in PR31: use the verified local blocks in
 `audits/phase28-rs0004-e15-equality/construction.jsonl` at PR30 7e7561f0eace1cde3127a71eafd4b16c6c445d79,
 LFf0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e,
 and `audits/phase28-rs0004-e15-equality/independent.jsonl` LF0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48.
@@ -64,3 +64,17 @@ every proper signed-distance/coordinate separation condition, all mixed four-
 point partitions including3+1, explicit coefficient bounds and adversarial
 tests/counterexamples. Only then audit precise scoped E15 equality-family
 implications; no new joint/global/universal density claim follows automatically.
+
+Next bounded shared-EXT14 audit: `audits/coordination-2026-12-05/next-iei-inputs.json`
+pins source817c171f direct.jsonl record0 (48 internal rows), mixed.jsonl record1
+(4 cross EXT14-EXT14 rows), and ext14-pairs.jsonl for pair controls. Enumerate
+all48*48*4=9216 labeled I-E-I triples; centers28/29/30 fix left-I/right-I/E.
+Target(n,m,t)=(31,25,3),(r,a,e,y,z,b)=(0,0,2,0,1,3) is unverified. Apply full
+degree/linearity/F7/hereditary and individual-obstruction filters before actual
+arithmetic. Retain complete census, exact certificates/scoped exclusions and
+all cutoffs as undecided; neither pairwise compatibility nor gluing proves it.
+
+Issue10 now keeps a marked current section plus immutable history links.
+Preserve the archive/manifest and comments; record new checkpoints in repo/PR
+artifacts before replacing only the current section, rather than nesting the
+entire body again. The full prior body throughPR30 remains available verbatim.
