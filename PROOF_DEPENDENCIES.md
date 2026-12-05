@@ -134,3 +134,7 @@ The pinned independent PR20 audit library, not the submitted rational solver, su
 ## Independent arithmetic exclusion of the exceptional II orbit
 
 Distinct pair sums of distinct-index pairs are necessary for a(4,5) set: a disjoint-pair equality gives at most4 positive differences on those4 points; a shared index gives point collision. Hence different AP edges cannot share a midpoint. The new verifier enumerates all3232 injective midpoint assignments on the full representative45 host. Descending-column primitive-integer elimination and rational back-substitution give a checked complete kernel basis for every rank14 system; equal coordinate or pair-sum coefficient vectors force equality in every real solution. All assignments fail. Explicit full-edge permutations map all8 exceptions to45. This justification does not rely on the submitted solver/component filter or budget cutoff. General simultaneous allocation remains open.
+
+## Rank-two restriction obstruction — PR22
+
+The16 older cases restrict to a16-point tree+center host with10 mandatory AP edges. The pinned independent PR21 algebra library exhausts all4149 injective middle choices without component filtering; complete6-dimensional kernels of rank10 force coordinate/pair-sum equality in every case. Checked local maps extend by identity on EXT14 to full30-point source maps. A global(4,5) realization would restrict to the forbidden subset, so no positive extension argument is required. This is a finite obstruction, not a global allocation/weighted closure theorem.

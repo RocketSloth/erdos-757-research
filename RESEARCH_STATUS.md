@@ -103,3 +103,7 @@ Refreshed main/PRs/issues/comments/findings: no new research source or main comm
 ## Sixth checkpoint completion of the exceptional orbit
 
 Advanced beyond the initial72-positive/8-unknown pass, preserving it in full. The8 exceptional rows form one verified edge-isomorphism orbit. A distinct exact algebra implementation checks all3232 injective full-host midpoint assignments and proves a forced coordinate or pair-sum collision in every case. Final PR21 therefore classifies this80-row list as72 realizable and8 excluded from(4,5) integer realization, with full evidence and controls. Local checks pass; all5 PR21 CI jobs pass at exact final head7ec3904, including full source regression and the new exhaustive obstruction checks. The older16 undecided rows remain a separate next target; global closure and scientific review gates remain open.
+
+## Seventh hourly checkpoint
+
+No new research/main heads, claims or inline findings were found; prior checks remain green. PR22 resolves the16 older rank-two internal arithmetic rows by a complete independent4149-orientation obstruction with checked maps and positive controls, preserving failed128/4096 bounded attempts. Local checks pass; final-head CI pending at this entry. Next finite target is the96 admissible internal rank-three-path rows with arithmetic untested. No human/formal/universal promotion or merge. Existing worker-status approval remains unanswered and was not retried or re-notified; additional desktop dispatch stays held while coordinator computation continues.
