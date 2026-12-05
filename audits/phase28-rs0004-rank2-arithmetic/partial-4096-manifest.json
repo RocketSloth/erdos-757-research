@@ -1,0 +1,35 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/probe_rs0004_rank2_4096.py"
+  ],
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f"
+    },
+    "scripts/audit_rs0002_core8.py": {
+      "lf": "7639cbeb4b9cb4b1af597d42eef328eded7537e760eb9e2b11b713b56eb26d3c",
+      "raw": "99c58a1df512e016b60f02e68aed35d06d894421aeee7e509128d53fb5a46ff8"
+    },
+    "scripts/probe_rs0004_rank2_4096.py": {
+      "lf": "244cf2bf12365ce6085a530af7d5b3170caae5eeed1d1a89868c0436b49a01ba",
+      "raw": "28d9a4bdf75b6a83b7c69fa94ffadb9667c2b4e6c74bf25d5621528ddbe714a6"
+    },
+    "scripts/verify_rs0004_ext14.py": {
+      "lf": "30d3e7eb0d76004fd9deb9ba7a38d21fc2ffe216d02cfaf8c678f4a435727f37",
+      "raw": "6477052a862281118c191cf2f62c9fac57a94852cc3c73da80da2efa448f8803"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "d185b364f678c216e78e3802ad385b61e7e048238539ac9bbfc34a7094fc1148",
+    "raw": "cf95d67ce1f993d324b414b020e9d56bb7dacc7827f8f051b516bdfbaa4ffad5"
+  }
+}
