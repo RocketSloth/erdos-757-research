@@ -1,0 +1,25 @@
+name: RS0004 affine gluing proof checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gluing:
+    name: signed-forms-mixed-four-points-and-equality-families
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and all new executable sources
+        run: |
+          echo "2c7a6ba44b762b9c570da71c7ad3d1668cfbbcb526d383b7078e72ed22b8b8d7  audits/phase28-rs0004-affine-gluing/PROOF.md" | sha256sum -c -
+          echo "68c931e144ed9fda93af7d3ad708a53ad7f176244c22a5f5ba5364a9e08cd2a8  scripts/rs0004_gluing_io.py" | sha256sum -c -
+          echo "c5ab3f1b1b75f00816ead3e19cfa052c328672c1d5dcd7b2745350a22f22ad8d  scripts/construct_rs0004_gluing.py" | sha256sum -c -
+          echo "9b8b4fcab1dc83a963710a9b4549ff636223700f2123cad095dafb21bb4633a8  scripts/verify_rs0004_gluing.py" | sha256sum -c -
+      - name: Construct named affine family examples
+        run: python3 -I -B scripts/construct_rs0004_gluing.py
+      - name: Independently audit signed forms, four-point splits, atoms and families
+        run: python3 -I -B scripts/verify_rs0004_gluing.py

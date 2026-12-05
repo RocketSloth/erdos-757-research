@@ -1,0 +1,55 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0004_gluing.py",
+    "--emit"
+  ],
+  "evidence_base": "7e7561f0eace1cde3127a71eafd4b16c6c445d79",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004-affine-gluing/construction.jsonl": {
+      "lf": "60d99c246e5c4d5fb5924644542a0b1c6f94e3ceb9f90a3f0b5fbe5a5209f5f1",
+      "raw": "60d99c246e5c4d5fb5924644542a0b1c6f94e3ceb9f90a3f0b5fbe5a5209f5f1"
+    },
+    "audits/phase28-rs0004-affine-gluing/input-pins.json": {
+      "lf": "84f740cf0fba5a65f18a775b0aab6b66bceaa4e54f35c130cbedfe4262b8ebff",
+      "raw": "d454e5ca4c290e01df9b9e2f30ce9861959ccbcc1318ded50ef0e19e41d9c252"
+    },
+    "audits/phase28-rs0004-e15-equality/construction.jsonl": {
+      "lf": "f0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e",
+      "raw": "16b4ca384527f41a0852d4deb230d70ac20b937e5caf92df7b09bd0acb29cda5"
+    },
+    "audits/phase28-rs0004-e15-equality/independent.jsonl": {
+      "lf": "0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48",
+      "raw": "175ed800529d14803c5ab9ff959c43c244e6317e9fad05ca710ef130925230ff"
+    },
+    "docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md": {
+      "lf": "c41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a",
+      "raw": "55b84d41622b27a4989d170d8d977f86fe39e7da22d9c785b8c4089dd9ec6952"
+    },
+    "scripts/independent_rs0004_mixed_arithmetic.py": {
+      "lf": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+      "raw": "c1eb790ca10695951666bfd7d8838467232eab9bc56033138b153d76cecfb541"
+    },
+    "scripts/rs0004_gluing_io.py": {
+      "lf": "68c931e144ed9fda93af7d3ad708a53ad7f176244c22a5f5ba5364a9e08cd2a8",
+      "raw": "fc601ddf93a68ef312fc256c0eada17ca2ce1f8027b1875165d050f0f2e47b3f"
+    },
+    "scripts/verify_rs0004_gluing.py": {
+      "lf": "9b8b4fcab1dc83a963710a9b4549ff636223700f2123cad095dafb21bb4633a8",
+      "raw": "9b8b4fcab1dc83a963710a9b4549ff636223700f2123cad095dafb21bb4633a8"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "6dcd198be952beac10e73947c66232375ac8c1ed29cee214aa1bf7b19e0c96c1",
+    "raw": "495a2d542e102b9207921d7356621c7e72db7067911d3d0cbfbdf5c38b36badf"
+  }
+}

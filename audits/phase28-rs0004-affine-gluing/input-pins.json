@@ -1,0 +1,10 @@
+{
+  "evidence_base": "7e7561f0eace1cde3127a71eafd4b16c6c445d79",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sha256_lf": {
+    "audits/phase28-rs0004-e15-equality/construction.jsonl": "f0572863aeb6c414143a563e44356a0868bbb604acc93cc031acdf99267aad5e",
+    "audits/phase28-rs0004-e15-equality/independent.jsonl": "0290baf0c148cf2f8702efa7d249882e82c5dd36bb06ac4e10a2524ed5ef1d48",
+    "docs/phase-reports/RS-0004_MIXED_CHARGE_HANDOFF.md": "c41265d0ebd225e1d0b69242ff0cf4fc0de5b34cdef155740dc883e7a9a7364a",
+    "scripts/independent_rs0004_mixed_arithmetic.py": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8"
+  }
+}
