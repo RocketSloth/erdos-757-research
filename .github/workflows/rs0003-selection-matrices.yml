@@ -1,0 +1,25 @@
+name: RS0003 structural selection matrices
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selection-matrices:
+    name: boundary-profiles-and-nonadditive-matrix-proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f  audits/phase28-rs0003-selection-matrices/PROOF.md" | sha256sum -c -
+          echo "d5537d81038717e3b74a32c826950d7303ce2c641a4fd1e2f262ee943373bc0d  scripts/construct_rs0003_selection_matrices.py" | sha256sum -c -
+          echo "0b39e02e059cbe388bb3dc084edac2ab1ef3c8458e687c98c2288f5c72338556  scripts/verify_rs0003_selection_matrices.py" | sha256sum -c -
+          echo "23b87e0e853ee608f230a0968cbdf83d33b3e9165e138248d4de6a30fda70edb  scripts/rs0003_selection_io.py" | sha256sum -c -
+      - name: Reproduce literal branch profiles and all selection matrices
+        run: python3 -I -B scripts/construct_rs0003_selection_matrices.py
+      - name: Independently check exact boundary matching and every mixed difference
+        run: python3 -I -B scripts/verify_rs0003_selection_matrices.py

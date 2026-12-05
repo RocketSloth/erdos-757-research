@@ -1,0 +1,47 @@
+{
+  "acceptance": [
+    "Inspect/pin input and rebuild all49-vertex16-edge Q graphs with isolates. Compute exact singleton/pair forced costs and explicit minima/covers; independently check all2034 penalties and classify d0/1/2.",
+    "Prove or refute the candidate for a precisely stated finite or size-independent class with private boundary vertices and both crossing edges; distinguish force/ban/exact-presence costs and near-minimum covers.",
+    "Give actual realized witnesses for each penalty/compatibility mechanism where available. Explain any joint-cost or near-minimum effect using literal covers/dual matchings,not just d histograms.",
+    "Retain originalt9,known full optimum31,all initial/nonpositive/isolate/short/exact/long costs and sum gamma-954+600k=5360. A/Q are auxiliary cover graphs; do not use their slacks as the full R/H ledger without correct overlap/edge adjustments.",
+    "Use independent implementation and exact full-domain evidence. Preserve nonadditive case1 witnesses,all prior failed invariance/omission/arithmetic controls and294/42 scope. No local penalty formula establishes arbitrary-host certifying pools or universal density."
+  ],
+  "candidate_to_derive_and_check": "For e_Q(S)=tau(Q;S)-tau(Q),test d=min(2,1+e_Q({1}),1+e_Q({9}),1+e_Q({2}),e_Q({1,2}),e_Q({9,2})). This is prospective acceptance,not a supplied theorem/classification.",
+  "evidence_base": "5a9bc8eac3d891db0585a407c52438c48ac97caf",
+  "finite_domain": "All2034 labeled Q columns,including repeated graphs with explicit maps. Separate294 realized hosts/42 prescribed-source graph-only cases. No symmetry or isomorphism cuts without checked maps.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded bridge-penalty proof/audit only. Both assignments,unrestricted recovery,universal300tau<=88n+53m and5/9 remain open; worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "audits/phase28-rs0003-selection-matrices/PROOF.md": "28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f",
+    "audits/phase28-rs0003-selection-matrices/certificates.jsonl": "3fff167da166b0fb09d41066c0964d8005d050ec8ed131da4f6f3a8033a2d482",
+    "audits/phase28-rs0003-selection-matrices/independent.jsonl": "271b3c7d3c797d77a0706c75734aa9b63df30419df01f14d22a9a37b0e1a73b9",
+    "scripts/construct_rs0003_selection_matrices.py": "d5537d81038717e3b74a32c826950d7303ce2c641a4fd1e2f262ee943373bc0d",
+    "scripts/verify_rs0003_selection_matrices.py": "0b39e02e059cbe388bb3dc084edac2ab1ef3c8458e687c98c2288f5c72338556"
+  },
+  "source": {
+    "Q_graph": "Q_edges on vertices,retaining all49 vertices including boundary isolates12,15,18",
+    "certificate": "audits/phase28-rs0003-selection-matrices/certificates.jsonl",
+    "columns": "case.variable_columns,2034 total",
+    "crossing_edges": [
+      [
+        1,
+        9,
+        12
+      ],
+      [
+        2,
+        15,
+        18
+      ]
+    ],
+    "known_delta_field": "d=a-q",
+    "layout": "setup;336 case rows;summary",
+    "ports": [
+      1,
+      2,
+      9
+    ]
+  },
+  "status": "Prospective two-crossing-edge forced-port penalty classification; candidate formula not yet derived/audited here"
+}

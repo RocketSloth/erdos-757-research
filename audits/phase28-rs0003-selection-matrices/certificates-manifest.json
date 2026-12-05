@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_selection_matrices.py",
+    "--emit"
+  ],
+  "evidence_base": "5a9bc8eac3d891db0585a407c52438c48ac97caf",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum/PROOF.md": {
+      "lf": "75abf2d9ae7a5aa5444b7736f7473a848633cd23a695be4e80fc32ef1696260e",
+      "raw": "fd88a41c94bb67c5fac185b957dfc0321735ef667c61a22f8c3093cc0ef29184"
+    },
+    "audits/phase28-rs0003-all-maximum/certificates.jsonl": {
+      "lf": "d405faca04c6f7b16bd70d36669352dc5fc1eef61e018513e92d3ed629fe739f",
+      "raw": "cc1acda46035795de5d0558b3f6776f3eae2634fcf266c63af567721d3269f02"
+    },
+    "audits/phase28-rs0003-all-maximum/independent.jsonl": {
+      "lf": "c1350eb1f63e92bf59fb76e7481106c77f46f4938ad33e3785fd53d1f57e4984",
+      "raw": "3c90c624629fb0ad111d4dfa35ab73153e0096c1647486c7b0ff29711634bf05"
+    },
+    "audits/phase28-rs0003-all-maximum/next-selection-matrix-inputs.json": {
+      "lf": "8e87f340fe7858d9a8d135d97d2580f17f84baa5010b2a670939e3e583ce6507",
+      "raw": "4a5cc59ab9f71c305ea9a539ee06a9b5d2f2f9938b49db33f29a3c1c1175e8e3"
+    },
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": {
+      "lf": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+      "raw": "e9ae21a17f423564f743baf48129a6693cb5e3a361f88aa5c9f510e8813f8794"
+    },
+    "audits/phase28-rs0003-selection-matrices/PROOF.md": {
+      "lf": "28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f",
+      "raw": "28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f"
+    },
+    "scripts/construct_rs0003_all_maximum.py": {
+      "lf": "f13feed69627e6797f6b266b54566d49a891025e75a2c6f14d6f69478af2f155",
+      "raw": "2c34efc5c363e5fb0bb8cf619590cfe9215c799d0b9fda00aa913f201f953b30"
+    },
+    "scripts/construct_rs0003_selection_matrices.py": {
+      "lf": "d5537d81038717e3b74a32c826950d7303ce2c641a4fd1e2f262ee943373bc0d",
+      "raw": "d5537d81038717e3b74a32c826950d7303ce2c641a4fd1e2f262ee943373bc0d"
+    },
+    "scripts/rs0003_selection_io.py": {
+      "lf": "23b87e0e853ee608f230a0968cbdf83d33b3e9165e138248d4de6a30fda70edb",
+      "raw": "23b87e0e853ee608f230a0968cbdf83d33b3e9165e138248d4de6a30fda70edb"
+    },
+    "scripts/verify_rs0003_all_maximum.py": {
+      "lf": "31e7b15d9df3b5d6aa6956f911a8d8eefc3a1c3484b2caf40da2a2b97ec3a83c",
+      "raw": "176e03f091f178813590fd215b7cf798403f8bf40c2d853886692c5c92207eda"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "3fff167da166b0fb09d41066c0964d8005d050ec8ed131da4f6f3a8033a2d482",
+    "raw": "fce5a90c902de5bb3ba7595047b3048365a54ed39128d152c0ea31bd5cce4f21"
+  }
+}
