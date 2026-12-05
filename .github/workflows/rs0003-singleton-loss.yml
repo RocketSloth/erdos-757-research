@@ -1,0 +1,25 @@
+name: RS0003 singleton exact-loss checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  singleton:
+    name: exact-cost-polynomials-and-complete-local-atlas
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and all new executable sources
+        run: |
+          echo "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f  audits/phase28-rs0003-singleton-loss/PROOF.md" | sha256sum -c -
+          echo "fa0aa8b7c8cda980aea2f005c8357585aae259115debfa0008ce7a7632c8bd92  scripts/construct_rs0003_singleton_loss.py" | sha256sum -c -
+          echo "fce562ad376d5a16e231954c618df36d08ec7512432ea3121da03d8041a074c7  scripts/verify_rs0003_singleton_loss.py" | sha256sum -c -
+          echo "bb17859301187e74afd06adae453a8f3add1073ee65ce08186e82e4eceac5e2a  scripts/rs0003_singleton_io.py" | sha256sum -c -
+      - name: Construct the complete local capacity atlas
+        run: python3 -I -B scripts/construct_rs0003_singleton_loss.py
+      - name: Independently verify all covers, subsets and probability polynomials
+        run: python3 -I -B scripts/verify_rs0003_singleton_loss.py
