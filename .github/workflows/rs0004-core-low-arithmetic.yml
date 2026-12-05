@@ -1,0 +1,27 @@
+name: RS0004 CORE8 low-rank arithmetic
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  restrictions:
+    name: restricted-coordinates-local-obstructions-and-coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check all new executable source bytes before execution
+        run: |
+          echo "2edcb77cd55f5f25f34b6d154980e063d8eb0cff75a1e40fb61fe6c1b667154e  scripts/rs0004_core_low_io.py" | sha256sum -c -
+          echo "3956b40dcf8aa6eb287501c4e4bb73a3c6cf3debf9f054669fa6ed11cf5efcf5  scripts/restrict_rs0004_core_low.py" | sha256sum -c -
+          echo "7cb5263ef5dddd4e914a4a805a66454f75faca088bfcad9a56171e5e5ea856c4  scripts/verify_rs0004_core_low.py" | sha256sum -c -
+          echo "92536b943f441e8021bceef85183e529d3c6c080f7720de27829ff4167c068ef  scripts/update_rs0004_core_low_coverage.py" | sha256sum -c -
+      - name: Reproduce actual coordinate restrictions and forbidden maps
+        run: python3 -I -B scripts/restrict_rs0004_core_low.py
+      - name: Separately verify geometry and both complete local obstruction proofs
+        run: python3 -I -B scripts/verify_rs0004_core_low.py
+      - name: Apply exactly96 verified links to the preserved coverage ledger
+        run: python3 -I -B scripts/update_rs0004_core_low_coverage.py

@@ -1,0 +1,75 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0004_core_low.py",
+    "--emit"
+  ],
+  "coverage_base": "5b61dea2f002d09826ec3281d6852a0f67b65e25",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "817c171f997f62960ea675a69a0991f313bfbebe",
+  "sources_and_inputs": {
+    "audits/phase28-rs0004-core-low-arithmetic/certificates.jsonl": {
+      "lf": "b3351f67852df58e0d77836e098978c56fd34efd575dcf5b32a7386c9b806e04",
+      "raw": "b3351f67852df58e0d77836e098978c56fd34efd575dcf5b32a7386c9b806e04"
+    },
+    "audits/phase28-rs0004-core-low-arithmetic/input-pins.json": {
+      "lf": "1cd51f31b6d9422d903278c6f7bce05786ab66630a335eeef12b0a69ab464c61",
+      "raw": "12129dce517c185216f503162f10f5c3e553c09054f8282d6406bf1f7b19cc03"
+    },
+    "audits/phase28-rs0004-coverage/gaps.jsonl": {
+      "lf": "c883ae7261e9775421a35ea3faaa7e0d497b1fb7dacdc4c8d50187c9c4204b29",
+      "raw": "a21618cc5f48b5ba650060f36aea7be2dd2f32d871d8b4968854451e6a1fbc6b"
+    },
+    "audits/phase28-rs0004-coverage/ledger.jsonl": {
+      "lf": "0b046745e846d78b07c017dc79668eba969a7c1c83c5c46c4396acf6583b1eb2",
+      "raw": "1f61c621d70c197839e5e176a73b924ad85a3ead4575a5e2bac978c33b08e3dc"
+    },
+    "audits/phase28-rs0004-rank2-arithmetic/orientation-obstructions.jsonl": {
+      "lf": "b752c267eb095925edbfae74e48f5091c0d18059541995096d52a79d6377280f",
+      "raw": "b330adbb62e68f2aaf85da59fde326b6f6fd42298f3d1bc9f5ce73d1f225a0a7"
+    },
+    "audits/phase28-rs0004/core-tree-rank2.jsonl": {
+      "lf": "affa0865ec6d5d3f803be72408a77720091eff6b84f88ba4bbde9c6118d72597",
+      "raw": "cd55509aa0be6dca456b6fbeccb1318d05f60e8bc99dc07c5319be19d9fe2ccc"
+    },
+    "audits/phase28-rs0004/followup.jsonl": {
+      "lf": "86ec85cf263147dcf65daeb3ed75eb76df06a7b2bbbce040e725380fc3db2d01",
+      "raw": "daae093aac09883662c1a44a8d15b34c071e0826cd6795b4c3cb4b65e6a86b29"
+    },
+    "audits/phase28-rs0004/mixed.jsonl": {
+      "lf": "0dc59ebb0f37cd06c0abcc4230cd6887c01cadaa1d2ce8336b49f8752510f1fb",
+      "raw": "2bd430fab2fcaca50792b470e5396a30ab5bacc4d100790b66e51958b3620603"
+    },
+    "audits/phase28-rs0004/rank2.jsonl": {
+      "lf": "0155c8d33cf558657f315e96b21f5afe601af4274560169d1c48681ef4a8f74a",
+      "raw": "0bafbb9e33803ca6c143480ec5c611e368c28eafb0488bcdae6ef2c0ad9eba3f"
+    },
+    "scripts/independent_rs0004_mixed_arithmetic.py": {
+      "lf": "22d93d0185f298071e5887cda7cf13013b2e6f91fd51b0467876c0dd89f92cd8",
+      "raw": "c1eb790ca10695951666bfd7d8838467232eab9bc56033138b153d76cecfb541"
+    },
+    "scripts/prove_rs0004_internal_pair_obstruction.py": {
+      "lf": "1cebebd63ca56cb75554fd583a40782ca2fbccd7229e39abdd614e3db22a412f",
+      "raw": "cf935879dc91178c8748ea9f9e6a224beabd0351c25b2acaa18f61bbaaa47bea"
+    },
+    "scripts/rs0004_core_low_io.py": {
+      "lf": "2edcb77cd55f5f25f34b6d154980e063d8eb0cff75a1e40fb61fe6c1b667154e",
+      "raw": "2edcb77cd55f5f25f34b6d154980e063d8eb0cff75a1e40fb61fe6c1b667154e"
+    },
+    "scripts/verify_rs0004_core_low.py": {
+      "lf": "7cb5263ef5dddd4e914a4a805a66454f75faca088bfcad9a56171e5e5ea856c4",
+      "raw": "7cb5263ef5dddd4e914a4a805a66454f75faca088bfcad9a56171e5e5ea856c4"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "d1aced3cae4be2da242574c8f98d31a24246ff1a2e7d9e8f95942ffc3627a8d9",
+    "raw": "d1e313ad1aee75d6904292b423bb59356a522627cb20594d5d48888d01cec6d2"
+  }
+}
