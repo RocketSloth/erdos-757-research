@@ -72,3 +72,7 @@ At research817c171f the16 older ext-rank2 tree-internal rows (raw152,153,159,160
 ## Finite rank-three-path arithmetic classification — PR23
 
 At research817c171f, all96 admissible tree-internal path rows are classified:72 full30-point integer realizations,24 excluded by explicitly verified embeddings of a7-edge/10-point AP obstruction. Independent geometry checks1,973,160 full and73,150 local four-point subsets; all96 graph minima tauR10,tauH11,k0 are checked. The282-case minimal obstruction is complete;1037 bounded construction trials/24 then-unknown records remain preserved, not used as nonexistence proof. The distinct96 rank-three-star rows remain arithmetic-untested. This is finite computation/AI audit, not global closure, universal numerical improvement, human review or formal certification.
+
+## Finite rank-three-star arithmetic classification — PR24
+
+At research817c171f all96 admitted internal star rows are separately classified:72 full30-point integer realizations and24 exclusions by checked10-point forbidden-pattern embeddings. Star labels include connector{2,15,18}, not path{4,15,18}. Recomputed3072 automorphisms give four24-row orbits;260 bounded trials retain their cutoff. Independent geometry/cover/host checks and complete282-case minimal obstruction give the final verdicts, not a path transfer or cutoff inference. Excluded graphs remain nonarithmetic; rank-four/internal and general/global/universal obligations remain open. No human/formal certification or new numerical bound.

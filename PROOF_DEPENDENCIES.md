@@ -142,3 +142,7 @@ The16 older cases restrict to a16-point tree+center host with10 mandatory AP edg
 ## Small forbidden-pattern lifting — PR23
 
 The claw-plus-center pattern036,012,345,678,{1,4,9},{2,7,9},{5,8,9} has no(4,5) realization: all282 injective middle assignments force coordinate(30) or pair-sum(252) equality in a complete rank7 kernel. The prior16-coordinate independent algebra is used only on this10-point system with six checked isolate directions, then projected to its complete3-dimensional kernel; it is never truncated onto a22-point host. Checked injective7-edge maps into each of24 path hosts transfer the obstruction by restriction. The other72 have independently validated actual30-point certificates, so no arbitrary prescribed-global extension premise is used. General allocation and weighted closure remain separate open dependencies.
+
+## Star-specific certificates and minimal-obstruction maps — PR24
+
+The rank-three-star case has independently checked labels, raw-row coverage and3072 point automorphisms, distinct from the path group. Positive construction uses exact22/30-point systems and independent full geometry; the24 negatives have explicit injective maps of the complete282-orientation10-point obstruction. The prior16-point algebra is used only on that small graph with six checked isolates, not a truncated22-point system. Logical restriction transfers a forbidden mandatory-edge pattern; no arbitrary prescribed-global extension or global count-to-recovery rule is assumed. Rank-four domains require new dimensions/label checks.

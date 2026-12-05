@@ -111,3 +111,7 @@ No new research/main heads, claims or inline findings were found; prior checks r
 ## Eighth hourly checkpoint
 
 No new main/research heads, claims or inline findings; previous CI stays green. PR23 classifies the96 internal rank-three-path rows with72 full integer certificates and24 complete forbidden-pattern exclusions. Separate geometry, complete minimal obstruction, explicit maps and graph-cover checks pass locally; all7 PR23 CI jobs pass at exact head c3393ab, including the new path certificates/obstruction embeddings and full source regression. The next distinct96 rank-three-star rows are inventoried, arithmetic untested. No assignment/global/universal completion or human/formal promotion. Prior specific worker-status approval remains unanswered; no retry or repeated alert, no additional desktop dispatch/model claim.
+
+## Ninth hourly checkpoint
+
+Main/research heads, claims and inline findings remain unchanged; previous checks green. PR24 separately classifies96 rank-three-star internal rows:72 full integer certificates and24 complete forbidden-pattern exclusions. Star-specific3072 automorphisms, literal labels and all96 individual records/maps/geometry/graph minima are checked. Local replays pass; final-head CI pending at this entry. Next128 internal rank-four block-branch rows remain arithmetic-untested. No global/universal completion, human/formal promotion or merge; prior specific worker-status approval remains unanswered, without retry/repeated alert or extra dispatch/model claim.
