@@ -91,3 +91,7 @@ PR17 broad regression completed successfully. New PR18 independently audits E12-
 ## Fourth hourly checkpoint
 
 All4 PR18 jobs completed successfully. PR19 independently audits later RS0003 source1d760097 and adds CI for its actual new verifiers, which the source inherited baseline jobs did not exercise. Source replays and separate cost/state/geometry/retention checks pass. The fixed-pool reserve is supported in its exact scope; host-wide existence and the universal weighted inequality remain open. The previously requested authentication-origin approval is still pending; no retry or unchanged notification was made, and repository audit work continued.
+
+## Fifth hourly checkpoint
+
+No new research source/main commits or issue comments were found at refresh. The existing coordinator advanced exact validation of the submitted32 IC/IE pair candidates, published in PR20: all jointly integer-realizable, all exact k=1, with separate geometry/cover checks. Dedicated new CI passes; inherited checks pending at this entry. This does not resume or attest an assigned desktop model; the prior specific worker-status approval remains pending and was not retried or re-notified. Next finite target is80 II survivors, with16 older internal rows kept undecided. Global recovery and the universal weighted inequality remain open.

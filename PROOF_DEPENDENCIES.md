@@ -122,3 +122,7 @@ The E15 partition uses corrected F7-free tree-forest TOL2, absence of CORE8 inte
 ## Exact costs and retained-pool reserve
 
 PR19 audits later1d760097. Degree-two edge-dual matching supplies FC1; Hall deficiency on the defined incidence tree supplies FC2; monotone integer cost layers give exact FC3 routing. Rank<=4 connector projections give at most one full/short defect unit. SL1 uses normalized monotone unit marginals, and SL2 bounds increasing leaf-hit events under fixed independent p_a<=1/2, without assuming the gap event is monotone. SL3 subtracts each short/long cost once from gamma. Universal existence of a good routed pool remains the missing dependency; nonpositive costs stay exact.
+
+## Joint two-center finite validation — PR20
+
+PR20 verifies actual integer certificates for all32 IC/IE candidates at817c171f, rather than inferring joint arithmetic from individual stars. Superset minima over all residual covers, including larger covers, and all endpoint routes give c(K) for each kept-out center subset K; tauH=tauR+minK(2-|K|+c(K)). A separate branch-on-edge hitting-set solver agrees for every host. All profiles are(0,1,1,1), so k=1. Extending this to arbitrary interacting hosts requires a general joint allocation argument; individual count bounds remain insufficient.

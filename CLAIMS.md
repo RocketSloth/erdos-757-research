@@ -52,3 +52,7 @@ PR18 audits source817c171f: all eight CORE8/tree domains have independently repr
 ## Later RS0003 proof audit — PR19
 
 Source1d760097 FC1-FC4/SF1-SF4/SL1-SL4 is AI-audited in PR19: exact forced-cost and layered encoding identities, incidence-tree blockers, bounded rank3/4 truncation, finite actual spoke forcing, normalized unit-marginal sponsor envelope,57/64 fixed-pool retention cap and173/8 expected rank3 reserve. The proof hypotheses and independent finite coverage are explicit in that report. This does not establish a universally certifying pool, joint/global closure, new density, human review or formal verification. Previous initial-source audits remain preserved.
+
+## Finite joint arithmetic and recovery — PR20
+
+At submitted RS0004 source817c171f, all16 IC and16 IE combinatorial survivors now have joint integer-coordinate realizations. Independent full geometry/host checks and exact cover computations give forced extras(0,1,1,1) by kept-out center mask and recovery k=1 for each host; IC has(n,m,tauH)=(24,19,9), IE=(30,22,11). This is a finite candidate-list result, not a general packing/closure theorem.80 II pair survivors and the separate16 older undecided internal rows are untested/unresolved here. No universal ledger, human review or formal certification change.
