@@ -1,0 +1,25 @@
+name: RS0003 full-host coupled-port edge
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coupled-edge:
+    name: full-host-maximum-centers-covers-and882-charts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0  audits/phase28-rs0003-coupled-edge/PROOF.md" | sha256sum -c -
+          echo "41bdac6cfc391136928b42e328854aa928dd01fbb2016fdc44dd0356b39a4a64  scripts/construct_rs0003_coupled_edge.py" | sha256sum -c -
+          echo "e88690255c8f6afeda3be7ad40ef9042bfa4d8ee0098d5a4d7ab785c00030400  scripts/verify_rs0003_coupled_edge.py" | sha256sum -c -
+          echo "43edf0d6df6294553443f8cd4ba18274813e63be72704a36d1ac32d82528d106  scripts/rs0003_coupled_edge_io.py" | sha256sum -c -
+      - name: Reproduce all full-host additions,residuals and prescribed charts
+        run: python3 -I -B scripts/construct_rs0003_coupled_edge.py
+      - name: Independently verify maximum upper bounds,cover subsets and full geometry
+        run: python3 -I -B scripts/verify_rs0003_coupled_edge.py

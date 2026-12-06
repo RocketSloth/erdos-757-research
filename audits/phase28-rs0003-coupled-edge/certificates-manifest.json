@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_coupled_edge.py",
+    "--emit"
+  ],
+  "evidence_base": "a9436cd1e1a84de85a1e20ede80336960582fa79",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-bridge-penalties/PROOF.md": {
+      "lf": "33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181",
+      "raw": "91d8ec00bf8704827d527d361025c9355a5102af40f2f09898437c1cd32040c5"
+    },
+    "audits/phase28-rs0003-bridge-penalties/certificates.jsonl": {
+      "lf": "d522da3a76235c03b3d572f3106dd02099ad05c7e3c130b33195e2f26c607b31",
+      "raw": "cc3d49dcebdc02749ba45c4a87eab548aba0125750188de4f22205d56bcb548d"
+    },
+    "audits/phase28-rs0003-bridge-penalties/independent.jsonl": {
+      "lf": "6e53d5049a47f82a03fa65e3e1a3c78e376c85329b5f1ebeff686f15700f0b6b",
+      "raw": "178fada82cdce45752b634788356c65342f43566e9287289e83f06a8f829eefe"
+    },
+    "audits/phase28-rs0003-bridge-penalties/next-coupled-port-edge-inputs.json": {
+      "lf": "c26fbdf7f91655b1f913ed4608f0f8159151a9f5731cba18133773e438e54a08",
+      "raw": "a5c08e18758bf91d46b0e98c105d3eba4660728c29cfdabf64c24d9d4dabdd8b"
+    },
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": {
+      "lf": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+      "raw": "e9ae21a17f423564f743baf48129a6693cb5e3a361f88aa5c9f510e8813f8794"
+    },
+    "audits/phase28-rs0003-coupled-edge/PROOF.md": {
+      "lf": "8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0",
+      "raw": "8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0"
+    },
+    "scripts/construct_rs0003_bridge_penalties.py": {
+      "lf": "8e9cfc9aa26c61232b31c3133ce9107d8dc5ecbcf493f99a6357cec9f65d4d5a",
+      "raw": "ba0ff066ca47535d42a49d171cb91b44a1f20d3865702f028821d12763a3f52e"
+    },
+    "scripts/construct_rs0003_coupled_edge.py": {
+      "lf": "41bdac6cfc391136928b42e328854aa928dd01fbb2016fdc44dd0356b39a4a64",
+      "raw": "41bdac6cfc391136928b42e328854aa928dd01fbb2016fdc44dd0356b39a4a64"
+    },
+    "scripts/rs0003_coupled_edge_io.py": {
+      "lf": "43edf0d6df6294553443f8cd4ba18274813e63be72704a36d1ac32d82528d106",
+      "raw": "43edf0d6df6294553443f8cd4ba18274813e63be72704a36d1ac32d82528d106"
+    },
+    "scripts/verify_rs0003_bridge_penalties.py": {
+      "lf": "4d31f8320c3cf64e8da24acd6f3aebea59034237e4b1a89c74edbe8b259866c1",
+      "raw": "22ad81ca87b4e0c98ff512f59d9e1ba9f7bddb813f7c7458f2db6f99829dc713"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "4b4c227649125bc3e8b64f7d7ad10bc4c18c83606d2dc09d73c99342dc2176bc",
+    "raw": "ea2705154ca06e2a0c2210ac71b88d90de783bc5b509b35b77dc36671daff264"
+  }
+}
