@@ -1,0 +1,25 @@
+name: RS0003 forced-port bridge penalties
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bridge-penalties:
+    name: forced-pairs-private-twins-and-matching-sensitivity
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181  audits/phase28-rs0003-bridge-penalties/PROOF.md" | sha256sum -c -
+          echo "8e9cfc9aa26c61232b31c3133ce9107d8dc5ecbcf493f99a6357cec9f65d4d5a  scripts/construct_rs0003_bridge_penalties.py" | sha256sum -c -
+          echo "4d31f8320c3cf64e8da24acd6f3aebea59034237e4b1a89c74edbe8b259866c1  scripts/verify_rs0003_bridge_penalties.py" | sha256sum -c -
+          echo "942ef96a0835e33ba22728646975525d577893bdccf2d16e79c90ad10c1d67ea  scripts/rs0003_bridge_io.py" | sha256sum -c -
+      - name: Reproduce complete forced-port bridge classification
+        run: python3 -I -B scripts/construct_rs0003_bridge_penalties.py
+      - name: Independently verify matching sensitivity and connected countercontrol
+        run: python3 -I -B scripts/verify_rs0003_bridge_penalties.py
