@@ -106,3 +106,123 @@ The active Phase XXVII claims above have been AI-audited and their exact verifie
 ## RS-REC-G — TOL2 total-count supersession
 
 The preserved original TOL2 last-sentence corollary counting all obstructed tree-forest centers needs explicit F7-freeness. Linear/subcubic/hereditary or connected/global-count assumptions alone do not imply it: F7 with center0 leaves two singleton triples and zero connectors but one obstruction. The localized-only connector-capacity theorem remains unchanged. The corrected total-count corollary, exact counterexample and proof are in docs/tol2-scope-correction.md. Original submissions are preserved as historical text; use this explicit supersession. No mixed or universal theorem follows.
+
+## Phase XXVIII initial dependency update
+
+RS0003 exact cover-excess and accounting identities have elementary proofs plus separate AI audit. Two exact arithmetic fixtures falsify pairwise-only center compatibility and minimum-cover-only exact-saving shortcuts in their explicit domains. They do not settle mixed assignment-state graph bounds or weighted closure. EXT14 interfaces still depend on RS0004. Evidence: docs/phase-reports/RS-0003_INITIAL_HANDOFF.md, independent_rs0003_routed_cost.py and audits/phase28-rs0003/.
+
+## Phase XXVIII audited interface input
+
+PR16 checks E1-E7 at aeb52fa; PR17 checks E8-E11 at79e39f8. The higher nonisolated EXT14 cap follows from the earlier localization and unchanged34-support relaxation plus absence of admissible higher-rank cross rows. Source completeness and independent checks have distinct coverage, documented in PR17. CORE8 higher-rank E12-E14, E15 mixed charging, E16/E17 coexistence and later PR13 global cost/short-loss premises still need separate exact-head audit; no circular dependence or universal promotion is permitted.
+
+## Scoped mixed count audit — PR18
+
+The E15 partition uses corrected F7-free tree-forest TOL2, absence of CORE8 internal/cross-tree and EXT14 cross-tree obstructions, CORE8 hub2x+y<=a and EXT14 cap w+y+2z<=2e. These yield b<=r+floor((a-y)/2)+2e-z. E17 uses mandatory EXT14 cross hubs4/7 (each residual degree2) to give y+2z<=e. PR18 checks exact finite inputs and proof restrictions at817c171f. It supplies no joint-cover premise, arbitrary residual extension or universal bound.
+
+## Exact costs and retained-pool reserve
+
+PR19 audits later1d760097. Degree-two edge-dual matching supplies FC1; Hall deficiency on the defined incidence tree supplies FC2; monotone integer cost layers give exact FC3 routing. Rank<=4 connector projections give at most one full/short defect unit. SL1 uses normalized monotone unit marginals, and SL2 bounds increasing leaf-hit events under fixed independent p_a<=1/2, without assuming the gap event is monotone. SL3 subtracts each short/long cost once from gamma. Universal existence of a good routed pool remains the missing dependency; nonpositive costs stay exact.
+
+## Joint two-center finite validation — PR20
+
+PR20 verifies actual integer certificates for all32 IC/IE candidates at817c171f, rather than inferring joint arithmetic from individual stars. Superset minima over all residual covers, including larger covers, and all endpoint routes give c(K) for each kept-out center subset K; tauH=tauR+minK(2-|K|+c(K)). A separate branch-on-edge hitting-set solver agrees for every host. All profiles are(0,1,1,1), so k=1. Extending this to arbitrary interacting hosts requires a general joint allocation argument; individual count bounds remain insufficient.
+
+## Internal-pair exact cover table and arithmetic gap — PR21
+
+The pinned independent PR20 audit library, not the submitted rational solver, supplies all-cover superset minima and a separate direct host hitting-set oracle for all80 II graphs. Every profile(0,1,1,1) gives tauH=5+minK(2-|K|+c(K))=6. This graph identity is independently verified whether or not arithmetic realization is known.72 actual integer certificates pass full AP/difference checks;8 remain undecided at512. Extending finite shared-cost behavior to arbitrary simultaneous centers or completing their arithmetic/nonexistence proof remains separate work.
+
+## Independent arithmetic exclusion of the exceptional II orbit
+
+Distinct pair sums of distinct-index pairs are necessary for a(4,5) set: a disjoint-pair equality gives at most4 positive differences on those4 points; a shared index gives point collision. Hence different AP edges cannot share a midpoint. The new verifier enumerates all3232 injective midpoint assignments on the full representative45 host. Descending-column primitive-integer elimination and rational back-substitution give a checked complete kernel basis for every rank14 system; equal coordinate or pair-sum coefficient vectors force equality in every real solution. All assignments fail. Explicit full-edge permutations map all8 exceptions to45. This justification does not rely on the submitted solver/component filter or budget cutoff. General simultaneous allocation remains open.
+
+## Rank-two restriction obstruction — PR22
+
+The16 older cases restrict to a16-point tree+center host with10 mandatory AP edges. The pinned independent PR21 algebra library exhausts all4149 injective middle choices without component filtering; complete6-dimensional kernels of rank10 force coordinate/pair-sum equality in every case. Checked local maps extend by identity on EXT14 to full30-point source maps. A global(4,5) realization would restrict to the forbidden subset, so no positive extension argument is required. This is a finite obstruction, not a global allocation/weighted closure theorem.
+
+## Small forbidden-pattern lifting — PR23
+
+The claw-plus-center pattern036,012,345,678,{1,4,9},{2,7,9},{5,8,9} has no(4,5) realization: all282 injective middle assignments force coordinate(30) or pair-sum(252) equality in a complete rank7 kernel. The prior16-coordinate independent algebra is used only on this10-point system with six checked isolate directions, then projected to its complete3-dimensional kernel; it is never truncated onto a22-point host. Checked injective7-edge maps into each of24 path hosts transfer the obstruction by restriction. The other72 have independently validated actual30-point certificates, so no arbitrary prescribed-global extension premise is used. General allocation and weighted closure remain separate open dependencies.
+
+## Star-specific certificates and minimal-obstruction maps — PR24
+
+The rank-three-star case has independently checked labels, raw-row coverage and3072 point automorphisms, distinct from the path group. Positive construction uses exact22/30-point systems and independent full geometry; the24 negatives have explicit injective maps of the complete282-orientation10-point obstruction. The prior16-point algebra is used only on that small graph with six checked isolates, not a truncated22-point system. Logical restriction transfers a forbidden mandatory-edge pattern; no arbitrary prescribed-global extension or global count-to-recovery rule is assumed. Rank-four domains require new dimensions/label checks.
+
+## Dimension-checked block-branch arithmetic — PR25
+
+Literal expansion of012,034,056,178 gives27 tree points, local28 and full CORE8-union36. Positive certificates are constructed/checked in those actual dimensions. All32 negatives have checked injective10-to28 maps of the complete282-case forbidden AP pattern, so restriction supplies exclusion irrespective of added edges/components. The fixed16-coordinate prior algebra remains confined to the10-point pattern with six checked isolates; no28/36-point truncation is used. Each of128 raw cases is individually certified or mapped. General allocation/weighted closure is still a separate open dependency.
+
+## Dimension-checked connector-path arithmetic — PR26
+
+Literal block expansion012,034,156,378 yields27 tree points, local28/full36. Actual full coordinates certify96 rows; explicit injective10-to28 maps of the complete282-case obstruction exclude32. The old16-coordinate algebra is used solely on the10-point pattern plus six checked isolates, with full kernel and isolate directions checked before projection. No28/36-point system is truncated, and no block-branch automorphism or conclusion is assumed. Each of128 source rows is individually certified or mapped. Restrictions to mandatory edges suffice for exclusions despite extra edges/components. Standalone union realizations do not establish extension into arbitrary prescribed global coordinates. General simultaneous recovery/weighted closure remains a separate open dependency.
+
+## Connector-star arithmetic and coverage obligation — PR27
+
+Literal012,034,156,278 expansion has27 tree points, local28/full36. Actual coordinates certify96 rows; checked injective10-to28 maps of the complete282-case obstruction exclude32 by restriction to mandatory edges. Prior16-coordinate algebra is confined to the ten-point pattern plus six checked isolate directions before projection, never a truncated28/36-point system. Previous independent libraries are explicit reuse. Every source row is certified or mapped, independently of any orbit-completeness claim. Next reconcile path/record/raw-row/labeled-pair identities across all applicable source domains; duplicated/summary records, cutoffs and graph-only minima cannot be counted as extra arithmetic certificates. This remains a distinct coverage obligation, not a general simultaneous allocation/weighted theorem.
+
+## Evidence identity and remaining restriction obligation — PR28
+
+The ledger checks exact labeled joins and mandatory-edge embeddings into source hosts. Old rank-two exclusions use one canonical4149-orientation record plus all16 proved local maps; II uses3232 orientations/all8 full maps; higher/claw cases use the complete282-case local pattern. This reconciliation does not rerun their geometry/kernel mathematics; inherited verifiers retain that evidence. Ninety-six CORE8+rank1/2 tree rows still need actual restricted18/24-point certificates or checked local forbidden maps. Restricting actual positive coordinates is valid after exact geometry verification; exclusion of a larger EXT14 host alone cannot establish exclusion of the smaller CORE8 host. Preserve this direction of implication and arbitrary prescribed-global extension limits.
+
+## Checked restriction direction and local kernels — PR29
+
+Positive coordinates really retain parent vertices0..7 and14..last, deleting EXT14 extension8..13; exact labeled edges/middles and complete target geometry are independently verified. Negative targets contain directly checked10-to18 or16-to24 mandatory-edge embeddings. The reused16-coordinate algebra is used on an actual16-point pattern or a ten-point pattern with six checked isolate directions before projection; never on a truncated18/24-point system. Complete kernels force30/252 and432/3717 coordinate/pair-sum contradictions over282/4149 assignments. This discharges the96 declared arithmetic links, not a global extension/allocation obligation. E15 count tightness is a separate next audit; an equality count need not imply a lower bound for joint recovery k.
+
+## Scoped equality versus joint credit — PR30
+
+The full43-point realization is constructed in one rational-kernel system from fixed local midpoint assignments; independently realized coordinate lists are not assumed to combine. Separate literal-edge geometry confirms its exact AP hypergraph. All residual minimum-cover families(19,13,13,73) and touched-component products prove individual obstruction. Complete H component minima4,7,6 give tauH17; the all-cover omitted-center profile is c(U)=1[9 in U]+1[26 in U]+1[U intersects{41,42}], verified for all16 subsets, and agrees. Thus b4 equality coexists with k1, without supplying a general count-to-recovery principle. Next arithmetic gluing needs a signed-linear-form proof and every mixed four-point split; the single computed witness is not that proof.
+
+## Integer gluing proof dependencies and shared-component boundary — PR31
+
+PROOF.md proves nonzero proper signed forms, coefficient l1<=4(M+1), distinct substituted powers and B>C leading-term domination uniformly in block count. It explicitly allows internal distance repetitions, excludes mixed APs, handles3+1 via two internal plus three distinct cross distances, and preserves bad local fours. Family arguments require independently verified atomic minima/individual obstructions, exact AP disjointness, hereditary closure accounting for singleton intersections, and additive covers. All are supplied. Finite tests are evidence rather than the uniform proof; distinct human/formal review is not asserted. This glues disjoint components only. It does not establish arithmetic realizability or joint compatibility for three centers sharing two EXT14s; the I-E-I target remains a separate finite obligation.
+
+## Shared EXT14 triple dependency — PR32
+
+Finite source pool817c171f (48 direct I,4 cross E rows), prior PR20 IE orientations used only as bounded seeds, and fresh31-variable solves produce64 actual hosts from9216 labeled choices. Separate geometry/graph/individual-cover tests and complete forced-cost routing plus uncovered-edge tau recursion validate e2,z1,b3,tauR10,tauH12,k1. Full F7/hereditary/linearity/subcubic/selected-center hypotheses are checked. Neither pair certificates nor affine gluing is used to infer triple feasibility. Next family inference must separately combine verified IC/I-E-I atoms with prior supplied gluing proof and prove all host/count/cover identities. No new dependency closes RS-C0003/4/14 or human/formal gates.
+
+## Refined-family dependency — PR33
+
+Exact proof LFaa6e9425251d89ff01750d0d2ace1ac4ce51d0ec0eb5a3ae24d56574e9af6e4d re-proves the required uniform affine separation and combines PR31 A-D,PR20 IC record0 and PR32 I-E-I record3531. Separate literal atomic geometry/host/full residual minimum-cover products and exact host minima support the finite premises. Disjoint AP decomposition,hereditary/F7/selected-center preservation and cover additivity prove the constructed-family identity k=e-z. No claim for arbitrary hosts. Next singleton short-loss source1d760097/pinned6 files will address an exact local term in existing SL3,not presume global pool existence or omit nonpositive costs.
+
+## Singleton-loss dependency — PR34
+
+Proof LFf7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f uses elementary singleton cover costs/indicators/independent retention,vertex capacity2 for gap/sharp envelope,and the fixed-route cover inequality/exact weighted identity. S4 explicitly assumes a subcubic3-uniform host,selected degree-three T,at most one T per edge; other component costs/credits and tree long increments stay exact as specified. Six original FC/SF/SL sources/handoffs are pinned,not imported. New checker imports no mathematical producer/submitted/prior helper. A capacity-three and correlated-retention failure control prevents widening hypotheses. Root next-ledger pins name one abstract c7,t6 fixed pool,not actual H or every possible pool. No global/universal gap is closed.
+
+## Interval/alignment dependency — PR35
+
+Proof LFf949ce2f39636124cfb398af629e4b435bc63155b4e9ef9ee607d6c724b9bf42 uses the pinned singleton exact expectation,original t6/c7 ledger and rational polynomial identity. Bernstein nonnegative partition of unity covers the complete uniform interval; multiaffinity plus explicit subset-size bounds proves continuous half-box maxima from corners.225 normalized matchings are justified by global sponsor relabeling,not arbitrary independent sponsor relabeling under unequal probabilities. The outside-box deterministic positive certificate follows from exact singleton costs; no full-host realization is implied. New hybrid target must keep preloaded costs and demonstrate reserve hypotheses separately,with pinned actual rank-three spoke-forcing control and exact nonpositive terms. Global pool/weighted obligations remain open.
+
+## Hybrid preload dependencies — PR36
+
+Proof LF39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a combines the FC forced-route cover inequality,exact2W identity,normalized unit-marginal SL1 proof,singleton indicator identity and SF Hall/short definitions. Six original pins are checked before producer source reuse. The checker shares no mathematical helpers,independently reconstructs graph/routes and geometry and proves minima by seed/arm/separator factors. Pair-sum injection alone is not the geometry claim: linearity is also checked for(4,5); distinct AP middles give hereditary counts. Initial short/exact cost and FULL e-c expectation are separate charges. Connector-hit/empty/private preload cases have different reserve hypotheses; the actual control attains pi1. No dependency establishes a certifying hybrid pool for every host or closes RS-C0003/4/14.
+
+## Remaining-leaf reserve dependency — PR37
+
+Proof LFbebe86bb82cb266f539f150cb28fbc7992774850e02f5e6173d021395a49454e uses H4 gap-implies-leaf-hit,private-vertex spoke capacity4,each sponsor in<=3 leaf sets and independent p_a<=1/2. Coupling is applied to the increasing leaf-hit event. Adding fresh singleton sponsors is a probability-relaxation upper bound only; restricting m>=4 to four leaves preserves read3. Complete3217 finite profiles with integer IE score<=57600/65536,independently complete coefficient count and union/retained-size probabilities,supply the sharp four-leaf premise. Explicit m5/6 witnesses are abstract,not actual H. H1 still pays full unshifted pi,initial cost,all nonpositive terms and original t. Actual graph/arithmetic attainment and unrestricted pool existence remain separate; RS-C0003/4/14 and scientific gates stay open.
+
+## Actual-attainment dependencies — PR38
+
+Proof LF92c674862853c08a0d68f4f046d560662f56cf8aca9b5c7223abc5b8de97b25c gives four finite coordinate recipes and literal graphs. Complete pair-sum/AP/linearity checks imply(4,5); distinct AP middles imply hereditary counts; F7 is checked at every degree-three vertex,including outside T. The original helper requiring T=all degree-three vertices is not reused. Full Hall/short identity plus every256-center-state cost yields exact two-cluster event and225/256,with PR37 supplying the matching upper bound. Independent edge-coverage DP validates forced minima; bare endpoint dominance or completed residual-subgraph lower bound plus explicit covers establishes full minima. All initial/nonpositive/long costs and original t8 remain. No dependency selects certifying pools in arbitrary hosts or proves a universal density.
+
+## Shared-CORE8 exit dependencies — PR39
+
+C1-C4 proof LF c4b2a951ada0b71299fd285d6c4146e8e66853b1cddcab2752eb39bac161bd3c uses the literal PR38 completed-star map and inspected CORE8 constant. Private-vertex edge peeling proves hereditary counts; full F7 checks include every degree-three vertex. Independent conflict-component subset DP plus explicit nine-sets prove maximum9. Residual lower bound31 plus hybrid31-cover proves tauH31. Eight exact port profiles determine the full cubic expectation; pair costs alone are insufficient. Unique-middle necessity and strict column dominance make all468 remaining arithmetic systems uniquely solvable; exact Cramer and full pair-sum/AP checks certify each result. Common scaling and fixed-source integer extension are distinguished. No step establishes arbitrary reconstruction impossibility or host-wide certifying-pool selection.
+
+## Maximum-nine residual dependencies — PR40
+
+Proof LF84ede06d30c112b429ec94d25ffbf761d92bad9cc74f427f2729ca4b00ac5fd5 rebuilds the literal PR39 graph and verifies each maximum-nine witness. Old-residual disjoint blocks/singletons plus CORE8 degree lower bound and explicit31-cover prove tauH31. New residual connected components include isolates; independent complete vertex-subset enumeration (307200 represented subsets) and superset minima verify tauR26/all forced costs. Optimal-cover lifting proves exact savingk under its known-optimal-cover hypothesis; all49408 pools and3360 rational preload controls retain full costs. The long term is zero because no designated rank-three/four residual tree remains,not because it was dropped. All294 chosen integer charts are freshly checked. No step proves W>=0 or selects a good pool in arbitrary hosts; all-maximum-choice completeness is next.
+
+## All-maximum dependencies — PR41
+
+Proof LF75abf2d9ae7a5aa5444b7736f7473a848633cd23a695be4e80fc32ef1696260e uses disconnected conflict-component maximum additivity; complete local maximizers/product lists prove no omissions. Producer preserves every include/exclude tie; independent full local subsets verify2580480 cases. Degree-two cover identity tau=m-nu follows by assigned cover groups and maximum-matching completion; forced identity removes all hit edges and retains|A|,including isolates. Independent complete112168 catalog matching states validate all679 component optima/forced costs across255510 occurrences. No39150134352-vertex-cover enumeration was run. Every selection retains t9/truek3..6 and full gamma compensation. Inherited host geometry is unchanged;42 exclusions remain fixed-source only. A known optimal full cover is still assumed for lifting; no general recovery/density or matrix factorization follows automatically.
+
+## Structural matrix dependencies — PR42
+
+Proof LF28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f proves exact boundary-pattern gluing by restriction/union of covers. A49-vertex branch is certified by literal cut edges,12 disjoint completions/three blocks and40 exact profile covers. The variable exterior contains Z only on two crossing edges; deleting them givesq and min_S[f_A(S)-|S|]=q. Complete2034 columns/16272 exterior profiles and independent full residual/catalog minima validate every formula and mixed difference. Matching after bans requires all remaining edges nonempty and degree<=2; these are checked for every query. Originalt9,all costs and gamma/k compensation remain. General boundary hypotheses do not establish arbitrary-host recovery or a universal density; known optimal full cover and prior geometry stay inherited.
+
+## Bridge-penalty dependencies — PR43
+
+Proof LF33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181 proves private boundary replacement gives the minimum of two forced pairs; unit marginals dominate the other candidate terms. Private twins give e12=1+s,component additivity gives e29=s+t,and t<=1 selects s+t. Independent matching criticality nu(D)-nu(D-root) verifies each private-point cost; isolated9 costs1. All16272 forced queries/24408 marginals/4068 component records and connected graph control agree with independent DP/full small power sets. All49 auxiliary Q vertices remain recorded; boundary isolates can be padded/removed for port-cover minima without transferring their counts to the global ledger. Full H optimum31,t9 and every cost remain inherited; no unrestricted recovery/density or modified coupled-host verdict follows.
+
+## Full-host coupled-edge dependencies — PR44
+
+Proof LF8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0 uses old induced conflict maximum9,new adjacent degree3 pair2/9,and an old maximum plus2 to prove maximum10/every-maximum edge removal. An intact old residual gives lower31;literal replacement tree cover plus old singleton/CORE8 covers gives upper31. Canonical residual full power sets(142560) and all143872 lifted pools verify tauR25/k4. Every degree-three star/peeling step is fresh. Complete three-middle formulas exhaust882 charts;pair sums plus linear AP graph imply(4,5),and translation preserves geometry. Midpoint9 reuse gives explicit equal-sum bad fours. Newt10 and all isolates/charges remain;known-optimum lift does not prove universal pool existence. Alternative leaf coupling remains unverified.
