@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_bridge_penalties.py",
+    "--emit"
+  ],
+  "evidence_base": "77bf3e14a168d081db6e210b3130a7f093d64fe9",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-bridge-penalties/PROOF.md": {
+      "lf": "33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181",
+      "raw": "33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181"
+    },
+    "audits/phase28-rs0003-bridge-penalties/certificates.jsonl": {
+      "lf": "d522da3a76235c03b3d572f3106dd02099ad05c7e3c130b33195e2f26c607b31",
+      "raw": "d522da3a76235c03b3d572f3106dd02099ad05c7e3c130b33195e2f26c607b31"
+    },
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": {
+      "lf": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+      "raw": "e9ae21a17f423564f743baf48129a6693cb5e3a361f88aa5c9f510e8813f8794"
+    },
+    "audits/phase28-rs0003-selection-matrices/PROOF.md": {
+      "lf": "28865b7b6195886581383a2b5889c6e66d9e34713d53b8d37541e25c1cee809f",
+      "raw": "dc64f9b05c44e2a57de665523fd0180c5d9798273920dcd607fa7c1ed8fd35a8"
+    },
+    "audits/phase28-rs0003-selection-matrices/certificates.jsonl": {
+      "lf": "3fff167da166b0fb09d41066c0964d8005d050ec8ed131da4f6f3a8033a2d482",
+      "raw": "fce5a90c902de5bb3ba7595047b3048365a54ed39128d152c0ea31bd5cce4f21"
+    },
+    "audits/phase28-rs0003-selection-matrices/independent.jsonl": {
+      "lf": "271b3c7d3c797d77a0706c75734aa9b63df30419df01f14d22a9a37b0e1a73b9",
+      "raw": "8c102a7bc9f124e82c3dbfe0705b6471a0c810c6824eec8c2f62cc274e0be2d1"
+    },
+    "audits/phase28-rs0003-selection-matrices/next-bridge-penalty-inputs.json": {
+      "lf": "5ab23d160c5d51916b33cccff96c9bc553350d9c1e0e3a47a14bbc855d4ee723",
+      "raw": "c18f40621dff041b66874bb164b70e33eebe17c8a9e3af82dfbba9d92bfb7f19"
+    },
+    "scripts/construct_rs0003_selection_matrices.py": {
+      "lf": "d5537d81038717e3b74a32c826950d7303ce2c641a4fd1e2f262ee943373bc0d",
+      "raw": "1455ccb056b8c0915b1f8f8a6d6deffe1d0587ea4b316ee414c59f9c09c0bf5c"
+    },
+    "scripts/rs0003_bridge_io.py": {
+      "lf": "942ef96a0835e33ba22728646975525d577893bdccf2d16e79c90ad10c1d67ea",
+      "raw": "942ef96a0835e33ba22728646975525d577893bdccf2d16e79c90ad10c1d67ea"
+    },
+    "scripts/verify_rs0003_bridge_penalties.py": {
+      "lf": "4d31f8320c3cf64e8da24acd6f3aebea59034237e4b1a89c74edbe8b259866c1",
+      "raw": "4d31f8320c3cf64e8da24acd6f3aebea59034237e4b1a89c74edbe8b259866c1"
+    },
+    "scripts/verify_rs0003_selection_matrices.py": {
+      "lf": "0b39e02e059cbe388bb3dc084edac2ab1ef3c8458e687c98c2288f5c72338556",
+      "raw": "aafb0620392d20afc727460600b181d0a23592a964a3adae2513d6303ad2f749"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "6e53d5049a47f82a03fa65e3e1a3c78e376c85329b5f1ebeff686f15700f0b6b",
+    "raw": "178fada82cdce45752b634788356c65342f43566e9287289e83f06a8f829eefe"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "acceptance": [
+    "Inspect/pin input,rebuild all literal graphs/addition,verify linearity,subcubic degree,connectedness,hereditary counts and F7 at EVERY degree-three point,including new degree3 ports2/9. Original selected T9 may cease to be maximal or maximum.",
+    "Recompute the full degree-three conflict graph and a maximum selected T with explicit upper/lower witnesses. Check whether the added edge survives any maximum-T residual rather than assuming it supplies a retained coupling. State one-choice versus all-maximum conclusions precisely.",
+    "Compute full/residual minima,components including isolates,k,W and routed costs with the NEW originalt. Retain all initial/nonpositive/isolate/short/exact/long charges. Old H is a subgraph and its31-cover plus the new point is an upper cover control; do not mistake this addition for an unrestricted weighted counterexample.",
+    "From each chosen source chart reconstruct ALL100 integer coordinates. Try new middle x100=(x2+x9)/2,or endpoint x100=2*x2-x9,or x100=2*x9-x2. Classify equality,proper-pair-sum/AP-middle/full-target graph failures exactly; no cutoff. Distinguish positivity with fixed old values from a valid real chart that becomes positive under COMMON translation/scaling of all101 points.",
+    "Use independent code and exact complete counts/witnesses/hashes. Preserve known old charts,all matrix/port/invariance/omission controls and42 prescribed-source scope. No graph-only success implies integer realization,and no fixed-chart exclusion forbids rebuilding the whole source."
+  ],
+  "addition": {
+    "edge": [
+      2,
+      9,
+      100
+    ],
+    "fresh_vertex": 100,
+    "m_to_verify": 61,
+    "n_to_verify": 101,
+    "scope": "Full H addition,not the auxiliary Q. Recompute every selected-set/residual quantity."
+  },
+  "evidence_base": "77bf3e14a168d081db6e210b3130a7f093d64fe9",
+  "finite_domain": "All336 literal graph additions. For each294 chosen integer source charts,check all3 AP middles of the new edge (882 candidates),preserving old100 coordinates for each trial. Keep42 graph-only cases separate.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded full-host coupling audit only. Both assignments,unrestricted recovery,universal300tau<=88n+53m and5/9 remain open; worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-bridge-penalties/PROOF.md": "33d4bb9287d0eca03fe4ab0d862a3dd7213d15b24dcaf0e3dc47ad3260177181",
+    "audits/phase28-rs0003-bridge-penalties/certificates.jsonl": "d522da3a76235c03b3d572f3106dd02099ad05c7e3c130b33195e2f26c607b31",
+    "audits/phase28-rs0003-bridge-penalties/independent.jsonl": "6e53d5049a47f82a03fa65e3e1a3c78e376c85329b5f1ebeff686f15700f0b6b",
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "scripts/construct_rs0003_bridge_penalties.py": "8e9cfc9aa26c61232b31c3133ce9107d8dc5ecbcf493f99a6357cec9f65d4d5a",
+    "scripts/verify_rs0003_bridge_penalties.py": "4d31f8320c3cf64e8da24acd6f3aebea59034237e4b1a89c74edbe8b259866c1"
+  },
+  "source": {
+    "arithmetic_choice": "case.chosen_chart,294 valid/42 graph-only",
+    "full_hosts": "audits/phase28-rs0003-core8-exits/certificates.jsonl",
+    "graph": "setup.base_edges + case.core_edges on0..99",
+    "known_full_cover": "case.cover_H,size31",
+    "layout": "setup;336 case records;summary",
+    "old_maximum_witness": "case.max_degree3_set,size9"
+  },
+  "status": "Prospective full-host coupled-port edge addition; no modified-host,maximum-center,cover or arithmetic verdict supplied"
+}
