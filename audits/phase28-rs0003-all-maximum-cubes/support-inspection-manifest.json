@@ -1,0 +1,26 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-all-maximum-cubes\\inspect_support.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "input": {
+    "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "raw": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be"
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "script": {
+    "lf": "69157acbe01ab2b35ef0ffc466156ec53a75b8e866bae48b8cc2779fc3a071bd",
+    "raw": "69157acbe01ab2b35ef0ffc466156ec53a75b8e866bae48b8cc2779fc3a071bd"
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "aa464920554f1605c1a581b3d395dc7bc17e12c4ce9a708e56dc7c3546ef5346",
+    "raw": "b03f0180c6dc012cd52ab7865ba5443db99ffbc93b6e50a159feeb3a1bcce724"
+  }
+}
