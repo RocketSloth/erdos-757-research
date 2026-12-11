@@ -1,0 +1,14 @@
+{
+  "author": "Claude Berge",
+  "checked_utc_date": "2026-12-11",
+  "doi": "10.1073/pnas.43.9.842",
+  "issue": 9,
+  "journal": "PNAS",
+  "pages": "842-844",
+  "primary_paper_scan": "https://web.eecs.umich.edu/~pettie/matching/Berge-matching-observations.pdf",
+  "publisher_archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC534337/",
+  "scope": "NLM metadata and primary Theorem1/p843 text checked. Self-contained augmentation consequence supplied. No scan redistribution or novelty claim.",
+  "title": "Two Theorems in Graph Theory",
+  "volume": 43,
+  "year": 1957
+}
