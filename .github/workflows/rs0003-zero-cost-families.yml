@@ -1,0 +1,25 @@
+name: RS0003 complete zero-cost families
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  zero-cost-families:
+    name: full-private-point-families-circuits-and-exchange
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "04bf48e6e608aa651ec92e18fbc57cefeea001c7fae5abb37b2e5afb23e29a24  audits/phase28-rs0003-zero-cost-families/PROOF.md" | sha256sum -c -
+          echo "cfacecce1cbaee4a9259081a4daeb5b91d501ef6a46109b831506bc691e0bd98  scripts/construct_rs0003_zero_cost_families.py" | sha256sum -c -
+          echo "7140f0b86e27d2768841d8a3001d209aef2457c60204a1907bd96a461b628b89  scripts/verify_rs0003_zero_cost_families.py" | sha256sum -c -
+          echo "0a47e099fb8999abf90efe47d71031f5c60f5fef9043ba037756dd894193927c  scripts/rs0003_zero_cost_families_io.py" | sha256sum -c -
+      - name: Reproduce complete forcing families
+        run: python3 -I -B scripts/construct_rs0003_zero_cost_families.py
+      - name: Independently verify matching costs ranks circuits exchange and source products
+        run: python3 -I -B scripts/verify_rs0003_zero_cost_families.py

@@ -1,0 +1,22 @@
+{
+  "acceptance": [
+    "Independently compare every source local exact cost to rank/nullity;recover9346 mismatches,all9721 low-order entries and counts for minimal circuits through size4. Preserve full raw tables and any counterexamples to proposed bounds.",
+    "Derive exact graph-theoretic identity or sharp bounds using maximum matchings and independently check small graph controls before a general proof. If a candidate fails,preserve a smallest explicit counterexample and all hypotheses. Attribute standard results with primary sources.",
+    "Audit how positive-cost accounting differs from zero-cost compatibility;do not treat zero-family rank or labeled free-pool counts as arbitrary routed-center recovery credit. Any original-source use must carry every cost,known-optimum,original maximumT9 and fullledger5642.",
+    "Retain oldR0/augmentedR+ distinction,294/42 geometry categories,all source pins/prior arithmetic checks/failed approaches and separate AI/general proof/human/formal statuses. No universal density/new worker/spending,later phase or automatic merge."
+  ],
+  "candidate_to_derive": "With e(A)=nu(J)-nu(J-A),r(A)=largest zero-cost subset size and q=|A|-r(A),classify or refute sharp relations between e and q. First check candidate ceil(q/2)<=e<=q;do not assert before full finite falsification and general proof. Cost is not q,as the saved two-edge control proves.",
+  "evidence_base": "794c646fdd5dae1c322c9e1e71a82d8f5e899f12",
+  "finite_domain": "All20384 local forced subsets of679 source components,plus auxiliary finite graph controls clearly separated from arithmetic/original ledger.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;both assignments and universal recovery/density open;worker/access/cost/review boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+    "audits/phase28-rs0003-zero-cost-families/PROOF.md": "04bf48e6e608aa651ec92e18fbc57cefeea001c7fae5abb37b2e5afb23e29a24",
+    "audits/phase28-rs0003-zero-cost-families/certificates.jsonl": "991de1bb118e5781983dd944c193e2e7934e3d3d3085d0d653739b9f92794179",
+    "audits/phase28-rs0003-zero-cost-families/independent.jsonl": "63c0c4dbe3b66f62a04c3474e89a1ffcf0d3bc410c7bcca1f7a26def912d2dd1",
+    "scripts/construct_rs0003_zero_cost_families.py": "cfacecce1cbaee4a9259081a4daeb5b91d501ef6a46109b831506bc691e0bd98",
+    "scripts/verify_rs0003_zero_cost_families.py": "7140f0b86e27d2768841d8a3001d209aef2457c60204a1907bd96a461b628b89"
+  },
+  "status": "Prospective positive-cost versus zero-family-nullity audit;zero families supplied,global recovery open"
+}
