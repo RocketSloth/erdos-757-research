@@ -1,0 +1,39 @@
+{
+  "acceptance": [
+    "Inspect/pin sources,reconstruct every original/new graph and all local maximum lists/products;match injection/index/labels exactly,no symmetry cut or omitted set. Confirm added edge is retained and degree<=2 residuals for all choices.",
+    "Recompute old/new residual components including isolates,exact tauR/k and every gamma/L/true-t9 identity. Classify increments0/1 and complete new tauR/k spectra;give canonical/min/max and realized-host witnesses.",
+    "Prove or refute the candidate with all hypotheses explicit;use private-point forced costs/dual maximum matching sensitivity where applicable. Independently compute actual new residual minima to validate any formula,not merely the predicted counts.",
+    "Explain zero/positive increments through literal port components,root-deleted matchings or maximum-set structural constraints. Canonical free roots do not justify all-maxima invariance. Keep known full optimum31/every initial/nonpositive/isolate/short/exact/long cost and full ledger5642.",
+    "Preserve current positive fixed-source versus reflected bad-four chart distinction and prior absorption/matrix/port/invariance/omission controls. Inherit294/42 geometry scope honestly;no10170 new arithmetic realizations or arbitrary reconstruction exclusions. No finite response theorem proves unrestricted pool existence/density."
+  ],
+  "audit_input_commit": "5d3c21ddfa92b45b16ca16ba355b4df2b95fca88",
+  "candidate_increment_to_derive_and_audit": "For each original residual R0 and forced extras e_R0, test tau(R0 + fresh100/edge(53,55,100))-tau(R0)=min(1,e_R0({53}),e_R0({55})). Do not assume the result or its finite histogram.",
+  "complete_maximum_domain": {
+    "certificate": "audits/phase28-rs0003-all-maximum/certificates.jsonl",
+    "layout": "setup;679 component rows;336 case rows;summary",
+    "reason_unchanged": "Leaf endpoints degree1->2 and new100 degree1 leave D3/conflict graph unchanged;recheck this mapping.",
+    "sets": "case.choices[].T,10170 total"
+  },
+  "evidence_base": "383aa0d4d5b2ba5cbf2b0daff513d080feed3eb7",
+  "finite_domain": "All10170 unchanged maximum nine-sets in336 labeled hosts;separate294 realized hosts/9570 selections and42 graph-only hosts/600 selections. Host geometry is unchanged when T changes.",
+  "new_hosts": {
+    "canonical_only": "case.T/components/tau_R26/k4 are one supplied choice per host",
+    "certificate": "audits/phase28-rs0003-leaf-coupling/certificates.jsonl",
+    "layout": "setup;336 case records;summary",
+    "new_graph": "old graph + edge(53,55,100) on0..100",
+    "old_graph": "case.original_edges on0..99"
+  },
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded all-maximum response proof/audit only. Both assignments,global recovery,universal300tau<=88n+53m and5/9 remain open;worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum/certificates.jsonl": "d405faca04c6f7b16bd70d36669352dc5fc1eef61e018513e92d3ed629fe739f",
+    "audits/phase28-rs0003-leaf-coupling/PROOF.md": "6ec2ca3dc6bb53b438cf860dbcbae60a483391cbb9f9bcc453dd950d3ace2304",
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "audits/phase28-rs0003-leaf-coupling/independent.jsonl": "3a7a3edca2035551d3dc6d3c182381bc82c3ebcaa8d1600af9dcf4ed13c62938",
+    "scripts/construct_rs0003_leaf_coupling.py": "285d815b1a8c6604eb009e2f16b723ed1c918efe1cb72fb7d5b0a142a74c07d2",
+    "scripts/verify_rs0003_leaf_coupling.py": "33366b35b554f9a7e43b699ca4fc7d9f678e42cffee45720c9762ee6d4c464f1"
+  },
+  "source_input_path": "audits/phase28-rs0003-leaf-coupling/next-all-maximum-response-inputs.json",
+  "source_input_sha256_lf": "a586fe29036d70567e939125eaf7cf5158258f82380e5dc22ad6d9e90ba7fa5e",
+  "status": "Prospective all-maximum retained-edge response audit;canonical tauR26/k4 is not a supplied all-maxima spectrum"
+}
