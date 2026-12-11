@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_joint_boundary.py",
+    "--emit"
+  ],
+  "evidence_base": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-boundary-profiles/PROOF.md": {
+      "lf": "8ef9f28bfc9dd8c198bf8e3539231513283ec1f908eba30729855ea66411269a",
+      "raw": "4fb69abbf07ce721ed42e363f602258e98e2f866333f0d5f3a48166eb94badf7"
+    },
+    "audits/phase28-rs0003-boundary-profiles/certificates.jsonl": {
+      "lf": "020681d2ee8785ce0477b290abd362a500c6c4646070a81cfd5b4314b40e2176",
+      "raw": "db3b685417c6f4c6eabfeb44ff2ae2affae32d0dabd1e2501cdfa3c0186b449c"
+    },
+    "audits/phase28-rs0003-boundary-profiles/independent.jsonl": {
+      "lf": "ab32bd0e4f2a41c3a1f8a06b78f5cb733592d13ca803c762949f5c42229ff6a6",
+      "raw": "08f2733b7c32a495aae92da80cb38391473d698955b1e6a865cdfe584fccc4ef"
+    },
+    "audits/phase28-rs0003-boundary-profiles/next-joint-boundary-inputs.json": {
+      "lf": "7cc825d3cf131ebe252bf94b832c131388a2121151930f68d507e0cb85316aea",
+      "raw": "92f4e70569605cb5ff82dfe47f401cf5730a2943761b2201df255af64c4d7060"
+    },
+    "audits/phase28-rs0003-four-port-structure/certificates.jsonl": {
+      "lf": "4b63edc95196143e0c0f67b75f8653aa6dee315090352d5633103ae0589e505f",
+      "raw": "ae22ba01656305ea037f062ac1a4cebee5e6e980d11a5171343ec419e8d323ab"
+    },
+    "audits/phase28-rs0003-joint-boundary/PROOF.md": {
+      "lf": "79ecc8cda98b3839cb635c6e4d56fc00feab895f56ff636efd252f8d5fda66df",
+      "raw": "79ecc8cda98b3839cb635c6e4d56fc00feab895f56ff636efd252f8d5fda66df"
+    },
+    "audits/phase28-rs0003-joint-boundary/certificates.jsonl": {
+      "lf": "591a3408774083d09141a65dcb0a9bda07ff3b6aed4fa06e12b5cfeef5245d0d",
+      "raw": "591a3408774083d09141a65dcb0a9bda07ff3b6aed4fa06e12b5cfeef5245d0d"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "scripts/rs0003_joint_boundary_io.py": {
+      "lf": "358ce54be3f0d2b274880143580177e18fd5bd68ca6e5b28017fafa64dfdb9ab",
+      "raw": "358ce54be3f0d2b274880143580177e18fd5bd68ca6e5b28017fafa64dfdb9ab"
+    },
+    "scripts/verify_rs0003_boundary_profiles.py": {
+      "lf": "db1c9619ee7fe100b439c8ce74f5c3b88aa9c75d1809aa2e139faf00f4b6d5ca",
+      "raw": "e3fdcdb9a843a763b10255874d38ef4fec76a8b63723e8f8dea6df50b995767b"
+    },
+    "scripts/verify_rs0003_joint_boundary.py": {
+      "lf": "cd068934616493a1122e04bddc6229a75199986de543021cff2c7929e26fd3b4",
+      "raw": "cd068934616493a1122e04bddc6229a75199986de543021cff2c7929e26fd3b4"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "f0ffc22d340778adcea9bcbd4b27d85a476aba77131a1ca5e23c7665dd56854b",
+    "raw": "be94f4a83c329d56ea455db1bae31db105ae25c69fa67c65bcf766a683af1bc3"
+  }
+}
