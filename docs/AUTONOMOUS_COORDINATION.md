@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all690 listed runs across49 prior heads pass;PR62 adds33 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Complete30 d2 branches/two six-point families with equal profiles;failed uniform-template transfer retained. Next one-incidence minimum-cover-union criterion/component audit. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: all723 listed runs across50 prior heads pass;PR63 adds34 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Minimum-cover-union criterion/380 components/2510 local states supplied;next1921 matching states with589 degree3 states separate. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -102,3 +102,5 @@ Weighted-core checkpoint:exact20590/25157-character issue bodies and8780-charact
 All-T core checkpoint:exact21774/26338-character issue bodies and9329-character PR14 body preserved before current replacement. Conditional signed identity retains actual negative weights/repeated boundary attachments and all45T costs;no arbitrary-host/global closure. Scientific/human/formal review and source/geometry/ledger gates stay open.
 
 Double-incidence checkpoint:exact22765/27325-character issue bodies and9669-character PR14 body preserved before current replacement. General conditional local identities and finite profiles remain separate from arbitrary-host/global closure,scientific/human/formal certification. Source/geometry/ledger and worker/cost boundaries retained.
+
+Cover-union checkpoint:exact23483/28038-character issue bodies and9711-character PR14 body preserved before current replacement. Conditional union criterion and finite domain reconciliation do not establish arbitrary-host/global recovery;matching has an additional degree hypothesis. Scientific/human/formal and source/geometry/ledger/worker boundaries retained.
