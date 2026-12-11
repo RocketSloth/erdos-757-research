@@ -1,0 +1,25 @@
+name: RS0003 all private residual edges
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-private-edges:
+    name: complete-private-edge-census-and-arithmetic-claw-obstruction
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "6fff343d584d13982851962b7423f72e219d8ea16d1e0ac402bc094d2f41e9ef  audits/phase28-rs0003-all-private-edges/PROOF.md" | sha256sum -c -
+          echo "3f949fb828faac12f5995258b755c33a3a1f791e9fda8a2cbc7a16efffd8717e  scripts/construct_rs0003_all_private_edges.py" | sha256sum -c -
+          echo "c17217c7b5f374889f3d434f59ffe9c89031d8bd7d704b168bfa94e69224d56b  scripts/verify_rs0003_all_private_edges.py" | sha256sum -c -
+          echo "56071f6f3d2c02addf3b7567263b523d73d5d3adbd09b28e02dd42cc78bf4d54  scripts/rs0003_all_private_edges_io.py" | sha256sum -c -
+      - name: Reproduce the full private-edge census and existing chart
+        run: python3 -I -B scripts/construct_rs0003_all_private_edges.py
+      - name: Independently verify all costs and arithmetic counterexample
+        run: python3 -I -B scripts/verify_rs0003_all_private_edges.py
