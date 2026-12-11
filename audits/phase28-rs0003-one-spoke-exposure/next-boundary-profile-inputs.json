@@ -1,0 +1,31 @@
+{
+  "acceptance": [
+    "Rebuild the literal edge/vertex partition and Z={12,15,18},with every boundary-only crossing edge/isolate explicit. Retain all vertices when deleting edges;infeasible exact patterns have infinity,not0.",
+    "Compute/prove complete8-pattern left and forced-leaf profiles for Q-E/Q-F core cases,including normalization/additive constants. Freshly derive the actual five right-branch profiles and recover the96+192 split from the compositional formula.",
+    "Seek a conditional theorem for arbitrary branch profiles,with exact finite checks/graph-only countercontrols showing whether scalar minima suffice. This is an auxiliary cover identity,not a claim that arbitrary profiles extend to arithmetic/full admissible hosts.",
+    "Keep actual forced minima and independent implementations,preserve all template/root/baseline counts,closed17-point/two-path controls,source294/42 geometry and originalt9/full ledger5642/every cost/known-optimum dependence. No new universal recovery/density or arbitrary reconstruction claim."
+  ],
+  "candidate_to_derive": "Cut the fixed49-vertex branch of the original full host,then delete the selected four fixed/five variable points. Define exact boundary patterns (force S,ban Z minus S) for the left piece with/without forced55 and the right branch. Derive tau=min_S(f_left(S)+f_right(S)-|S|),and characterize when the resulting leaf marginal is0/1 for arbitrary feasible right profiles.",
+  "evidence_base": "f5146f14f5fc4da8594887de6c94d8baf33d6de2",
+  "finite_domain": "The two special q-only patterns Q-E/Q-F,480 source occurrences each;also test explicitly graph-only profile perturbations with stated scope.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;both assignments/global questions remain open. Worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "audits/phase28-rs0003-one-spoke-exposure/PROOF.md": "6348621783ca7e491f17ca51dba0f0e9ffcd0e8b4c20d88b8c56abc8abff07a6",
+    "audits/phase28-rs0003-one-spoke-exposure/certificates.jsonl": "bc46a3b7fa1f13af3e8fa20a896af08cdd09d5c80b1e76a72a4d4599336d5587",
+    "audits/phase28-rs0003-one-spoke-exposure/independent.jsonl": "f6a6d0f1479701466a1cd3c14df5f824f595485273282c623ed5bc09ac9421f5",
+    "scripts/construct_rs0003_one_spoke_exposure.py": "37d9a4f78f53eda157e7c37326c096bceb827b1df41c2b56e5aba9f415f02f57",
+    "scripts/verify_rs0003_one_spoke_exposure.py": "07be353cd96e9097f1ad864d46fc4527f7c771f69f270dd189497a21f6709e37"
+  },
+  "source": {
+    "boundary": [
+      12,
+      15,
+      18
+    ],
+    "choices_models": "audits/phase28-rs0003-one-spoke-exposure/certificates.jsonl:case.choices[].pattern/T/fixed_index",
+    "hosts": "audits/phase28-rs0003-leaf-coupling/certificates.jsonl:case.original_edges"
+  },
+  "status": "Prospective compositional boundary-profile theorem;one-spoke template asymmetry is supplied"
+}

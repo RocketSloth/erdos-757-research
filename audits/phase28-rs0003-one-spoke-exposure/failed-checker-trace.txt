@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-one-spoke-exposure-audit\scripts\verify_rs0003_one_spoke_exposure.py", line 130, in <module>
+    if __name__=='__main__':runpy.run_path(str(ROOT/'scripts/rs0003_one_spoke_exposure_io.py'))['run'](SELF,emit,{CERT:CERT_PIN},'independent')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-one-spoke-exposure-audit\scripts\rs0003_one_spoke_exposure_io.py", line 28, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-one-spoke-exposure-audit\scripts\verify_rs0003_one_spoke_exposure.py", line 104, in emit
+    assert c['vertices']==vs and c['edges']==actual and c['leaf']==u
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
