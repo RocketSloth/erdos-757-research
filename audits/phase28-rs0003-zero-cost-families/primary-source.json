@@ -1,0 +1,18 @@
+{
+  "access": "Publisher-indexed Section1/p147 checked;direct PDF parser unavailable. No full-paper/novelty audit claimed.",
+  "authors": [
+    "Jack Edmonds",
+    "D. R. Fulkerson"
+  ],
+  "doi": "10.6028/jres.069B.016",
+  "issue": 3,
+  "journal": "Journal of Research NBS B",
+  "nist_bibliography": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/html/140-144.html",
+  "observed_utc_date": "2026-12-11",
+  "pages": "147-153",
+  "publisher_pdf": "https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p147_A1b.pdf",
+  "title": "Transversals and Matroid Partition",
+  "use": "Standard matching matroid attribution;self-contained symmetric-difference proof supplied in PROOF.md.",
+  "volume": "69B",
+  "year": 1965
+}

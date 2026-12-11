@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_zero_cost_families.py",
+    "--emit"
+  ],
+  "evidence_base": "794c646fdd5dae1c322c9e1e71a82d8f5e899f12",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-private-edges/PROOF.md": {
+      "lf": "6fff343d584d13982851962b7423f72e219d8ea16d1e0ac402bc094d2f41e9ef",
+      "raw": "f5f4bd79ee99328d7ea019f77b5a8a28de7a80bf0a234f2a4d78a502f9db068a"
+    },
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": {
+      "lf": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+      "raw": "b799a06096ef4788699703489114ee8f4d26e82c4985024d1004f2487b40feed"
+    },
+    "audits/phase28-rs0003-all-private-edges/independent.jsonl": {
+      "lf": "ae443f097bc2a5749e3b4b8cc2e1de0fdc443d5884d8ecabda69b8ee9b3103a5",
+      "raw": "fa49e9b46152274aa9badd0040e41c696cd43bac074e65f0896f9497e56b3175"
+    },
+    "audits/phase28-rs0003-all-private-edges/next-zero-cost-families-inputs.json": {
+      "lf": "ce47ed41787106b6ef99e991842701eb2b0a4621377d643ff1f0ed0351564929",
+      "raw": "3681d68ba324e4ba90797d5080be4d3b8642c3113394215922c48014f0badba6"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "audits/phase28-rs0003-zero-cost-families/PROOF.md": {
+      "lf": "04bf48e6e608aa651ec92e18fbc57cefeea001c7fae5abb37b2e5afb23e29a24",
+      "raw": "04bf48e6e608aa651ec92e18fbc57cefeea001c7fae5abb37b2e5afb23e29a24"
+    },
+    "audits/phase28-rs0003-zero-cost-families/certificates.jsonl": {
+      "lf": "991de1bb118e5781983dd944c193e2e7934e3d3d3085d0d653739b9f92794179",
+      "raw": "991de1bb118e5781983dd944c193e2e7934e3d3d3085d0d653739b9f92794179"
+    },
+    "scripts/construct_rs0003_all_private_edges.py": {
+      "lf": "3f949fb828faac12f5995258b755c33a3a1f791e9fda8a2cbc7a16efffd8717e",
+      "raw": "9c146de93e7e38e234e9424d9952b996b4ca3e44a4f93ecd8476bd2ad4fd1833"
+    },
+    "scripts/rs0003_zero_cost_families_io.py": {
+      "lf": "0a47e099fb8999abf90efe47d71031f5c60f5fef9043ba037756dd894193927c",
+      "raw": "0a47e099fb8999abf90efe47d71031f5c60f5fef9043ba037756dd894193927c"
+    },
+    "scripts/verify_rs0003_all_private_edges.py": {
+      "lf": "c17217c7b5f374889f3d434f59ffe9c89031d8bd7d704b168bfa94e69224d56b",
+      "raw": "fb00fc236fd5d70396fd1a33d767d8da8e9754c156172df64dfcbe37f336f0a8"
+    },
+    "scripts/verify_rs0003_zero_cost_families.py": {
+      "lf": "7140f0b86e27d2768841d8a3001d209aef2457c60204a1907bd96a461b628b89",
+      "raw": "7140f0b86e27d2768841d8a3001d209aef2457c60204a1907bd96a461b628b89"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "63c0c4dbe3b66f62a04c3474e89a1ffcf0d3bc410c7bcca1f7a26def912d2dd1",
+    "raw": "9e3a13600363b9db2dc70cf8c3833707f314d1427d117e774c03e71637c76184"
+  }
+}
