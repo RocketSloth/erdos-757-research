@@ -1,0 +1,25 @@
+name: RS0003 minimum-cover union criterion
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cover-unions:
+    name: exact-forced-point-and-optimal-family-unions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "bc9997dbd6eafabdc10b669da9640ff887139d5294c5615da46dcf53fce14679  scripts/construct_rs0003_cover_unions.py" | sha256sum -c -
+          echo "07a8d298b5b7f3abb26a2e94f226341adce021c32f0c7cb621169dbf7c471656  scripts/verify_rs0003_cover_unions.py" | sha256sum -c -
+          echo "77d5bbd42b3ab5767e293fdec013be917416c26d319f9a900ffb9198b7f77d9c  scripts/rs0003_cover_unions_io.py" | sha256sum -c -
+          echo "fc09deb63960ca98cb833f6756dfc624dd5089d1bde2f503d3e3e3433ad90524  audits/phase28-rs0003-minimum-cover-unions/PROOF.md" | sha256sum -c -
+      - name: Reproduce complete component forced-point union certificates
+        run: python3 -I -B scripts/construct_rs0003_cover_unions.py
+      - name: Independently verify tied optimal-family unions and source reconciliation
+        run: python3 -I -B scripts/verify_rs0003_cover_unions.py
