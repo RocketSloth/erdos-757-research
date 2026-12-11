@@ -1,0 +1,25 @@
+name: RS0003 conditional weighted-core normalization
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  weighted-core:
+    name: exact-zero-one-profiles-deletion-and-countercontrols
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "0e70da4ef966526f8c597db488c48c38b763f46bb3e33569bdb61957fc5c3c26  scripts/construct_rs0003_weighted_core.py" | sha256sum -c -
+          echo "90b7c95d742eb2f7faa360db290c92f9f427e6f04f47615f97af6bfdea7b6b52  scripts/verify_rs0003_weighted_core.py" | sha256sum -c -
+          echo "52f9165f132fbea9d5f955b9ded94a52c52852e39311bc5c18d13bd75dfea323  scripts/rs0003_weighted_core_io.py" | sha256sum -c -
+          echo "0efa7bec5fd581214077b9b5276a891818d56c43a44594e7b13553b523897940  audits/phase28-rs0003-weighted-core/PROOF.md" | sha256sum -c -
+      - name: Reproduce exhaustive core response and exterior messages
+        run: python3 -I -B scripts/construct_rs0003_weighted_core.py
+      - name: Independently verify deletion normalization and failed extensions
+        run: python3 -I -B scripts/verify_rs0003_weighted_core.py
