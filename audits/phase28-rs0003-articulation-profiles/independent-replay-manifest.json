@@ -1,0 +1,68 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_articulation_profiles.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/PROOF.md": {
+      "lf": "ce965e4e8bcecbe08b0bcd5b42fdc7804c913f062c6b04b17d167e526dffb7da",
+      "raw": "aa1bb4bde7d4883fda02dd923a0364f161d668e0678880e7bc7cfaf968b659a2"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/independent.jsonl": {
+      "lf": "af640dc0e70d271bc666830c9f8ae438ab9ae9474e809e82aa0618f71cbaa5f0",
+      "raw": "088b725f1f2a50107b733540658d21e14d7927186130ca06afacb16c3edc9534"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/next-articulation-profiles-inputs.json": {
+      "lf": "bd9fb0aecd316cebcdc4d26cd9e210c81f0e77da50d6f26f39739a6697034cac",
+      "raw": "bb20f7e5181e6f9c45e0239d474939ba30068d482025524c851b0a00d0b6fa2c"
+    },
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": {
+      "lf": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+      "raw": "b799a06096ef4788699703489114ee8f4d26e82c4985024d1004f2487b40feed"
+    },
+    "audits/phase28-rs0003-articulation-profiles/PROOF.md": {
+      "lf": "bc115005c359824fb24e000d21eed5af8f81792a9af1ec3fe4f0b0d0c9f5a651",
+      "raw": "bc115005c359824fb24e000d21eed5af8f81792a9af1ec3fe4f0b0d0c9f5a651"
+    },
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": {
+      "lf": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+      "raw": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf"
+    },
+    "audits/phase28-rs0003-articulation-profiles/geometry-replay-manifest.json": {
+      "lf": "a2a8ef5aacae2dea55536a357b0cd80aec9a97470623556e59ee7c589c29d91b",
+      "raw": "a2a8ef5aacae2dea55536a357b0cd80aec9a97470623556e59ee7c589c29d91b"
+    },
+    "scripts/construct_rs0003_all_maximum_cubes.py": {
+      "lf": "34cee9e8456ceae3d9990d34864d00cf6bd689f22096e650cddd45a705b29de8",
+      "raw": "b48a9383764e6b1b9656e4ae7acd0d93e0344d205618f348c4bc30e4baba14e5"
+    },
+    "scripts/rs0003_articulation_profiles_io.py": {
+      "lf": "608537df0bbaa89bec3e6278a5a6e4a1e6be4e9807495144cc40f57fd9fea3e2",
+      "raw": "608537df0bbaa89bec3e6278a5a6e4a1e6be4e9807495144cc40f57fd9fea3e2"
+    },
+    "scripts/verify_rs0003_all_maximum_cubes.py": {
+      "lf": "ea702b695c30a2a3a7f7ef3c09bd209cdddaf513c3bdf0305e5579f9144acffa",
+      "raw": "e38b0b02e21408184ea9f60023167effcbf36ecbea37322e1907acb13c817925"
+    },
+    "scripts/verify_rs0003_articulation_profiles.py": {
+      "lf": "40cc233631a16679afe48829c617ad160982a8455dd68400e60e0cea0053d2c4",
+      "raw": "40cc233631a16679afe48829c617ad160982a8455dd68400e60e0cea0053d2c4"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "9d28a497d0a529bb331ecf2f3c3fe606361e5a4ba5a51dff86467e676cc95fe7",
+    "raw": "276a6d15ef340137fe1729e19bdfdb17fd17d17c81a9cc6be6abec803dadb9f5"
+  }
+}

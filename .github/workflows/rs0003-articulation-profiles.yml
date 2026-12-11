@@ -1,0 +1,25 @@
+name: RS0003 conditional articulation profiles
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  articulation-profiles:
+    name: exact-cut-profiles-infeasibility-and-independent-factor-elimination
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "bc115005c359824fb24e000d21eed5af8f81792a9af1ec3fe4f0b0d0c9f5a651  audits/phase28-rs0003-articulation-profiles/PROOF.md" | sha256sum -c -
+          echo "3d0fc3c8cde3598db6328fd3b4f5042f48d953784c41f579b243baf917444c2c  scripts/construct_rs0003_articulation_profiles.py" | sha256sum -c -
+          echo "40cc233631a16679afe48829c617ad160982a8455dd68400e60e0cea0053d2c4  scripts/verify_rs0003_articulation_profiles.py" | sha256sum -c -
+          echo "608537df0bbaa89bec3e6278a5a6e4a1e6be4e9807495144cc40f57fd9fea3e2  scripts/rs0003_articulation_profiles_io.py" | sha256sum -c -
+      - name: Reproduce complete local profiles and tree messages
+        run: python3 -I -B scripts/construct_rs0003_articulation_profiles.py
+      - name: Independently verify cuts minima and all root boundary values
+        run: python3 -I -B scripts/verify_rs0003_articulation_profiles.py
