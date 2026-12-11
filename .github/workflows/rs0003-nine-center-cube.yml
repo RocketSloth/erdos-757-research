@@ -1,0 +1,25 @@
+name: RS0003 nine-center grouped recovery cube
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  grouped-cube:
+    name: exact-grouped-cover-minima-and-arithmetic-matroid-counterexample
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "6b6482860a195e7ce7ff0b4eee4eaa59bbbf17f7921ea2e14be64811d4c22142  audits/phase28-rs0003-nine-center-cube/PROOF.md" | sha256sum -c -
+          echo "951ef86f59772552cf1355713e21215636acc80c966dbf814d15a0ab2b6c4b15  scripts/construct_rs0003_nine_center_cube.py" | sha256sum -c -
+          echo "e7569a0707dffdb1e7f6eec061e2483fb7dc3e8bcae143dc508991efd7117589  scripts/verify_rs0003_nine_center_cube.py" | sha256sum -c -
+          echo "cc8da589f2f31912eefb00145b82e3e797e9f982e7a727eb45eafb81bfec0298  scripts/rs0003_nine_center_cube_io.py" | sha256sum -c -
+      - name: Reproduce all512 exact grouped-cover minima
+        run: python3 -I -B scripts/construct_rs0003_nine_center_cube.py
+      - name: Independently verify vertex-branch lower bounds and actual incompatibilities
+        run: python3 -I -B scripts/verify_rs0003_nine_center_cube.py
