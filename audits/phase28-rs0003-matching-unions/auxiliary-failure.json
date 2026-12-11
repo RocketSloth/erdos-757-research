@@ -1,0 +1,35 @@
+{
+  "B": [
+    0,
+    1,
+    2
+  ],
+  "E0": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "actual_excess": 0,
+  "actual_tau": 1,
+  "kind": "control",
+  "matching": [
+    [
+      0,
+      1
+    ]
+  ],
+  "nu": 1,
+  "predicted_excess": -1,
+  "predicted_tau": 2,
+  "queried_point": 0,
+  "scope": "auxiliary degree3 constraints,not source arithmetic realization"
+}

@@ -1,0 +1,11 @@
+{
+  "actual_source_counterexample_found": false,
+  "base_tau_mismatches": 0,
+  "epsilon_mismatches": 0,
+  "excess_mismatches": 0,
+  "forced_tau_mismatches": 0,
+  "point_queries": 14666,
+  "scope": "Finite higher-degree agreement,not a theorem extending the degree-two hypothesis",
+  "states": 589,
+  "union_membership_mismatches": 0
+}

@@ -1,0 +1,25 @@
+name: RS0003 degree-scoped matching union certificates
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  matching-unions:
+    name: exact-two-matching-solvers-and-higher-degree-counterchecks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "8d72c84b8e5e7eee50e61e37d6c11e3014079091fdb4eb943470d70cf37c6bdf  scripts/construct_rs0003_matching_unions.py" | sha256sum -c -
+          echo "e7247721d0eca7768d68925c5d3d59587dbd46270b393aca363b90141a753031  scripts/verify_rs0003_matching_unions.py" | sha256sum -c -
+          echo "a09a65ceac8b234033cc93a2537187209b89833c569b07b2c189db0f478b6b4f  scripts/rs0003_matching_unions_io.py" | sha256sum -c -
+          echo "895e572ab0210a20ef18a0bd5c6e0b139f815eba9c54839bc302ff8e1153ee95  audits/phase28-rs0003-matching-unions/PROOF.md" | sha256sum -c -
+      - name: Reproduce vertex-subset matchings degree split and generic counterchecks
+        run: python3 -I -B scripts/construct_rs0003_matching_unions.py
+      - name: Independently verify graph-edge matchings optimal-cover unions and scope
+        run: python3 -I -B scripts/verify_rs0003_matching_unions.py
