@@ -230,3 +230,7 @@ Proof LF8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0 uses ol
 ## Retained leaf-coupling dependencies — PR45
 
 Proof LF6ec2ca3dc6bb53b438cf860dbcbae60a483391cbb9f9bcc453dd950d3ace2304: degree1->2 endpoints leave D3/conflict graph unchanged;no selected center can meet the new edge. An intact old residual gives lower31;literal replacement tree/singleton/CORE8 cover gives upper31. Exact canonical component powersets give26/4 and root profile[0,0,0,1]. Every degree-three F7 star/peeling step is fresh. Complete three-middle formulas exhaust882 charts;proper-pair-sum injection plus linear AP graph imply(4,5). Both old leaves are already AP middles,forcing588 reflected equal-sum bad fours. Full ledger uses true t9/all costs;known-optimum lifting remains conditional. All10170 new residual responses are not yet classified.
+
+## All-maximum leaf-response dependencies — PR46
+
+Proof LF3a3156db1bf5b75c84aebce526eec173f16d37c68348710a45c1c8378fa4e6e6: partition new covers by which point covers the fresh edge;degree2 dual matching gives private-point marginal sensitivity. Unchanged D3/conflict domain is freshly rebuilt and complete local maxima/products checked. Direct hyperedge branching and independent complete dual matching tables compute actual old/new minima,not only formula predictions. Pinned PR45 full optimum31/294 realized hosts remain dependencies. Full true-t9 gamma/k ledger and all exact forced-route costs are recomputed. Canonical root profiles do not transfer to other choices;their complete census is prospective.
