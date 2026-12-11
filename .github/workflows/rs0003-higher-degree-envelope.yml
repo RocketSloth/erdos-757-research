@@ -1,0 +1,25 @@
+name: RS0003 higher-degree forcing envelope
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  higher-degree-envelope:
+    name: exact-high-point-envelope-forcing-and-gap-correction
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "5da97002e2553e9c448e5f85909c2feb1d79b473f971430432ca20282f00ac46  scripts/construct_rs0003_higher_degree_envelope.py" | sha256sum -c -
+          echo "427e12f4e39528c40c266319c74c1e844fe178e86ccc15e982679c56240ee224  scripts/verify_rs0003_higher_degree_envelope.py" | sha256sum -c -
+          echo "a22c6e8888f08c436fc6c8448713e47c6e703a4b700341d6b32adad76db7b113  scripts/rs0003_higher_degree_envelope_io.py" | sha256sum -c -
+          echo "699ebdd90912f77fc5d7a95307f5069532d380ba2f0a7c6ca7f2d570c946b67d  audits/phase28-rs0003-higher-degree-envelope/PROOF.md" | sha256sum -c -
+      - name: Reproduce source and complete small forced-envelope census
+        run: python3 -I -B scripts/construct_rs0003_higher_degree_envelope.py
+      - name: Independently verify recursive envelope domains matchings covers and gaps
+        run: python3 -I -B scripts/verify_rs0003_higher_degree_envelope.py
