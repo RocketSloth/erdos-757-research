@@ -1,0 +1,25 @@
+name: RS0003 joint leaf boundary profiles
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  joint-boundary:
+    name: nine-profile-types-and-joint-max-for-any-branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "79ecc8cda98b3839cb635c6e4d56fc00feab895f56ff636efd252f8d5fda66df  audits/phase28-rs0003-joint-boundary/PROOF.md" | sha256sum -c -
+          echo "53b95dc894346f88a448ffc8d29004396627786d24e67dd8b2dd3389b8325e39  scripts/construct_rs0003_joint_boundary.py" | sha256sum -c -
+          echo "cd068934616493a1122e04bddc6229a75199986de543021cff2c7929e26fd3b4  scripts/verify_rs0003_joint_boundary.py" | sha256sum -c -
+          echo "358ce54be3f0d2b274880143580177e18fd5bd68ca6e5b28017fafa64dfdb9ab  scripts/rs0003_joint_boundary_io.py" | sha256sum -c -
+      - name: Reproduce all four-state exact boundary profiles
+        run: python3 -I -B scripts/construct_rs0003_joint_boundary.py
+      - name: Independently check selections,minima and arbitrary-branch rules
+        run: python3 -I -B scripts/verify_rs0003_joint_boundary.py
