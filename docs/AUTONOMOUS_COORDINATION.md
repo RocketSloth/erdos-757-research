@@ -2,11 +2,11 @@
 
 The owner requested that records stay current and authorized research continue without routine intervention. This contract implements that request within the existing phase, two-seat limit, reproducibility standards and scientific review rules. A scheduler or transport heartbeat is not evidence that a researcher is running.
 
-## Current operating checkpoint — December 5, 2026
+## Standing autonomous operating contract
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-At 16:42 UTC all 183 listed Actions runs across the 23 current open PR heads passed. Separate Cursor High/Medium execution remains unattested; their old claims below are historical setup records. The worker-status access/extra-dispatch hold remains unchanged, without retry or bypass. Research has since supplied PR49 with all20 checks passing; current handoff derives compositional three-boundary cover profiles. At the owner reconfirmation all207 listed runs across26 prior open heads passed; new PR39 adds10 passing workflows. See [operational evidence and next handoff](phase28-autonomy-reconfirmation-session-report.md). This is scheduled local execution, not a guarantee of continuous execution or active workers.
+Latest verification, December11: all372 listed Actions runs across37 prior open PR heads passed; new PR50 adds21 passing workflows. The existing hourly automation remains ACTIVE with failed-run-only notifications. Separate Cursor High/Medium execution remains unattested; their old claims below are historical setup records. The worker-status access/extra-dispatch hold remains unchanged, without retry or bypass. PR50 supplies the single-leaf boundary-profile proof/audit; current handoff derives joint two-leaf boundary profiles across all10170 choices. See [current operational evidence and next handoff](autonomy-reconfirmation-2026-12-11-session-report.md). The older December5 snapshots remain in their session reports. This is scheduled local execution, not a guarantee of continuous execution or active workers.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -76,3 +76,5 @@ Joint-root checkpoint (December10): exact11249/15225-character issue bodies thro
 Structural four-port checkpoint (December10): exact12171/16160-character throughPR47 issue bodies preserved as JSON,matching LF Markdown/manifests before replacement. Conditional template proof supplied;one-spoke structural exposure remains prospective. Existing hourly automation ACTIVE/failed-run-only and worker/access/capacity/cost/review boundaries unchanged.
 
 One-spoke exposure checkpoint (December10): exact12548/16519-character throughPR48 bodies preserved as JSON,matching LF Markdown/manifests before replacement. The conditional288/0 explanation is supplied;arbitrary branch-profile composition remains prospective. Existing hourly automation ACTIVE/failed-run-only and worker/access/capacity/cost/review boundaries unchanged.
+
+December11 owner autonomy reconfirmation: existing hourly automation reread ACTIVE/failed-run-only. All372 prior-head workflows and21 new PR50 workflows pass. Existing coordinator continues verified bounded work automatically;separate assigned seats are not attested. No scheduler duplication or worker-access bypass. Exact13413/17392-character throughPR49 bodies archived before current replacement. Next joint profiles pinned;see autonomy-reconfirmation-2026-12-11-session-report.md.
