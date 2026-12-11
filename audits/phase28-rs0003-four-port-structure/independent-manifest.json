@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_four_port_structure.py",
+    "--emit"
+  ],
+  "evidence_base": "bc0692dd193b6a57ce32278a79e08d33920f96dc",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-four-port-structure/PROOF.md": {
+      "lf": "2926f553ad6ef2708b54353c71910dbb2d5416b0ef92166809c52400e2141c0c",
+      "raw": "2926f553ad6ef2708b54353c71910dbb2d5416b0ef92166809c52400e2141c0c"
+    },
+    "audits/phase28-rs0003-four-port-structure/certificates.jsonl": {
+      "lf": "4b63edc95196143e0c0f67b75f8653aa6dee315090352d5633103ae0589e505f",
+      "raw": "4b63edc95196143e0c0f67b75f8653aa6dee315090352d5633103ae0589e505f"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "audits/phase28-rs0003-root-profiles/PROOF.md": {
+      "lf": "e3c2938dd900cded0873cfc163b3550c1dfd63f51f0aebb66d7605f0313fe8d4",
+      "raw": "50138a316175e69f79761087acc780938224262cceec9d6b36ba62957e3abbdf"
+    },
+    "audits/phase28-rs0003-root-profiles/certificates.jsonl": {
+      "lf": "46bd259c0da8372941181ca796a161a495abb9b1d53fa73c6b4df003d571d6f7",
+      "raw": "4bfa48004cf609cbc619deae3f1042232b12ac2ee946a2983fb34bd52b62da6d"
+    },
+    "audits/phase28-rs0003-root-profiles/independent.jsonl": {
+      "lf": "d8a1eb2ef30650e94d88a0ccef51db8ddd434ec224dfc661f25ad44433fb44e5",
+      "raw": "0fb5d3233f0a6ea5c19c126301d83d871331464f38f6b95bfdde58e61d163dc8"
+    },
+    "audits/phase28-rs0003-root-profiles/next-four-port-structure-inputs.json": {
+      "lf": "6e182a5fd7444d1d25b6cf6317ab4ff51df56b60d2cdb1420617eda14637f5e7",
+      "raw": "756897d46e1cd8f9e8397bdf4ee965b4d06a178777276473d51162744336d55d"
+    },
+    "scripts/construct_rs0003_root_profiles.py": {
+      "lf": "c47eb0d9ef5e55bea2169b016c30cc9c2beb31fbe097829e52136ac141ed308b",
+      "raw": "99a501c06a9628e9adb8fe09b824b2c218ab94af306409a114e25b44f3d22713"
+    },
+    "scripts/rs0003_four_port_structure_io.py": {
+      "lf": "100b1d0ebe96b934f29ec4201ba0d3d11526095a4123f11fdf0050d09c5c0bc9",
+      "raw": "100b1d0ebe96b934f29ec4201ba0d3d11526095a4123f11fdf0050d09c5c0bc9"
+    },
+    "scripts/verify_rs0003_four_port_structure.py": {
+      "lf": "8ed218378617b4b6fadbc35e343d5232fe6e6797e28e95b075dee4e69b2bf6ff",
+      "raw": "8ed218378617b4b6fadbc35e343d5232fe6e6797e28e95b075dee4e69b2bf6ff"
+    },
+    "scripts/verify_rs0003_root_profiles.py": {
+      "lf": "13918cd8e16b2a53e085aefbf729edd09a5b864f5a43b1e210362b4137f227e1",
+      "raw": "8d8448183c6500453ac39baa1b92ebad9079b759efd087a87d0ab5a8a70d03db"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "09d952e9ae6fc77b44ee37c92f48bf65868b90472cb5e1915677cef54e288b69",
+    "raw": "135bfa2e847c77f89d6c677a20377a21cf8c8882a64cffdaba47b43a55cd5cc4"
+  }
+}

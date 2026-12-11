@@ -1,0 +1,25 @@
+name: RS0003 structural four-port reduction
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  four-port-structure:
+    name: selection-pattern-closed-gadget-and-full-table
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "2926f553ad6ef2708b54353c71910dbb2d5416b0ef92166809c52400e2141c0c  audits/phase28-rs0003-four-port-structure/PROOF.md" | sha256sum -c -
+          echo "0590b0799aa3575e58c29e06a7df214f32364c6f9e55e915a56468a81468a63d  scripts/construct_rs0003_four_port_structure.py" | sha256sum -c -
+          echo "8ed218378617b4b6fadbc35e343d5232fe6e6797e28e95b075dee4e69b2bf6ff  scripts/verify_rs0003_four_port_structure.py" | sha256sum -c -
+          echo "100b1d0ebe96b934f29ec4201ba0d3d11526095a4123f11fdf0050d09c5c0bc9  scripts/rs0003_four_port_structure_io.py" | sha256sum -c -
+      - name: Reproduce structural selection and four-port certificates
+        run: python3 -I -B scripts/construct_rs0003_four_port_structure.py
+      - name: Independently check subset lemmas and actual forced minima
+        run: python3 -I -B scripts/verify_rs0003_four_port_structure.py
