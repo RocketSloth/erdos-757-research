@@ -1,0 +1,4082 @@
+[
+  {
+    "boundary": 3,
+    "cid": 5,
+    "points": 12,
+    "rows": 32,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 0
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 0
+  },
+  {
+    "boundary": 3,
+    "cid": 5,
+    "points": 12,
+    "rows": 32,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 1
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 1
+  },
+  {
+    "boundary": 3,
+    "cid": 5,
+    "points": 12,
+    "rows": 32,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 2
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 2
+  },
+  {
+    "boundary": 3,
+    "cid": 5,
+    "points": 12,
+    "rows": 32,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 3
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 3
+  },
+  {
+    "boundary": 3,
+    "cid": 5,
+    "points": 12,
+    "rows": 32,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 4
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 4
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 5
+  },
+  {
+    "boundary": 98,
+    "cid": 99,
+    "points": 2,
+    "rows": 2,
+    "support": [
+      29
+    ],
+    "tid": 5
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 6
+  },
+  {
+    "boundary": 98,
+    "cid": 99,
+    "points": 2,
+    "rows": 2,
+    "support": [
+      29
+    ],
+    "tid": 6
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 7
+  },
+  {
+    "boundary": 98,
+    "cid": 99,
+    "points": 2,
+    "rows": 2,
+    "support": [
+      29
+    ],
+    "tid": 7
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 8
+  },
+  {
+    "boundary": 98,
+    "cid": 99,
+    "points": 2,
+    "rows": 2,
+    "support": [
+      29
+    ],
+    "tid": 8
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 9
+  },
+  {
+    "boundary": 98,
+    "cid": 99,
+    "points": 2,
+    "rows": 2,
+    "support": [
+      29
+    ],
+    "tid": 9
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 10
+  },
+  {
+    "boundary": 10,
+    "cid": 24,
+    "points": 11,
+    "rows": 4,
+    "support": [
+      5,
+      8
+    ],
+    "tid": 10
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 10
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 10
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 11
+  },
+  {
+    "boundary": 10,
+    "cid": 24,
+    "points": 11,
+    "rows": 4,
+    "support": [
+      5,
+      8
+    ],
+    "tid": 11
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 11
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 11
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 12
+  },
+  {
+    "boundary": 10,
+    "cid": 24,
+    "points": 11,
+    "rows": 4,
+    "support": [
+      5,
+      8
+    ],
+    "tid": 12
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 12
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 12
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 13
+  },
+  {
+    "boundary": 10,
+    "cid": 24,
+    "points": 11,
+    "rows": 4,
+    "support": [
+      5,
+      8
+    ],
+    "tid": 13
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 13
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 13
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 14
+  },
+  {
+    "boundary": 10,
+    "cid": 24,
+    "points": 11,
+    "rows": 4,
+    "support": [
+      5,
+      8
+    ],
+    "tid": 14
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 14
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 14
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 8,
+    "cid": 33,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 24,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      10
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 15
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 15
+  },
+  {
+    "boundary": 39,
+    "cid": 67,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 15
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 8,
+    "cid": 33,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 24,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      10
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 16
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 16
+  },
+  {
+    "boundary": 39,
+    "cid": 67,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 16
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 8,
+    "cid": 33,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 24,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      10
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 17
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 17
+  },
+  {
+    "boundary": 39,
+    "cid": 67,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 17
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 8,
+    "cid": 33,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 24,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      10
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 18
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 18
+  },
+  {
+    "boundary": 39,
+    "cid": 67,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 18
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 4,
+    "cid": 21,
+    "points": 9,
+    "rows": 8,
+    "support": [
+      7,
+      10,
+      29
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 8,
+    "cid": 33,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 24,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      10
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 19
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 19
+  },
+  {
+    "boundary": 39,
+    "cid": 67,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 19
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 20
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 21
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 22
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 23
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 24
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 25
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 26
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 27
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 28
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 5,
+    "cid": 23,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      11,
+      35
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 29
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      22,
+      24
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 30
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 30
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      22,
+      24
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 31
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 31
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      22,
+      24
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 32
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 32
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      22,
+      24
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 33
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 33
+  },
+  {
+    "boundary": 6,
+    "cid": 8,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      7,
+      22,
+      24
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 4,
+    "cid": 32,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      22,
+      29,
+      35
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 11,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      22
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 23,
+    "cid": 36,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      7
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 34
+  },
+  {
+    "boundary": 37,
+    "cid": 63,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 34
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 24,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      8
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 35
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 35
+  },
+  {
+    "boundary": 40,
+    "cid": 69,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 35
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 24,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      8
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 36
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 36
+  },
+  {
+    "boundary": 40,
+    "cid": 69,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 36
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 24,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      8
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 37
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 37
+  },
+  {
+    "boundary": 40,
+    "cid": 69,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 37
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 24,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      8
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 38
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 38
+  },
+  {
+    "boundary": 40,
+    "cid": 69,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 38
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 4,
+    "cid": 22,
+    "points": 8,
+    "rows": 8,
+    "support": [
+      8,
+      11,
+      32
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 24,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      8
+    ],
+    "tid": 39
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 39
+  },
+  {
+    "boundary": 38,
+    "cid": 65,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 39
+  },
+  {
+    "boundary": 40,
+    "cid": 69,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 39
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 40
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 40
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 40
+  },
+  {
+    "boundary": 12,
+    "cid": 14,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 41
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 41
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 41
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 42
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 42
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 42
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 43
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 43
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 43
+  },
+  {
+    "boundary": 12,
+    "cid": 13,
+    "points": 15,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 2,
+    "cid": 15,
+    "points": 31,
+    "rows": 16,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 4,
+    "cid": 29,
+    "points": 7,
+    "rows": 8,
+    "support": [
+      21,
+      32,
+      35
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 22,
+    "cid": 34,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 23,
+    "cid": 37,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      11
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 5,
+    "cid": 38,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 8,
+    "cid": 39,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 10,
+    "cid": 40,
+    "points": 4,
+    "rows": 2,
+    "support": [
+      24
+    ],
+    "tid": 44
+  },
+  {
+    "boundary": 33,
+    "cid": 57,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 44
+  },
+  {
+    "boundary": 36,
+    "cid": 61,
+    "points": 3,
+    "rows": 1,
+    "support": [],
+    "tid": 44
+  }
+]

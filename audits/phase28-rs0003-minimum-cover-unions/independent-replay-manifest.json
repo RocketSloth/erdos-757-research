@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_cover_unions.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-11T19:57:50.806604+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-T-core/certificates.jsonl": {
+      "lf": "014bbf49dfb051ec03a9492781a1980d12882e9e12836c33fa9c14948124973c",
+      "raw": "0aa3403da0b90cc6838fb76188dc5a8672184b2748e503965c9f1e7fd82a1a80"
+    },
+    "audits/phase28-rs0003-double-incidence/PROOF.md": {
+      "lf": "47bd2ed359ac455fcf2b2defb7c105fff184675522960813b47aef4db43ad1ee",
+      "raw": "78a32f3c9a28a5906ec441fa4090e059c2059df22bda61343d12293e4e97effc"
+    },
+    "audits/phase28-rs0003-double-incidence/certificates.jsonl": {
+      "lf": "b20fcd33bf2207b68b94358cd561b77716bc4e64c2c3702a4072a265b2fb8c4a",
+      "raw": "910de899bd461e912fa9dd8512761e62370e9c9be37979ecafa31167bae02c22"
+    },
+    "audits/phase28-rs0003-double-incidence/independent.jsonl": {
+      "lf": "384aa057dc8efcebe9174cf128c70128d6d270e365e412254431d9b5568bb6f6",
+      "raw": "bddd370dbcbf3bdec2230a397c19ced3e80a456ad91e3684fbdd97552a7f07e3"
+    },
+    "audits/phase28-rs0003-double-incidence/next-minimum-cover-union-inputs.json": {
+      "lf": "fde8f552d519be4f9982d460acd4241d1ae48976d3de325da1ba4a8505569a22",
+      "raw": "62e95b747bdc55dd79d64322669c861839b1dff212c4b580bbaf32da7406f1b5"
+    },
+    "audits/phase28-rs0003-minimum-cover-unions/PROOF.md": {
+      "lf": "fc09deb63960ca98cb833f6756dfc624dd5089d1bde2f503d3e3e3433ad90524",
+      "raw": "fc09deb63960ca98cb833f6756dfc624dd5089d1bde2f503d3e3e3433ad90524"
+    },
+    "audits/phase28-rs0003-minimum-cover-unions/certificates.jsonl": {
+      "lf": "17e2689331686eee204b4f8d455bfad22634f26b42c6bf60d068d50a73221e69",
+      "raw": "17e2689331686eee204b4f8d455bfad22634f26b42c6bf60d068d50a73221e69"
+    },
+    "audits/phase28-rs0003-minimum-cover-unions/geometry-replay-manifest.json": {
+      "lf": "92a7d76b85388a897c5a67473f73a55e72aff01b205daa4b93b7f099d0118e7d",
+      "raw": "ad373129bfa838ef3a71bac9d79440bc96b2ade00ace4d409a3ebe4378f0a9d8"
+    },
+    "scripts/construct_rs0003_double_incidence.py": {
+      "lf": "a4c9e348e1788ab77f23367e257d2f69024cfd58da55a83749a4a7bc160a8754",
+      "raw": "0e8b6f63724e0fdba848d74d1c28fc076777a57637dbf2040a6dd360501dec39"
+    },
+    "scripts/rs0003_cover_unions_io.py": {
+      "lf": "77d5bbd42b3ab5767e293fdec013be917416c26d319f9a900ffb9198b7f77d9c",
+      "raw": "77d5bbd42b3ab5767e293fdec013be917416c26d319f9a900ffb9198b7f77d9c"
+    },
+    "scripts/verify_rs0003_cover_unions.py": {
+      "lf": "07a8d298b5b7f3abb26a2e94f226341adce021c32f0c7cb621169dbf7c471656",
+      "raw": "07a8d298b5b7f3abb26a2e94f226341adce021c32f0c7cb621169dbf7c471656"
+    },
+    "scripts/verify_rs0003_double_incidence.py": {
+      "lf": "c93c674272fcee2ed5bf17a0ffc00d7b7bbe7908ad230d604f51947e0466192f",
+      "raw": "b216bba7a8b7537f1398895284d75053d755ad1c22d0919580ed4ad2be3edca7"
+    }
+  },
+  "started_utc": "2026-12-11T19:57:42.371707+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "8a7e16fc1889368f20310091d20e014ebe5ec6f649e2a0d9332400d38dca244c",
+    "raw": "8af04f45692b999247ea59c4cfe9a73d62901507eeff60212939ca2ff0d1df11"
+  }
+}

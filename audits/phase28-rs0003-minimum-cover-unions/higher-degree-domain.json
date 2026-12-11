@@ -1,0 +1,8268 @@
+[
+  {
+    "activation": 22,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 23,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 30,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 31,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 0
+  },
+  {
+    "activation": 22,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 23,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 30,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 31,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 1
+  },
+  {
+    "activation": 22,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 23,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 30,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 31,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 2
+  },
+  {
+    "activation": 22,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 23,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 30,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 31,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 3
+  },
+  {
+    "activation": 22,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 23,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 30,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 31,
+    "boundary": 3,
+    "cid": 5,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 11,
+    "support": [
+      4,
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 4
+  },
+  {
+    "activation": 5,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 7,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 13,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 15,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 5
+  },
+  {
+    "activation": 5,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 7,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 13,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 15,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 6
+  },
+  {
+    "activation": 5,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 7,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 13,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 15,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 7
+  },
+  {
+    "activation": 5,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 7,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 13,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 15,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 8
+  },
+  {
+    "activation": 5,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 7,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 13,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 15,
+    "boundary": 6,
+    "cid": 8,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      5,
+      7,
+      10,
+      22
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 9
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 10
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 11
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 12
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 13
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 14
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 15
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 16
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 17
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 18
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 19
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 20
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 21
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 22
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 23
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 24
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 25
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 26
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 27
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 28
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 29
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 30
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 31
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 32
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 33
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 34
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 35
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 36
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 37
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 38
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 39
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      16,
+      20,
+      28
+    ],
+    "tid": 40
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 14,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      13,
+      17,
+      19,
+      27
+    ],
+    "tid": 41
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      16,
+      19,
+      26
+    ],
+    "tid": 42
+  },
+  {
+    "activation": 6,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 7,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 14,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 15,
+    "boundary": 12,
+    "cid": 13,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 14,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 3,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 12,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      14,
+      17,
+      20,
+      25
+    ],
+    "tid": 43
+  },
+  {
+    "activation": 5,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 6,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 7,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 9,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 10,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 11,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 13,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 14,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  },
+  {
+    "activation": 15,
+    "boundary": 2,
+    "cid": 15,
+    "maximum_point_degree_E0": 3,
+    "point_forcing_queries": 30,
+    "support": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "tid": 44
+  }
+]

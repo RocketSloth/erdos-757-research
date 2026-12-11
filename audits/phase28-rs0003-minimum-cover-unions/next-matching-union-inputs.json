@@ -1,0 +1,23 @@
+{
+  "acceptance": [
+    "State precise AF1/AF2 proof dependency and derive the union criterion,including isolates,mixed constraint sizes,twins,empty E0 and all degree hypotheses. Do not assume all source E0 states satisfy degree<=2.",
+    "Independently reconstruct all2510 local E0 states and exact degree split1921/589 from new certificates. For the eligible domain,construct every J/B map and compute nu by two separate exact matching implementations,with explicit matchings and exhaustive lower/upper arguments. Recover all saved forced-point minima/U/epsilon,complete counts and input correspondence.",
+    "For the589 degree3 states,retain generic exact cover/union evidence and separately falsify any attempted unqualified matching shortcut;save any actual source counterexample with exact maps/covers. Do not infer failure merely from a violated sufficient hypothesis or silently count these states as matching-certified.",
+    "Preserve the one-chosen-cover/intersection countercontrol,the10 excluded connected d2 A/B pieces,all30 d2 tables,1280 L1 negative cases/all23040 reconciled costs and source baselines25..28/k3..6/saved72 zeros/every failure. Global core minima remain inherited,not newly certified by local matching.",
+    "Inspect/pin sources,assertions enabled,exact isolated commands/versions/SHAs/dated exits/raw+LF logs/covers/matchings. Fresh geometry before arithmetic claims;full tau31,trueT9,W2821/fullledger5642,oldR0/R+,every cost/known optimum,294/42 geometry/9570-600 choices/unequal-index terminology unchanged. Both assignments/universal/global/prescribed-extension/review gates open,no extra worker/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "candidate": "Under AF2 finite/nonempty/unit/point-degree<=2 hypotheses,construct edge-intersection graph J and B(v) incident constraint indices. Derive v in U(E0) iff 1-|B(v)|+nu(J)-nu(J-B(v))=0. Thus degree0 points are excluded,degree1 points require matching drop0,degree2 points require drop1. Compare all saved forced costs/covers/unions and the gated one-incidence epsilon criterion. Do not apply matching identity to the589 degree3 states,or treat B(v) as a single graph vertex for shared points.",
+  "domain": "All2510 local E0 states of380 one-incidence components;1921 states have every point degree<=2,589 have maximumdegree3. Rebuild this split from literal E0 before applying AF2;local state counts are not whole-host counts.",
+  "evidence_base": "7ac2b49d14dfa0fd76dc0c2ae044a42c3e0b7677",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded matching proof/audit;prospective application,not arbitrary-host exhaustion/human/formal approval",
+  "sha256_lf": {
+    "audits/phase28-rs0003-arbitrary-forcing/PROOF.md": "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d",
+    "audits/phase28-rs0003-minimum-cover-unions/PROOF.md": "fc09deb63960ca98cb833f6756dfc624dd5089d1bde2f503d3e3e3433ad90524",
+    "audits/phase28-rs0003-minimum-cover-unions/certificates.jsonl": "17e2689331686eee204b4f8d455bfad22634f26b42c6bf60d068d50a73221e69",
+    "audits/phase28-rs0003-minimum-cover-unions/independent.jsonl": "9d2eab4ac8f4c56521ec6568256b03675150af5f5cd55c7dd52eded35da0cf18",
+    "scripts/construct_rs0003_cover_unions.py": "bc9997dbd6eafabdc10b669da9640ff887139d5294c5615da46dcf53fce14679",
+    "scripts/verify_rs0003_cover_unions.py": "07a8d298b5b7f3abb26a2e94f226341adce021c32f0c7cb621169dbf7c471656"
+  },
+  "status": "Prospective degree-two matching certificate for optimum-cover union;higher-degree rows explicitly excluded"
+}
