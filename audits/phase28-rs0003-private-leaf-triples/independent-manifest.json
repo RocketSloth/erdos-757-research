@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_private_leaf_triples.py",
+    "--emit"
+  ],
+  "evidence_base": "187a4d1aa813d7db717c685f58b7636a4a2eaa49",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-joint-boundary/PROOF.md": {
+      "lf": "79ecc8cda98b3839cb635c6e4d56fc00feab895f56ff636efd252f8d5fda66df",
+      "raw": "b062991c68024291e364efabbc107d55facb5309a6f7724ac7e5fe2dbf821711"
+    },
+    "audits/phase28-rs0003-joint-boundary/certificates.jsonl": {
+      "lf": "591a3408774083d09141a65dcb0a9bda07ff3b6aed4fa06e12b5cfeef5245d0d",
+      "raw": "1fa7835359867e8ae8dd8e3dba5384ec736e0e8a85d7275795867a1573f9c128"
+    },
+    "audits/phase28-rs0003-joint-boundary/independent.jsonl": {
+      "lf": "f0ffc22d340778adcea9bcbd4b27d85a476aba77131a1ca5e23c7665dd56854b",
+      "raw": "be94f4a83c329d56ea455db1bae31db105ae25c69fa67c65bcf766a683af1bc3"
+    },
+    "audits/phase28-rs0003-joint-boundary/next-private-leaf-triples-inputs.json": {
+      "lf": "4e612910300916203d6b409548ced7bab7ef546da548159feb13d3413bacd191",
+      "raw": "2ef4abea299a68c03872ad5189217ea7a91e60df60a379140b546b95693f0578"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "audits/phase28-rs0003-private-leaf-triples/PROOF.md": {
+      "lf": "99bb7268bb182d00845404ca0e206441a2eeae51c673cf2367d1a200c85bc76f",
+      "raw": "99bb7268bb182d00845404ca0e206441a2eeae51c673cf2367d1a200c85bc76f"
+    },
+    "audits/phase28-rs0003-private-leaf-triples/certificates.jsonl": {
+      "lf": "72100dcdde9a256d3852c79c25f61527e268a4076d1908b927129826a3d0a145",
+      "raw": "72100dcdde9a256d3852c79c25f61527e268a4076d1908b927129826a3d0a145"
+    },
+    "scripts/construct_rs0003_joint_boundary.py": {
+      "lf": "53b95dc894346f88a448ffc8d29004396627786d24e67dd8b2dd3389b8325e39",
+      "raw": "51865c2649c2a8c9103154c6f67c65b14c31658560e98348ccad1ec274a0aa35"
+    },
+    "scripts/rs0003_private_leaf_triples_io.py": {
+      "lf": "15b06a9452158b7b39c6b49dfa674fd1a87676645b934c33b4c93bbe4f528e4d",
+      "raw": "15b06a9452158b7b39c6b49dfa674fd1a87676645b934c33b4c93bbe4f528e4d"
+    },
+    "scripts/verify_rs0003_joint_boundary.py": {
+      "lf": "cd068934616493a1122e04bddc6229a75199986de543021cff2c7929e26fd3b4",
+      "raw": "4225d4f18dc21c37c9af154966eadf3e37b438ae38419a3371c6d7c60e711dec"
+    },
+    "scripts/verify_rs0003_private_leaf_triples.py": {
+      "lf": "bbe8521679c1eea4f5b8956f335acb02bfa8e380579077734cf183e394121c78",
+      "raw": "bbe8521679c1eea4f5b8956f335acb02bfa8e380579077734cf183e394121c78"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "52eedd753732b39952859008077a4256900a3f3e2ae0e3b82129f5f03cad7d8c",
+    "raw": "39a091115c010fc1e0eb64c3eb4ec7f9642b32be4d17a8eded6ced6daff09838"
+  }
+}
