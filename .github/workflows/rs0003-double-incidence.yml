@@ -1,0 +1,25 @@
+name: RS0003 complete double-incidence profiles
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  double-incidence:
+    name: exact-component-correlation-two-seed-families-and-Boolean-profiles
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "a4c9e348e1788ab77f23367e257d2f69024cfd58da55a83749a4a7bc160a8754  scripts/construct_rs0003_double_incidence.py" | sha256sum -c -
+          echo "c93c674272fcee2ed5bf17a0ffc00d7b7bbe7908ad230d604f51947e0466192f  scripts/verify_rs0003_double_incidence.py" | sha256sum -c -
+          echo "0066cd89e92e6edde6180c7e924b077bca0cbf6b06076b73070f394b1ec2a9cd  scripts/rs0003_double_incidence_io.py" | sha256sum -c -
+          echo "47bd2ed359ac455fcf2b2defb7c105fff184675522960813b47aef4db43ad1ee  audits/phase28-rs0003-double-incidence/PROOF.md" | sha256sum -c -
+      - name: Reproduce complete whole/component tables and exact seed bijections
+        run: python3 -I -B scripts/construct_rs0003_double_incidence.py
+      - name: Independently check vertex minima direct Boolean inversion and source reconciliation
+        run: python3 -I -B scripts/verify_rs0003_double_incidence.py

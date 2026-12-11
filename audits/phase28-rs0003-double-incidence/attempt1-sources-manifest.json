@@ -1,0 +1,23 @@
+{
+  "audits/phase28-rs0003-double-incidence/PROOF.md": {
+    "archived": "audits\\phase28-rs0003-double-incidence\\attempt1-sources\\PROOF.md",
+    "sha256": {
+      "lf": "6bb6991861fbabac8bd7255692012c2f45133cc4bdabc5b8d7aa4e088b107e4b",
+      "raw": "6bb6991861fbabac8bd7255692012c2f45133cc4bdabc5b8d7aa4e088b107e4b"
+    }
+  },
+  "scripts/construct_rs0003_double_incidence.py": {
+    "archived": "audits\\phase28-rs0003-double-incidence\\attempt1-sources\\construct_rs0003_double_incidence.py",
+    "sha256": {
+      "lf": "28375283dd2f8fe5d65d6044556598d6ca5bd9384e789db2ccf4adea1109b569",
+      "raw": "28375283dd2f8fe5d65d6044556598d6ca5bd9384e789db2ccf4adea1109b569"
+    }
+  },
+  "scripts/rs0003_double_incidence_io.py": {
+    "archived": "audits\\phase28-rs0003-double-incidence\\attempt1-sources\\rs0003_double_incidence_io.py",
+    "sha256": {
+      "lf": "85031ad739a512b5dac522c55e7fff53e1a0c55c25ba5fdd0729412b4c38da2e",
+      "raw": "85031ad739a512b5dac522c55e7fff53e1a0c55c25ba5fdd0729412b4c38da2e"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "independent": {
+    "W": 2821,
+    "affected_global_references": 15360,
+    "branches": 30,
+    "checked_activation_rows": 520,
+    "checked_component_rows": 300,
+    "conditional_minima": 1040,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "local_epsilon_histogram": {
+      "0": 230,
+      "1": 280,
+      "2": 10
+    },
+    "maximumT": 9,
+    "negative_cases": 1280,
+    "no_joint_component_saving_states": 480,
+    "reconciled_global_cases": 23040,
+    "roots": 20,
+    "scope": "independent boundary/vertex/direct Boolean inversion and exact seed embeddings;global reconciliation uses pinned prior unit minima,not fresh whole-host lower bounds",
+    "seed_embeddings": 10,
+    "vertex_states": 632
+  },
+  "producer": {
+    "W": 2821,
+    "affected_message_references": 15360,
+    "branch_size_histogram": {
+      "11": 10,
+      "14": 5,
+      "15": 5,
+      "6": 10
+    },
+    "branches": 30,
+    "component_activation_rows": 300,
+    "component_point_subsets": 8480,
+    "conditional_minima": 1040,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "global_cases": 23040,
+    "kind": "summary",
+    "local_epsilon_histogram": {
+      "0": 230,
+      "1": 280,
+      "2": 10
+    },
+    "maximumT": 9,
+    "negative_cases": 1280,
+    "occurrences": [
+      [
+        15,
+        4
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        19,
+        4
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        20,
+        32
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        22,
+        5
+      ],
+      [
+        22,
+        32
+      ],
+      [
+        23,
+        5
+      ],
+      [
+        23,
+        29
+      ],
+      [
+        24,
+        5
+      ],
+      [
+        24,
+        32
+      ],
+      [
+        25,
+        5
+      ],
+      [
+        25,
+        29
+      ],
+      [
+        26,
+        5
+      ],
+      [
+        26,
+        32
+      ],
+      [
+        27,
+        5
+      ],
+      [
+        27,
+        29
+      ],
+      [
+        28,
+        5
+      ],
+      [
+        28,
+        32
+      ],
+      [
+        29,
+        5
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        35,
+        4
+      ],
+      [
+        36,
+        4
+      ],
+      [
+        37,
+        4
+      ],
+      [
+        38,
+        4
+      ],
+      [
+        39,
+        4
+      ]
+    ],
+    "roots": 20,
+    "scope": "conditional six-point/component/Boolean identities plus complete finite30-occurrence profile audit;not arbitrary-host exhaustion",
+    "seed_embeddings": [
+      [
+        20,
+        32
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        22,
+        32
+      ],
+      [
+        23,
+        29
+      ],
+      [
+        24,
+        32
+      ],
+      [
+        25,
+        29
+      ],
+      [
+        26,
+        32
+      ],
+      [
+        27,
+        29
+      ],
+      [
+        28,
+        32
+      ],
+      [
+        29,
+        29
+      ]
+    ],
+    "whole_branch_activation_rows": 520,
+    "whole_branch_point_subsets": 266880
+  },
+  "seed_variants": {
+    "A": 5,
+    "B": 5
+  }
+}

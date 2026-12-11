@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-double-incidence\erdos-757-research\scripts\construct_rs0003_double_incidence.py", line 71, in <module>
+    if __name__=='__main__':runpy.run_path(str(ROOT/'scripts/rs0003_double_incidence_io.py'))['run'](SELF,emit,{},'certificates')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-double-incidence\erdos-757-research\scripts\rs0003_double_incidence_io.py", line 21, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-double-incidence\erdos-757-research\scripts\construct_rs0003_double_incidence.py", line 51, in emit
+    residual=[set(e) for c,e in tag if c is None];assert len(residual)==1 and z in residual[0];x=next(c for c,e in tag if c is not None and z in e);y=next(c for c in r['support'] if c!=x);a=next(v for c,e in tag if c==x and z in e for v in e if v!=z);b=next(v for c,e in tag if c==y and a in e for v in e if v!=a);c=next(v for v in residual[0] if v not in (z,b));d=next(v for k,e in tag if k==y and c in e for v in e if v!=c);e=next(v for k,edge in tag if k==x and z not in edge for v in edge if v!=d);labels=dict(z=z,a=a,b=b,c=c,d=d,e=e);assert len(set(labels.values()))==6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
