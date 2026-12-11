@@ -1,0 +1,25 @@
+name: RS0003 complete joint root profiles
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  root-profiles:
+    name: all10170-joint-profiles-and-baseline-shifts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "e3c2938dd900cded0873cfc163b3550c1dfd63f51f0aebb66d7605f0313fe8d4  audits/phase28-rs0003-root-profiles/PROOF.md" | sha256sum -c -
+          echo "c47eb0d9ef5e55bea2169b016c30cc9c2beb31fbe097829e52136ac141ed308b  scripts/construct_rs0003_root_profiles.py" | sha256sum -c -
+          echo "13918cd8e16b2a53e085aefbf729edd09a5b864f5a43b1e210362b4137f227e1  scripts/verify_rs0003_root_profiles.py" | sha256sum -c -
+          echo "2f0c631242472599671d88a3f4e6adc3513f9c552a2626f412f9dd1ec8ea6299  scripts/rs0003_root_profiles_io.py" | sha256sum -c -
+      - name: Reproduce every old four-port and new root profile
+        run: python3 -I -B scripts/construct_rs0003_root_profiles.py
+      - name: Independently verify actual forced minima and countercontrols
+        run: python3 -I -B scripts/verify_rs0003_root_profiles.py
