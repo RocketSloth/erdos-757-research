@@ -1,0 +1,25 @@
+name: RS0003 retained leaf-to-leaf coupling
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  leaf-coupling:
+    name: retained-edge-joint-root-cost-and882-charts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin supplied proof and executable sources
+        run: |
+          echo "6ec2ca3dc6bb53b438cf860dbcbae60a483391cbb9f9bcc453dd950d3ace2304  audits/phase28-rs0003-leaf-coupling/PROOF.md" | sha256sum -c -
+          echo "285d815b1a8c6604eb009e2f16b723ed1c918efe1cb72fb7d5b0a142a74c07d2  scripts/construct_rs0003_leaf_coupling.py" | sha256sum -c -
+          echo "33366b35b554f9a7e43b699ca4fc7d9f678e42cffee45720c9762ee6d4c464f1  scripts/verify_rs0003_leaf_coupling.py" | sha256sum -c -
+          echo "1312d1650ad988af9b9b8a467a3d03449e1fa630b0019e54dfca1d346316bca3  scripts/rs0003_leaf_coupling_io.py" | sha256sum -c -
+      - name: Reproduce retained coupling and all prescribed charts
+        run: python3 -I -B scripts/construct_rs0003_leaf_coupling.py
+      - name: Independently verify covers,root costs and full geometry
+        run: python3 -I -B scripts/verify_rs0003_leaf_coupling.py
