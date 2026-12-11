@@ -1,0 +1,66 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_double_incidence.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-11T18:51:21.934076+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-T-core/PROOF.md": {
+      "lf": "93c9d4f03f34190de0a8e3dbe0364906fb8cf3b9074a17a150e8996554fe9458",
+      "raw": "8722c89b2d8b3cc7c45cd2df2c44b4bda63e30b985a9763ba14961f6dd5e442c"
+    },
+    "audits/phase28-rs0003-all-T-core/certificates.jsonl": {
+      "lf": "014bbf49dfb051ec03a9492781a1980d12882e9e12836c33fa9c14948124973c",
+      "raw": "0aa3403da0b90cc6838fb76188dc5a8672184b2748e503965c9f1e7fd82a1a80"
+    },
+    "audits/phase28-rs0003-all-T-core/independent.jsonl": {
+      "lf": "54bf54f4d9eceaae153fd7f9e1a98047166dd2de0d03aed6285126ca6d0dfcf9",
+      "raw": "9ddf0330651b5516bd359b99c03380599269fb4c60d214a522294cbaad3a4bbd"
+    },
+    "audits/phase28-rs0003-all-T-core/next-double-incidence-inputs.json": {
+      "lf": "053c99191cc298f511d41adb7755f0e73cf23b3254e5eddc6f9d82af928827c7",
+      "raw": "57b0df3acff9286ab73aa02636e6f820124e1fd9268e7fa7ce34accd4251ef5b"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-double-incidence/PROOF.md": {
+      "lf": "47bd2ed359ac455fcf2b2defb7c105fff184675522960813b47aef4db43ad1ee",
+      "raw": "47bd2ed359ac455fcf2b2defb7c105fff184675522960813b47aef4db43ad1ee"
+    },
+    "audits/phase28-rs0003-double-incidence/geometry-replay-manifest.json": {
+      "lf": "867ea63dce3898e153c381149dac450c6227976d93ae0f6b5e2195e0e95d00d0",
+      "raw": "34f61982ad3b1ecc1b2f6a742a1f62905b17ee9971dbf476df1c49831dc5c464"
+    },
+    "scripts/construct_rs0003_all_T_core.py": {
+      "lf": "c119a6cc174285e3598245b0da191ff8ad084e0a6a9b8d7548b50788f2bbb6fd",
+      "raw": "ae41144147e634f7aeb96d122c4e99295cd94af8a72bf3bc2db30a37bab12963"
+    },
+    "scripts/construct_rs0003_double_incidence.py": {
+      "lf": "a4c9e348e1788ab77f23367e257d2f69024cfd58da55a83749a4a7bc160a8754",
+      "raw": "a4c9e348e1788ab77f23367e257d2f69024cfd58da55a83749a4a7bc160a8754"
+    },
+    "scripts/rs0003_double_incidence_io.py": {
+      "lf": "0066cd89e92e6edde6180c7e924b077bca0cbf6b06076b73070f394b1ec2a9cd",
+      "raw": "0066cd89e92e6edde6180c7e924b077bca0cbf6b06076b73070f394b1ec2a9cd"
+    },
+    "scripts/verify_rs0003_all_T_core.py": {
+      "lf": "8563874b07539e2caa65cfa9a97679dc382664aacd75de647a161985506e4023",
+      "raw": "ade0b34fb702a2283016e9b64345f34302b39f730c602f087d723b738888a4ed"
+    }
+  },
+  "started_utc": "2026-12-11T18:51:18.758244+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "9e0a63555dec7e3ace7a6c307b889907ad28ad8984fea7b63f1d796b34321005",
+    "raw": "435be99548e433815d9bc812cd3ac100f893268451644084826af56ee869c73a"
+  }
+}

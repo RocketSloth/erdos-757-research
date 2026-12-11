@@ -1,0 +1,4892 @@
+[
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          7,
+          10,
+          29
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          22,
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      10,
+      22,
+      29,
+      35
+    ],
+    "tid": 15
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          7,
+          10,
+          29
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          22,
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      10,
+      22,
+      29,
+      35
+    ],
+    "tid": 16
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          7,
+          10,
+          29
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          22,
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      10,
+      22,
+      29,
+      35
+    ],
+    "tid": 17
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          7,
+          10,
+          29
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          22,
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      10,
+      22,
+      29,
+      35
+    ],
+    "tid": 18
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                7,
+                10,
+                29
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                7,
+                10
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          7,
+          10,
+          29
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                22,
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          22,
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            7,
+            10,
+            29
+          ],
+          "coefficient": -1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            22,
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            7,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      10,
+      22,
+      29,
+      35
+    ],
+    "tid": 19
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 32,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 32
+      },
+      "variant": "A",
+      "x": 29,
+      "y": 35
+    },
+    "support": [
+      29,
+      35
+    ],
+    "tid": 20
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 29,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 29
+      },
+      "variant": "B",
+      "x": 32,
+      "y": 35
+    },
+    "support": [
+      32,
+      35
+    ],
+    "tid": 21
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 32,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 32
+      },
+      "variant": "A",
+      "x": 29,
+      "y": 35
+    },
+    "support": [
+      29,
+      35
+    ],
+    "tid": 22
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 29,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 29
+      },
+      "variant": "B",
+      "x": 32,
+      "y": 35
+    },
+    "support": [
+      32,
+      35
+    ],
+    "tid": 23
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 32,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 32
+      },
+      "variant": "A",
+      "x": 29,
+      "y": 35
+    },
+    "support": [
+      29,
+      35
+    ],
+    "tid": 24
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 29,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 29
+      },
+      "variant": "B",
+      "x": 32,
+      "y": 35
+    },
+    "support": [
+      32,
+      35
+    ],
+    "tid": 25
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 32,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 32
+      },
+      "variant": "A",
+      "x": 29,
+      "y": 35
+    },
+    "support": [
+      29,
+      35
+    ],
+    "tid": 26
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 29,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 29
+      },
+      "variant": "B",
+      "x": 32,
+      "y": 35
+    },
+    "support": [
+      32,
+      35
+    ],
+    "tid": 27
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 32,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                29
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                29,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          29,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            29
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            29,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 32
+      },
+      "variant": "A",
+      "x": 29,
+      "y": 35
+    },
+    "support": [
+      29,
+      35
+    ],
+    "tid": 28
+  },
+  {
+    "boundary": 5,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          7,
+          11,
+          35
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          24
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      7,
+      11,
+      24,
+      35
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 29,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ]
+        },
+        "support": [
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    "seed_embedding": {
+      "labels": {
+        "a": 95,
+        "b": 96,
+        "c": 97,
+        "d": 98,
+        "e": 99,
+        "z": 29
+      },
+      "variant": "B",
+      "x": 32,
+      "y": 35
+    },
+    "support": [
+      32,
+      35
+    ],
+    "tid": 29
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          8,
+          11,
+          32
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          21,
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      8,
+      11,
+      21,
+      32,
+      35
+    ],
+    "tid": 35
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          8,
+          11,
+          32
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          21,
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      8,
+      11,
+      21,
+      32,
+      35
+    ],
+    "tid": 36
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          8,
+          11,
+          32
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          21,
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      8,
+      11,
+      21,
+      32,
+      35
+    ],
+    "tid": 37
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          8,
+          11,
+          32
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          21,
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      8,
+      11,
+      21,
+      32,
+      35
+    ],
+    "tid": 38
+  },
+  {
+    "boundary": 4,
+    "component_polynomials": [
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 2
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 2
+            }
+          ]
+        },
+        "support": [
+          8,
+          11,
+          32
+        ]
+      },
+      {
+        "polynomials": {
+          "epsilon": [
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m0": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                35
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                21,
+                32,
+                35
+              ],
+              "coefficient": -1
+            }
+          ],
+          "m1": [
+            {
+              "centers": [],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                32
+              ],
+              "coefficient": 1
+            },
+            {
+              "centers": [
+                35
+              ],
+              "coefficient": 1
+            }
+          ]
+        },
+        "support": [
+          21,
+          32,
+          35
+        ]
+      }
+    ],
+    "polynomials": {
+      "epsilon": [
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m0": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 2
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            35
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            21,
+            32,
+            35
+          ],
+          "coefficient": -1
+        }
+      ],
+      "m1": [
+        {
+          "centers": [],
+          "coefficient": 3
+        },
+        {
+          "centers": [
+            32
+          ],
+          "coefficient": 1
+        },
+        {
+          "centers": [
+            35
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "seed_embedding": null,
+    "support": [
+      8,
+      11,
+      21,
+      32,
+      35
+    ],
+    "tid": 39
+  }
+]

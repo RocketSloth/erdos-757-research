@@ -1,0 +1,23 @@
+{
+  "acceptance": [
+    "Give a self-contained conditional proof with all finite/unit/alternative/no-extra-ban hypotheses and both minimum-cover quantifiers;distinguish union of all minima from intersection and one chosen cover. Retain infeasible controls rather than subtract infinity.",
+    "Independently rebuild complete source connected component maps and supports. Verify exactly the one-incidence domain before using the criterion;every local/global activation uses shared center labels. Compute U(E0) by forced-point minima and a separately implemented exact method,checking all local states/covers/lower bounds and matching source messages. No unverified symmetry quotient or arithmetic-template exhaustion.",
+    "Retain auxiliary control E0={{u,v}},D={u}:chosen optimum{v} misses D but{u} is also optimal,so epsilon0. Check any stronger shortcut before promotion;keep counterexamples.",
+    "Keep all30 d2 branch tables/520 activation rows/1040 conditional minima and two nonisomorphic six-point A/B families with equal formulas;do not misapply the one-incidence criterion to the10 connected d2 seeds. Preserve1280 L1 cases/all23040 costs via pinned core minima,all45 baseline25..28/k3..6 multiplicities20/16/7/2,saved72 zeros/every exchange/triple failure.",
+    "Inspect/pin sources before isolated exact execution,assertions enabled,fresh geometry before arithmetic claims,exact argv/versions/SHAs/dated exits/raw+LF logs,covers/lower bounds/failures. Preserve full tau31,trueT9,W2821/fullledger5642,oldR0/R+,every routed/isolate/nonpositive cost/known-optimum,294/42 geometry/9570-600 choices/unequal-index terminology. Both assignments/universal/global/prescribed-extension/review gates open,no new worker/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "candidate": "For fixed activation,remove the single active incident constraint e={z} union D. Let E0 be all other constraints on exterior points,no extra forces/bans,finite nonempty D and unit costs. Derive or falsify m1=tau(E0),m0=tau(E0 union{D}),epsilon in{0,1};epsilon=1 iff every minimum cover of E0 avoids D,or equivalently D is disjoint from the union U(E0) of all minimum covers. With no active incident constraint epsilon=0. An arbitrary one saved optimum missing D cannot certify epsilon1.",
+  "domain": "Every one-incidence exterior connected component across all45 actual maximum-T roots;expected380 from340 single-incidence branches and40 components of20 double-incidence composite branches,verify independently;exclude10 connected six-point d2 pieces from this criterion",
+  "evidence_base": "0e757449f2afc6cf0740cf4bcf90c94555e6ad55",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;prospective structural criterion,not assigned-seat execution/human/formal certification",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-T-core/certificates.jsonl": "014bbf49dfb051ec03a9492781a1980d12882e9e12836c33fa9c14948124973c",
+    "audits/phase28-rs0003-double-incidence/PROOF.md": "47bd2ed359ac455fcf2b2defb7c105fff184675522960813b47aef4db43ad1ee",
+    "audits/phase28-rs0003-double-incidence/certificates.jsonl": "b20fcd33bf2207b68b94358cd561b77716bc4e64c2c3702a4072a265b2fb8c4a",
+    "audits/phase28-rs0003-double-incidence/independent.jsonl": "384aa057dc8efcebe9174cf128c70128d6d270e365e412254431d9b5568bb6f6",
+    "scripts/construct_rs0003_double_incidence.py": "a4c9e348e1788ab77f23367e257d2f69024cfd58da55a83749a4a7bc160a8754",
+    "scripts/verify_rs0003_double_incidence.py": "c93c674272fcee2ed5bf17a0ffc00d7b7bbe7908ad230d604f51947e0466192f"
+  },
+  "status": "Prospective general one-incidence minimum-cover-union criterion and complete source-component audit;double-incidence profiles supplied"
+}
