@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_arbitrary_forcing.py",
+    "--emit"
+  ],
+  "evidence_base": "1e03497641001ccde595aa82e0ada159cb1c9d53",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-arbitrary-forcing/PROOF.md": {
+      "lf": "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d",
+      "raw": "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d"
+    },
+    "audits/phase28-rs0003-positive-cost/PROOF.md": {
+      "lf": "40b753bcde6bcec2f4054d1db74126067106ebacd36e7a7d2fbe0e0ec0f2dc46",
+      "raw": "dfede987685ffa6d08eeaada8ee6eaa98a545a1ea2d4b8234a9954854820e92a"
+    },
+    "audits/phase28-rs0003-positive-cost/certificates.jsonl": {
+      "lf": "5384cfdb10ea48b51160a09d263ed1b9fc0bcb5996fa27a5daf4904c7295a764",
+      "raw": "c6504f7c938ea6310bb5e31e71fc12f3ff31367daf65fafb8e56a7856beea866"
+    },
+    "audits/phase28-rs0003-positive-cost/independent.jsonl": {
+      "lf": "c8310802550d0f2efe83cd82212b4fb3a0f11bfc2023fe633e19fed4bb57b1c2",
+      "raw": "80a96c674c9a5c424996e3ab249cf730da8b6d5fca087433b25c2e29635eedab"
+    },
+    "audits/phase28-rs0003-positive-cost/next-arbitrary-forcing-inputs.json": {
+      "lf": "6d42db775518c0fc92f67b598e3b710f5ab5950fab465a7b7858874dce1a260e",
+      "raw": "1cf8f200d5982e2f469afd18e09289c52aad3e1a516311b9f054eed32cc94906"
+    },
+    "audits/phase28-rs0003-zero-cost-families/certificates.jsonl": {
+      "lf": "991de1bb118e5781983dd944c193e2e7934e3d3d3085d0d653739b9f92794179",
+      "raw": "638809ec18798a40da35eb23562d230f8ce35c4483ee41d9dd0a85dbc7af0b10"
+    },
+    "scripts/construct_rs0003_arbitrary_forcing.py": {
+      "lf": "e8ff13539ef3c9fe994da0ca0c8b079d4de3ce95f65e6cddf61d2895dd42f897",
+      "raw": "e8ff13539ef3c9fe994da0ca0c8b079d4de3ce95f65e6cddf61d2895dd42f897"
+    },
+    "scripts/construct_rs0003_positive_cost.py": {
+      "lf": "a00d29da1826588ec89a3aa35b7ec489aa2baedbde45efa6c315c6e28072321e",
+      "raw": "54a03f1eaa60ce4e56e4d633cf5d04aecdc0ea3fc9df5812004d7045368d05a3"
+    },
+    "scripts/rs0003_arbitrary_forcing_io.py": {
+      "lf": "4fe7aa68a0bc51323e43dcd773bcd1de0a07450e9912fcab93f555ff6ad088a4",
+      "raw": "4fe7aa68a0bc51323e43dcd773bcd1de0a07450e9912fcab93f555ff6ad088a4"
+    },
+    "scripts/verify_rs0003_positive_cost.py": {
+      "lf": "8dbe0884809e547e7f02655da1110135b6e3f2d64132bc3720f1cb16e596bde9",
+      "raw": "aabaf6ab576dc04b4bcf2c3bca0797fe23e0f98ae5cf606e83f234fcefe8d283"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "64fcd65364ad3fa51712c43c8125f060f007e3ecad2a0670b4338e469fa1d464",
+    "raw": "2b383d501e19960fa930e6e7bccbba6cb168ccde489ec62b497c96b6439c26dc"
+  }
+}

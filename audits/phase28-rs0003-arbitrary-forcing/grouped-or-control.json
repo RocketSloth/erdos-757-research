@@ -1,0 +1,181 @@
+{
+  "edges": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "force_union": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "force_union_extra": 2,
+  "groups": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "kind": "grouped_or_control",
+  "profiles": [
+    {
+      "bits": 0,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 1,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 2,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 3,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 4,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 5,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 6,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 7,
+      "cover": [
+        0,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 8,
+      "cover": [
+        1,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 9,
+      "cover": [
+        1,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 10,
+      "cover": [
+        0,
+        4
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 11,
+      "cover": [
+        0,
+        4
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 12,
+      "cover": [
+        1,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 13,
+      "cover": [
+        1,
+        3
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 14,
+      "cover": [
+        1,
+        4
+      ],
+      "extra": 0
+    },
+    {
+      "bits": 15,
+      "cover": [
+        0,
+        1,
+        3
+      ],
+      "extra": 1
+    }
+  ],
+  "scope": "auxiliary residual hitting-constraint control;no arithmetic/prescribed/full-source host or ledger inherited",
+  "tau": 2,
+  "vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
