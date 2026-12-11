@@ -1,0 +1,63 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_one_spoke_exposure.py",
+    "--emit"
+  ],
+  "evidence_base": "f5146f14f5fc4da8594887de6c94d8baf33d6de2",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-four-port-structure/PROOF.md": {
+      "lf": "2926f553ad6ef2708b54353c71910dbb2d5416b0ef92166809c52400e2141c0c",
+      "raw": "bf9048220c8ec48fe9759459f221e59ae3b9ec5f264092aba41364c256ce0ede"
+    },
+    "audits/phase28-rs0003-four-port-structure/certificates.jsonl": {
+      "lf": "4b63edc95196143e0c0f67b75f8653aa6dee315090352d5633103ae0589e505f",
+      "raw": "ae22ba01656305ea037f062ac1a4cebee5e6e980d11a5171343ec419e8d323ab"
+    },
+    "audits/phase28-rs0003-four-port-structure/independent.jsonl": {
+      "lf": "09d952e9ae6fc77b44ee37c92f48bf65868b90472cb5e1915677cef54e288b69",
+      "raw": "135bfa2e847c77f89d6c677a20377a21cf8c8882a64cffdaba47b43a55cd5cc4"
+    },
+    "audits/phase28-rs0003-four-port-structure/next-one-spoke-exposure-inputs.json": {
+      "lf": "07e044ceef25017c232884c2170beed4ecb8e706869cb5e1c261679b40a87cb7",
+      "raw": "8dfb5717c327de3e45b0e84811302cdc223b01acb2ad95ca841988c9765b79ed"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "audits/phase28-rs0003-one-spoke-exposure/PROOF.md": {
+      "lf": "6348621783ca7e491f17ca51dba0f0e9ffcd0e8b4c20d88b8c56abc8abff07a6",
+      "raw": "6348621783ca7e491f17ca51dba0f0e9ffcd0e8b4c20d88b8c56abc8abff07a6"
+    },
+    "scripts/construct_rs0003_four_port_structure.py": {
+      "lf": "0590b0799aa3575e58c29e06a7df214f32364c6f9e55e915a56468a81468a63d",
+      "raw": "9cb5f9456b5ef775d1f80ee3ab526c1ebb8c97475243c0b9888ebf9923ec440f"
+    },
+    "scripts/construct_rs0003_one_spoke_exposure.py": {
+      "lf": "37d9a4f78f53eda157e7c37326c096bceb827b1df41c2b56e5aba9f415f02f57",
+      "raw": "37d9a4f78f53eda157e7c37326c096bceb827b1df41c2b56e5aba9f415f02f57"
+    },
+    "scripts/rs0003_one_spoke_exposure_io.py": {
+      "lf": "2110838b2fa8ef8d3f3aec29be1c25be3153c7831ca76ed2765f6a2530b0dd36",
+      "raw": "2110838b2fa8ef8d3f3aec29be1c25be3153c7831ca76ed2765f6a2530b0dd36"
+    },
+    "scripts/verify_rs0003_four_port_structure.py": {
+      "lf": "8ed218378617b4b6fadbc35e343d5232fe6e6797e28e95b075dee4e69b2bf6ff",
+      "raw": "66a045a81a4b78a17db2c8ce96264145cb0a4539a673cabf24ee7256438fd2d4"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "bc46a3b7fa1f13af3e8fa20a896af08cdd09d5c80b1e76a72a4d4599336d5587",
+    "raw": "d9d9129fb8436885c4c63854aa723affdb8443542df6d32f68b58e965cf06e9e"
+  }
+}

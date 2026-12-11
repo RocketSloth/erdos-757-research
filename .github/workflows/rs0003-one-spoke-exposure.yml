@@ -1,0 +1,25 @@
+name: RS0003 one-spoke exposure asymmetry
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  one-spoke-exposure:
+    name: pendant-exposure-eight-models-and288-free-choices
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "6348621783ca7e491f17ca51dba0f0e9ffcd0e8b4c20d88b8c56abc8abff07a6  audits/phase28-rs0003-one-spoke-exposure/PROOF.md" | sha256sum -c -
+          echo "37d9a4f78f53eda157e7c37326c096bceb827b1df41c2b56e5aba9f415f02f57  scripts/construct_rs0003_one_spoke_exposure.py" | sha256sum -c -
+          echo "07be353cd96e9097f1ad864d46fc4527f7c771f69f270dd189497a21f6709e37  scripts/verify_rs0003_one_spoke_exposure.py" | sha256sum -c -
+          echo "2110838b2fa8ef8d3f3aec29be1c25be3153c7831ca76ed2765f6a2530b0dd36  scripts/rs0003_one_spoke_exposure_io.py" | sha256sum -c -
+      - name: Reproduce every one-spoke selection and structural model
+        run: python3 -I -B scripts/construct_rs0003_one_spoke_exposure.py
+      - name: Independently verify actual forced minima and exposure witnesses
+        run: python3 -I -B scripts/verify_rs0003_one_spoke_exposure.py

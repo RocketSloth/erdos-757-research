@@ -1,0 +1,15 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_one_spoke_exposure.py",
+    "--record"
+  ],
+  "combined_trace_sha256_lf": "df40b4cde730ee1130e1ae34f95a39de034d4499917d7866a8c00bf4a840a62d",
+  "corrected_source_sha256_lf": "07be353cd96e9097f1ad864d46fc4527f7c771f69f270dd189497a21f6709e37",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 1,
+  "failure": "ordered component-edge comparison on an unordered labeled graph;catalog deletion indices corrected to the matching-table order",
+  "pre_fix_source_sha256_lf": "d16adaa9dd3f288546ed1f833962ff2756dcc113297131b4e93c42ee2a3e4832",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]"
+}
