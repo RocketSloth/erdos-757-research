@@ -1,0 +1,72 @@
+{
+  "acceptance": [
+    "Independently enumerate every potential d=2 branch occurrence from literal root inventories,including repeated components at one boundary;retain labels/global-center activation correspondence. Determine complete support and exact all2^support forced/banned m0/m1/epsilon profiles by separate solvers,covers and lower bounds. No symmetry quotient without checked embeddings.",
+    "Derive and falsify candidate symbolic profile formulas. For the six-point seed with residual{z,b,c},x-demands{z,a},{d,e},y-demands{a,b},{c,d},candidate m0=1+2x+y-xy,m1=x+2y-xy,epsilon=1+x-y is prospective. Prove allfour local activation cases and check every actual labeled occurrence;no standalone arithmetic-host realization is inferred from the mixed pairs.",
+    "Explain why only10 of20 d>1-root choices have epsilon2/negative weights;potential d2 alone is insufficient. Preserve1280 actual negative cases,all are L1 and unsigned prediction exceeds exact by1. Distinguish one connected exterior vs several components sharing z;global activations may correlate local savings.",
+    "Check all23040 source costs and baseline25..28/k3..6 multiplicities20/16/7/2 remain unchanged,72 saved-T zeros/every exchange/triple failure. Signed identity K-L+tau(deleted core) is conditional general proof;finite catalog is not arbitrary-host exhaustion/global recovery.",
+    "Inspect/pin before isolated exact execution,assertions enabled,fresh geometry for arithmetic claims,exact commands/versions/SHAs/dated exits/raw+LF logs. Preserve full tau31,trueT9,W2821/fullledger5642,oldR0/R+,every routed/isolate/nonpositive cost/known-optimum,294/42 geometry/9570-600 choices/unequal-index terminology and failures. Both assignments/universal claims/review gates open,no new workers/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "domain": "All30 potential d=2 boundary occurrences across20 actual maximum-T roots;group multiple exterior components meeting the same boundary before charging it once",
+  "evidence_base": "060e2a3164bbad56dcf2799d1af2e518221301d9",
+  "literal_negative_seed": {
+    "K": 23,
+    "L": 1,
+    "activation_demands": {
+      "29": [
+        [
+          32,
+          95
+        ],
+        [
+          98,
+          99
+        ]
+      ],
+      "35": [
+        [
+          95,
+          96
+        ],
+        [
+          97,
+          98
+        ]
+      ]
+    },
+    "bits": 128,
+    "boundary": 32,
+    "exterior_vertices": [
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "messages": [
+      3,
+      1
+    ],
+    "residual": [
+      [
+        32,
+        96,
+        97
+      ]
+    ],
+    "tau": 27,
+    "tid": 20,
+    "unit_core_tau": 5,
+    "unsigned_prediction": 28
+  },
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded branch proof/audit;not assigned-seat execution/human/formal certification",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-T-core/PROOF.md": "93c9d4f03f34190de0a8e3dbe0364906fb8cf3b9074a17a150e8996554fe9458",
+    "audits/phase28-rs0003-all-T-core/certificates.jsonl": "014bbf49dfb051ec03a9492781a1980d12882e9e12836c33fa9c14948124973c",
+    "audits/phase28-rs0003-all-T-core/independent.jsonl": "54bf54f4d9eceaae153fd7f9e1a98047166dd2de0d03aed6285126ca6d0dfcf9",
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "scripts/construct_rs0003_all_T_core.py": "c119a6cc174285e3598245b0da191ff8ad084e0a6a9b8d7548b50788f2bbb6fd",
+    "scripts/verify_rs0003_all_T_core.py": "8563874b07539e2caa65cfa9a97679dc382664aacd75de647a161985506e4023"
+  },
+  "status": "Prospective exact double-incidence branch catalog and symbolic profiles;all45-T signed normalization supplied"
+}
