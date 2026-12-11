@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all540 listed runs across44 prior heads pass;PR57 adds28 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Actual arithmetic grouped-center exchange fails in a complete512 cube;private-point theorem/weighted conjecture unchanged. Next all actual maximumT9 cubes on same host. Access/dispatch hold preserved without retry/bypass,new spending,approval or merge;scheduled coordination is not continuous execution.
+Latest verification, December11: all568 listed runs across45 prior heads pass;PR58 adds29 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. All45 actual maximumT9/23040 grouped minima checked;baseline25..28/k3..6 vary,only4 zero families fail exchange. Next conditional articulation profiles on saved T. Access/dispatch hold preserved without retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -92,3 +92,5 @@ Positive-cost checkpoint:exact16489/21038-character throughPR54 issue bodies pre
 Arbitrary-forcing checkpoint:exact17142/21695-character throughPR55 bodies preserved as JSON,matching LF Markdown/manifests before replacement. Corrected fixed-point costs are distinct from grouped OR-constraints;the next finite full-host cube must retain independent minima,geometry/maximumT9/every cost/fullledger5642 and all scientific-review gates.
 
 Grouped-cube checkpoint:exact18027/22582-character issue preimages and56072-character PR14 preimage archived before replacement. Actual grouped counterexamples/fresh geometry/exact lower-upper bounds retained. TERMINOLOGY clarifies unequal-index pair sums;full host is not asserted Sidon. Scientific/global obligations stay open.
+
+All-T checkpoint:exact18843/23407-character issue bodies and60685-character PR14 body preserved before current metadata update/compaction. Full history remains in immutable archives;current body links them. Scientific/global obligations remain open;no inferred uniform baseline or universal recovery.
