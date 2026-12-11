@@ -1,0 +1,25 @@
+name: RS0003 forced and banned envelope
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  forced-banned-envelope:
+    name: exact-forced-banned-infeasibility-root-and-small-domain
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "db6ff0a724a3166d67bc98ffb8abab2571357a899b2d16eca74b242da5cd7b0a  scripts/construct_rs0003_forced_banned_envelope.py" | sha256sum -c -
+          echo "f3f73e23254f2fd6bf451d563c28c87a64392647cb8d79542502fd6ad5520c37  scripts/verify_rs0003_forced_banned_envelope.py" | sha256sum -c -
+          echo "d71824129c46b7516ed00d2e2b60eb8e120790fd93a477632c43d689a4c2ef74  scripts/rs0003_forced_banned_envelope_io.py" | sha256sum -c -
+          echo "c99a37c01d236188cf4ee063b01aa79093fa09d9df286f3770b0349ac41a752a  audits/phase28-rs0003-forced-banned-envelope/PROOF.md" | sha256sum -c -
+      - name: Reproduce complete forced banned free census
+        run: python3 -I -B scripts/construct_rs0003_forced_banned_envelope.py
+      - name: Independently verify original constraints and recursive domains
+        run: python3 -I -B scripts/verify_rs0003_forced_banned_envelope.py
