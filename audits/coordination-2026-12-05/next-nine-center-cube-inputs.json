@@ -1,0 +1,54 @@
+{
+  "acceptance": [
+    "Inspect all code/source pins,including the existing verify_rs0003_all_private_edges.py default replay with its manifest/proof/chart pins;retain a fresh geometry/AP/all4082925-quadruple replay log before new arithmetic-host claims. Confirm exact coordinates,61 AP edges,maximumD3=9,tauH31,tauR+26 and full ledger5642. No new coordinates.",
+    "For all512 S,construct literal grouped attachment-pair constraints with center/edge/endpoint maps and solve exact minimum residual cover. Save explicit covers and exact independently checked lower bounds/minima by a separately implemented cover algorithm. Adding constraints may raise point degrees above2,so matching deletion alone is insufficient. Do not force all group endpoints or sum singleton costs.",
+    "Derive the general full-cover partition identity under every edge meeting T at most once;separate it from one-host numbers. Report complete c(S),recovery-credit histograms,all maximizing/minimizing witnesses,nonadditivity/higher-order controls,all512 costs and every historical source assumption. Check max credit4 only after exact minima,not as an unproved shortcut.",
+    "Preserve oldR0/augmentedR+,294/42 original geometry categories,known-optimum dependence,original maximumT9/every routed/isolate/nonpositive cost/fullledger5642,prior failures and scientific-review classifications. Both assignments/universal weighted/density/prescribed-host closure stay open;no new worker/spending,approval/merge or later phase."
+  ],
+  "audit_input_commit": "9eddbf12d80aa8452bc63d8812eb3def48323781",
+  "candidate_to_derive": "For S subset saved T,let Gamma(S) contain every literal attachment pair e minus {t} for each original edge e whose selected center t lies in S. Compute c(S)=tau(R+;Gamma(S))-tau(R+),then derive/check tau(H+)=min_S(|T|-|S|+tau(R+)+c(S)) and max_S(|S|-c(S))=k. This is a finite one-host recovery cube,not universal closure.",
+  "evidence_base": "1e03497641001ccde595aa82e0ada159cb1c9d53",
+  "finite_domain": "One exact existing101-point H+/saved maximumT9,all512 omitted-center subsets without symmetry quotient. Build residual and demand labels from actual61 edges;keep the retained53,55,100 gadget and all original host costs.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;finite source identity is not universal recovery/human/formal certification;worker/access/dispatch/cost boundaries unchanged.",
+  "selected_case": {
+    "T": [
+      5,
+      7,
+      10,
+      14,
+      17,
+      20,
+      22,
+      25,
+      29
+    ],
+    "W": 2821,
+    "chart": 242,
+    "coordinate_sha256_lf": "30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb",
+    "full_ledger": 5642,
+    "index": 1,
+    "injection": [
+      0,
+      1,
+      3
+    ],
+    "k": 4,
+    "m": 61,
+    "maximumT": 9,
+    "n": 101,
+    "tauH": 31,
+    "tauR_plus": 26
+  },
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+    "audits/phase28-rs0003-arbitrary-forcing/PROOF.md": "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d",
+    "audits/phase28-rs0003-arbitrary-forcing/certificates.jsonl": "64fcd65364ad3fa51712c43c8125f060f007e3ecad2a0670b4338e469fa1d464",
+    "audits/phase28-rs0003-arbitrary-forcing/independent.jsonl": "c214955eebf683afb48a79599aa3dbfa450c39df19143f7d9e78d531c5ec1dd5",
+    "scripts/construct_rs0003_arbitrary_forcing.py": "e8ff13539ef3c9fe994da0ca0c8b079d4de3ce95f65e6cddf61d2895dd42f897",
+    "scripts/verify_rs0003_arbitrary_forcing.py": "99f507d63310ea784ebbdd79783ffba70985b9578a4b10cc5333279ee3ac467b"
+  },
+  "source_input_path": "audits/phase28-rs0003-arbitrary-forcing/next-nine-center-cube-inputs.json",
+  "source_input_sha256_lf": "051a4b8a6969f8413582f955abd77b13e64881aafb49173e9e6959852d2b8594",
+  "status": "Prospective exact nine-center grouped-recovery cube on one pinned existing host;arbitrary forcing identity supplied,global recovery open"
+}
