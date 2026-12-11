@@ -1,0 +1,25 @@
+name: RS0003 private completion leaf triples
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  private-leaf-triples:
+    name: complete-triples-and-conditional-zero-cost-partition
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "99bb7268bb182d00845404ca0e206441a2eeae51c673cf2367d1a200c85bc76f  audits/phase28-rs0003-private-leaf-triples/PROOF.md" | sha256sum -c -
+          echo "43463da1bee3cd709af0a6ecf6321b1dab9ef573c25c9b964a77cd35479016cc  scripts/construct_rs0003_private_leaf_triples.py" | sha256sum -c -
+          echo "bbe8521679c1eea4f5b8956f335acb02bfa8e380579077734cf183e394121c78  scripts/verify_rs0003_private_leaf_triples.py" | sha256sum -c -
+          echo "15b06a9452158b7b39c6b49dfa674fd1a87676645b934c33b4c93bbe4f528e4d  scripts/rs0003_private_leaf_triples_io.py" | sha256sum -c -
+      - name: Reproduce the complete labelled private-leaf census
+        run: python3 -I -B scripts/construct_rs0003_private_leaf_triples.py
+      - name: Independently verify matching deletion and zero-cost pools
+        run: python3 -I -B scripts/verify_rs0003_private_leaf_triples.py

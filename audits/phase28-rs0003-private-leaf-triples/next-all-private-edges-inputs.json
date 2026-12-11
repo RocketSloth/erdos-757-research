@@ -1,0 +1,22 @@
+{
+  "acceptance": [
+    "Rebuild actual residual edges/vertices/degrees for all10170 choices and exact representative/twin-class/edge maps. Embed each old completion edge into the new domain by its edge identity,even when its new smallest representative differs from53..93. Retain isolates and294/42-source categories.",
+    "Independently verify local matching deletion/cover minima and complete labelled single/pair/triple counts with source multiplicities. Test the maximum individually free eligible representatives per component and all pairwise-free but costly triples. Do not assume an arbitrary larger domain is exhausted by the old834 constraints.",
+    "If a source higher-order obstruction is found,save index/injection,T,all original/residual edges,actual free singleton/pair/triple covers/minima,and source-chart/coordinate pins. Distinguish inherited realization from fresh arithmetic verification;recheck geometry before a new arithmetic-host claim. If none,supply a complete finite exclusion and exact conditional explanation.",
+    "Preserve old21-completion counts/partition criterion,old53/55/root/baseline profiles,closed17/two-path/dual-claw controls,all failed approaches,originalt9/every cost/full ledger5642/known-optimum dependence. No universal Helly/recovery/density,arbitrary full-host extension,human/formal validation,new worker/spending or later phase."
+  ],
+  "candidate_to_derive": "Broaden the private-edge matching deletion census beyond21 completion edges to every residual edge with a private point. Derive complete single/pair/triple counts and test whether pairwise-free subsets/triples remain jointly free and whether the completion-only at-most-two-free-per-component partition rule extends. Reuse only the proved general deletion identity,not the finite completion-domain classification.",
+  "evidence_base": "187a4d1aa813d7db717c685f58b7636a4a2eaa49",
+  "finite_domain": "All10170 original T9 residuals. For EACH retained edge with at least one degree1 residual point,choose its smallest such point as representative and retain its full private twin class. One representative per DISTINCT edge;degree0 points/two twins of one edge are excluded. Domain size varies with the actual residual.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;assignments/global questions remain open;worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "audits/phase28-rs0003-private-leaf-triples/PROOF.md": "99bb7268bb182d00845404ca0e206441a2eeae51c673cf2367d1a200c85bc76f",
+    "audits/phase28-rs0003-private-leaf-triples/certificates.jsonl": "72100dcdde9a256d3852c79c25f61527e268a4076d1908b927129826a3d0a145",
+    "audits/phase28-rs0003-private-leaf-triples/independent.jsonl": "52eedd753732b39952859008077a4256900a3f3e2ae0e3b82129f5f03cad7d8c",
+    "scripts/construct_rs0003_private_leaf_triples.py": "43463da1bee3cd709af0a6ecf6321b1dab9ef573c25c9b964a77cd35479016cc",
+    "scripts/verify_rs0003_private_leaf_triples.py": "bbe8521679c1eea4f5b8956f335acb02bfa8e380579077734cf183e394121c78"
+  },
+  "status": "Prospective all-residual-private-edge compatibility audit;completion-only zero-cost partition criterion supplied"
+}
