@@ -1,0 +1,28 @@
+{
+  "lower": {
+    "bits": 3,
+    "edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "extra": 1,
+    "graph": 1,
+    "n": 2,
+    "nullity": 2
+  },
+  "upper": {
+    "bits": 1,
+    "edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "extra": 1,
+    "graph": 1,
+    "n": 2,
+    "nullity": 1
+  }
+}

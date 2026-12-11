@@ -1,0 +1,25 @@
+name: RS0003 positive private-point costs
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  positive-cost:
+    name: private-point-cost-versus-nullity-and-all-small-graph-controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "40b753bcde6bcec2f4054d1db74126067106ebacd36e7a7d2fbe0e0ec0f2dc46  audits/phase28-rs0003-positive-cost/PROOF.md" | sha256sum -c -
+          echo "a00d29da1826588ec89a3aa35b7ec489aa2baedbde45efa6c315c6e28072321e  scripts/construct_rs0003_positive_cost.py" | sha256sum -c -
+          echo "8dbe0884809e547e7f02655da1110135b6e3f2d64132bc3720f1cb16e596bde9  scripts/verify_rs0003_positive_cost.py" | sha256sum -c -
+          echo "ef63f3dc3268e79adf143892c09666b98dc6279f613cf3b3fb0cfc79f941459e  scripts/rs0003_positive_cost_io.py" | sha256sum -c -
+      - name: Reproduce exact costs and exhaustive small-graph controls
+        run: python3 -I -B scripts/construct_rs0003_positive_cost.py
+      - name: Independently verify weighted matchings ranks and all costs
+        run: python3 -I -B scripts/verify_rs0003_positive_cost.py

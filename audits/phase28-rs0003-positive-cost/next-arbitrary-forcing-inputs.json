@@ -1,0 +1,22 @@
+{
+  "acceptance": [
+    "Rebuild all component vertex/edge/degree maps from pinned source;enumerate every empty/single/pair without a private/degree1 restriction. Independently compute direct forced covers and edge-intersection matching minima,explicit covers,all labelled counts and exact formula slacks. Preserve any failed candidates/counterexamples.",
+    "Supply a self-contained general proof or exact counterexample of the candidate with nonempty-edge/degree<=2 hypotheses,including isolated points,duplicate edge hits and private twins. Recover private-point e=nu loss and all applicable saved singleton/pair costs.",
+    "Construct exact auxiliary controls illustrating why fixed forced points differ from grouped OR-demands of an omitted center. Do not replace routing/hitting constraints by simultaneous forcing or claim global recovery credit from local point counts.",
+    "Carry original maximumT9/every cost/fullledger5642/known-optimum,oldR0/augmentedR+,294/42 geometry categories and all historical controls/failures;no new coordinates/universal density,human/formal validation,new worker/spending,merge or later phase."
+  ],
+  "candidate_to_derive": "For finite degree<=2 H and arbitrary forced point set F,let B(F) be all hyperedges hit by F and J the edge-intersection graph. Derive/test exact excess |F|-|B(F)|+nu(J)-nu(J-B(F)),including isolates,private twins on one edge and degree2 points. Do not apply the private-point nullity bounds after relabeling arbitrary F.",
+  "evidence_base": "2f8f9ddf40091e8d46256c1f6f7f42def79df42a",
+  "finite_domain": "All679 literal source components;every forced point set of size0,1,2 on its actual vertices,including isolates. Recover every corresponding private-point cost and source mapping. Auxiliary controls remain separate from arithmetic/original ledger.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;both assignments/global questions open;worker/access/dispatch/cost/review boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-positive-cost/PROOF.md": "40b753bcde6bcec2f4054d1db74126067106ebacd36e7a7d2fbe0e0ec0f2dc46",
+    "audits/phase28-rs0003-positive-cost/certificates.jsonl": "5384cfdb10ea48b51160a09d263ed1b9fc0bcb5996fa27a5daf4904c7295a764",
+    "audits/phase28-rs0003-positive-cost/independent.jsonl": "c8310802550d0f2efe83cd82212b4fb3a0f11bfc2023fe633e19fed4bb57b1c2",
+    "audits/phase28-rs0003-zero-cost-families/certificates.jsonl": "991de1bb118e5781983dd944c193e2e7934e3d3d3085d0d653739b9f92794179",
+    "scripts/construct_rs0003_positive_cost.py": "a00d29da1826588ec89a3aa35b7ec489aa2baedbde45efa6c315c6e28072321e",
+    "scripts/verify_rs0003_positive_cost.py": "8dbe0884809e547e7f02655da1110135b6e3f2d64132bc3720f1cb16e596bde9"
+  },
+  "status": "Prospective arbitrary residual-point forcing audit;private-point cost/nullity relation supplied,global recovery open"
+}
