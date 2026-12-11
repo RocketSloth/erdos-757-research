@@ -1,0 +1,47 @@
+{
+  "independent": {
+    "candidate_references": {
+      "control": 5,
+      "root": 4464,
+      "small": 84726
+    },
+    "canonical_families": 1888,
+    "counts": {
+      "control": 7,
+      "control_infeasible": 3,
+      "root": 4096,
+      "root_infeasible": 512,
+      "small": 83398,
+      "small_hypergraphs": 1044,
+      "small_infeasible": 21055
+    },
+    "kind": "summary",
+    "matching_edge_states": 3205,
+    "original_constraint_search_states": 50778,
+    "scope": "separate recursive domain/raw-constraint cover and graph-edge matching audit;not human/formal certification/global recovery",
+    "unique_candidates": 10757
+  },
+  "producer": {
+    "candidate_references": {
+      "control": 5,
+      "root": 4464,
+      "small": 84726
+    },
+    "canonical_families": 1888,
+    "counts": {
+      "control": 7,
+      "control_infeasible": 3,
+      "root": 4096,
+      "root_infeasible": 512,
+      "small": 83398,
+      "small_hypergraphs": 1044,
+      "small_infeasible": 21055
+    },
+    "cover_states": 1963,
+    "kind": "summary",
+    "matching_states": 7944,
+    "maximum_high_points": 4,
+    "scope": "finite unit-cover proof and forced/banned root/small census;not global recovery/density/assigned-seat execution",
+    "unique_candidates": 10757
+  }
+}
