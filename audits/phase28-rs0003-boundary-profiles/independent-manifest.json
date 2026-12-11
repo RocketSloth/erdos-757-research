@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_boundary_profiles.py",
+    "--emit"
+  ],
+  "evidence_base": "d4bd16ef9eabd93733000e9a380987cfd2b9743c",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-boundary-profiles/PROOF.md": {
+      "lf": "8ef9f28bfc9dd8c198bf8e3539231513283ec1f908eba30729855ea66411269a",
+      "raw": "8ef9f28bfc9dd8c198bf8e3539231513283ec1f908eba30729855ea66411269a"
+    },
+    "audits/phase28-rs0003-boundary-profiles/certificates.jsonl": {
+      "lf": "020681d2ee8785ce0477b290abd362a500c6c4646070a81cfd5b4314b40e2176",
+      "raw": "020681d2ee8785ce0477b290abd362a500c6c4646070a81cfd5b4314b40e2176"
+    },
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": {
+      "lf": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+      "raw": "722134e3fc4476197ea1bd1401dde52fb852337b9557827c50a3e96155dafbfb"
+    },
+    "audits/phase28-rs0003-one-spoke-exposure/PROOF.md": {
+      "lf": "6348621783ca7e491f17ca51dba0f0e9ffcd0e8b4c20d88b8c56abc8abff07a6",
+      "raw": "d1bd26c6ec43632f77a2fc0e48cdf75bbed8f5f92dc80a690d1aacd4e314c77c"
+    },
+    "audits/phase28-rs0003-one-spoke-exposure/certificates.jsonl": {
+      "lf": "bc46a3b7fa1f13af3e8fa20a896af08cdd09d5c80b1e76a72a4d4599336d5587",
+      "raw": "d9d9129fb8436885c4c63854aa723affdb8443542df6d32f68b58e965cf06e9e"
+    },
+    "audits/phase28-rs0003-one-spoke-exposure/independent.jsonl": {
+      "lf": "f6a6d0f1479701466a1cd3c14df5f824f595485273282c623ed5bc09ac9421f5",
+      "raw": "b19fa9147c6b5a404082ef37140c7266e924f1134e9e0d028c83b8f7a041d3fd"
+    },
+    "audits/phase28-rs0003-one-spoke-exposure/next-boundary-profile-inputs.json": {
+      "lf": "40ba5393fcb02ab5f0448c04681a90af2e8a81d944697e72163ba271809c3087",
+      "raw": "1b02302e41240eed43207b117a726b03dc3ff3c5755e019e64713238720f8697"
+    },
+    "scripts/construct_rs0003_one_spoke_exposure.py": {
+      "lf": "37d9a4f78f53eda157e7c37326c096bceb827b1df41c2b56e5aba9f415f02f57",
+      "raw": "041ba4086e163c3f51ffb0fb9e6ff8c365bb1c6a5a8f704578d861e213bbae77"
+    },
+    "scripts/rs0003_boundary_profiles_io.py": {
+      "lf": "f1e63f86afae5d953fd918a4fbcede2a7a0aaae890c898f2c77679c2433ad393",
+      "raw": "f1e63f86afae5d953fd918a4fbcede2a7a0aaae890c898f2c77679c2433ad393"
+    },
+    "scripts/verify_rs0003_boundary_profiles.py": {
+      "lf": "db1c9619ee7fe100b439c8ce74f5c3b88aa9c75d1809aa2e139faf00f4b6d5ca",
+      "raw": "db1c9619ee7fe100b439c8ce74f5c3b88aa9c75d1809aa2e139faf00f4b6d5ca"
+    },
+    "scripts/verify_rs0003_one_spoke_exposure.py": {
+      "lf": "07be353cd96e9097f1ad864d46fc4527f7c771f69f270dd189497a21f6709e37",
+      "raw": "d548608c102e7f2a9191251ff9874175c1fdd6a6335815a1793697fc9ed37552"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "ab32bd0e4f2a41c3a1f8a06b78f5cb733592d13ca803c762949f5c42229ff6a6",
+    "raw": "08f2733b7c32a495aae92da80cb38391473d698955b1e6a865cdfe584fccc4ef"
+  }
+}

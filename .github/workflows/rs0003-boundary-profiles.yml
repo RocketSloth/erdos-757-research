@@ -1,0 +1,25 @@
+name: RS0003 exact boundary-profile response
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boundary-profiles:
+    name: three-profile-types-and-arbitrary-branch-marginals
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "8ef9f28bfc9dd8c198bf8e3539231513283ec1f908eba30729855ea66411269a  audits/phase28-rs0003-boundary-profiles/PROOF.md" | sha256sum -c -
+          echo "e0ee8938e71065b246ebf1344e739c45ace87880c7f0270932d099be00105e4f  scripts/construct_rs0003_boundary_profiles.py" | sha256sum -c -
+          echo "db1c9619ee7fe100b439c8ce74f5c3b88aa9c75d1809aa2e139faf00f4b6d5ca  scripts/verify_rs0003_boundary_profiles.py" | sha256sum -c -
+          echo "f1e63f86afae5d953fd918a4fbcede2a7a0aaae890c898f2c77679c2433ad393  scripts/rs0003_boundary_profiles_io.py" | sha256sum -c -
+      - name: Reproduce exact left and right cover profiles
+        run: python3 -I -B scripts/construct_rs0003_boundary_profiles.py
+      - name: Independently check minima and all-profile response controls
+        run: python3 -I -B scripts/verify_rs0003_boundary_profiles.py
