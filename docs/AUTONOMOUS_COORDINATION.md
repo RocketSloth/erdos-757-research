@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all568 listed runs across45 prior heads pass;PR58 adds29 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. All45 actual maximumT9/23040 grouped minima checked;baseline25..28/k3..6 vary,only4 zero families fail exchange. Next conditional articulation profiles on saved T. Access/dispatch hold preserved without retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: all597 listed runs across46 prior heads pass;PR59 adds30 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Conditional articulation gluing/4338 local profiles reconstruct all512 saved-T costs;next weighted-core normalization with explicit one-incidence exterior conditions and countercontrols. Access/dispatch hold preserved without retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -94,3 +94,5 @@ Arbitrary-forcing checkpoint:exact17142/21695-character throughPR55 bodies prese
 Grouped-cube checkpoint:exact18027/22582-character issue preimages and56072-character PR14 preimage archived before replacement. Actual grouped counterexamples/fresh geometry/exact lower-upper bounds retained. TERMINOLOGY clarifies unequal-index pair sums;full host is not asserted Sidon. Scientific/global obligations stay open.
 
 All-T checkpoint:exact18843/23407-character issue bodies and60685-character PR14 body preserved before current metadata update/compaction. Full history remains in immutable archives;current body links them. Scientific/global obligations remain open;no inferred uniform baseline or universal recovery.
+
+Articulation checkpoint:exact19609/24174-character issue bodies and8414-character PR14 body preserved before current replacement. Conditional gluing and literal profiles remain separate from universal template/weighted closure. Source/all45T/geometry/ledger and scientific-review obligations stay open.
