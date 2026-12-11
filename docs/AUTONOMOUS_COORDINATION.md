@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all627 listed runs across47 prior heads pass;PR60 adds31 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Conditional zero/one normalization/4096 weighted responses recover all512 actual cases;next all45-T root/exterior incidence coverage. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: all658 listed runs across48 prior heads pass;PR61 adds32 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Conditional signed core reduction recovers all23040 actual cases;1280 require negative weights. Next all30 d2 branch profiles/symbolic seed. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -98,3 +98,5 @@ All-T checkpoint:exact18843/23407-character issue bodies and60685-character PR14
 Articulation checkpoint:exact19609/24174-character issue bodies and8414-character PR14 body preserved before current replacement. Conditional gluing and literal profiles remain separate from universal template/weighted closure. Source/all45T/geometry/ledger and scientific-review obligations stay open.
 
 Weighted-core checkpoint:exact20590/25157-character issue bodies and8780-character PR14 body preserved before current replacement. Conditional one-incidence reduction and literal profile tables do not prove arbitrary-host/global recovery. Negative-weight/infeasibility controls,all45T/geometry/ledger and scientific-review gates retained.
+
+All-T core checkpoint:exact21774/26338-character issue bodies and9329-character PR14 body preserved before current replacement. Conditional signed identity retains actual negative weights/repeated boundary attachments and all45T costs;no arbitrary-host/global closure. Scientific/human/formal review and source/geometry/ledger gates stay open.
