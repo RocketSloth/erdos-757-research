@@ -1,0 +1,66 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_envelope_tree_gluing.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-11T23:57:29.807538+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": {
+      "lf": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+      "raw": "2a76ac28d6dc65b9199ea4fa7f415e69fcd4ce90a3a210b44031ca7c7e69f35c"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/PROOF.md": {
+      "lf": "5522dfed02433c909cc6d7a692124c30089c0abb4487c0155f5548297ce9feda",
+      "raw": "5522dfed02433c909cc6d7a692124c30089c0abb4487c0155f5548297ce9feda"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/geometry-replay-manifest.json": {
+      "lf": "ad6763a391c4bf5b24d5718d775ca7b4ec0ac4d570ae1dba6cc40b38208a7f9e",
+      "raw": "da658d62dde82a5728e290c543c75c4fc5ed379a6823f4665666e55b45d680f8"
+    },
+    "audits/phase28-rs0003-forced-banned-envelope/PROOF.md": {
+      "lf": "c99a37c01d236188cf4ee063b01aa79093fa09d9df286f3770b0349ac41a752a",
+      "raw": "93313cddbc12fb05bf09245a115714db7da6a327fb4e6ef79f6ab747a48bd208"
+    },
+    "audits/phase28-rs0003-forced-banned-envelope/certificates.jsonl": {
+      "lf": "8d33ccacb2624bbc79dbca9d426948ffa72fdbf7046e28f860083449bd54d69d",
+      "raw": "b4e000dcfa6bf2acc1efc19224990b115c432bce0778a484dcc0c461500274ca"
+    },
+    "audits/phase28-rs0003-forced-banned-envelope/independent.jsonl": {
+      "lf": "da2772312c9602d96adfb6adb66e7d14b4fcae1be2be4f9e519b50fba7b7b01e",
+      "raw": "1fc08d809f9bef70f8d2da8d1212c4d9a471ff7f6d1cc7811b0d82b829dffa98"
+    },
+    "audits/phase28-rs0003-forced-banned-envelope/next-envelope-gluing-inputs.json": {
+      "lf": "82e001a813c7fe337fa60a742e824ed7b1297ed0d5b5c86f51393959841c23f0",
+      "raw": "bddd4c9ef0d133eb2324c804cae409a28c88d476a06c8cdb04ba108d6ccacfbd"
+    },
+    "scripts/construct_rs0003_envelope_tree_gluing.py": {
+      "lf": "3c3449bc575bbcfaf78e39051c55a3c1196206f7ab86eb43809a90b072bc4852",
+      "raw": "3c3449bc575bbcfaf78e39051c55a3c1196206f7ab86eb43809a90b072bc4852"
+    },
+    "scripts/construct_rs0003_forced_banned_envelope.py": {
+      "lf": "db6ff0a724a3166d67bc98ffb8abab2571357a899b2d16eca74b242da5cd7b0a",
+      "raw": "f93a59ca950a30ce37dd0f3b67c60e199c964d519057a00b8f45aa4e16d50d20"
+    },
+    "scripts/rs0003_envelope_tree_gluing_io.py": {
+      "lf": "ce30c109d1ab6a03e7b79b9a082a93cf318aba1928eb9a0934cb847e57f03043",
+      "raw": "ce30c109d1ab6a03e7b79b9a082a93cf318aba1928eb9a0934cb847e57f03043"
+    },
+    "scripts/verify_rs0003_forced_banned_envelope.py": {
+      "lf": "f3f73e23254f2fd6bf451d563c28c87a64392647cb8d79542502fd6ad5520c37",
+      "raw": "d2052b0d0109b8797afaca827812de65bbd3c7f2666f7850193c25decfaecf77"
+    }
+  },
+  "started_utc": "2026-12-11T23:57:27.665919+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "803bda02ad650ebd713b4e81bb224b03ab43c66a76bb3ccd2b0bee7f9fde7a25",
+    "raw": "da430a0b73cd50e762bd45a302ca92a3feb9ff26175cfe1b915f152b9dafc075"
+  }
+}

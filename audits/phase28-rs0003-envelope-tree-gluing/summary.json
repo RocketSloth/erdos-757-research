@@ -1,0 +1,70 @@
+{
+  "independent": {
+    "W": 2821,
+    "articulations": 37,
+    "bags": 46,
+    "base_tau": 26,
+    "candidate_references": 4682,
+    "canonical_families": 473,
+    "controls": 7,
+    "counts": {
+      "local_infeasible": 536,
+      "local_profiles": 4338
+    },
+    "extra_histogram": {
+      "0": 72,
+      "1": 80,
+      "2": 160,
+      "3": 120,
+      "4": 56,
+      "5": 20,
+      "6": 4
+    },
+    "factor_elimination_calls": 8704,
+    "factor_elimination_steps": 118272,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "global_patterns": 512,
+    "kind": "summary",
+    "matching_edge_states": 486,
+    "maximumT": 9,
+    "raw_cover_states": 33890,
+    "root_boundary_values": 131072,
+    "root_response_signatures": 192,
+    "scope": "independent raw-cover/matching/Tarjan/factor-elimination audit of one savedT;not global recovery/human/formal certification",
+    "unique_candidates": 681
+  },
+  "producer": {
+    "W": 2821,
+    "articulations": 37,
+    "bags": 46,
+    "base_tau": 26,
+    "candidate_references": 4682,
+    "canonical_families": 473,
+    "controls": 7,
+    "counts": {
+      "local_infeasible": 536,
+      "local_profiles": 4338
+    },
+    "extra_histogram": {
+      "0": 72,
+      "1": 80,
+      "2": 160,
+      "3": 120,
+      "4": 56,
+      "5": 20,
+      "6": 4
+    },
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "global_patterns": 512,
+    "kind": "summary",
+    "matching_vertex_states": 2877,
+    "maximumT": 9,
+    "root_boundary_values": 131072,
+    "root_response_signatures": 192,
+    "scope": "exact envelope-certified one-saved-T forest gluing;not universal recovery/density/assigned-seat execution",
+    "tree_message_states": 84480,
+    "unique_candidates": 681
+  }
+}

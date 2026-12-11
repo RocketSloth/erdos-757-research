@@ -1,0 +1,25 @@
+name: RS0003 envelope certified tree gluing
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  envelope-tree-gluing:
+    name: exact-envelope-local-profiles-and-global-tree-gluing
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "3c3449bc575bbcfaf78e39051c55a3c1196206f7ab86eb43809a90b072bc4852  scripts/construct_rs0003_envelope_tree_gluing.py" | sha256sum -c -
+          echo "835a76d461cbdb122d024d990bf89b40e978d46b3341e30db97af4842c159c94  scripts/verify_rs0003_envelope_tree_gluing.py" | sha256sum -c -
+          echo "ce30c109d1ab6a03e7b79b9a082a93cf318aba1928eb9a0934cb847e57f03043  scripts/rs0003_envelope_tree_gluing_io.py" | sha256sum -c -
+          echo "5522dfed02433c909cc6d7a692124c30089c0abb4487c0155f5548297ce9feda  audits/phase28-rs0003-envelope-tree-gluing/PROOF.md" | sha256sum -c -
+      - name: Reproduce all local envelopes and global tree messages
+        run: python3 -I -B scripts/construct_rs0003_envelope_tree_gluing.py
+      - name: Independently verify raw covers Tarjan blocks and factor elimination
+        run: python3 -I -B scripts/verify_rs0003_envelope_tree_gluing.py
