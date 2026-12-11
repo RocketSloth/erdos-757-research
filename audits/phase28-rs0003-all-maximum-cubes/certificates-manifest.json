@@ -1,0 +1,67 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_all_maximum_cubes.py",
+    "--emit"
+  ],
+  "evidence_base": "b1ee8297655fad781c3978eb083970e719ed2eb5",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/PROOF.md": {
+      "lf": "ce965e4e8bcecbe08b0bcd5b42fdc7804c913f062c6b04b17d167e526dffb7da",
+      "raw": "ce965e4e8bcecbe08b0bcd5b42fdc7804c913f062c6b04b17d167e526dffb7da"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/geometry-replay-manifest.json": {
+      "lf": "061cbd2c33ddbeb4692d12da1c7efd842a09cbc346fee50b80bf439b18bfa3dc",
+      "raw": "061cbd2c33ddbeb4692d12da1c7efd842a09cbc346fee50b80bf439b18bfa3dc"
+    },
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": {
+      "lf": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+      "raw": "b799a06096ef4788699703489114ee8f4d26e82c4985024d1004f2487b40feed"
+    },
+    "audits/phase28-rs0003-nine-center-cube/PROOF.md": {
+      "lf": "6b6482860a195e7ce7ff0b4eee4eaa59bbbf17f7921ea2e14be64811d4c22142",
+      "raw": "55f17039178dadec382c132506ba9adaa3bfd38bfe9ece85feb3639a11918c50"
+    },
+    "audits/phase28-rs0003-nine-center-cube/certificates.jsonl": {
+      "lf": "60fbcb015cfa1cf767bd94c4e57a0e2f6bb5a188bb0de538a33988e59fe8e949",
+      "raw": "522aa2ee2a1f868e0c1ee80aa1a8401f1a6ae20fb8adb21cce2ebc345076bf2a"
+    },
+    "audits/phase28-rs0003-nine-center-cube/independent.jsonl": {
+      "lf": "a49dd63a1b53db7b7ca5cfce77112a16bc56cd3c249ae9a947ec43ea0886bb5b",
+      "raw": "509b4b30ce15622b13535c80e56fd82b797a52a57e1287245f5dfd1e1a14e7e8"
+    },
+    "audits/phase28-rs0003-nine-center-cube/next-all-maximum-cubes-inputs.json": {
+      "lf": "802e37d05823be6f49aea88c9ffe77f829237958be16f007d505a97b4faa6cdd",
+      "raw": "cfa1e4d350d5b528b98e4c7cda1c141ae27372ffa385bc22aec424d39a90cd2c"
+    },
+    "scripts/construct_rs0003_all_maximum_cubes.py": {
+      "lf": "34cee9e8456ceae3d9990d34864d00cf6bd689f22096e650cddd45a705b29de8",
+      "raw": "34cee9e8456ceae3d9990d34864d00cf6bd689f22096e650cddd45a705b29de8"
+    },
+    "scripts/construct_rs0003_nine_center_cube.py": {
+      "lf": "951ef86f59772552cf1355713e21215636acc80c966dbf814d15a0ab2b6c4b15",
+      "raw": "5c5c1f8f19f5486a28ed316cbd0c37c9391006a4e0a089633be1ce90e23a6ed8"
+    },
+    "scripts/rs0003_all_maximum_cubes_io.py": {
+      "lf": "ac9625eab293362f6ac72a140681d424e2d30b0509922278e8105da1e4e8700d",
+      "raw": "ac9625eab293362f6ac72a140681d424e2d30b0509922278e8105da1e4e8700d"
+    },
+    "scripts/verify_rs0003_nine_center_cube.py": {
+      "lf": "e7569a0707dffdb1e7f6eec061e2483fb7dc3e8bcae143dc508991efd7117589",
+      "raw": "33273cbf1b85fc419041f0dfaae502d4d5583b99858a894b2c0143d127b556a6"
+    }
+  },
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+  }
+}

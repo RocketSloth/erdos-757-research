@@ -1,0 +1,25 @@
+name: RS0003 all maximum-center grouped cubes
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-maximum-cubes:
+    name: complete-maximum-center-inventory-and-all-grouped-cover-minima
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "ce965e4e8bcecbe08b0bcd5b42fdc7804c913f062c6b04b17d167e526dffb7da  audits/phase28-rs0003-all-maximum-cubes/PROOF.md" | sha256sum -c -
+          echo "34cee9e8456ceae3d9990d34864d00cf6bd689f22096e650cddd45a705b29de8  scripts/construct_rs0003_all_maximum_cubes.py" | sha256sum -c -
+          echo "ea702b695c30a2a3a7f7ef3c09bd209cdddaf513c3bdf0305e5579f9144acffa  scripts/verify_rs0003_all_maximum_cubes.py" | sha256sum -c -
+          echo "ac9625eab293362f6ac72a140681d424e2d30b0509922278e8105da1e4e8700d  scripts/rs0003_all_maximum_cubes_io.py" | sha256sum -c -
+      - name: Reproduce every actual maximumT and all23040 grouped minima
+        run: python3 -I -B scripts/construct_rs0003_all_maximum_cubes.py
+      - name: Independently verify complete subset inventory and vertex-branch lower bounds
+        run: python3 -I -B scripts/verify_rs0003_all_maximum_cubes.py
