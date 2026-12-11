@@ -234,3 +234,7 @@ Proof LF6ec2ca3dc6bb53b438cf860dbcbae60a483391cbb9f9bcc453dd950d3ace2304: degree
 ## All-maximum leaf-response dependencies — PR46
 
 Proof LF3a3156db1bf5b75c84aebce526eec173f16d37c68348710a45c1c8378fa4e6e6: partition new covers by which point covers the fresh edge;degree2 dual matching gives private-point marginal sensitivity. Unchanged D3/conflict domain is freshly rebuilt and complete local maxima/products checked. Direct hyperedge branching and independent complete dual matching tables compute actual old/new minima,not only formula predictions. Pinned PR45 full optimum31/294 realized hosts remain dependencies. Full true-t9 gamma/k ledger and all exact forced-route costs are recomputed. Canonical root profiles do not transfer to other choices;their complete census is prospective.
+
+## Joint-root profile dependencies — PR47
+
+Proof LFe3c2938dd900cded0873cfc163b3550c1dfd63f51f0aebb66d7605f0313fe8d4 partitions forced new covers by fresh/old edge endpoint and subtracts the actual delta. Private-leaf redundancy plus explicit old joint/cross-free hypotheses derives(0,b-delta,a-delta,1-delta). Complete inherited PR46 domain is mapped afresh;direct forced-cover branching and independent dual matching compute actual old/new minima. The disjoint two-path graph-only3072-subset control satisfies P2 but refutes full-table transfer without additional structure. Original full optimum31/294 geometry scope remain pinned dependencies. All exact routed costs/ledger remain;full old-table structural proof is prospective.
