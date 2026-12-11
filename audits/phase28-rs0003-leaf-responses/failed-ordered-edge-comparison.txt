@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-leaf-responses-audit\scripts\construct_rs0003_leaf_responses.py", line 96, in <module>
+    if __name__=='__main__':runpy.run_path(str(ROOT/'scripts/rs0003_leaf_responses_io.py'))['run'](SELF,emit,{},'certificates')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-leaf-responses-audit\scripts\rs0003_leaf_responses_io.py", line 28, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\Documents\Codex\2026-12-04\rocketsloth-erdos-757-research-x20\work\rs0003-leaf-responses-audit\scripts\construct_rs0003_leaf_responses.py", line 59, in emit
+    assert [(catalog[x]['vertices'],catalog[x]['edges']) for x in oldids]==[(oldcat[x]['vertices'],oldcat[x]['edges']) for x in c['components']]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

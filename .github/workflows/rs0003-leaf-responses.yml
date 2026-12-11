@@ -1,0 +1,25 @@
+name: RS0003 all maximum retained-leaf responses
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  leaf-responses:
+    name: all10170-responses-and-forced-leaf-matching
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "3a3156db1bf5b75c84aebce526eec173f16d37c68348710a45c1c8378fa4e6e6  audits/phase28-rs0003-leaf-responses/PROOF.md" | sha256sum -c -
+          echo "8fd6fa8a718063189fea2cc629088b55544bc645324bed7ade590716d6cc3baa  scripts/construct_rs0003_leaf_responses.py" | sha256sum -c -
+          echo "2d8fbfd9b2b40e2775480a4aede21f70dbe92b1b30cf9accbc37ba1734a08ec1  scripts/verify_rs0003_leaf_responses.py" | sha256sum -c -
+          echo "9c0c415367c0ea135e363401d566ddf5242525258ac37d6ceaf0ea4a9766e593  scripts/rs0003_leaf_responses_io.py" | sha256sum -c -
+      - name: Reproduce complete maximum-domain response census
+        run: python3 -I -B scripts/construct_rs0003_leaf_responses.py
+      - name: Independently verify actual new minima and matching sensitivity
+        run: python3 -I -B scripts/verify_rs0003_leaf_responses.py

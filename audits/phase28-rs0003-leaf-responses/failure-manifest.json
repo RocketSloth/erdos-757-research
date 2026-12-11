@@ -1,0 +1,14 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_leaf_responses.py",
+    "--record"
+  ],
+  "combined_trace_sha256_lf": "182928eba8b5050d4c16dd07be9fce49408bc5b5bef6de913155cfea3ffa9635",
+  "corrected_source_sha256_lf": "8fd6fa8a718063189fea2cc629088b55544bc645324bed7ade590716d6cc3baa",
+  "exit": 1,
+  "failure": "ordered versus unordered representations of identical labeled hyperedges",
+  "pre_fix_source_reconstructed_by_reversing_one_line": true,
+  "source_sha256_lf": "93a9a274ae9dd5c80c2e0d4318cde6740e21cb826197dbe291c89da56a68f483"
+}
