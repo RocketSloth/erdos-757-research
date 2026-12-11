@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all757 listed runs across51 prior heads pass;PR64 adds35 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Degree-scoped matching certificates/finite higher-degree agreement supplied;next prospective forcing envelope/gap correction. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: all792 listed runs across52 prior heads pass;PR65 adds36 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. General finite higher-degree envelope/gap proof supplied,not a density bound;next forced/banned extension/infeasibility/root profiles. Access/dispatch hold unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -106,3 +106,5 @@ Double-incidence checkpoint:exact22765/27325-character issue bodies and9669-char
 Cover-union checkpoint:exact23483/28038-character issue bodies and9711-character PR14 body preserved before current replacement. Conditional union criterion and finite domain reconciliation do not establish arbitrary-host/global recovery;matching has an additional degree hypothesis. Scientific/human/formal and source/geometry/ledger/worker boundaries retained.
 
 Matching checkpoint:exact24151/28729-character issue bodies and9786-character PR14 body preserved before current replacement.1921 theorem-eligible and589 finite-only higher-degree states remain distinct;no actual source mismatch was found. Scientific/human/formal and source/geometry/ledger/worker boundaries retained.
+
+Higher-degree envelope checkpoint:exact24760/29334-character issue bodies and9644-character PR14 body preserved before current replacement. Exact but potentially exponential cover identity is separate from global recovery/density;source/finite/human/formal review and geometry/ledger/worker boundaries retained.
