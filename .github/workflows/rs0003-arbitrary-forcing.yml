@@ -1,0 +1,25 @@
+name: RS0003 arbitrary residual-point forcing
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  arbitrary-forcing:
+    name: corrected-forced-point-identity-and-grouped-or-controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d  audits/phase28-rs0003-arbitrary-forcing/PROOF.md" | sha256sum -c -
+          echo "e8ff13539ef3c9fe994da0ca0c8b079d4de3ce95f65e6cddf61d2895dd42f897  scripts/construct_rs0003_arbitrary_forcing.py" | sha256sum -c -
+          echo "99f507d63310ea784ebbdd79783ffba70985b9578a4b10cc5333279ee3ac467b  scripts/verify_rs0003_arbitrary_forcing.py" | sha256sum -c -
+          echo "4fe7aa68a0bc51323e43dcd773bcd1de0a07450e9912fcab93f555ff6ad088a4  scripts/rs0003_arbitrary_forcing_io.py" | sha256sum -c -
+      - name: Reproduce exact arbitrary-forcing costs and grouped constraints
+        run: python3 -I -B scripts/construct_rs0003_arbitrary_forcing.py
+      - name: Independently verify matching minima and all small-universe covers
+        run: python3 -I -B scripts/verify_rs0003_arbitrary_forcing.py
