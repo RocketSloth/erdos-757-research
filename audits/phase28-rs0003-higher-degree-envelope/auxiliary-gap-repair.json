@@ -1,0 +1,113 @@
+{
+  "base_family": {
+    "E": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "Q": [
+      0
+    ],
+    "candidates": [
+      {
+        "B": [],
+        "F": [],
+        "cover": [
+          0
+        ],
+        "matching": [
+          [
+            0,
+            1
+          ]
+        ],
+        "nu_deleted": 1,
+        "value": 2
+      },
+      {
+        "B": [
+          0,
+          1,
+          2
+        ],
+        "F": [
+          0
+        ],
+        "cover": [
+          0
+        ],
+        "matching": [],
+        "nu_deleted": 0,
+        "value": 1
+      }
+    ],
+    "envelope": 1,
+    "envelope_cover": [
+      0
+    ],
+    "fid": 1040,
+    "gap": 1,
+    "generic_cover": [
+      0
+    ],
+    "kind": "family",
+    "matching": [
+      [
+        0,
+        1
+      ]
+    ],
+    "nu": 1,
+    "optimal_F": [
+      0
+    ],
+    "pair_bound": 2,
+    "tau": 1
+  },
+  "control": {
+    "R": [
+      0
+    ],
+    "corrected_excess": 0,
+    "family": 1040,
+    "forced_tau": 1,
+    "kind": "control",
+    "residual_family": 1021,
+    "scope": "auxiliary common-point example,not arithmetic source host",
+    "uncorrected_excess": -1
+  },
+  "residual_family": {
+    "E": [],
+    "Q": [],
+    "candidates": [
+      {
+        "B": [],
+        "F": [],
+        "cover": [],
+        "matching": [],
+        "nu_deleted": 0,
+        "value": 0
+      }
+    ],
+    "envelope": 0,
+    "envelope_cover": [],
+    "fid": 1021,
+    "gap": 0,
+    "generic_cover": [],
+    "kind": "family",
+    "matching": [],
+    "nu": 0,
+    "optimal_F": [],
+    "pair_bound": 0,
+    "tau": 0
+  }
+}

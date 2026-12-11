@@ -1,0 +1,43 @@
+{
+  "independent": {
+    "W": 2821,
+    "canonical_families": 2045,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "generic_vertex_cover_states": 24006,
+    "kind": "summary",
+    "matching_edge_states": 52636,
+    "maximumT": 9,
+    "scope": "independent recursive envelope/domain enumeration plus edge matchings/vertex covers/general gap checks;not density bound/human/formal approval",
+    "small_candidate_multiplicity": 26990,
+    "small_forced_cases": 16523,
+    "small_hypergraphs": 1044,
+    "small_nonempty_optimal_F_cases": 1542,
+    "source_base_candidates": 2168,
+    "source_base_states": 589,
+    "source_forced_candidates": 47512,
+    "source_forced_states": 14666,
+    "unique_subset_candidates": 12185
+  },
+  "producer": {
+    "W": 2821,
+    "canonical_families": 2045,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "generic_edge_cover_states": 10571,
+    "kind": "summary",
+    "matching_vertex_states": 282254,
+    "maximumT": 9,
+    "maximum_high_points": 4,
+    "scope": "general finite unit-cover forcing envelope/gap proof plus complete source/small finite verification;not density bound/whole-host minimization",
+    "small_candidate_multiplicity": 26990,
+    "small_forced_cases": 16523,
+    "small_hypergraphs": 1044,
+    "small_nonempty_optimal_F_cases": 1542,
+    "source_base_candidates": 2168,
+    "source_base_states": 589,
+    "source_forced_candidates": 47512,
+    "source_forced_states": 14666,
+    "unique_subset_candidates": 12185
+  }
+}
