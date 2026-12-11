@@ -1,0 +1,32 @@
+{
+  "acceptance": [
+    "Rebuild exact full/residual graphs and unchanged complete maximum domain;derive literal tree/completion/exterior partitions with all boundaries and labels explicit. No conflict-disconnection-only factorization.",
+    "Seek a uniform conditional structural cover/matching proof of the full16-entry reduction on this fixed labeled family,or sharply state the remaining boundary lemma with verified partial proof/counterexample. Finite table agreement is not a substitute for a general proof.",
+    "Explain joint-root/cross-free hypotheses and the both-costly leaf synergy. Preserve P1/P2 root response and the disconnected two-path control,which satisfies P2 but has joint leaf cost2;state every additional condition needed.",
+    "Independently verify actual forced minima/witnesses and failed shortcuts;retain5148/3582/960/480 root profiles,9690/480 baseline changes,all costs/originalt9/full ledger5642/known-optimum dependence and294/42 geometry scope. No new arithmetic trials or arbitrary reconstruction exclusions."
+  ],
+  "evidence_base": "9a12e60659cc4dd48b39436aa85d9c741cec9bad",
+  "finite_domain": "336 literal original hosts,10170 complete maximum nine-sets;294 realized/9570 selections versus42 graph-only/600 selections.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;both assignments,unrestricted recovery,universal300tau<=88n+53m and5/9 remain open. Worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "audits/phase28-rs0003-root-profiles/PROOF.md": "e3c2938dd900cded0873cfc163b3550c1dfd63f51f0aebb66d7605f0313fe8d4",
+    "audits/phase28-rs0003-root-profiles/certificates.jsonl": "46bd259c0da8372941181ca796a161a495abb9b1d53fa73c6b4df003d571d6f7",
+    "audits/phase28-rs0003-root-profiles/independent.jsonl": "d8a1eb2ef30650e94d88a0ccef51db8ddd434ec224dfc661f25ad44433fb44e5",
+    "scripts/construct_rs0003_root_profiles.py": "c47eb0d9ef5e55bea2169b016c30cc9c2beb31fbe097829e52136ac141ed308b",
+    "scripts/verify_rs0003_root_profiles.py": "13918cd8e16b2a53e085aefbf729edd09a5b864f5a43b1e210362b4137f227e1"
+  },
+  "source": {
+    "choices_and_tables": "audits/phase28-rs0003-root-profiles/certificates.jsonl:case.choices[].T/old_four_port",
+    "hosts": "audits/phase28-rs0003-leaf-coupling/certificates.jsonl:case.original_edges",
+    "ports_LSB_first": [
+      30,
+      31,
+      53,
+      55
+    ]
+  },
+  "status": "Prospective structural explanation of a verified finite four-port table;not an unrestricted theorem",
+  "verified_finite_target": "For a=e(53),b=e(55),the old16-entry table is [0,0,0,0,a,1,a,1,b,b,1,1,max(a,b),1+b,1+a,2]. This table is finite evidence;derive its structural hypotheses,especially e({53,55})=max(a,b)."
+}
