@@ -1,0 +1,74 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_full_colored_orbits.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T04:59:55.961237+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-T-orbits/certificates.jsonl": {
+      "lf": "d56369da01a7fddc55d4b98c21b18ee840051b632fe03d23416381085b1b5dd6",
+      "raw": "93808e330d6a488634b6deec778f85b213bdf85a85b2f729ace7f378ef2238c1"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-colored-collision/PROOF.md": {
+      "lf": "268b68d7fbf04b555d2cba61fc3d10499983a01a3e5392e5a8820842c82f08dd",
+      "raw": "2af7e8a611e5088b9a940f2d4805b785040ec5ebbcfef25a20227ca5f826484f"
+    },
+    "audits/phase28-rs0003-colored-collision/certificates.jsonl": {
+      "lf": "e6f98d2e5f7bb0401e801e9e8ceff7567b6e66d25918cb56eb8052def7190d1f",
+      "raw": "d1c162ae7f2555f02aa34b4720b9b065df21f4c22456ab931e881d882e6edf47"
+    },
+    "audits/phase28-rs0003-colored-collision/independent.jsonl": {
+      "lf": "f16c99541302288e6afdace8cf5a4223d705dab7519651a72849f5f5bb11ae50",
+      "raw": "7281830f4f25c6cc392ef1516d8684122221d1d2cdf036b6257745b18619450e"
+    },
+    "audits/phase28-rs0003-colored-collision/next-full-colored-orbits-inputs.json": {
+      "lf": "b18e56c8f932159a9a3a23d1e48bc4da78efe344801404584741c47f62d6234f",
+      "raw": "1114f96e5fab764dd0efdd23850a81b93e113a40d461527962d5c66c76d9c8da"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/PROOF.md": {
+      "lf": "311b21f82d725f904dbbe0604e387c60b09c98b01e33e05ddff149bea2a92a4f",
+      "raw": "311b21f82d725f904dbbe0604e387c60b09c98b01e33e05ddff149bea2a92a4f"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/certificates.jsonl": {
+      "lf": "df66d24bc6eefc69552f4c6d6f58a22248da4b92a107744a82907de6fa391622",
+      "raw": "df66d24bc6eefc69552f4c6d6f58a22248da4b92a107744a82907de6fa391622"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/geometry-replay-manifest.json": {
+      "lf": "8e29e5b274b85236205dfc6900b8bded81c63e27a53d1ae80836e5e867f5af46",
+      "raw": "63343a7ee6db54d2f20d40e513a5de9cc88ec4c22b66917477c8530843936624"
+    },
+    "scripts/construct_rs0003_colored_collision.py": {
+      "lf": "e97fd5f4618074bb33df597d5e789c1fb22c0047b079bed6d47db6d782af1dac",
+      "raw": "8361a8daf3b35b6cdf570048c1981050906bb81844c10d86683ed9a6f4183040"
+    },
+    "scripts/rs0003_full_colored_orbits_io.py": {
+      "lf": "0428df3eb2cc24915902b1a3f10548fb86579d8e8d9ea7e4528f970ecd86b5d6",
+      "raw": "0428df3eb2cc24915902b1a3f10548fb86579d8e8d9ea7e4528f970ecd86b5d6"
+    },
+    "scripts/verify_rs0003_colored_collision.py": {
+      "lf": "75551641a263fbcb3840e2bf34d68c1cd5f749e2d601dadc51d4ec9634cc6690",
+      "raw": "f2249c2d75e6c8664842e4e0dd40bf4eb2b172f8dc9051a25fe30695c9fc4eb8"
+    },
+    "scripts/verify_rs0003_full_colored_orbits.py": {
+      "lf": "611c95b3a1b27179ae8d4d00911ccc008788547c14047f562b3bb65499cff4a9",
+      "raw": "611c95b3a1b27179ae8d4d00911ccc008788547c14047f562b3bb65499cff4a9"
+    }
+  },
+  "started_utc": "2026-12-12T04:59:48.751740+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "556080310f9889fc756658d6d51874293c0bcf1e48599bc13fb6d3defe005e1f",
+    "raw": "41978862a3c0357eedcd15cc18e934237f9dd8b1f68f134daeaa4f2688655e6d"
+  }
+}

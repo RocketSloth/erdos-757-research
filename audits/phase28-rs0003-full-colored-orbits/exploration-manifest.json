@@ -1,0 +1,23 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-full-colored-orbits\\exploration.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T04:58:04.725440+00:00",
+  "input_sha256_lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+  "note": "Recorded replay of inspected initial bounded exploratory probe;main certificate uses only first3 rounds",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "404d286eeee17ff27f089f9181dc5a90697f23d966650cc88239937be6d38636",
+  "started_utc": "2026-12-12T04:58:04.207498+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "c5a41aca819dc1d6f2019cf74c2042092979c8833764115878e872cce6ff34b0",
+    "raw": "0de4acec5f6c6f870496123cb64a64eb20ad17ac50b3d6def9ac03b0a0ab7381"
+  }
+}

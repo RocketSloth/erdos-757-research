@@ -1,0 +1,2 @@
+{"T_choices": 45, "W": 2821, "action_compositions": 720, "explicit_T_maps": 180, "full_colored_orbits": 18, "full_ledger": 5642, "full_tau": 31, "kind": "summary", "maximumT": 9, "refinement_rounds": 3, "scope": "independent direct-incidence-count/named-set audit;not human review or formal certification", "source_activation_cases": 23040}
+scripts/verify_rs0003_full_colored_orbits.py PASS: e404379018ec1f4409819d768c274c065dcc291a4d2a2e806dbc794d2fe92f4d

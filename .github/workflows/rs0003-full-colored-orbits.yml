@@ -1,0 +1,25 @@
+name: RS0003 full colored center orbits
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-colored-orbits:
+    name: exact-full-colored-orbits-by-incidence-refinement
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "7fb94fd0bb80c69ad687e4feb82a56598629b814f43b8952871f2d968cd08d11  scripts/construct_rs0003_full_colored_orbits.py" | sha256sum -c -
+          echo "611c95b3a1b27179ae8d4d00911ccc008788547c14047f562b3bb65499cff4a9  scripts/verify_rs0003_full_colored_orbits.py" | sha256sum -c -
+          echo "0428df3eb2cc24915902b1a3f10548fb86579d8e8d9ea7e4528f970ecd86b5d6  scripts/rs0003_full_colored_orbits_io.py" | sha256sum -c -
+          echo "311b21f82d725f904dbbe0604e387c60b09c98b01e33e05ddff149bea2a92a4f  audits/phase28-rs0003-full-colored-orbits/PROOF.md" | sha256sum -c -
+      - name: Reproduce canonical refinement and explicit orbit witnesses
+        run: python3 -I -B scripts/construct_rs0003_full_colored_orbits.py
+      - name: Independently verify incidence counts and all named witnesses
+        run: python3 -I -B scripts/verify_rs0003_full_colored_orbits.py
