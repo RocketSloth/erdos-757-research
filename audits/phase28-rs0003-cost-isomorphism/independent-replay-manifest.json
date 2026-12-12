@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_cost_isomorphism.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T06:02:29.016568+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/PROOF.md": {
+      "lf": "95f0a7701aa1579d06c5bea2a2a462313a8e55601adeba6d144e767edf4b48a8",
+      "raw": "95f0a7701aa1579d06c5bea2a2a462313a8e55601adeba6d144e767edf4b48a8"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/certificates.jsonl": {
+      "lf": "e0c15550484f23721b934357ddf4c33d1174a19f68c1cdfa7dfbd702c891bee0",
+      "raw": "e0c15550484f23721b934357ddf4c33d1174a19f68c1cdfa7dfbd702c891bee0"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/geometry-replay-manifest.json": {
+      "lf": "e3ce0411795f6ee71c28bbb459be0258923e58fe514f62c4a78b09aa0899edf6",
+      "raw": "6b435e15e3f9dcd1f42e707d967073235e3ac000638c1afc022c034d9743b763"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/PROOF.md": {
+      "lf": "311b21f82d725f904dbbe0604e387c60b09c98b01e33e05ddff149bea2a92a4f",
+      "raw": "854f47a911db6f155f3f75e0e304b6fe990897458ce635636255499e0b8dc5ea"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/certificates.jsonl": {
+      "lf": "df66d24bc6eefc69552f4c6d6f58a22248da4b92a107744a82907de6fa391622",
+      "raw": "b998fd528087ea00f9a470612b3bc9dcf1b2c847db793dc948c72c5f7d700a0a"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/independent.jsonl": {
+      "lf": "e404379018ec1f4409819d768c274c065dcc291a4d2a2e806dbc794d2fe92f4d",
+      "raw": "0bfd653698bbaec175e81c1774855c5330e76c007074334364bf7a511884a021"
+    },
+    "audits/phase28-rs0003-full-colored-orbits/next-cost-isomorphism-inputs.json": {
+      "lf": "9d12afa0489ca3ec3d8f4eba6324978bace8d3e7cee25c33fbbe41a02f0f59c3",
+      "raw": "0b93f843324dc76705a7b841578593092425d1efdb8ec33ad6e0ad7c7761db24"
+    },
+    "scripts/construct_rs0003_full_colored_orbits.py": {
+      "lf": "7fb94fd0bb80c69ad687e4feb82a56598629b814f43b8952871f2d968cd08d11",
+      "raw": "8c769921ea6dfe2d155e19cf3bd7385c17cf20ea9babb96dba976eec68b0a679"
+    },
+    "scripts/rs0003_cost_isomorphism_io.py": {
+      "lf": "7140a6aaf2c1debb7e36b0a1e3c11edad6137fb7beef4104b38617120df4a36a",
+      "raw": "7140a6aaf2c1debb7e36b0a1e3c11edad6137fb7beef4104b38617120df4a36a"
+    },
+    "scripts/verify_rs0003_cost_isomorphism.py": {
+      "lf": "bbb4abeb0984d81824b316efc4294b40b62c2c4ca7286d9995dba92cbba9c183",
+      "raw": "bbb4abeb0984d81824b316efc4294b40b62c2c4ca7286d9995dba92cbba9c183"
+    },
+    "scripts/verify_rs0003_full_colored_orbits.py": {
+      "lf": "611c95b3a1b27179ae8d4d00911ccc008788547c14047f562b3bb65499cff4a9",
+      "raw": "8c4aeba11a92fb00fcfdb0dbc19ecdd591bfd3ee860cb278c0dd2f2c4f111241"
+    }
+  },
+  "started_utc": "2026-12-12T06:02:21.709343+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "49cb375c6c1c302475b410d429c2ae91ee94d9b8be291b90208243a04e2d73f3",
+    "raw": "cffae39582d80d6f9d5d04588e6d376139d2e6647c5d6715346caaaeef01edae"
+  }
+}

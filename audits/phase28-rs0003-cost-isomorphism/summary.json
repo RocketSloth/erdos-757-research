@@ -1,0 +1,81 @@
+{
+  "independent": {
+    "T_choices": 45,
+    "W": 2821,
+    "catalog_pairs": 990,
+    "class_maps": 45,
+    "equivalent_pairs": 56,
+    "full_host_classes": 18,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "histogram_obstructions": 151,
+    "independent_candidate_bijections": 45,
+    "inequivalent_pairs": 934,
+    "kind": "summary",
+    "maximumT": 9,
+    "ordered_cost_signatures": 17,
+    "paired_mask_images": 23040,
+    "permutation_cost_classes": 16,
+    "positive_representative_pairs": [
+      [
+        4,
+        28
+      ],
+      [
+        34,
+        44
+      ]
+    ],
+    "producer_traversal_count": "bounded replay metadata,not independently recounted;classification doesnot depend on it",
+    "representative_pairs": 153,
+    "scope": "independent subset-combination/profile-cell-permutation/named-cover audit;not human review or formal certification"
+  },
+  "producer": {
+    "T_choices": 45,
+    "W": 2821,
+    "baseline_histogram": {
+      "25": 20,
+      "26": 16,
+      "27": 7,
+      "28": 2
+    },
+    "catalog_pairs": 990,
+    "class_maps": 45,
+    "class_size_histogram": {
+      "1": 5,
+      "2": 2,
+      "4": 9
+    },
+    "equivalent_pairs": 56,
+    "full_host_classes": 18,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "histogram_obstructions": 151,
+    "inequivalent_pairs": 934,
+    "kind": "summary",
+    "maximumT": 9,
+    "ordered_cost_signatures": 17,
+    "paired_mask_images": 23040,
+    "permutation_cost_classes": 16,
+    "positive_representative_pairs": [
+      [
+        4,
+        28
+      ],
+      [
+        34,
+        44
+      ]
+    ],
+    "producer_search_nodes": 450,
+    "raw_mismatch_maps": [
+      {
+        "mismatch_count": 272,
+        "source": 4,
+        "target": 28
+      }
+    ],
+    "representative_pairs": 153,
+    "scope": "exact finite abstract recovery-function quotient;source minima inherited,not hypergraph maps or universal recovery"
+  }
+}
