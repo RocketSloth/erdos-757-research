@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December12:06:50UTC run. Existing hourly ACTIVE/failed-run-only,all1152 runs across61 prior heads pass;PR74 adds45 passing workflows. Only coordinator verified,assigned High/Medium unattested.707 signed coefficients/finest factors/all16 quadratic failures supplied;next complete cost-credit marginals/squares. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
+Latest verification, December12:07:57UTC run. Existing hourly ACTIVE/failed-run-only,all1197 runs across62 prior heads pass;PR75 adds46 passing workflows. Only coordinator verified,assigned High/Medium unattested. Complete16-type raw marginal/square classification supplied;next optional-credit envelope/zero-family rank. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -126,3 +126,5 @@ Full colored-orbit checkpoint:exact27798/32541-character issue bodies and7871-ch
 Cost-isomorphism checkpoint:exact29080/33842-character issue bodies and8465-character PR14 body preserved before replacement.16 cost types now proved;abstract permutations are not host/affine maps. Interaction/additive-factor task remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
 
 Cost-interaction checkpoint:exact29912/34707-character issue bodies and8629-character PR14 body preserved before replacement. General inversion/additive-factor proof and exact finite tables supplied;free-variable occurrences are not new arithmetic pools. Marginal/square classification remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Marginal-square checkpoint:exact30510/35314-character issue bodies and8553-character PR14 body preserved before replacement. Raw cost monotonicity/credit nonmonotonicity/neither submodular nor supermodular supplied for16 types;optional-subset envelopes remain prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
