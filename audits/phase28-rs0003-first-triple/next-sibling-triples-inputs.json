@@ -1,0 +1,92 @@
+{
+  "acceptance": [
+    "Verify six pins and source geometry. Preserve FT1-FT4/24 component minima/baseline25/29 packing certificates/1086 edge-subset candidates/five forced queries/eight slice minima/all availability attainers/four exchanges/three failed candidates.",
+    "For each sibling,certify free singleton covers,joint nonzero cost with unsupported alternatives10 and17 or19 and a forced9,15 or9,18 core bound,and nonzero21 as stated. Record exact physical vertices/edges/packings/primal covers;do not infer joint support from individual support.",
+    "Construct and fully check compatible minimum core support15 or18/path30,55 then add10. Certify all12 distinct slice minima(16 comparison occurrences,8 new distinct entries) by physical lower certificates and a separate exact recurrence. Retain every actual pair/full witness,source hash,tau-cost-credit and complete Q/rZ attaining selections.",
+    "State a checked finite parameter family if supported,including full FT1 hypotheses. At most two additional minimal coalition mechanisms;other8 remain prospective. Preserve paid-pair/triple controls,type0 catch-up,all prior data/geometry/W2821/ledger5642 and PR79 correction history.",
+    "Retain assertions,exact argv/interpreter/versions/SHAs/dated exits/raw+LF logs,fresh geometry and independent checks. Existing coordinator audit only;no authenticator retry/bypass,new worker/model/spending,own approval/merge,later phase or universal/scientific-human-formal promotion."
+  ],
+  "domain": {
+    "T": [
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32,
+      35
+    ],
+    "comparison_occurrences": 16,
+    "distinct_entries": 12,
+    "new_distinct_minima": 8,
+    "other_component_explanations_open": 10,
+    "siblings": [
+      {
+        "actual_centers": [
+          11,
+          16,
+          21
+        ],
+        "candidate_core_port": 15,
+        "selected_indices": [
+          1,
+          3,
+          5
+        ],
+        "slice_masks": [
+          0,
+          2,
+          8,
+          10,
+          32,
+          34,
+          40,
+          42
+        ],
+        "triple_mask": 42,
+        "unsupported_alternative": 17
+      },
+      {
+        "actual_centers": [
+          11,
+          20,
+          21
+        ],
+        "candidate_core_port": 18,
+        "selected_indices": [
+          1,
+          4,
+          5
+        ],
+        "slice_masks": [
+          0,
+          2,
+          16,
+          18,
+          32,
+          34,
+          48,
+          50
+        ],
+        "triple_mask": 50,
+        "unsupported_alternative": 19
+      }
+    ],
+    "tid": 35
+  },
+  "evidence_base": "5285598612ddcdb52434be31c6493c41d2579582",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded two-sibling type35 free-center triple comparison;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-first-triple/PROOF.md": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5",
+    "audits/phase28-rs0003-first-triple/certificates.jsonl": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b",
+    "audits/phase28-rs0003-first-triple/independent.jsonl": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce",
+    "scripts/construct_rs0003_first_triple.py": "502fff9047a9a1d666c5718c9d3a8e72f00651f9ef13d5dffee65cb335f03f81",
+    "scripts/verify_rs0003_first_triple.py": "0ef31a7b93a63c0ea6a98eeeb0b0893bf1dca4db01fdbff03a45212e0930fafc"
+  },
+  "status": "Prospective sibling type35 free-center triples;first triple38 supplied",
+  "task": "Test FT1 for the two remaining type35 minimal triples{11,16,21} at42 and{11,20,21} at50. Rebuild actual constraints for each free center16 or20 and certify the free singleton/joint obstruction against11. Test baseline core port15 or18 with path30,55 plus paid10,checking every activated pair. Determine whether a finite parameter family with free center13/16/20 and core ports12/15/18 explains all three without assuming a core automorphism. Preserve a missing-hypothesis obstruction if either sibling fails."
+}
