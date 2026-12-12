@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December12:07:57UTC run. Existing hourly ACTIVE/failed-run-only,all1197 runs across62 prior heads pass;PR75 adds46 passing workflows. Only coordinator verified,assigned High/Medium unattested. Complete16-type raw marginal/square classification supplied;next optional-credit envelope/zero-family rank. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
+Latest verification, December12:08:56UTC run. Existing hourly ACTIVE/failed-run-only,all1243 runs across63 prior heads pass;PR76 adds47 passing workflows. Only coordinator verified,assigned High/Medium unattested. Actual paid-credit advantages over zero-only rank supplied;next factor/coalition/gap-transition explanation. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -128,3 +128,5 @@ Cost-isomorphism checkpoint:exact29080/33842-character issue bodies and8465-char
 Cost-interaction checkpoint:exact29912/34707-character issue bodies and8629-character PR14 body preserved before replacement. General inversion/additive-factor proof and exact finite tables supplied;free-variable occurrences are not new arithmetic pools. Marginal/square classification remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
 
 Marginal-square checkpoint:exact30510/35314-character issue bodies and8553-character PR14 body preserved before replacement. Raw cost monotonicity/credit nonmonotonicity/neither submodular nor supermodular supplied for16 types;optional-subset envelopes remain prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Optional-credit checkpoint:exact31138/35959-character issue bodies and8508-character PR14 body preserved before replacement. Q/rZ rank classifications and actual full31-versus-zero-only32 witnesses supplied,without universal-bound promotion. Factor/coalition task remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
