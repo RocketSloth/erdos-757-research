@@ -1,0 +1,852 @@
+[
+  {
+    "Q": 0,
+    "Q_attainer_centers": [
+      []
+    ],
+    "Q_attainers": [
+      0
+    ],
+    "available_centers": [],
+    "kind": "availability",
+    "mask": 0,
+    "rZ": 0,
+    "rZ_attainer_centers": [
+      []
+    ],
+    "rZ_attainers": [
+      0
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "Q_attainers": [
+      2
+    ],
+    "available_centers": [
+      11
+    ],
+    "kind": "availability",
+    "mask": 2,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "rZ_attainers": [
+      2
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        16
+      ]
+    ],
+    "Q_attainers": [
+      8
+    ],
+    "available_centers": [
+      16
+    ],
+    "kind": "availability",
+    "mask": 8,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        16
+      ]
+    ],
+    "rZ_attainers": [
+      8
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ],
+      [
+        16
+      ],
+      [
+        11,
+        16
+      ]
+    ],
+    "Q_attainers": [
+      2,
+      8,
+      10
+    ],
+    "available_centers": [
+      11,
+      16
+    ],
+    "kind": "availability",
+    "mask": 10,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ],
+      [
+        16
+      ]
+    ],
+    "rZ_attainers": [
+      2,
+      8
+    ]
+  },
+  {
+    "Q": 0,
+    "Q_attainer_centers": [
+      [],
+      [
+        21
+      ]
+    ],
+    "Q_attainers": [
+      0,
+      32
+    ],
+    "available_centers": [
+      21
+    ],
+    "kind": "availability",
+    "mask": 32,
+    "rZ": 0,
+    "rZ_attainer_centers": [
+      []
+    ],
+    "rZ_attainers": [
+      0
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ],
+      [
+        11,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      2,
+      34
+    ],
+    "available_centers": [
+      11,
+      21
+    ],
+    "kind": "availability",
+    "mask": 34,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "rZ_attainers": [
+      2
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        16
+      ],
+      [
+        16,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      8,
+      40
+    ],
+    "available_centers": [
+      16,
+      21
+    ],
+    "kind": "availability",
+    "mask": 40,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        16
+      ]
+    ],
+    "rZ_attainers": [
+      8
+    ]
+  },
+  {
+    "Q": 2,
+    "Q_attainer_centers": [
+      [
+        11,
+        16,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      42
+    ],
+    "available_centers": [
+      11,
+      16,
+      21
+    ],
+    "kind": "availability",
+    "mask": 42,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ],
+      [
+        16
+      ]
+    ],
+    "rZ_attainers": [
+      2,
+      8
+    ]
+  },
+  {
+    "add": [
+      1,
+      10,
+      30,
+      55
+    ],
+    "after": 42,
+    "before": 10,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      0,
+      9,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      1,
+      10,
+      15,
+      30,
+      55
+    ],
+    "after": 42,
+    "before": 34,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      2,
+      7,
+      9,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      10,
+      30,
+      55
+    ],
+    "after": 42,
+    "before": 40,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      7,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      10,
+      15,
+      30,
+      55
+    ],
+    "after": 42,
+    "before": 32,
+    "credit_gain": 2,
+    "kind": "exchange",
+    "remove": [
+      2,
+      7,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "cover": [
+      1,
+      3,
+      10,
+      15,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "kind": "retained_failed_cover",
+    "label": "no-path-swap",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        7,
+        30
+      ]
+    ]
+  },
+  {
+    "cover": [
+      2,
+      3,
+      9,
+      10,
+      29,
+      30,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55
+    ],
+    "kind": "retained_failed_cover",
+    "label": "wrong-free-baseline",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        15,
+        17
+      ]
+    ]
+  },
+  {
+    "cover": [
+      1,
+      2,
+      3,
+      7,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "kind": "retained_failed_cover",
+    "label": "z-only-source",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        17
+      ]
+    ]
+  },
+  {
+    "Q": 0,
+    "Q_attainer_centers": [
+      []
+    ],
+    "Q_attainers": [
+      0
+    ],
+    "available_centers": [],
+    "kind": "availability",
+    "mask": 0,
+    "rZ": 0,
+    "rZ_attainer_centers": [
+      []
+    ],
+    "rZ_attainers": [
+      0
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "Q_attainers": [
+      2
+    ],
+    "available_centers": [
+      11
+    ],
+    "kind": "availability",
+    "mask": 2,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "rZ_attainers": [
+      2
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        20
+      ]
+    ],
+    "Q_attainers": [
+      16
+    ],
+    "available_centers": [
+      20
+    ],
+    "kind": "availability",
+    "mask": 16,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        20
+      ]
+    ],
+    "rZ_attainers": [
+      16
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ],
+      [
+        20
+      ],
+      [
+        11,
+        20
+      ]
+    ],
+    "Q_attainers": [
+      2,
+      16,
+      18
+    ],
+    "available_centers": [
+      11,
+      20
+    ],
+    "kind": "availability",
+    "mask": 18,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ],
+      [
+        20
+      ]
+    ],
+    "rZ_attainers": [
+      2,
+      16
+    ]
+  },
+  {
+    "Q": 0,
+    "Q_attainer_centers": [
+      [],
+      [
+        21
+      ]
+    ],
+    "Q_attainers": [
+      0,
+      32
+    ],
+    "available_centers": [
+      21
+    ],
+    "kind": "availability",
+    "mask": 32,
+    "rZ": 0,
+    "rZ_attainer_centers": [
+      []
+    ],
+    "rZ_attainers": [
+      0
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        11
+      ],
+      [
+        11,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      2,
+      34
+    ],
+    "available_centers": [
+      11,
+      21
+    ],
+    "kind": "availability",
+    "mask": 34,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ]
+    ],
+    "rZ_attainers": [
+      2
+    ]
+  },
+  {
+    "Q": 1,
+    "Q_attainer_centers": [
+      [
+        20
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      16,
+      48
+    ],
+    "available_centers": [
+      20,
+      21
+    ],
+    "kind": "availability",
+    "mask": 48,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        20
+      ]
+    ],
+    "rZ_attainers": [
+      16
+    ]
+  },
+  {
+    "Q": 2,
+    "Q_attainer_centers": [
+      [
+        11,
+        20,
+        21
+      ]
+    ],
+    "Q_attainers": [
+      50
+    ],
+    "available_centers": [
+      11,
+      20,
+      21
+    ],
+    "kind": "availability",
+    "mask": 50,
+    "rZ": 1,
+    "rZ_attainer_centers": [
+      [
+        11
+      ],
+      [
+        20
+      ]
+    ],
+    "rZ_attainers": [
+      2,
+      16
+    ]
+  },
+  {
+    "add": [
+      1,
+      10,
+      30,
+      55
+    ],
+    "after": 50,
+    "before": 18,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      0,
+      9,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      1,
+      10,
+      18,
+      30,
+      55
+    ],
+    "after": 50,
+    "before": 34,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      2,
+      7,
+      9,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      10,
+      30,
+      55
+    ],
+    "after": 50,
+    "before": 48,
+    "credit_gain": 1,
+    "kind": "exchange",
+    "remove": [
+      7,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "add": [
+      10,
+      18,
+      30,
+      55
+    ],
+    "after": 50,
+    "before": 32,
+    "credit_gain": 2,
+    "kind": "exchange",
+    "remove": [
+      2,
+      7,
+      31,
+      53
+    ],
+    "residual_cost_change": 0
+  },
+  {
+    "cover": [
+      1,
+      3,
+      10,
+      18,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "kind": "retained_failed_cover",
+    "label": "no-path-swap",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        7,
+        30
+      ]
+    ]
+  },
+  {
+    "cover": [
+      2,
+      3,
+      9,
+      10,
+      29,
+      30,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55
+    ],
+    "kind": "retained_failed_cover",
+    "label": "wrong-free-baseline",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        18,
+        19
+      ]
+    ]
+  },
+  {
+    "cover": [
+      1,
+      2,
+      3,
+      7,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "kind": "retained_failed_cover",
+    "label": "z-only-source",
+    "residual_feasible": true,
+    "unhit_triple_pairs": [
+      [
+        9,
+        10
+      ],
+      [
+        18,
+        19
+      ]
+    ]
+  }
+]

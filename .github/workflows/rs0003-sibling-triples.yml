@@ -1,0 +1,25 @@
+name: RS0003 sibling free-center triples
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sibling-triples:
+    name: exact-free-center-triple-obstruction-and-credit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "3f50cec9dda07a5ba5cd0234c8d7c7c4d4299e4d5a8f86c5c7bf67fd340e9c56  scripts/construct_rs0003_sibling_triples.py" | sha256sum -c -
+          echo "e85e596d81d201effa4bb12cc251938749578f42b6e2f3be97b28054a671b8ce  scripts/verify_rs0003_sibling_triples.py" | sha256sum -c -
+          echo "c22a7eb4743770d21a3fdd3ef63e5a7c795ffe78419f3c31a2a0e2d3d495246e  scripts/rs0003_sibling_triples_io.py" | sha256sum -c -
+          echo "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0  audits/phase28-rs0003-sibling-triples/PROOF.md" | sha256sum -c -
+      - name: Reproduce joint free-port obstruction and simultaneous paid cover
+        run: python3 -I -B scripts/construct_rs0003_sibling_triples.py
+      - name: Independently check exact minima attainers and failed candidates
+        run: python3 -I -B scripts/verify_rs0003_sibling_triples.py
