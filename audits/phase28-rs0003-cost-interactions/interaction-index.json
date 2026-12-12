@@ -1,0 +1,10389 @@
+[
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ]
+    ],
+    "degree": 7,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "values": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1,
+          1,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4,
+          5,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          5,
+          5,
+          4,
+          5,
+          5,
+          6
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      6,
+      7
+    ],
+    "linear": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4
+        ],
+        "mask": 21
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "mask": 23
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4
+        ],
+        "mask": 25
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "mask": 27
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "mask": 29
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 31
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          5
+        ],
+        "mask": 37
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "mask": 39
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          5
+        ],
+        "mask": 41
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          5
+        ],
+        "mask": 42
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "mask": 43
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "mask": 45
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 47
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          4,
+          5
+        ],
+        "mask": 48
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "mask": 53
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 55
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "mask": 57
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 58
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 59
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 61
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 63
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "mask": 259
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 271
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          8
+        ],
+        "mask": 281
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "mask": 293
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        "mask": 295
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          5,
+          8
+        ],
+        "mask": 297
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        "mask": 299
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 301
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 303
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 309
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 311
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 313
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 315
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 317
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 319
+      }
+    ],
+    "signs": {
+      "negative": 21,
+      "positive": 27
+    },
+    "terms_by_order": {
+      "1": 2,
+      "2": 4,
+      "3": 8,
+      "4": 13,
+      "5": 14,
+      "6": 6,
+      "7": 1
+    },
+    "tid": 0
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        8
+      ]
+    ],
+    "degree": 4,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "linear": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2
+        ],
+        "mask": 4
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "mask": 259
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "mask": 263
+      }
+    ],
+    "signs": {
+      "negative": 2,
+      "positive": 5
+    },
+    "terms_by_order": {
+      "1": 4,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "tid": 4
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ]
+    ],
+    "degree": 7,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          4,
+          5,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      6,
+      7
+    ],
+    "linear": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4
+        ],
+        "mask": 21
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "mask": 23
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4
+        ],
+        "mask": 25
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "mask": 27
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "mask": 29
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 31
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          5
+        ],
+        "mask": 37
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          5
+        ],
+        "mask": 38
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "mask": 39
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          5
+        ],
+        "mask": 41
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          5
+        ],
+        "mask": 42
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "mask": 43
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "mask": 45
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 46
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 47
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          4,
+          5
+        ],
+        "mask": 48
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "mask": 53
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 54
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 55
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "mask": 57
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 58
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 59
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 61
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 62
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 63
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "mask": 259
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          8
+        ],
+        "mask": 262
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "mask": 263
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          8
+        ],
+        "mask": 281
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "mask": 293
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        "mask": 295
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          5,
+          8
+        ],
+        "mask": 297
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        "mask": 299
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 301
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 303
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 309
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 311
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 313
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 315
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 317
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 319
+      }
+    ],
+    "signs": {
+      "negative": 24,
+      "positive": 29
+    },
+    "terms_by_order": {
+      "1": 1,
+      "2": 4,
+      "3": 10,
+      "4": 17,
+      "5": 14,
+      "6": 6,
+      "7": 1
+    },
+    "tid": 5
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        8
+      ]
+    ],
+    "degree": 4,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "linear": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2
+        ],
+        "mask": 4
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          8
+        ],
+        "mask": 262
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "mask": 263
+      }
+    ],
+    "signs": {
+      "negative": 2,
+      "positive": 6
+    },
+    "terms_by_order": {
+      "1": 4,
+      "2": 2,
+      "3": 1,
+      "4": 1
+    },
+    "tid": 9
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    ],
+    "degree": 8,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      7
+    ],
+    "linear": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4
+        ],
+        "mask": 21
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "mask": 23
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4
+        ],
+        "mask": 25
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "mask": 27
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "mask": 29
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 31
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          5
+        ],
+        "mask": 37
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          5
+        ],
+        "mask": 38
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "mask": 39
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          5
+        ],
+        "mask": 41
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          5
+        ],
+        "mask": 42
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "mask": 43
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "mask": 45
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 46
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 47
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          4,
+          5
+        ],
+        "mask": 48
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "mask": 53
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 54
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 55
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "mask": 57
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 58
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 59
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 61
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 62
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 63
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          6
+        ],
+        "mask": 64
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          6
+        ],
+        "mask": 67
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          6
+        ],
+        "mask": 76
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        "mask": 79
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "mask": 85
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "mask": 86
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        "mask": 87
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "mask": 90
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        "mask": 91
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "mask": 93
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "mask": 94
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "mask": 95
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "mask": 101
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "mask": 102
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "mask": 103
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "mask": 106
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        "mask": 107
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "mask": 109
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "mask": 110
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "mask": 111
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        "mask": 117
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "mask": 118
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "mask": 119
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mask": 122
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mask": 123
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mask": 125
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mask": 126
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mask": 127
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "mask": 259
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          8
+        ],
+        "mask": 281
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "mask": 293
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        "mask": 295
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          5,
+          8
+        ],
+        "mask": 297
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        "mask": 299
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 301
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 303
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 309
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 311
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 313
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 315
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 317
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 319
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          6,
+          8
+        ],
+        "mask": 323
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          8
+        ],
+        "mask": 335
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "mask": 341
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "mask": 343
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        "mask": 347
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "mask": 349
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "mask": 351
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        "mask": 357
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        "mask": 359
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          8
+        ],
+        "mask": 363
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "mask": 365
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "mask": 367
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        "mask": 373
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        "mask": 375
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "mask": 379
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "mask": 381
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "mask": 383
+      }
+    ],
+    "signs": {
+      "negative": 46,
+      "positive": 49
+    },
+    "terms_by_order": {
+      "1": 2,
+      "2": 3,
+      "3": 11,
+      "4": 23,
+      "5": 28,
+      "6": 20,
+      "7": 7,
+      "8": 1
+    },
+    "tid": 10
+  },
+  {
+    "blocks": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "degree": 3,
+    "factors": [
+      {
+        "indices": [
+          0,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "linear": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2
+        ],
+        "mask": 4
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3
+        ],
+        "mask": 8
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      }
+    ],
+    "signs": {
+      "negative": 3,
+      "positive": 6
+    },
+    "terms_by_order": {
+      "1": 5,
+      "2": 3,
+      "3": 1
+    },
+    "tid": 14
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    ],
+    "degree": 7,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          3,
+          0,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2,
+          4,
+          0,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2,
+          4,
+          1,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          3,
+          0,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2,
+          4,
+          0,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2,
+          4,
+          1,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          6,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          6,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          2,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          6,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          4,
+          5,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          6,
+          3,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4,
+          6,
+          4,
+          5,
+          5,
+          7,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      6
+    ],
+    "linear": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4
+        ],
+        "mask": 18
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4
+        ],
+        "mask": 20
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3,
+          4
+        ],
+        "mask": 24
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4
+        ],
+        "mask": 28
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          7
+        ],
+        "mask": 129
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "mask": 138
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "mask": 139
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          7
+        ],
+        "mask": 140
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "mask": 141
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 142
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 143
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          7
+        ],
+        "mask": 146
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "mask": 147
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          7
+        ],
+        "mask": 148
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          7
+        ],
+        "mask": 149
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 150
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 151
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 154
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 155
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 156
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 157
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 158
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 159
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          8
+        ],
+        "mask": 266
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "mask": 267
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          8
+        ],
+        "mask": 268
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "mask": 269
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 270
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 271
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          8
+        ],
+        "mask": 274
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          8
+        ],
+        "mask": 275
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          8
+        ],
+        "mask": 276
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 278
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 282
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 284
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 286
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          5,
+          8
+        ],
+        "mask": 288
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          7,
+          8
+        ],
+        "mask": 385
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "mask": 387
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 394
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 395
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 396
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 397
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 398
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 399
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 402
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 403
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 404
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 405
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 406
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 407
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 410
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 411
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 412
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 413
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 414
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 415
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          5,
+          7,
+          8
+        ],
+        "mask": 416
+      }
+    ],
+    "signs": {
+      "negative": 35,
+      "positive": 40
+    },
+    "terms_by_order": {
+      "1": 3,
+      "2": 10,
+      "3": 14,
+      "4": 22,
+      "5": 18,
+      "6": 7,
+      "7": 1
+    },
+    "tid": 15
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        7,
+        8
+      ]
+    ],
+    "degree": 4,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          1,
+          3,
+          0,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2,
+          4,
+          1,
+          2,
+          2,
+          4,
+          1,
+          2,
+          2,
+          4,
+          2,
+          3,
+          3,
+          5,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "linear": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          8
+        ],
+        "mask": 260
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "mask": 387
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          7,
+          8
+        ],
+        "mask": 388
+      }
+    ],
+    "signs": {
+      "negative": 2,
+      "positive": 7
+    },
+    "terms_by_order": {
+      "1": 4,
+      "2": 3,
+      "3": 1,
+      "4": 1
+    },
+    "tid": 19
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    ],
+    "degree": 6,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          3,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          3,
+          1,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5,
+          4,
+          5,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          4,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5,
+          4,
+          5,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          6,
+          5,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      5,
+      6
+    ],
+    "linear": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 2,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "mask": 7
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "mask": 11
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mask": 15
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4
+        ],
+        "mask": 18
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "mask": 19
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4
+        ],
+        "mask": 20
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "mask": 23
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3,
+          4
+        ],
+        "mask": 24
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "mask": 27
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4
+        ],
+        "mask": 28
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 31
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          7
+        ],
+        "mask": 129
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "mask": 138
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "mask": 139
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          7
+        ],
+        "mask": 140
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "mask": 141
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 142
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 143
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          7
+        ],
+        "mask": 146
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "mask": 147
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          7
+        ],
+        "mask": 148
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          7
+        ],
+        "mask": 149
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 150
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 151
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 154
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 155
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 156
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 157
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 158
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 159
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          8
+        ],
+        "mask": 266
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "mask": 267
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          8
+        ],
+        "mask": 268
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "mask": 269
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 270
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 271
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          8
+        ],
+        "mask": 274
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          8
+        ],
+        "mask": 275
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          8
+        ],
+        "mask": 276
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 278
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 282
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 284
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 286
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "mask": 391
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 394
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 396
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 397
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 398
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 402
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 404
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 405
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 406
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 410
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 412
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 413
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 414
+      }
+    ],
+    "signs": {
+      "negative": 35,
+      "positive": 38
+    },
+    "terms_by_order": {
+      "1": 3,
+      "2": 9,
+      "3": 15,
+      "4": 24,
+      "5": 18,
+      "6": 4
+    },
+    "tid": 20
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    ],
+    "degree": 7,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          3,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          3,
+          1,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5,
+          4,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          6,
+          5,
+          6,
+          4,
+          5,
+          4,
+          5,
+          4,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          7,
+          6,
+          7
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      5,
+      6
+    ],
+    "linear": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 2,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "mask": 7
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "mask": 11
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mask": 15
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4
+        ],
+        "mask": 18
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "mask": 19
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4
+        ],
+        "mask": 20
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "mask": 23
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3,
+          4
+        ],
+        "mask": 24
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "mask": 27
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4
+        ],
+        "mask": 28
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 31
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          7
+        ],
+        "mask": 129
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "mask": 138
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "mask": 139
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          7
+        ],
+        "mask": 140
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "mask": 141
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 142
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 143
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          7
+        ],
+        "mask": 146
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "mask": 147
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          7
+        ],
+        "mask": 148
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          7
+        ],
+        "mask": 149
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 150
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 151
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 154
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 155
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 156
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 157
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 158
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 159
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "mask": 263
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          8
+        ],
+        "mask": 266
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "mask": 267
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          8
+        ],
+        "mask": 268
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "mask": 269
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 270
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 271
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          8
+        ],
+        "mask": 274
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          4,
+          8
+        ],
+        "mask": 275
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          8
+        ],
+        "mask": 276
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 278
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 282
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 284
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 286
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          7,
+          8
+        ],
+        "mask": 385
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "mask": 391
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 394
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 395
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 396
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 397
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 398
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 399
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 402
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 403
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 404
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 405
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 406
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 407
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 410
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 411
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 412
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 413
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 414
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 415
+      }
+    ],
+    "signs": {
+      "negative": 39,
+      "positive": 42
+    },
+    "terms_by_order": {
+      "1": 3,
+      "2": 9,
+      "3": 16,
+      "4": 25,
+      "5": 20,
+      "6": 7,
+      "7": 1
+    },
+    "tid": 21
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        7,
+        8
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        7,
+        8
+      ]
+    ],
+    "degree": 4,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          3,
+          5,
+          4,
+          5
+        ]
+      },
+      {
+        "indices": [
+          2
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "linear": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 2,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "mask": 259
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          7,
+          8
+        ],
+        "mask": 385
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "mask": 387
+      }
+    ],
+    "signs": {
+      "negative": 3,
+      "positive": 6
+    },
+    "terms_by_order": {
+      "1": 4,
+      "2": 2,
+      "3": 2,
+      "4": 1
+    },
+    "tid": 29
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    ],
+    "degree": 6,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          5,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7,
+          4,
+          4,
+          5,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      5,
+      6
+    ],
+    "linear": [
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 2,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2
+        ],
+        "mask": 4
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2
+        ],
+        "mask": 5
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "mask": 7
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3
+        ],
+        "mask": 8
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3
+        ],
+        "mask": 9
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "mask": 11
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3
+        ],
+        "mask": 13
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mask": 15
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          7
+        ],
+        "mask": 129
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          7
+        ],
+        "mask": 132
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          7
+        ],
+        "mask": 133
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          3,
+          7
+        ],
+        "mask": 136
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          7
+        ],
+        "mask": 137
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          7
+        ],
+        "mask": 140
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "mask": 141
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          8
+        ],
+        "mask": 260
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          8
+        ],
+        "mask": 261
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          3,
+          8
+        ],
+        "mask": 264
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          8
+        ],
+        "mask": 265
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          8
+        ],
+        "mask": 268
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "mask": 269
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          4,
+          8
+        ],
+        "mask": 272
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "mask": 387
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          7,
+          8
+        ],
+        "mask": 388
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "mask": 391
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3,
+          7,
+          8
+        ],
+        "mask": 392
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 395
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 396
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 399
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          4,
+          7,
+          8
+        ],
+        "mask": 400
+      }
+    ],
+    "signs": {
+      "negative": 16,
+      "positive": 20
+    },
+    "terms_by_order": {
+      "1": 6,
+      "2": 10,
+      "3": 12,
+      "4": 5,
+      "5": 2,
+      "6": 1
+    },
+    "tid": 30
+  },
+  {
+    "blocks": [
+      [
+        0
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        1,
+        7,
+        8
+      ]
+    ],
+    "degree": 3,
+    "factors": [
+      {
+        "indices": [
+          0
+        ],
+        "values": [
+          0,
+          1
+        ]
+      },
+      {
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "indices": [
+          2
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "linear": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "modular_variables": [
+      {
+        "cost": 1,
+        "index": 0
+      }
+    ],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          8
+        ],
+        "mask": 258
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "mask": 386
+      }
+    ],
+    "signs": {
+      "negative": 1,
+      "positive": 5
+    },
+    "terms_by_order": {
+      "1": 3,
+      "2": 2,
+      "3": 1
+    },
+    "tid": 34
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    ],
+    "degree": 8,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          7,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      6
+    ],
+    "linear": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4
+        ],
+        "mask": 18
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4
+        ],
+        "mask": 20
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4
+        ],
+        "mask": 22
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          3,
+          4
+        ],
+        "mask": 24
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "mask": 26
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4
+        ],
+        "mask": 28
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mask": 30
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          5
+        ],
+        "mask": 32
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          5
+        ],
+        "mask": 33
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          5
+        ],
+        "mask": 38
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "mask": 39
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          5
+        ],
+        "mask": 42
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "mask": 43
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 46
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "mask": 47
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          5
+        ],
+        "mask": 50
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "mask": 51
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 54
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "mask": 55
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 58
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "mask": 59
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 62
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mask": 63
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          7
+        ],
+        "mask": 129
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "mask": 138
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "mask": 139
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          7
+        ],
+        "mask": 140
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "mask": 141
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 142
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "mask": 143
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          7
+        ],
+        "mask": 146
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "mask": 147
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          7
+        ],
+        "mask": 148
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          7
+        ],
+        "mask": 149
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 150
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 151
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 154
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 155
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 156
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 157
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 158
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 159
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          5,
+          7
+        ],
+        "mask": 161
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "mask": 167
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "mask": 170
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        "mask": 171
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "mask": 173
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "mask": 174
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "mask": 175
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          5,
+          7
+        ],
+        "mask": 178
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        "mask": 179
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        "mask": 181
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "mask": 182
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "mask": 183
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "mask": 186
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "mask": 187
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "mask": 189
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "mask": 190
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "mask": 191
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          8
+        ],
+        "mask": 257
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          8
+        ],
+        "mask": 266
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "mask": 267
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          8
+        ],
+        "mask": 268
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "mask": 269
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 270
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "mask": 271
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          8
+        ],
+        "mask": 274
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          8
+        ],
+        "mask": 275
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          4,
+          8
+        ],
+        "mask": 276
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 278
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 282
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 284
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 286
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          5,
+          8
+        ],
+        "mask": 288
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          5,
+          8
+        ],
+        "mask": 289
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        "mask": 295
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          5,
+          8
+        ],
+        "mask": 298
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        "mask": 299
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 301
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 302
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "mask": 303
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          5,
+          8
+        ],
+        "mask": 306
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        "mask": 307
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 309
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 310
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "mask": 311
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 314
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 315
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 317
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 318
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "mask": 319
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          7,
+          8
+        ],
+        "mask": 385
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 394
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        "mask": 395
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 396
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 397
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 398
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "mask": 399
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 402
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 403
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 404
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 405
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 406
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 407
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 410
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 411
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 412
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 413
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 414
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 415
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          5,
+          7,
+          8
+        ],
+        "mask": 416
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          5,
+          7,
+          8
+        ],
+        "mask": 417
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          5,
+          7,
+          8
+        ],
+        "mask": 423
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        "mask": 426
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        "mask": 427
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        "mask": 429
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        "mask": 430
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        "mask": 431
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 434
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 435
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 437
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 438
+      },
+      {
+        "coefficient": -3,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 439
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 442
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 443
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 445
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 446
+      },
+      {
+        "coefficient": 3,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "mask": 447
+      }
+    ],
+    "signs": {
+      "negative": 68,
+      "positive": 72
+    },
+    "terms_by_order": {
+      "1": 4,
+      "2": 10,
+      "3": 19,
+      "4": 32,
+      "5": 40,
+      "6": 26,
+      "7": 8,
+      "8": 1
+    },
+    "tid": 35
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        7,
+        8
+      ]
+    ],
+    "degree": 3,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "indices": [
+          3
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "linear": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0
+        ],
+        "mask": 1
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1
+        ],
+        "mask": 2
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2
+        ],
+        "mask": 4
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2
+        ],
+        "mask": 5
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "mask": 7
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          8
+        ],
+        "mask": 260
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          2,
+          7,
+          8
+        ],
+        "mask": 388
+      }
+    ],
+    "signs": {
+      "negative": 3,
+      "positive": 8
+    },
+    "terms_by_order": {
+      "1": 5,
+      "2": 4,
+      "3": 2
+    },
+    "tid": 39
+  },
+  {
+    "blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "constant": 0,
+    "coupled_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    ],
+    "degree": 7,
+    "factors": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          6
+        ]
+      },
+      {
+        "indices": [
+          5
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "indices": [
+          6
+        ],
+        "values": [
+          0,
+          0
+        ]
+      }
+    ],
+    "free_variables": [
+      5,
+      6
+    ],
+    "linear": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "modular_variables": [],
+    "nonzero_terms": [
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2
+        ],
+        "mask": 5
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2
+        ],
+        "mask": 6
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "mask": 7
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3
+        ],
+        "mask": 9
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3
+        ],
+        "mask": 10
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "mask": 11
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "mask": 12
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3
+        ],
+        "mask": 13
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "mask": 14
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mask": 15
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7
+        ],
+        "mask": 128
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          4,
+          7
+        ],
+        "mask": 144
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "mask": 147
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          7
+        ],
+        "mask": 149
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 150
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "mask": 151
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          7
+        ],
+        "mask": 153
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 154
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "mask": 155
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 157
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 158
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "mask": 159
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          8
+        ],
+        "mask": 256
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          4,
+          8
+        ],
+        "mask": 272
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          1,
+          4,
+          8
+        ],
+        "mask": 275
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "mask": 277
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 278
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "mask": 279
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          3,
+          4,
+          8
+        ],
+        "mask": 281
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 282
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        "mask": 283
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 285
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 286
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "mask": 287
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          7,
+          8
+        ],
+        "mask": 384
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          4,
+          7,
+          8
+        ],
+        "mask": 400
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        "mask": 403
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 405
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 406
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "mask": 407
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 409
+      },
+      {
+        "coefficient": 1,
+        "indices": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 410
+      },
+      {
+        "coefficient": -2,
+        "indices": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 411
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 413
+      },
+      {
+        "coefficient": -1,
+        "indices": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 414
+      },
+      {
+        "coefficient": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "mask": 415
+      }
+    ],
+    "signs": {
+      "negative": 21,
+      "positive": 26
+    },
+    "terms_by_order": {
+      "1": 2,
+      "2": 9,
+      "3": 5,
+      "4": 11,
+      "5": 13,
+      "6": 6,
+      "7": 1
+    },
+    "tid": 40
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_cost_interactions.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T06:58:56.689141+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-cost-interactions/PROOF.md": {
+      "lf": "6b1daf49eb71baa177cdf16b6c358da5149de58561fc14e3b1b36a061c6bcff6",
+      "raw": "6b1daf49eb71baa177cdf16b6c358da5149de58561fc14e3b1b36a061c6bcff6"
+    },
+    "audits/phase28-rs0003-cost-interactions/geometry-replay-manifest.json": {
+      "lf": "ce337787c2bbdf1b3831037b59dc24bcf20eda91b559d859a1f7e128e81bee72",
+      "raw": "752354dfe66a9631b0d8c312f93b3e6a42fefcde4a161716480d8b931507dcc9"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/PROOF.md": {
+      "lf": "95f0a7701aa1579d06c5bea2a2a462313a8e55601adeba6d144e767edf4b48a8",
+      "raw": "ad0f6b8a4a89c061597a2ad6ad536cd34dc3b544232f1c65cd924eb03be552e0"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/certificates.jsonl": {
+      "lf": "e0c15550484f23721b934357ddf4c33d1174a19f68c1cdfa7dfbd702c891bee0",
+      "raw": "e4f405c0df014bd07c4282ea68f18f97b2eee8c3fdc123bf68bea332e2c93220"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/independent.jsonl": {
+      "lf": "b94e0020fca70d24d95ef6a4b529b333f28efee3594c96560b7d46f04a7f457e",
+      "raw": "5809d3f69e9d5b8590354be7e486c553936be625e1f2cce5a16dd87b3ec31713"
+    },
+    "audits/phase28-rs0003-cost-isomorphism/next-cost-interaction-inputs.json": {
+      "lf": "0c457d3b035e0689026ecaaeef508431b02e639b01c65d0b48d2c096f325457c",
+      "raw": "928db36dfdc3330edf6f8c7fb693fc7a0c09f0fae5d75a413e48a0facb11bee8"
+    },
+    "scripts/construct_rs0003_cost_interactions.py": {
+      "lf": "9a1777cf2815affd16b65ac977435465af8cec3e2cf9e007757572b116152c53",
+      "raw": "9a1777cf2815affd16b65ac977435465af8cec3e2cf9e007757572b116152c53"
+    },
+    "scripts/construct_rs0003_cost_isomorphism.py": {
+      "lf": "a312f493abb6a88dd1e6ed84f20d4c87a1d3a3c36c54e082cff335cae576ee7e",
+      "raw": "c41711e2741e0899b16820d0dd1eec9ebcf3a66e50705df43cdb8040a0681f4e"
+    },
+    "scripts/rs0003_cost_interactions_io.py": {
+      "lf": "6db89e72edd6326b3e40523898ee86507b6ea7431b39b0d0b1df060186815516",
+      "raw": "6db89e72edd6326b3e40523898ee86507b6ea7431b39b0d0b1df060186815516"
+    },
+    "scripts/verify_rs0003_cost_isomorphism.py": {
+      "lf": "bbb4abeb0984d81824b316efc4294b40b62c2c4ca7286d9995dba92cbba9c183",
+      "raw": "9346c0de95a2572a72ad1b04da1100fb47701467c8c1ae03dfd28d32ffc033ec"
+    }
+  },
+  "started_utc": "2026-12-12T06:58:55.352687+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "9ca04b149467d07839779b2c35bc676d2f4e38e64b5d06cd8fad7f769573c947",
+    "raw": "5a9de0d26f67d6635b18628a0a9556522fe59929a399ac99938eb3f00cceddd9"
+  }
+}

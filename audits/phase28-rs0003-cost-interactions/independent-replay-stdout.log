@@ -1,0 +1,2 @@
+{"T_choices": 45, "W": 2821, "full_ledger": 5642, "full_tau": 31, "kind": "summary", "maximumT": 9, "representative_coefficients": 8192, "representative_cost_credit_entries": 8192, "representative_functions": 16, "scope": "independent named-subset inversion/union-find/projected-factor audit;not human review or formal certification", "transported_coefficients": 23040, "transported_cost_credit_entries": 23040}
+scripts/verify_rs0003_cost_interactions.py PASS: 2d0bcd3ce040e533b46af6006bd4e14c2e242c105b86324aee16cb0d5d63f94e

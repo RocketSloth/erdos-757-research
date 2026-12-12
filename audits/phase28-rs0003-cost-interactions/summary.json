@@ -1,0 +1,59 @@
+{
+  "independent": {
+    "T_choices": 45,
+    "W": 2821,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "maximumT": 9,
+    "representative_coefficients": 8192,
+    "representative_cost_credit_entries": 8192,
+    "representative_functions": 16,
+    "scope": "independent named-subset inversion/union-find/projected-factor audit;not human review or formal certification",
+    "transported_coefficients": 23040,
+    "transported_cost_credit_entries": 23040
+  },
+  "producer": {
+    "T_choices": 45,
+    "W": 2821,
+    "component_size_histogram": {
+      "1": 48,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 2,
+      "7": 6,
+      "8": 3
+    },
+    "cost_permutation_classes": 16,
+    "coupled_factor_occurrences": 17,
+    "degree_histogram": {
+      "3": 3,
+      "4": 4,
+      "6": 2,
+      "7": 5,
+      "8": 2
+    },
+    "free_variable_occurrences": 47,
+    "full_host_classes": 18,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "linear_terms": 55,
+    "maximumT": 9,
+    "mixed_terms": 652,
+    "negative_coefficients": 321,
+    "nonzero_coefficients": 707,
+    "nonzero_modular_variable_occurrences": 1,
+    "ordered_cost_signatures": 17,
+    "positive_coefficients": 386,
+    "quadratic_failures": 16,
+    "representative_coefficients": 8192,
+    "representative_cost_credit_entries": 8192,
+    "representative_functions": 16,
+    "scope": "exact finite signed interactions/additive factors;source minima inherited,not universal recovery",
+    "smallest_quadratic_failure_cardinality": 3,
+    "transported_coefficients": 23040,
+    "transported_cost_credit_entries": 23040
+  }
+}
