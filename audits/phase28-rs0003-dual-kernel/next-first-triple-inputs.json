@@ -1,0 +1,61 @@
+{
+  "acceptance": [
+    "Verify six source pins and literal geometry. Preserve DK1-DK4/48 component occurrences/56 packing certificates/8504 edge-subset candidates/eight recertified minima/paid component sizes5,25/two path swaps/four exchanges/two retained failed naive covers.",
+    "Certify all eight slice minima and actual saved residual/full witnesses. For the zero-cost pair obstruction,check unsupported alternatives10 and14 and a forced9,12 lower bound in the actual19-vertex core. Individual port support must not be confused with joint support.",
+    "Construct and fully check any proposed compatible baseline core port12/path30,55 plus10. Explain the higher-order sharing mechanism with a precise conditional lemma if supported,or retain the exact missing hypothesis/failed covers. Distinguish this triple with individually free centers from CK1 two-paid-center assumptions.",
+    "Record complete Q/rZ attaining selections and actual labels/activated pairs/source hashes/tau-cost-credit. At most one further minimal coalition explanation;other10 mechanisms remain prospective. Preserve type14 triple control,type0 catch-up,all prior data/geometry/W2821/ledger5642 and PR79 correction history.",
+    "Retain exact argv/interpreter/versions/SHAs/dated exits/raw+LF logs,fresh geometry,assertions and independent checks. Existing coordinator audit only;no authenticator retry/bypass,new worker/model/spending,own approval/merge,later phase or universal/scientific-human-formal promotion."
+  ],
+  "domain": {
+    "T": [
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32,
+      35
+    ],
+    "actual_centers": [
+      11,
+      13,
+      21
+    ],
+    "expected_Q": 2,
+    "expected_rZ": 1,
+    "expected_triple_cost": 1,
+    "minimal_triple_mask": 38,
+    "other_component_explanations_open": 11,
+    "selected_indices": [
+      1,
+      2,
+      5
+    ],
+    "slice_masks": [
+      0,
+      2,
+      4,
+      6,
+      32,
+      34,
+      36,
+      38
+    ],
+    "tid": 35
+  },
+  "evidence_base": "4f14b771ef360b58c95b3438635005e6b39e0432",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded actual first type35 paid triple;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-dual-kernel/PROOF.md": "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e",
+    "audits/phase28-rs0003-dual-kernel/certificates.jsonl": "f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1",
+    "audits/phase28-rs0003-dual-kernel/independent.jsonl": "c91c5f0078a724150712bb137cf57b53bcdb75716c902668e6b20fa2271b0e15",
+    "scripts/construct_rs0003_dual_kernel.py": "d8fe3ba3ea7b65fb6446cd8f9ef71cf32a64905d456d7f2ee7fd0f73d6f2a0ef",
+    "scripts/verify_rs0003_dual_kernel.py": "aa5268c53907a4bf3e55fd7e97d776a91bc2eab97ae6bdbb7a74050432cb4e20"
+  },
+  "status": "Prospective first type35 paid triple mechanism;dual paid10 kernel supplied",
+  "task": "Explain the actual minimal paid triple{11,13,21} in representative35 at mask38. Re-certify the full three-center slice0,2,4,6,32,34,36,38 using literal component primal-packing lower bounds and a separate exact recurrence. Determine why11 and13 are each zero-cost but cannot both be zero-cost,while the full triple can pay only1 and attain credit2 versus zero rank1. Test a prepared baseline supporting core port12 and path30,55,then paid port10 as a substitution for9;every suggested cover remains prospective until all pair/full-edge constraints are checked. CK1 for two individually paid centers must not be imported without checking its changed hypotheses."
+}
