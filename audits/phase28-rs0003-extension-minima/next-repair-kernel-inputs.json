@@ -1,0 +1,46 @@
+{
+  "acceptance": [
+    "Exact source labels/constraints/cover add-remove pairs/component minima and demand hits for first_nontrivial_repair;no abstract isomorphism substituted for physical feasibility.",
+    "A complete conditional local statement with every compatibility/rank hypothesis and proof,or an exact counterexample to the proposed statement.",
+    "Separate inspected exact checker/assertions/resource bounds/argv/version/SHAs/dated exits/raw-LF logs;fresh arithmetic claim requires fresh geometry,otherwise geometry inherited.",
+    "Retain type0 rank countercontrol and339 failed forced-selection probes;availability is distinct from selecting all available centers. Preserve both resource-limit attempt histories.",
+    "Both assignments/global recovery/prescribed extension/universal weighted closure/sharp5/9 and distinct scientific-human-formal review remain open. No access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "evidence_base": "2dcc2eef6b6ef4e09b3ee18bdffd34d1f56fab50",
+  "first_nontrivial_repair": {
+    "Q": 3,
+    "added_selection": 4,
+    "conditional_gap_lower": 1,
+    "mask": 71,
+    "minimal_mask": 67,
+    "monotone_best_selection": 71,
+    "payment": 0,
+    "rZ": 2,
+    "record_index": 878,
+    "residual_add": [
+      9
+    ],
+    "residual_remove": [
+      1
+    ],
+    "tid": 10,
+    "zero_rank_increase": 1
+  },
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "First bounded physical same-cost repair kernel,not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-extension-minima/PROOF.md": "19285cfbd345001598d3f1cfeb1d8ccfd8b79c3b80308b819611738584f273cf",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-extension-minima/independent.jsonl": "206d59ca9c01f93290b8227904c902ed0e2291924013053559e39dfc262f1815",
+    "audits/phase28-rs0003-extension-minima/repair-index.json": "e8a0f6db963f6d310a90e764e14b1d56f8e237c3befdcdec0dbd5f4d39f7a0e9",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-factors/certificates.jsonl": "f3544833b0850e34e55cbf878aa2536603d025f811540754ca44be79dddd9085",
+    "scripts/construct_rs0003_extension_minima.py": "754959402a530a7b64631fd72fad41164b87f08a531ead075475a4e17b0a07a9",
+    "scripts/verify_rs0003_extension_minima.py": "a7a23f4e0b574851028e4a50c37176dc9683261e7d7326c3648fa4f02bc71b14"
+  },
+  "status": "Prospective first physical same-cost repair kernel",
+  "task": "Explain the first nontrivial repair in repair-index.json as a physical component/port exchange kernel. All680 factor-domain minima and342 same-cost repair certificates are now supplied;120 select added centers and222 retain the original selection. Validate9 top-level+34 nested pins before parsing/execution. For the exact first tid/minimal_mask/availability/selection,extract original and repaired covers,all activated pairs,and actual residual components. Prove why a size-preserving exchange meets the added demands,why zero rank increases by exactly the added-selection size,and which local hypotheses suffice independently of a whole cost-table lookup. Retain explicit lower/upper certificates and independently recertify the bounded comparison slice. Test a plausible failed no-exchange or missing-rank hypothesis and preserve it. Supply at most one structurally justified kernel or exact obstruction,not a universal extension theorem;other119 nontrivial kernels remain prospective."
+}

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 86, in <module>
+    if __name__=='__main__':run('scripts/construct_rs0003_extension_minima.py',main,{},'certificates')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\rs0003_extension_minima_io.py", line 26, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 51, in main
+    value=minimum(es);w=sorted(cover&set(bits(vertices)))
+          ^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 26, in minimum
+    return min(1+minimum(include),minimum(exclude))
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 26, in minimum
+    return min(1+minimum(include),minimum(exclude))
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 26, in minimum
+    return min(1+minimum(include),minimum(exclude))
+                                  ^^^^^^^^^^^^^^^^
+  [Previous line repeated 10 more times]
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\construct_rs0003_extension_minima.py", line 20, in minimum
+    assert minimum.cache_info().currsize<500000
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

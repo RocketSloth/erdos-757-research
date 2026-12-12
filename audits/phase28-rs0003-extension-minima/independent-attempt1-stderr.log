@@ -1,0 +1,92 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 80, in <module>
+    if __name__=='__main__':run('scripts/verify_rs0003_extension_minima.py',main,{'audits/phase28-rs0003-extension-minima/certificates.jsonl':'6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915'},'independent')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\rs0003_extension_minima_io.py", line 26, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 40, in main
+    t=r['tid'];m=r['mask'];model=models[t];src=cases[t,m];edges=model['residual_edges']+pairs(t,m);value,components=exact(edges)
+                                                                                                                    ^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 32, in exact
+    return sum(solve(tuple(sorted(g))) for g in groups.values()),sorted((sorted({v for e in g for v in e}),solve(tuple(sorted(g)))) for g in groups.values())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 32, in <genexpr>
+    return sum(solve(tuple(sorted(g))) for g in groups.values()),sorted((sorted({v for e in g for v in e}),solve(tuple(sorted(g)))) for g in groups.values())
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in solve
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 20, in <genexpr>
+    return 1+min(solve(tuple(d for d in edges if v not in d)) for v in e)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_extension_minima.py", line 17, in solve
+    assert solve.cache_info().currsize<500000
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

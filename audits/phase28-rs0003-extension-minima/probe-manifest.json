@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-extension-minima\\h75_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T22:20:22.251532+00:00",
+  "note": "Inspected bounded probe;9+34 pins checked before parsing;geometry inherited",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "f47d6cfa028b9d68ea87db301d3266b260f3d5527d3343e16be2024854f7f846",
+  "started_utc": "2026-12-12T22:20:21.810208+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "0f42bc723237d9f8750630be5f2396605022c0bd6659a1182308fffce8787ed0",
+    "raw": "a5ebb989e4d96f9d34c8c40a32c63ed9440f7fa71d7a0bc01c41a9c9378e4cf6"
+  }
+}

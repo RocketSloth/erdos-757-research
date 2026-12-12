@@ -1,0 +1,25 @@
+name: RS0003 exact extension minima and repair criterion
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extensions:
+    name: exact-coupled-factor-minima-and-repair-certificates
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "754959402a530a7b64631fd72fad41164b87f08a531ead075475a4e17b0a07a9  scripts/construct_rs0003_extension_minima.py" | sha256sum -c -
+          echo "a7a23f4e0b574851028e4a50c37176dc9683261e7d7326c3648fa4f02bc71b14  scripts/verify_rs0003_extension_minima.py" | sha256sum -c -
+          echo "376a629edbd99dcb38e0013b20fa17e0a428a8681c9395624b9c1cb0bb3be1f8  scripts/rs0003_extension_minima_io.py" | sha256sum -c -
+          echo "19285cfbd345001598d3f1cfeb1d8ccfd8b79c3b80308b819611738584f273cf  audits/phase28-rs0003-extension-minima/PROOF.md" | sha256sum -c -
+      - name: Reproduce680 exact minima and342 actual repair certificates
+        run: python3 -I -B scripts/construct_rs0003_extension_minima.py
+      - name: Independently recertify minima complete attainers and rank controls
+        run: python3 -I -B scripts/verify_rs0003_extension_minima.py
