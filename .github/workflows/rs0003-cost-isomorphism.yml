@@ -1,0 +1,25 @@
+name: RS0003 cost function isomorphism
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cost-isomorphism:
+    name: exact-sixteen-recovery-function-classes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "a312f493abb6a88dd1e6ed84f20d4c87a1d3a3c36c54e082cff335cae576ee7e  scripts/construct_rs0003_cost_isomorphism.py" | sha256sum -c -
+          echo "bbb4abeb0984d81824b316efc4294b40b62c2c4ca7286d9995dba92cbba9c183  scripts/verify_rs0003_cost_isomorphism.py" | sha256sum -c -
+          echo "7140a6aaf2c1debb7e36b0a1e3c11edad6137fb7beef4104b38617120df4a36a  scripts/rs0003_cost_isomorphism_io.py" | sha256sum -c -
+          echo "95f0a7701aa1579d06c5bea2a2a462313a8e55601adeba6d144e767edf4b48a8  audits/phase28-rs0003-cost-isomorphism/PROOF.md" | sha256sum -c -
+      - name: Reproduce histogram obstructions and complete cost maps
+        run: python3 -I -B scripts/construct_rs0003_cost_isomorphism.py
+      - name: Independently reconstruct profile-cell permutations and named covers
+        run: python3 -I -B scripts/verify_rs0003_cost_isomorphism.py

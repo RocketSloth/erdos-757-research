@@ -1,0 +1,23 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-cost-isomorphism\\exploration.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T06:00:51.471945+00:00",
+  "input_sha256_lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+  "note": "Recorded replay of inspected initial bounded exploratory probe",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "653af47c3da6d2e8a4e6da6575efcb53d69b6f108349a8d82cc72404ab95df40",
+  "started_utc": "2026-12-12T06:00:51.035211+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "3cf6c8a739bbcff778f24be5552b6d6d5b9b538bf8120c151c12407eacaa9d33",
+    "raw": "ff1fa60c2b45708c41b9b771ee68c2391cf0ace96cb00e0e886df91b8a4c8ceb"
+  }
+}
