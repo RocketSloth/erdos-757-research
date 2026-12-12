@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_symbolic_root.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T00:55:41.044788+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": {
+      "lf": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+      "raw": "2a76ac28d6dc65b9199ea4fa7f415e69fcd4ce90a3a210b44031ca7c7e69f35c"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/PROOF.md": {
+      "lf": "5522dfed02433c909cc6d7a692124c30089c0abb4487c0155f5548297ce9feda",
+      "raw": "1424758afd026de232ae0facefa6ed3ab0559a3ec1de03bb8f2c5222f71179bb"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/certificates.jsonl": {
+      "lf": "bba3b3ab3f74099da0f6fcc8ce32f81988c581d3b7f5fc4369cc71bffc9693d1",
+      "raw": "4890411ace40bf0c9f0cfa73b5ebfc293b3f2eaa8ddde1f8c29e2eb55c5ab7cb"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/independent.jsonl": {
+      "lf": "ebf040f837b54adb231cc3bbad51e8621812df3fb4e918f77245bd0e49b34ec7",
+      "raw": "ac51e4745ae1bba52fa674771a5ecda6d4c0592c18b2ccd6d66a38c55483183e"
+    },
+    "audits/phase28-rs0003-envelope-tree-gluing/next-symbolic-root-inputs.json": {
+      "lf": "f2e2f86d085689e9d48e033ed1f268ee7a4cc374d4141cbfb82fa5b431557d57",
+      "raw": "df2f5f0fb01e9c5f021157a40c9f20d96b6fdc172460b617bbc9d22f007a4fad"
+    },
+    "audits/phase28-rs0003-symbolic-root/PROOF.md": {
+      "lf": "72503ac6100713830ecabab3769b2d01fe45463934250134b1dbddbdeaba54fd",
+      "raw": "72503ac6100713830ecabab3769b2d01fe45463934250134b1dbddbdeaba54fd"
+    },
+    "audits/phase28-rs0003-symbolic-root/certificates.jsonl": {
+      "lf": "e0aa87c08905adcd369fef247201691415704e8a19344c910afd1d0a2cec3908",
+      "raw": "e0aa87c08905adcd369fef247201691415704e8a19344c910afd1d0a2cec3908"
+    },
+    "audits/phase28-rs0003-symbolic-root/geometry-replay-manifest.json": {
+      "lf": "92f190792e7caccc6088bd04d9975480be7c96927279d0834f7d1bcb1c51d2da",
+      "raw": "9cfaf9252c8402a82f857f3a0f10b4402e67b0aabba94c4a11d38a1a80dd0f52"
+    },
+    "scripts/construct_rs0003_envelope_tree_gluing.py": {
+      "lf": "3c3449bc575bbcfaf78e39051c55a3c1196206f7ab86eb43809a90b072bc4852",
+      "raw": "1679672a5ec07c1a7ebdf8c096878a729ba7da3c47e7bdc44374329b8bc1a04c"
+    },
+    "scripts/rs0003_symbolic_root_io.py": {
+      "lf": "a1648bba67446ecb98b4341472f8f6b7a60f85c27b98f6049e5024696a4f648b",
+      "raw": "a1648bba67446ecb98b4341472f8f6b7a60f85c27b98f6049e5024696a4f648b"
+    },
+    "scripts/verify_rs0003_envelope_tree_gluing.py": {
+      "lf": "835a76d461cbdb122d024d990bf89b40e978d46b3341e30db97af4842c159c94",
+      "raw": "0628dd78669a92f731a6151e0d1d3421411f6589eb2044dc7fb4fa510d415c42"
+    },
+    "scripts/verify_rs0003_symbolic_root.py": {
+      "lf": "e2db098244c036e90e49ada45a785b354064acbcfeb0986e73d31e533aec9ace",
+      "raw": "e2db098244c036e90e49ada45a785b354064acbcfeb0986e73d31e533aec9ace"
+    }
+  },
+  "started_utc": "2026-12-12T00:55:31.667089+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "f80285bc40e36c6f8aeb120a0ee107d19add59da172ab476df9b332706a715a6",
+    "raw": "f96277bb2164c79b89a6d4bcdc69b18eec455e6b935fbc0e7f10d9f28d0073e1"
+  }
+}

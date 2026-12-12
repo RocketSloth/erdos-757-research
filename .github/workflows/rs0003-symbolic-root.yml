@@ -1,0 +1,25 @@
+name: RS0003 symbolic branch and root criteria
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  symbolic-root:
+    name: exact-symbolic-branch-messages-and-zero-root-criterion
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "03d1d1f57f1e8ad5b0b7f67c39bb6687795463cec8180a1f558bc82a86b5cc67  scripts/construct_rs0003_symbolic_root.py" | sha256sum -c -
+          echo "e2db098244c036e90e49ada45a785b354064acbcfeb0986e73d31e533aec9ace  scripts/verify_rs0003_symbolic_root.py" | sha256sum -c -
+          echo "a1648bba67446ecb98b4341472f8f6b7a60f85c27b98f6049e5024696a4f648b  scripts/rs0003_symbolic_root_io.py" | sha256sum -c -
+          echo "72503ac6100713830ecabab3769b2d01fe45463934250134b1dbddbdeaba54fd  audits/phase28-rs0003-symbolic-root/PROOF.md" | sha256sum -c -
+      - name: Reproduce symbolic branches and all root parameter states
+        run: python3 -I -B scripts/construct_rs0003_symbolic_root.py
+      - name: Independently verify weighted covers interpolation and zero clauses
+        run: python3 -I -B scripts/verify_rs0003_symbolic_root.py
