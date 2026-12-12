@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_all_T_orbits.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T03:07:56.666708+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-T-orbits/PROOF.md": {
+      "lf": "866fde3919e113ef00565cc472b1969f30af1b123fe72fdf594b6eda607e7de8",
+      "raw": "866fde3919e113ef00565cc472b1969f30af1b123fe72fdf594b6eda607e7de8"
+    },
+    "audits/phase28-rs0003-all-T-orbits/certificates.jsonl": {
+      "lf": "d56369da01a7fddc55d4b98c21b18ee840051b632fe03d23416381085b1b5dd6",
+      "raw": "d56369da01a7fddc55d4b98c21b18ee840051b632fe03d23416381085b1b5dd6"
+    },
+    "audits/phase28-rs0003-all-T-orbits/geometry-replay-manifest.json": {
+      "lf": "f45c8c62ae27d7a1b22e94afe49f087137d2574b73131efa6d1f16bf0ac853de",
+      "raw": "23c5fced69cd2c2fb4a01391cee6db3da1ddc491a3702289a93f65564cf74143"
+    },
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-branch-transport/PROOF.md": {
+      "lf": "dd8a645ffded21578f71e7fda3eabab75961ac762d6ef43c2d2a2656552e1c51",
+      "raw": "03432353e10084be04581560b86144c2ed5191ca3d69cb99249ac1a2d838a9a9"
+    },
+    "audits/phase28-rs0003-branch-transport/certificates.jsonl": {
+      "lf": "a403aab2063005f865471423984ea4a8581253a60010485c96b9286d95779eb5",
+      "raw": "d49690a605d743e694957e515ae7fa477bb48731c2c96222a29ea2198506f738"
+    },
+    "audits/phase28-rs0003-branch-transport/independent.jsonl": {
+      "lf": "8d9f129ba445dee2665323453d1e10841a60b6cdbb0b889a2c3a87e6abef7cb9",
+      "raw": "705be3704513cdb2cf04185ba1719a021c8cb5476ebabf4e169452640802ad09"
+    },
+    "audits/phase28-rs0003-branch-transport/next-all-T-orbits-inputs.json": {
+      "lf": "e6f1bb230c1d7845c3dad4e03a8ddbeb781653e3049851e989508e3bfa4a023a",
+      "raw": "537b99e0fb5ffae83d893f9a0a5b36ec2f655cf7883f4903075059222d17d610"
+    },
+    "scripts/construct_rs0003_branch_transport.py": {
+      "lf": "99c26610041d1d968c0ddc3ae76fbe567e57d922994ef59f811fe1164f8bddf5",
+      "raw": "8ad9182b0ae28a341871797ab37354b6a67747c1b9556988fae087951bbbd787"
+    },
+    "scripts/rs0003_all_T_orbits_io.py": {
+      "lf": "2e39b7256e1b1c397dc7e236bae1c4759ddb40f28c5389a260d00531f2d6f3b6",
+      "raw": "2e39b7256e1b1c397dc7e236bae1c4759ddb40f28c5389a260d00531f2d6f3b6"
+    },
+    "scripts/verify_rs0003_all_T_orbits.py": {
+      "lf": "1c025f5ab1d9c4d50783aace924400a857f03d75d8a0ae52d5ad4910c233b56b",
+      "raw": "1c025f5ab1d9c4d50783aace924400a857f03d75d8a0ae52d5ad4910c233b56b"
+    },
+    "scripts/verify_rs0003_branch_transport.py": {
+      "lf": "4081a1b83593193c042c8d3fa1333ca69cae1150737ea40c1cc44dd3d53830cd",
+      "raw": "c69ec752dc8d4ed786f01100c60aade04c587c635b8a8ac0a6e1355b15f41020"
+    }
+  },
+  "started_utc": "2026-12-12T03:07:29.456456+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "9f83323d275dbb0e5afd1edd5ca2d352114fbaef627b59eae87f0856a178b14e",
+    "raw": "1c374041413b9be41cc9f28dc0d330f7439f08e56dd8c1cbb793702b24416d7a"
+  }
+}

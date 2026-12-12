@@ -1,0 +1,25 @@
+name: RS0003 all center subgroup orbits
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-T-orbits:
+    name: exact-all-center-orbits-and-labeled-cube-transport
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "56a69626cefa7990613b346e35d80b0ec304f491a72cc2696e99691954db5169  scripts/construct_rs0003_all_T_orbits.py" | sha256sum -c -
+          echo "1c025f5ab1d9c4d50783aace924400a857f03d75d8a0ae52d5ad4910c233b56b  scripts/verify_rs0003_all_T_orbits.py" | sha256sum -c -
+          echo "2e39b7256e1b1c397dc7e236bae1c4759ddb40f28c5389a260d00531f2d6f3b6  scripts/rs0003_all_T_orbits_io.py" | sha256sum -c -
+          echo "866fde3919e113ef00565cc472b1969f30af1b123fe72fdf594b6eda607e7de8  audits/phase28-rs0003-all-T-orbits/PROOF.md" | sha256sum -c -
+      - name: Reproduce all subgroup actions orbits and cover transports
+        run: python3 -I -B scripts/construct_rs0003_all_T_orbits.py
+      - name: Independently verify direct actions union-find and named witnesses
+        run: python3 -I -B scripts/verify_rs0003_all_T_orbits.py

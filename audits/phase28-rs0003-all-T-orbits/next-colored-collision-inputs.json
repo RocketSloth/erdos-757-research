@@ -1,0 +1,58 @@
+{
+  "acceptance": [
+    "Prove the invariant or map test for unit finite hypergraphs with a distinguished T. Preserve every point/edge/selected-color label and quantify whether a result concerns full colored-hypergraph isomorphism,the exhibited subgroup,or affine coordinate symmetry;these are different questions.",
+    "Use two independently implemented constructions/checks of any local degree/edge-neighbor profile or iterative color certificate. A differing selected-color multiset may certify no automorphism;equal color refinement alone does not prove isomorphism. Avoid unnecessary factorial search if a short exact obstruction suffices.",
+    "Recheck both literal T/full/residual/attachment maps and all512 paired cost/credit arrays. If nonisomorphic,explain that equal ordered cost functions are too coarse even for these two colored host models;do not infer universal recovery or new arithmetic examples. If isomorphic,retain full101-point/61-edge/activation maps and explain the larger subgroup explicitly.",
+    "Keep45-T/180 action rows/92160 activation images/720 compositions/18 subgroup orbits(9 singletons+9 fours)/27 nonidentity bit maps/0 actual raw-order disagreements and the auxiliary labeling control intact. Prior profile/cube/transport counts,31/26/T9/W2821/fullledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and all failed rules remain. Fresh geometry/assertions/exact argv/versions/SHAs/dated logs/raw+LF hashes before arithmetic claims. No access retry,new worker/model/spending,own approval/merge,later phase or global/universal/human/formal promotion."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "base_tau": 28,
+    "edges": 61,
+    "k": 6,
+    "known_ordered_signatures": 17,
+    "known_subgroup_orbits": 18,
+    "points": 101,
+    "shared_cost_entries": 512,
+    "shared_ordered_signature_id": 4,
+    "source_T": [
+      7,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      35
+    ],
+    "source_subgroup_orbit": 13,
+    "source_tid": 34,
+    "target_T": [
+      11,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      35
+    ],
+    "target_subgroup_orbit": 17,
+    "target_tid": 44
+  },
+  "evidence_base": "361e8d6f91d586872d364ac618969225b1c56bd5",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;one existing finite hypergraph with two selected-center colorings,not arithmetic-extension/full-group enumeration/global recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-T-orbits/PROOF.md": "866fde3919e113ef00565cc472b1969f30af1b123fe72fdf594b6eda607e7de8",
+    "audits/phase28-rs0003-all-T-orbits/certificates.jsonl": "d56369da01a7fddc55d4b98c21b18ee840051b632fe03d23416381085b1b5dd6",
+    "audits/phase28-rs0003-all-T-orbits/independent.jsonl": "7c428c71046efd3f8c289870b825df5f4687fae4c726472fab067dececfd16f4",
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "scripts/construct_rs0003_all_T_orbits.py": "56a69626cefa7990613b346e35d80b0ec304f491a72cc2696e99691954db5169",
+    "scripts/verify_rs0003_all_T_orbits.py": "1c025f5ab1d9c4d50783aace924400a857f03d75d8a0ae52d5ad4910c233b56b"
+  },
+  "status": "Prospective full-group colored-isomorphism audit of the unique equal-cost/subgroup-orbit collision;complete subgroup orbit/transport certificate supplied",
+  "task": "Determine whether the equal ordered-cost T34 and T44 choices can be related by ANY full hypergraph automorphism preserving the selected/unselected coloring. Do not infer this from their shared512-cost array or the fact they are separate Klein-four singleton orbits. Start with exact degree/incidence-neighborhood invariants and color refinement on the101-point/61-edge incidence graph. If an invariant differs,supply an explicit general invariance proof and exact distinguishing certificate;otherwise use a bounded complete colored-map search or exhibit a full bijection. Independently verify either result. Preserve equality of all512 costs/credits and the one-host scope."
+}
