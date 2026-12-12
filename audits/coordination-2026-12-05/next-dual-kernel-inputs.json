@@ -1,0 +1,65 @@
+{
+  "acceptance": [
+    "Verify six current pins and literal geometry. Preserve CK1-CK4/72 physical component occurrences/84 packing certificates/9588 edge-subset candidates/12 recertified minima/baselines27,25,27/largest15,19,25/six exchanges/common paid7 mechanism and outside-compatibility countercontrol.",
+    "Check CK1 hypotheses anew with ports9,10,7 and31,30,without assuming a core automorphism or interchangeable geometry. Certify all component minima and blocked ports by actual disjoint packings/primal covers;check a baseline M whose union{10} hits every activated pair. Record exact outside-cover changes and actual hitting vertices for each pair.",
+    "Re-certify four costs per model with independent exact hitting-set checks. Type14 entries already have source lower certificates;four type39 entries are new. If CK1 fails,preserve the exact missing hypothesis/obstruction and all attempted covers. Do not claim more than one additional minimal coalition explanation or mark the other11 prospective mechanisms resolved.",
+    "Retain type14 triple cost2/paid-pair costs1,type0 zero-cost catch-up,all prior factors/envelopes/gaps/ranks/minima/raw failures/PR79 P2 correction history and geometry/W2821/ledger5642. Exact argv/versions/SHAs/dated exits/raw+LF logs,fresh geometry,assertions and independent checks required.",
+    "Existing coordinator proof/audit only;no authenticator retry/bypass,new worker/model/spending,own approval/merge,later phase or universal/scientific-human-formal promotion. Both assignments/global recovery/prescribed extension stay open."
+  ],
+  "audit_input_commit": "4f14b771ef360b58c95b3438635005e6b39e0432",
+  "domain": {
+    "actual_centers": [
+      11,
+      21
+    ],
+    "comparison_entries": 8,
+    "kernel_parameters": {
+      "p": 31,
+      "q": 30,
+      "u": 9,
+      "v": 10,
+      "w": 7,
+      "x": 11,
+      "y": 21
+    },
+    "models": [
+      {
+        "pair_mask": 12,
+        "slice_masks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "tid": 14
+      },
+      {
+        "pair_mask": 6,
+        "slice_masks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "tid": 39
+      }
+    ],
+    "new_type39_minima": 4,
+    "other_component_explanations_open": 12
+  },
+  "evidence_base": "77733a7f25733edcb303cc2f3f31f8bc9a13f8e5",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded dual actual paid-port kernel comparison;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-common-kernel/PROOF.md": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227",
+    "audits/phase28-rs0003-common-kernel/certificates.jsonl": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef",
+    "audits/phase28-rs0003-common-kernel/independent.jsonl": "4f43640f73dd10e327eeef7c82bb72b7191ce1c9105f7d35d2ed34c32053c797",
+    "scripts/construct_rs0003_common_kernel.py": "3675dda1dff0a18c69ac983e09f908c625b0ff7937916a636b123b32384dfa1e",
+    "scripts/verify_rs0003_common_kernel.py": "fcd7e7bc80ebe77a5b73199441b5ac3226418633db3d6fad65bc335276109388"
+  },
+  "source_input_path": "audits/phase28-rs0003-common-kernel/next-dual-kernel-inputs.json",
+  "source_input_sha256_lf": "9029680a9d0819356c61a4bca1bebf26461358239046ffec85e69c12c0d8a599",
+  "status": "Prospective dual paid-port10 kernel across types14,39;paid-port7 common kernel supplied",
+  "task": "Test CK1 with the dual literal parameters(x,y,u,v,w,p,q)=(11,21,9,10,7,31,30) in representatives14 and39. Explain the paid pair{11,21} at masks12 and6 despite port10 lying in a separate five-vertex component for14 and the25-vertex core for39. Construct a compatible baseline outside cover with path ports30,55 if supported,then add paid vertex10. Re-certify empty/singleton/pair costs and every actual attachment/full witness using primal-packing blocked-port certificates and a separate exact recurrence. A guessed path swap is prospective until full feasibility and all hypotheses are checked."
+}
