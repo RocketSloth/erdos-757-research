@@ -1,0 +1,73 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_common_kernel.py",
+    "--emit"
+  ],
+  "evidence_base": "77733a7f25733edcb303cc2f3f31f8bc9a13f8e5",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T13:04:53.295412+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-common-kernel/PROOF.md": {
+      "lf": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227",
+      "raw": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227"
+    },
+    "audits/phase28-rs0003-common-kernel/certificates.jsonl": {
+      "lf": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef",
+      "raw": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef"
+    },
+    "audits/phase28-rs0003-common-kernel/geometry-replay-manifest.json": {
+      "lf": "f8c539fa2333e62424f9d2e4db44fc805a2fdb05223b07768b635da03fcbf5fb",
+      "raw": "1082f82cd77a68b2d4df79e59ba96c1c3dfec35454d731044d235c37141b458f"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl": {
+      "lf": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+      "raw": "f2d239254ad4436e0d905bf856860e0c062867081694dd00e66a30593f3106be"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/independent.jsonl": {
+      "lf": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+      "raw": "fa1a1cea42f47e548feaacd068ee13984ebc66125e204c7b3b51e1ff727d3ad2"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/next-common-kernel-inputs.json": {
+      "lf": "8e248484e1fc68ef7758a6d134b3d91b18b752281224adf2e7c784ba29e83827",
+      "raw": "b927c3c86a28f9ec36b8c31ee2c58fcced60dfe8437224f2dfb52b6c8b4bc297"
+    },
+    "audits/phase28-rs0003-shared-payment/PROOF.md": {
+      "lf": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+      "raw": "473b11fc14c234c8492036b2d1315fbcfba000ecb0e20d9d91de59da11c44ad8"
+    },
+    "scripts/construct_rs0003_shared_payment.py": {
+      "lf": "a52b48ed022e4ac2f34f92dccd13e41234dd2949552b9157d802ee96db3ee87e",
+      "raw": "ebf588b0b074335f397d06b5727be02befd148eca5759f9c8f014dd670191300"
+    },
+    "scripts/rs0003_common_kernel_io.py": {
+      "lf": "db0ac250546d04bf99d3898fb2eb1b7cb3e81f220f10e45e9bd17f56d48c09ee",
+      "raw": "db0ac250546d04bf99d3898fb2eb1b7cb3e81f220f10e45e9bd17f56d48c09ee"
+    },
+    "scripts/verify_rs0003_common_kernel.py": {
+      "lf": "fcd7e7bc80ebe77a5b73199441b5ac3226418633db3d6fad65bc335276109388",
+      "raw": "fcd7e7bc80ebe77a5b73199441b5ac3226418633db3d6fad65bc335276109388"
+    },
+    "scripts/verify_rs0003_shared_payment.py": {
+      "lf": "b3cff22e4ede0930ee78af1f92cbef1c8518fe6a50d1e50be6b4abe96a9d55d9",
+      "raw": "73414facf36db4777155a13d32893b08f8007ade4ca958dba4cca8d8a5e5f167"
+    }
+  },
+  "started_utc": "2026-12-12T13:04:52.883563+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "4f43640f73dd10e327eeef7c82bb72b7191ce1c9105f7d35d2ed34c32053c797",
+    "raw": "549464809b9331ff1b66b5d6e8332fa5db5095ea506b6d16daa05c5d04060c5a"
+  }
+}

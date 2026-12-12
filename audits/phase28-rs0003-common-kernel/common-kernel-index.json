@@ -1,0 +1,850 @@
+[
+  {
+    "T": [
+      5,
+      8,
+      11,
+      21,
+      25,
+      26,
+      27,
+      28,
+      32
+    ],
+    "baseline": 27,
+    "baseline_cover": [
+      0,
+      12,
+      15,
+      18,
+      29,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "component_extra": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forced_exclusion_certificates": [
+      {
+        "baseline": 4,
+        "component": 0,
+        "forced": [
+          6
+        ],
+        "forced_lower": 5,
+        "packing": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17
+          ],
+          [
+            18,
+            19,
+            20
+          ]
+        ],
+        "source_edge_indices": [
+          0,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 2,
+        "forced": [
+          7
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            36,
+            61,
+            62
+          ]
+        ],
+        "source_edge_indices": [
+          38
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 3,
+        "forced": [
+          10
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            40,
+            69,
+            70
+          ]
+        ],
+        "source_edge_indices": [
+          42
+        ]
+      },
+      {
+        "baseline": 2,
+        "component": 6,
+        "forced": [
+          30,
+          31
+        ],
+        "forced_lower": 3,
+        "packing": [
+          [
+            53,
+            55,
+            100
+          ]
+        ],
+        "source_edge_indices": [
+          60
+        ]
+      }
+    ],
+    "largest_component": 15,
+    "paid_pair_cover": [
+      0,
+      7,
+      12,
+      15,
+      18,
+      29,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "pair_hits": [
+      {
+        "center": 8,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          6,
+          7
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          33
+        ],
+        "pair": [
+          22,
+          33
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          39
+        ],
+        "pair": [
+          24,
+          39
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          29
+        ],
+        "pair": [
+          4,
+          29
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          7,
+          30
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          31
+        ],
+        "pair": [
+          10,
+          31
+        ]
+      }
+    ],
+    "tid": 14
+  },
+  {
+    "T": [
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32,
+      35
+    ],
+    "baseline": 25,
+    "baseline_cover": [
+      1,
+      2,
+      3,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "component_extra": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forced_exclusion_certificates": [
+      {
+        "baseline": 5,
+        "component": 0,
+        "forced": [
+          6
+        ],
+        "forced_lower": 6,
+        "packing": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            9,
+            12
+          ],
+          [
+            2,
+            15,
+            18
+          ],
+          [
+            24,
+            10,
+            40
+          ],
+          [
+            38,
+            65,
+            66
+          ]
+        ],
+        "source_edge_indices": [
+          1,
+          8,
+          9,
+          21,
+          40
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 1,
+        "forced": [
+          7
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            36,
+            61,
+            62
+          ]
+        ],
+        "source_edge_indices": [
+          38
+        ]
+      },
+      {
+        "baseline": 5,
+        "component": 0,
+        "forced": [
+          10
+        ],
+        "forced_lower": 6,
+        "packing": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            9,
+            12
+          ],
+          [
+            2,
+            15,
+            18
+          ],
+          [
+            24,
+            5,
+            38
+          ],
+          [
+            40,
+            69,
+            70
+          ]
+        ],
+        "source_edge_indices": [
+          7,
+          8,
+          9,
+          19,
+          42
+        ]
+      },
+      {
+        "baseline": 2,
+        "component": 7,
+        "forced": [
+          30,
+          31
+        ],
+        "forced_lower": 3,
+        "packing": [
+          [
+            53,
+            55,
+            100
+          ]
+        ],
+        "source_edge_indices": [
+          60
+        ]
+      }
+    ],
+    "largest_component": 19,
+    "paid_pair_cover": [
+      1,
+      2,
+      3,
+      7,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "pair_hits": [
+      {
+        "center": 8,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          6,
+          7
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          33
+        ],
+        "pair": [
+          22,
+          33
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          39
+        ],
+        "pair": [
+          24,
+          39
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          29
+        ],
+        "pair": [
+          4,
+          29
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          7,
+          30
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          31
+        ],
+        "pair": [
+          10,
+          31
+        ]
+      }
+    ],
+    "tid": 35
+  },
+  {
+    "T": [
+      8,
+      11,
+      21,
+      25,
+      26,
+      27,
+      28,
+      32,
+      35
+    ],
+    "baseline": 27,
+    "baseline_cover": [
+      0,
+      3,
+      12,
+      15,
+      18,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "component_extra": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forced_exclusion_certificates": [
+      {
+        "baseline": 7,
+        "component": 0,
+        "forced": [
+          6
+        ],
+        "forced_lower": 8,
+        "packing": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17
+          ],
+          [
+            18,
+            19,
+            20
+          ],
+          [
+            24,
+            10,
+            40
+          ],
+          [
+            38,
+            65,
+            66
+          ]
+        ],
+        "source_edge_indices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          21,
+          40
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 1,
+        "forced": [
+          7
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            36,
+            61,
+            62
+          ]
+        ],
+        "source_edge_indices": [
+          38
+        ]
+      },
+      {
+        "baseline": 7,
+        "component": 0,
+        "forced": [
+          10
+        ],
+        "forced_lower": 8,
+        "packing": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17
+          ],
+          [
+            18,
+            19,
+            20
+          ],
+          [
+            38,
+            65,
+            66
+          ],
+          [
+            40,
+            69,
+            70
+          ]
+        ],
+        "source_edge_indices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          40,
+          42
+        ]
+      },
+      {
+        "baseline": 2,
+        "component": 4,
+        "forced": [
+          30,
+          31
+        ],
+        "forced_lower": 3,
+        "packing": [
+          [
+            53,
+            55,
+            100
+          ]
+        ],
+        "source_edge_indices": [
+          60
+        ]
+      }
+    ],
+    "largest_component": 25,
+    "paid_pair_cover": [
+      0,
+      3,
+      7,
+      12,
+      15,
+      18,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "pair_hits": [
+      {
+        "center": 8,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          6,
+          7
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          33
+        ],
+        "pair": [
+          22,
+          33
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          39
+        ],
+        "pair": [
+          24,
+          39
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          29
+        ],
+        "pair": [
+          4,
+          29
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          7,
+          30
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          31
+        ],
+        "pair": [
+          10,
+          31
+        ]
+      }
+    ],
+    "tid": 39
+  }
+]
