@@ -1,0 +1,350 @@
+[
+  {
+    "add": [],
+    "after": 10,
+    "before": 8,
+    "component_size_changes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 1,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 0,
+    "kind": "cover_exchange",
+    "remove": []
+  },
+  {
+    "add": [
+      10,
+      30,
+      55
+    ],
+    "after": 12,
+    "before": 8,
+    "component_size_changes": [
+      0,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 1,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 0,
+    "kind": "cover_exchange",
+    "remove": [
+      7,
+      31,
+      53
+    ]
+  },
+  {
+    "add": [
+      7
+    ],
+    "after": 10,
+    "before": 2,
+    "component_size_changes": [
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 1,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 0,
+    "kind": "cover_exchange",
+    "remove": [
+      6
+    ]
+  },
+  {
+    "add": [
+      10,
+      30,
+      55
+    ],
+    "after": 12,
+    "before": 4,
+    "component_size_changes": [
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 1,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 0,
+    "kind": "cover_exchange",
+    "remove": [
+      9,
+      31,
+      53
+    ]
+  },
+  {
+    "add": [
+      9
+    ],
+    "after": 14,
+    "before": 10,
+    "component_size_changes": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 2,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 1,
+    "kind": "cover_exchange",
+    "remove": []
+  },
+  {
+    "add": [
+      7,
+      9,
+      31,
+      53
+    ],
+    "after": 14,
+    "before": 12,
+    "component_size_changes": [
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 2,
+    "cost_before": 1,
+    "credit_after": 1,
+    "credit_before": 1,
+    "kind": "cover_exchange",
+    "remove": [
+      10,
+      30,
+      55
+    ]
+  },
+  {
+    "add": [
+      7
+    ],
+    "after": 14,
+    "before": 6,
+    "component_size_changes": [
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_after": 2,
+    "cost_before": 2,
+    "credit_after": 1,
+    "credit_before": 0,
+    "kind": "cover_exchange",
+    "remove": [
+      6
+    ]
+  },
+  {
+    "geometric_symmetry_claimed": false,
+    "individual_costs": [
+      1,
+      1,
+      1
+    ],
+    "kind": "controls_and_availability",
+    "nonsharing_pair_cost": 2,
+    "pairwise_sharing_does_not_imply_one_payment_triple": true,
+    "sharing_pair_costs": [
+      1,
+      1
+    ],
+    "states": [
+      {
+        "Q": 1,
+        "Q_attainers": [
+          10
+        ],
+        "mask": 10,
+        "rZ": 0,
+        "rZ_attainers": [
+          0
+        ]
+      },
+      {
+        "Q": 1,
+        "Q_attainers": [
+          12
+        ],
+        "mask": 12,
+        "rZ": 0,
+        "rZ_attainers": [
+          0
+        ]
+      },
+      {
+        "Q": 1,
+        "Q_attainers": [
+          10,
+          12,
+          14
+        ],
+        "mask": 14,
+        "rZ": 0,
+        "rZ_attainers": [
+          0
+        ]
+      }
+    ],
+    "triple_cost": 2,
+    "type0_zero_catch_up_imported": false
+  }
+]

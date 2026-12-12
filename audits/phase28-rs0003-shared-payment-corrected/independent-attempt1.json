@@ -1,0 +1,73 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_shared_payment.py",
+    "--emit"
+  ],
+  "evidence_base": "0eba3ee20f2b094aeb771f0f148aaf259348cb12",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T12:15:11.005220+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-cover-mechanism/PROOF.md": {
+      "lf": "b81cff9e967de8ec7e1c39f6dddd90a4c917c38fd890d5ca135573c01ea093ea",
+      "raw": "60b08c7b8f29c04e1ec445223e76855a5b7c6c516afd42bb79932e9ae853611a"
+    },
+    "audits/phase28-rs0003-cover-mechanism/certificates.jsonl": {
+      "lf": "f91e210a7cb288698c67d90a3dc0f721af5f32b751857b65312c76fcb7b8e061",
+      "raw": "bf50ac79aded939f178555824fdde16eb8782e9a9b2a5f8e0ca65e91f78125f0"
+    },
+    "audits/phase28-rs0003-cover-mechanism/independent.jsonl": {
+      "lf": "cb88d06df097932164e290cbe977fbaf21d14525b9ff0781a1dc6f835b21d6aa",
+      "raw": "39145c969bca016afa3e8b0119a793e9f9c5c586be9006b9a6eb091073da9d04"
+    },
+    "audits/phase28-rs0003-cover-mechanism/next-shared-payment-inputs.json": {
+      "lf": "b6cfcf679268793c21cf6fe39774b3efd4f62176e5bab5c091437e62391da49c",
+      "raw": "e54ea13818dd28ee583ebd0b82d6dbee7025358f4b475a059a78c3de2d2ce0c7"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl": {
+      "lf": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+      "raw": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/geometry-replay-manifest.json": {
+      "lf": "66370a5b7205f4d2eab5f748aba617908820b0ddc12fba041e5a8d8dd5d3f873",
+      "raw": "3dc735cde684f0767a5fa70441eab129e1c03a41486d07ca3ad6d6f489b57efb"
+    },
+    "audits/phase28-rs0003-shared-payment/PROOF.md": {
+      "lf": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+      "raw": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a"
+    },
+    "scripts/construct_rs0003_cover_mechanism.py": {
+      "lf": "448e8a91da98147fde32b65cffa1cc7ef90cb475c56d2bdf7cb92158700455f5",
+      "raw": "c20506f471fa7379eec3e7f521e98c5f9fb277750de930dd1b9d4c51da039473"
+    },
+    "scripts/rs0003_shared_payment_io.py": {
+      "lf": "ef7365268e601419d09f6bf17a4fd5728b4f72c61aa62adc2b8abd7e908fbe41",
+      "raw": "ef7365268e601419d09f6bf17a4fd5728b4f72c61aa62adc2b8abd7e908fbe41"
+    },
+    "scripts/verify_rs0003_cover_mechanism.py": {
+      "lf": "fddd6dba8f3964fbad8da4816bf676ebce4c6af8b870cbc05dbb5b5cc6980686",
+      "raw": "24340c4460ef5c0c35505066235543b87f1b527ccf5d430f3a092c1695108853"
+    },
+    "scripts/verify_rs0003_shared_payment.py": {
+      "lf": "b3cff22e4ede0930ee78af1f92cbef1c8518fe6a50d1e50be6b4abe96a9d55d9",
+      "raw": "b3cff22e4ede0930ee78af1f92cbef1c8518fe6a50d1e50be6b4abe96a9d55d9"
+    }
+  },
+  "started_utc": "2026-12-12T12:15:10.558712+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+    "raw": "fa1a1cea42f47e548feaacd068ee13984ebc66125e204c7b3b51e1ff727d3ad2"
+  }
+}

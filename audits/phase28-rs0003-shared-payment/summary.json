@@ -1,0 +1,92 @@
+{
+  "independent": {
+    "W": 2821,
+    "baseline": 27,
+    "component_exhaustive_masks": 33228,
+    "cover_exchanges": 7,
+    "endpoint_orientations": 729,
+    "forced_port_table_entries": 43,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "maximumT": 9,
+    "minimal_paid_pairs_explained": 2,
+    "other_component_explanations_open": 14,
+    "physical_components": 24,
+    "recertified_slice_minima": 8,
+    "saved_cover_checks": 8,
+    "scope": "exact finite physical-component shared-payment mechanism;not universal recovery",
+    "slice_costs": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "slice_masks": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  "independent_method": {
+    "algorithm": "union-find/named forced subsets/Cartesian endpoint choices/pinned independent global hitting-set recurrence",
+    "exact_recurrence_cache": {
+      "currsize": 126,
+      "hits": 335,
+      "maxsize": null,
+      "misses": 126
+    },
+    "exact_recurrence_source": "scripts/verify_rs0003_cover_mechanism.py",
+    "global_exact_minima": 8,
+    "kind": "independent_method",
+    "literal_records_checked": 42,
+    "source_pin_verified_by": "six-input gate before run_path"
+  },
+  "producer": {
+    "W": 2821,
+    "baseline": 27,
+    "component_exhaustive_masks": 33228,
+    "cover_exchanges": 7,
+    "endpoint_orientations": 729,
+    "forced_port_table_entries": 43,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "maximumT": 9,
+    "minimal_paid_pairs_explained": 2,
+    "other_component_explanations_open": 14,
+    "physical_components": 24,
+    "recertified_slice_minima": 8,
+    "saved_cover_checks": 8,
+    "scope": "exact finite physical-component shared-payment mechanism;not universal recovery",
+    "slice_costs": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "slice_masks": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ]
+  }
+}
