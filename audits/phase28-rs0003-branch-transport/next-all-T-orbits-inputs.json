@@ -1,0 +1,43 @@
+{
+  "acceptance": [
+    "Use the full saved point/edge maps and group composition table,not just cost-array equality. Prove all45 T choices are closed under the subgroup,each orbit/stabilizer and all source/target center-index maps exact,with no symmetry-omitted cases.",
+    "Independently verify every actual residual/attachment/activation constraint image and corresponding cost/credit/full-cover witness transport. Old23040 minima and all45/circuit classifications are inherited;new result is a structural orbit certificate,not new host/domain exhaustion or an arbitrary-host template theorem.",
+    "Determine the exact relationship between subgroup orbits and the17 ordered cost signatures. Test raw-order comparisons and nonidentity bit permutations adversarially;save mismatches instead of forcing an equality. Scope any graph symmetry separately from coordinate/affine arithmetic symmetry.",
+    "Retain current four-target2048 cases/32768 branch minima/404 point entries/244 edge images/108 attachment images/132 transported terms/16 compositions/6 controls,all earlier8192/4096/128-3968/192 source counts and4338/512/131072 gluing,31/26/T9/W2821/fullledger5642 and coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb. Fresh geometry/assertions/exact commands/versions/SHAs/dated logs/raw+LF hashes before arithmetic claims. Both assignments/universal/global/prescribed-extension/human/formal gates remain open;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_images": 180,
+    "activation_images": 92160,
+    "baseline_histogram": {
+      "25": 20,
+      "26": 16,
+      "27": 7,
+      "28": 2
+    },
+    "explicit_group_elements": 4,
+    "inherited_cases": 23040,
+    "known_nonmatroid_T": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "maximum_T_choices": 45,
+    "ordered_cost_signatures_inherited": 17,
+    "patterns_per_T": 512
+  },
+  "evidence_base": "4daf5042f57287b744be31587219658cf11b2c04",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator proof/audit;one saved host/explicit Klein-four subgroup,not full automorphism-group enumeration/arithmetic extension/global recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-branch-transport/PROOF.md": "dd8a645ffded21578f71e7fda3eabab75961ac762d6ef43c2d2a2656552e1c51",
+    "audits/phase28-rs0003-branch-transport/certificates.jsonl": "a403aab2063005f865471423984ea4a8581253a60010485c96b9286d95779eb5",
+    "audits/phase28-rs0003-branch-transport/independent.jsonl": "8d9f129ba445dee2665323453d1e10841a60b6cdbb0b889a2c3a87e6abef7cb9",
+    "scripts/construct_rs0003_branch_transport.py": "99c26610041d1d968c0ddc3ae76fbe567e57d922994ef59f811fe1164f8bddf5",
+    "scripts/verify_rs0003_branch_transport.py": "4081a1b83593193c042c8d3fa1333ca69cae1150737ea40c1cc44dd3d53830cd"
+  },
+  "status": "Prospective complete45-T orbit decomposition and label-aware cube transport under the explicit subgroup;four nonmatroid-choice maps/common-offset theorem supplied",
+  "task": "Apply the four explicitly certified101-point hypergraph maps to every one of the45 known maximum-T choices. Independently reconstruct all subgroup T orbits/stabilizers and every center-bit permutation,then prove/check label-aware transport of all23040 existing cube cases under all4 maps. Explain which structural orbit invariants account for baselines/credits/zero clauses/nonmatroid membership. Compare with the17 inherited ORDERED cost signatures only after explicit center-bit relabeling;do not equate an ordered numerical signature to an isomorphism orbit or claim this subgroup is the full automorphism group."
+}
