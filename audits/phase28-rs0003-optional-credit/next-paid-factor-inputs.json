@@ -1,0 +1,69 @@
+{
+  "acceptance": [
+    "Verify the auxiliary factor-source hash before reading it,along with six current source pins. Prove envelope factorization by independent Cartesian maximization and zero-family rank factorization using nonnegativity of every normalized factor. Include a countercontrol showing why negative-factor cancellation cannot be ignored.",
+    "Use two independent constructions/checks of every factor Q/rZ table and reconstruct all8192 representative entries plus45 transports. Explain all724 representative/1744 labeled strict gaps and all four full-gap types;free/modular variable occurrences are not new arithmetic private-point pools.",
+    "Enumerate inclusion-minimal strict-gap masks and complete one-index gap transitions,retaining exact signed counts and smallest disappearance/persistence witnesses. Source0 has restricted gaps but equal full values,so a proposed globally upward-closed shortcut must survive this actual countercontrol. Preserve every paid/zero attainer and raw negative credit marginal.",
+    "Keep Q matroid10types/27models versus rZ15types/41models,Q(full)=k,full31 versus best zero-only32 for four types,all prior marginal/square/pair counts,707 signed coefficients/18 host-17 ordered-16 function classes/all23040 inherited minima/geometry/ledger/failures. Fresh geometry/assertions/exact argv/interpreter/versions/source-proof-input SHAs/dated exits/raw+LF logs;T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "auxiliary_factor_source": {
+    "commit": "35bb7af903c3776ea0c9df558dc43be3e0f0e191",
+    "path": "audits/phase28-rs0003-cost-interactions/certificates.jsonl",
+    "sha256_lf": "60d70f928fd881ef8aae8771c39dc43ab2e12bb7c4e2bdb125618fdee7e829cf"
+  },
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "center_indices": 9,
+    "cost_types": 16,
+    "coupled_factor_occurrences": 17,
+    "free_variable_occurrences": 47,
+    "full_gap_types": [
+      10,
+      14,
+      35,
+      39
+    ],
+    "nonzero_modular_variable_occurrences": 1,
+    "representative_entries": 8192,
+    "representative_tids": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      14,
+      15,
+      19,
+      20,
+      21,
+      29,
+      30,
+      34,
+      35,
+      39,
+      40
+    ],
+    "strict_gap_types": [
+      0,
+      10,
+      14,
+      35,
+      39
+    ],
+    "strict_labeled_entries": 1744,
+    "strict_representative_entries": 724
+  },
+  "evidence_base": "50e2146e5ae86b52f91ed6e7d800f2ac50e4ab3b",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Coordinator bounded finite paid-credit factor/coalition audit;not global recovery or new density bound",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-optional-credit/PROOF.md": "b310ea733b66b7fe8c5529722ca8fd2e085782c59eafa0add9e20f1ac3224f90",
+    "audits/phase28-rs0003-optional-credit/certificates.jsonl": "778eed6d94ade50e42f09180162810c64480c400ff29d225e566b8df21cba404",
+    "audits/phase28-rs0003-optional-credit/independent.jsonl": "d5648d4956e1e9413fe4ff863cbabf0664539e7c3b3ea99ba0f4aa1fed8dddfd",
+    "scripts/construct_rs0003_optional_credit.py": "a63359722b47a282e736b8ddfd3b21b9647ddb28c315e65d0cdad91ce94b7475",
+    "scripts/verify_rs0003_optional_credit.py": "c2b38ac2ddf4f46056bf5bb968e5a5cf5eb7ece130f7eac21df12182be1b0cc5"
+  },
+  "status": "Prospective additive-factor explanation of paid-credit advantages and gap transitions;complete Q/rZ tables supplied",
+  "task": "Explain the strict optional-credit advantage Q-rZ through the certified disjoint additive factors. Prove and independently verify Q(S)=sum_B Q_B(S intersect B) and rZ(S)=sum_B rZ_B(S intersect B) for normalized nonnegative factor costs,then classify minimal strict-gap coalitions and one-index gap changes. Determine exactly where a strict gap survives or disappears when available center indices are added;do not assume Q-rZ is monotone or an upward-closed obstruction family. Tie every local witness to actual source T labels and paid/zero attainers. This is finite structural explanation,not arbitrary-host recovery."
+}

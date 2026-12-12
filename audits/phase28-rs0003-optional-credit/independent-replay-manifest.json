@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_optional_credit.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T09:07:59.032472+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-marginal-squares/PROOF.md": {
+      "lf": "5763fbf236f45dd77ff7bc7033805906ee878008e2bf42dabc08a75144c5a1f6",
+      "raw": "81301eeb1dc06a97a02c2b461af8bb6ccdb80899e7c0c4fa938136a521ec8185"
+    },
+    "audits/phase28-rs0003-marginal-squares/certificates.jsonl": {
+      "lf": "c23ab761de2eaab646dc5210602b406d45b2a7f5b66f2012c4423ed1400dae7a",
+      "raw": "fd0eefb7c72577dc0420bc5d97a42d45b629d89850de1feeceead92ff31a7747"
+    },
+    "audits/phase28-rs0003-marginal-squares/independent.jsonl": {
+      "lf": "dfaca6db3b3841e59434c4fb1af907e929183ba9836056d42442c922dffcc145",
+      "raw": "7e194a1eca41a2022feff8642486f397137fd86cfc0f94bae3a2c5b1e5fb96d1"
+    },
+    "audits/phase28-rs0003-marginal-squares/next-optional-credit-inputs.json": {
+      "lf": "a3e3bf9e5ea6a9b6cc46a5d4e5fc4be3aac6acc3d94ab8e8c0410b711ded1091",
+      "raw": "97a9844141a20e99bc675c213fec3b94854370792cab49033b96a850a2aafca5"
+    },
+    "audits/phase28-rs0003-optional-credit/PROOF.md": {
+      "lf": "b310ea733b66b7fe8c5529722ca8fd2e085782c59eafa0add9e20f1ac3224f90",
+      "raw": "b310ea733b66b7fe8c5529722ca8fd2e085782c59eafa0add9e20f1ac3224f90"
+    },
+    "audits/phase28-rs0003-optional-credit/certificates.jsonl": {
+      "lf": "778eed6d94ade50e42f09180162810c64480c400ff29d225e566b8df21cba404",
+      "raw": "778eed6d94ade50e42f09180162810c64480c400ff29d225e566b8df21cba404"
+    },
+    "audits/phase28-rs0003-optional-credit/geometry-replay-manifest.json": {
+      "lf": "34ecd4c2dee7ce0803c2552bff3ee1d6e2c2cc53064f45a95aeb1b509cc3fe14",
+      "raw": "679a9299b56c0729dc9b479eb54f243c1ccdc58452806bc5fa175228240ecdb5"
+    },
+    "scripts/construct_rs0003_marginal_squares.py": {
+      "lf": "e0ee6d65f939da2832ac80374cd6c4a8417574feb1ed572a4ae6bef5abc84807",
+      "raw": "6f0674bc94912cb10a5016a999e07f27e144747073ec46215b7c52ed8ccc317f"
+    },
+    "scripts/rs0003_optional_credit_io.py": {
+      "lf": "5ec46269887d25f6a59b4891ee13ca4edf2e8230ab4809213d00c3eda90e8f1f",
+      "raw": "5ec46269887d25f6a59b4891ee13ca4edf2e8230ab4809213d00c3eda90e8f1f"
+    },
+    "scripts/verify_rs0003_marginal_squares.py": {
+      "lf": "22b4750a293df336a1e353d8910876630f4c9d0b7142e1cf3de60f9d72b866d6",
+      "raw": "0fdcb4b9e523198ed1f93f23b679cd910730a1a913095b1f53a2611d98d86690"
+    },
+    "scripts/verify_rs0003_optional_credit.py": {
+      "lf": "c2b38ac2ddf4f46056bf5bb968e5a5cf5eb7ece130f7eac21df12182be1b0cc5",
+      "raw": "c2b38ac2ddf4f46056bf5bb968e5a5cf5eb7ece130f7eac21df12182be1b0cc5"
+    }
+  },
+  "started_utc": "2026-12-12T09:07:46.991486+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "dd440a1e085130acb2e556c1adff152317b0a0f88710dcadf7e6dccf64a3bd36",
+    "raw": "eaad60da51119fac734623b779c2f4db1920b707188b3ce5a1af2c88566e2776"
+  }
+}
