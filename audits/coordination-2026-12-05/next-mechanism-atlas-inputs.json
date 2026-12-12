@@ -1,0 +1,40 @@
+{
+  "acceptance": [
+    "Verify six top-level SHA256-LF pins and all34 nested inventory pins before reading certificates or executing source;inspect relevant source before isolated execution,retain assertions/exact argv/versions/SHAs/dated exits/raw+LF logs and fresh geometry for fresh arithmetic claims.",
+    "Prove exact17-key coverage and extract actual source records,labels,full edges/pairs,minimum witnesses,cost-credit and complete Q/rZ attaining selections. Use corrected shared-payment proof/evidence and preserve initial P2 correction/thread/history. Independent code must not import producer mathematics.",
+    "Reconcile every duplicated slice entry across mechanisms;separately implement exact checking for the finite union or sharply label inherited versus recertified minima. Preserve primal/lower certificates and all failed candidate/transport controls,including alternate102 success versus106 failure.",
+    "For each representative minimal gap,test bounded supersets in its verified coupled factor;save exact supporting witnesses or failures and distinguish rank catch-up,remaining gap,changing attainers and unavailable cover transport. No assumption that gaps are upward closed:retain the actual type0 disappearance example. Do not claim complete larger-availability explanation unless separately established.",
+    "The final two mechanisms complete the planned17-entry supply inventory only;both assignments/global recovery/prescribed extension/universal closure/sharp5/9 remain open. Save the next sharply stated input/acceptance/source pins;no own approval/merge,access retry/bypass,new worker/model/spending,desktop dispatch,later phase or scientific-human-formal promotion."
+  ],
+  "audit_input_commit": "f4733b77c9b8ea42e146a4a7798a218154a85b6c",
+  "domain": {
+    "all_maximum_T_count_inherited": 45,
+    "full_cube_entries_inherited": 23040,
+    "representative_minimal_coalitions": 17,
+    "representative_tids": [
+      0,
+      10,
+      14,
+      35,
+      39
+    ],
+    "source_pin_files": 34
+  },
+  "evidence_base": "ac5a830b3ca94ea6dcb3f343f61b208aad6caa36",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Cross-source17 representative mechanism consistency plus bounded factor-extension audit;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-final-quadruples/PROOF.md": "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-factors/certificates.jsonl": "f3544833b0850e34e55cbf878aa2536603d025f811540754ca44be79dddd9085",
+    "scripts/construct_rs0003_final_quadruples.py": "523e20957e3c4f67978e8b96d738b9dfd796fdc3439fede5f7e7a82fe6822d5d",
+    "scripts/verify_rs0003_final_quadruples.py": "488ad1e07cbf6dabac374b734ce12a243a35282ca28bd675621d5bb5a1b5a50a"
+  },
+  "source_input_path": "audits/phase28-rs0003-final-quadruples/next-mechanism-atlas-inputs.json",
+  "source_input_sha256_lf": "4ede57f82e67724d32d655ae6c094f805eca933534b243cf69b5e1916c234689",
+  "status": "Prospective complete representative mechanism atlas consistency and bounded extension audit",
+  "task": "Verify the prepared17-entry mechanism inventory against the original minimal-gap list and every pinned source certificate/proof/independent output. Validate six top-level pins,then all34 nested source pins before parsing source data. Extract actual center labels,literal witnesses/constraints,costs and complete Q/rZ attainers for all17 representative minimal coalitions;reconcile corrected type14 proof versus preserved P2 preimage. Independently recertify the combined bounded slice domain,or state precisely which minima are inherited and which are freshly rechecked. Test whether extending each minimal availability inside its coupled factor preserves its gap and witness;retain actual failures,especially type0 catch-up,and do not infer all larger gaps explained from the minimal atlas. Supply a self-contained source-to-mechanism consistency certificate and exact next input for the sharp remaining extension obligation."
+}
