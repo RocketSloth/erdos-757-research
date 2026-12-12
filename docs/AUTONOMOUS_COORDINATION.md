@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: December12,04:52UTC run;existing hourly ACTIVE/failed-run-only,all1065 runs across59 prior heads pass;PR72 adds43 passing workflows. Only coordinator verified,assigned High/Medium unattested. Full18-class colored T-orbit partition across45 choices supplied by3-round invariant plus explicit maps;next nine-center recovery-function quotient. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
+Latest verification, December12:05:54UTC run,verification completed December12 local. Existing hourly ACTIVE/failed-run-only,all1108 runs across60 prior heads pass;PR73 adds44 passing workflows. Only coordinator verified,assigned High/Medium unattested.16 abstract cost-function classes versus17 ordered arrays/18 full colored hosts supplied;next exact interaction/additive-factor audit. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -122,3 +122,5 @@ All-center orbit checkpoint:exact26928/29378-character issue bodies and7557-char
 Colored-collision checkpoint:exact27411/29956-character issue bodies and7642-character PR14 body preserved before replacement. CC1 invariant separates equal-cost T34/T44 under all hypergraph automorphisms;full45-T partition remains prospective. Existing geometry/ledger/scientific-human-formal/worker boundaries retained.
 
 Full colored-orbit checkpoint:exact27798/32541-character issue bodies and7871-character PR14 body preserved before replacement.18 full colored classes now proved;full group/kernel and affine-coordinate symmetry remain unclassified. Next abstract extra-cost equivalence is distinct from host isomorphism. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Cost-isomorphism checkpoint:exact29080/33842-character issue bodies and8465-character PR14 body preserved before replacement.16 cost types now proved;abstract permutations are not host/affine maps. Interaction/additive-factor task remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
