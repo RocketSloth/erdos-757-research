@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: all863 listed runs across54 prior heads pass;PR67 adds38 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Exact envelope-certified4338 local profiles/512 masks/tree-gluing proof supplied;next symbolic one-incidence messages/4096 root parameter cases. Existing worker/access/cost/review boundaries unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: December12,00:45UTC run; all903 listed runs across55 prior heads pass;PR68 adds39 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Symbolic branch/root zero criterion supplied;next explicit four-T transport/common-offset branch substitution. Existing worker/access/cost/review boundaries unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -112,3 +112,5 @@ Higher-degree envelope checkpoint:exact24760/29334-character issue bodies and964
 Forced/banned checkpoint:exact25495/30061-character issue bodies and9704-character PR14 body preserved before current replacement. Owner autonomy request honored by continued substantive coordinator work and current handoff,without claiming unavailable assigned seats are running. General finite proof/finite source/human/formal review and geometry/ledger boundaries retained.
 
 Envelope tree-gluing checkpoint:exact24328/27017-character issue bodies and7021-character PR14 body preserved before current replacement. General consistent-cover identity/forest recurrence and finite saved-T evidence remain separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
+
+Symbolic root checkpoint:exact25019/27770-character issue bodies and6992-character PR14 body preserved before current replacement. Conditional one-incidence proof/literal17-point template/finite4096 parameters differ from universal recovery/density. Geometry/ledger/signed-exception/review/worker boundaries retained.
