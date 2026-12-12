@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_marginal_squares.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T08:06:32.519296+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-cost-interactions/PROOF.md": {
+      "lf": "6b1daf49eb71baa177cdf16b6c358da5149de58561fc14e3b1b36a061c6bcff6",
+      "raw": "9c8aed4776bd84d76f8f28f06c1d66942f770723174fe256d87e1870a7b826ee"
+    },
+    "audits/phase28-rs0003-cost-interactions/certificates.jsonl": {
+      "lf": "60d70f928fd881ef8aae8771c39dc43ab2e12bb7c4e2bdb125618fdee7e829cf",
+      "raw": "9bb3e84aaf4afc18edde07dcd3d521a5acd93b74bb263181f6e63c92b3df6172"
+    },
+    "audits/phase28-rs0003-cost-interactions/independent.jsonl": {
+      "lf": "2d0bcd3ce040e533b46af6006bd4e14c2e242c105b86324aee16cb0d5d63f94e",
+      "raw": "640ec28e844b1ba26f5e43950e67afc6a35bacdb13c4a2686c37282bde506737"
+    },
+    "audits/phase28-rs0003-cost-interactions/next-marginal-square-inputs.json": {
+      "lf": "29a058300003f9018526e1142d6d6b43cdca2cdc3a21d17d2b40606c8e97fb08",
+      "raw": "8b0749dc6e547e90d1feb88e48678581475b2dcf8b10972e3346c3c3549a0733"
+    },
+    "audits/phase28-rs0003-marginal-squares/PROOF.md": {
+      "lf": "5763fbf236f45dd77ff7bc7033805906ee878008e2bf42dabc08a75144c5a1f6",
+      "raw": "5763fbf236f45dd77ff7bc7033805906ee878008e2bf42dabc08a75144c5a1f6"
+    },
+    "audits/phase28-rs0003-marginal-squares/certificates.jsonl": {
+      "lf": "c23ab761de2eaab646dc5210602b406d45b2a7f5b66f2012c4423ed1400dae7a",
+      "raw": "c23ab761de2eaab646dc5210602b406d45b2a7f5b66f2012c4423ed1400dae7a"
+    },
+    "audits/phase28-rs0003-marginal-squares/geometry-replay-manifest.json": {
+      "lf": "624f742808e1973bd2b111e69f7ac70289fedecd4db9c65cbb6db860ac1fe870",
+      "raw": "448facd668dae27937ab21554db7cc53977b5e57a82bb73741d6f2500ebaa8d7"
+    },
+    "scripts/construct_rs0003_cost_interactions.py": {
+      "lf": "9a1777cf2815affd16b65ac977435465af8cec3e2cf9e007757572b116152c53",
+      "raw": "e6d5a45760dc8171545808d356c53f02355217c95ebb8ab59e86dbea576b0551"
+    },
+    "scripts/rs0003_marginal_squares_io.py": {
+      "lf": "30f8c4abe7b8c9add936c46c5355ea4001245de78864281c0d998831f645bed6",
+      "raw": "30f8c4abe7b8c9add936c46c5355ea4001245de78864281c0d998831f645bed6"
+    },
+    "scripts/verify_rs0003_cost_interactions.py": {
+      "lf": "118debc3e10dd5e0e440c64753d426663f69d491161844a9f779d8a1da17f84e",
+      "raw": "82bce8a270feeb908ef44dfe013ee9826cde1e4bb599448a84e2c7334b585247"
+    },
+    "scripts/verify_rs0003_marginal_squares.py": {
+      "lf": "22b4750a293df336a1e353d8910876630f4c9d0b7142e1cf3de60f9d72b866d6",
+      "raw": "22b4750a293df336a1e353d8910876630f4c9d0b7142e1cf3de60f9d72b866d6"
+    }
+  },
+  "started_utc": "2026-12-12T08:06:23.989314+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "d99afbd081c408da545a0fd8faf204f98534d994355b19859e24c22611a4b528",
+    "raw": "00266c25c2cd6e9f7467df2498b9a39089cb9994ff8f392c070138a8c23e7847"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "independent": {
+    "T_choices": 45,
+    "W": 2821,
+    "all_subset_pair_comparisons": 4194304,
+    "comparable_subset_pairs": 314928,
+    "cross_block_squares": 41088,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "maximumT": 9,
+    "property_counts": {
+      "cost_monotone": 16,
+      "cost_submodular": 0,
+      "cost_supermodular": 0,
+      "credit_monotone": 0,
+      "credit_submodular": 0,
+      "credit_supermodular": 0
+    },
+    "representative_first_differences": 36864,
+    "representative_functions": 16,
+    "representative_square_differences": 73728,
+    "scope": "independent named-set/all-subset-pair audit;not human review or formal certification",
+    "transported_first_differences": 103680,
+    "transported_square_differences": 207360,
+    "within_block_squares": 32640
+  },
+  "producer": {
+    "T_choices": 45,
+    "W": 2821,
+    "aggregate_histograms": {
+      "cost_first": {
+        "0": 18162,
+        "1": 13946,
+        "2": 4594,
+        "3": 162
+      },
+      "cost_square": {
+        "-1": 4096,
+        "-2": 48,
+        "0": 64542,
+        "1": 4952,
+        "2": 90
+      },
+      "credit_first": {
+        "-1": 4594,
+        "-2": 162,
+        "0": 13946,
+        "1": 18162
+      },
+      "credit_square": {
+        "-1": 4952,
+        "-2": 90,
+        "0": 64542,
+        "1": 4096,
+        "2": 48
+      }
+    },
+    "cost_permutation_classes": 16,
+    "cross_block_squares": 41088,
+    "full_host_classes": 18,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "summary",
+    "maximumT": 9,
+    "ordered_cost_signatures": 17,
+    "property_counts": {
+      "cost_monotone": 16,
+      "cost_submodular": 0,
+      "cost_supermodular": 0,
+      "credit_monotone": 0,
+      "credit_submodular": 0,
+      "credit_supermodular": 0
+    },
+    "representative_first_differences": 36864,
+    "representative_functions": 16,
+    "representative_square_differences": 73728,
+    "scope": "complete finite cost-credit marginal/square classification;source minima inherited,not optional-credit envelopes or universal recovery",
+    "transported_first_differences": 103680,
+    "transported_square_differences": 207360,
+    "within_block_squares": 32640
+  }
+}
