@@ -1,0 +1,17 @@
+{"cost":0,"kind":"independent_minimum","mask":0,"tau":26}
+{"cost":0,"kind":"independent_minimum","mask":1,"tau":26}
+{"cost":0,"kind":"independent_minimum","mask":2,"tau":26}
+{"cost":1,"kind":"independent_minimum","mask":3,"tau":27}
+{"cost":0,"kind":"independent_minimum","mask":4,"tau":26}
+{"cost":0,"kind":"independent_minimum","mask":5,"tau":26}
+{"cost":0,"kind":"independent_minimum","mask":6,"tau":26}
+{"cost":1,"kind":"independent_minimum","mask":7,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":64,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":65,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":66,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":67,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":68,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":69,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":70,"tau":27}
+{"cost":1,"kind":"independent_minimum","mask":71,"tau":27}
+{"availability_states":16,"exact_recurrence_cached_states":263,"failed_candidates":3,"forced_queries":5,"fresh_slice_minima":16,"geometry":"Inherited,not rerun","kind":"independent_summary","literal_pair_hits":12,"other_nontrivial_repairs_prospective":119,"physical_component_minima":24,"primal_packing_certificates":29,"same_cost_swaps":1,"universal_recovery":false}

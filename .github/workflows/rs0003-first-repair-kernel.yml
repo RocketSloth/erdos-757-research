@@ -1,0 +1,25 @@
+name: RS0003 first physical same-cost repair kernel
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  first-repair:
+    name: exact-first-physical-repair-kernel
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "9e289c828164244935979ecc3accdde11af4b30dc072e27350c6ebd61690256b  scripts/construct_rs0003_first_repair_kernel.py" | sha256sum -c -
+          echo "507c49f54bd9baf7998088e850b822314ae8b64dd1f6d70bf250cb4919ff65b5  scripts/verify_rs0003_first_repair_kernel.py" | sha256sum -c -
+          echo "6e1af96639b7bc980509bc7216054ff6796e28912b71bfd2f2d5a3f06a163f29  scripts/rs0003_first_repair_kernel_io.py" | sha256sum -c -
+          echo "4cff88d1a02b190f52f0b6e763589a6cd0036b74cccd24a2e792b832f1809533  audits/phase28-rs0003-first-repair-kernel/PROOF.md" | sha256sum -c -
+      - name: Reproduce physical core exchange and primal packing certificates
+        run: python3 -I -B scripts/construct_rs0003_first_repair_kernel.py
+      - name: Independently recertify exact slice minima attainers and failures
+        run: python3 -I -B scripts/verify_rs0003_first_repair_kernel.py

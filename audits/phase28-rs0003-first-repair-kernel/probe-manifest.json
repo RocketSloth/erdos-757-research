@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-first-repair-kernel\\h76_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T23:23:15.339680+00:00",
+  "note": "Inspected bounded physical-label probe;9+34 pins before parsing;geometry inherited",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "d679f06400b5fc247f1a5d7261b926cc0a590ea9e4846482d9f80567e6fcab45",
+  "started_utc": "2026-12-12T23:23:14.994647+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "ade8407c04d523f6b89f79ae95157bc0fe54d572228336a5e51a213efd2f62a5",
+    "raw": "0b24cc27e3e54e55c9b4788cbf20273e38f9c1d8c7f984f8def224870a508f91"
+  }
+}
