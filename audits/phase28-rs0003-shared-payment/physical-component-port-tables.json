@@ -1,0 +1,2037 @@
+[
+  {
+    "edges": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        1,
+        9,
+        12
+      ],
+      [
+        2,
+        15,
+        18
+      ]
+    ],
+    "exhaustive_masks": 32768,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            0,
+            12,
+            15,
+            18
+          ],
+          [
+            0,
+            12,
+            15,
+            19
+          ],
+          [
+            0,
+            12,
+            15,
+            20
+          ],
+          [
+            0,
+            12,
+            16,
+            18
+          ],
+          [
+            0,
+            12,
+            17,
+            18
+          ]
+        ],
+        "tau": 4
+      },
+      {
+        "forced": [
+          6
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            0,
+            6,
+            12,
+            15,
+            18
+          ],
+          [
+            0,
+            6,
+            12,
+            15,
+            19
+          ],
+          [
+            0,
+            6,
+            12,
+            15,
+            20
+          ],
+          [
+            0,
+            6,
+            12,
+            16,
+            18
+          ],
+          [
+            0,
+            6,
+            12,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            12,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            12,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            12,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            12,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            12,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            13,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            13,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            13,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            13,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            13,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            14,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            14,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            14,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            14,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            14,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            12,
+            15,
+            18
+          ],
+          [
+            2,
+            6,
+            12,
+            15,
+            19
+          ],
+          [
+            2,
+            6,
+            12,
+            15,
+            20
+          ],
+          [
+            2,
+            6,
+            12,
+            16,
+            18
+          ],
+          [
+            2,
+            6,
+            12,
+            16,
+            19
+          ],
+          [
+            2,
+            6,
+            12,
+            16,
+            20
+          ],
+          [
+            2,
+            6,
+            12,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            12,
+            17,
+            19
+          ],
+          [
+            2,
+            6,
+            12,
+            17,
+            20
+          ]
+        ],
+        "tau": 5
+      },
+      {
+        "forced": [
+          9
+        ],
+        "forced_mask": 2,
+        "minimum_covers": [
+          [
+            0,
+            9,
+            12,
+            15,
+            18
+          ],
+          [
+            0,
+            9,
+            12,
+            15,
+            19
+          ],
+          [
+            0,
+            9,
+            12,
+            15,
+            20
+          ],
+          [
+            0,
+            9,
+            12,
+            16,
+            18
+          ],
+          [
+            0,
+            9,
+            12,
+            17,
+            18
+          ],
+          [
+            0,
+            9,
+            13,
+            15,
+            18
+          ],
+          [
+            0,
+            9,
+            13,
+            15,
+            19
+          ],
+          [
+            0,
+            9,
+            13,
+            15,
+            20
+          ],
+          [
+            0,
+            9,
+            13,
+            16,
+            18
+          ],
+          [
+            0,
+            9,
+            13,
+            17,
+            18
+          ],
+          [
+            0,
+            9,
+            14,
+            15,
+            18
+          ],
+          [
+            0,
+            9,
+            14,
+            15,
+            19
+          ],
+          [
+            0,
+            9,
+            14,
+            15,
+            20
+          ],
+          [
+            0,
+            9,
+            14,
+            16,
+            18
+          ],
+          [
+            0,
+            9,
+            14,
+            17,
+            18
+          ]
+        ],
+        "tau": 5
+      },
+      {
+        "forced": [
+          6,
+          9
+        ],
+        "forced_mask": 3,
+        "minimum_covers": [
+          [
+            0,
+            6,
+            9,
+            12,
+            15,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            12,
+            15,
+            19
+          ],
+          [
+            0,
+            6,
+            9,
+            12,
+            15,
+            20
+          ],
+          [
+            0,
+            6,
+            9,
+            12,
+            16,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            12,
+            17,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            15,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            15,
+            19
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            15,
+            20
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            16,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            17,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            14,
+            15,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            14,
+            15,
+            19
+          ],
+          [
+            0,
+            6,
+            9,
+            14,
+            15,
+            20
+          ],
+          [
+            0,
+            6,
+            9,
+            14,
+            16,
+            18
+          ],
+          [
+            0,
+            6,
+            9,
+            14,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            12,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            12,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            9,
+            12,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            9,
+            12,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            12,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            13,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            13,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            9,
+            13,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            9,
+            13,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            13,
+            17,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            14,
+            15,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            14,
+            15,
+            19
+          ],
+          [
+            1,
+            6,
+            9,
+            14,
+            15,
+            20
+          ],
+          [
+            1,
+            6,
+            9,
+            14,
+            16,
+            18
+          ],
+          [
+            1,
+            6,
+            9,
+            14,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            15,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            15,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            15,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            16,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            16,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            16,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            17,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            12,
+            17,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            15,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            15,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            15,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            16,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            16,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            16,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            17,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            13,
+            17,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            15,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            15,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            15,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            16,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            16,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            16,
+            20
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            17,
+            18
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            17,
+            19
+          ],
+          [
+            2,
+            6,
+            9,
+            14,
+            17,
+            20
+          ]
+        ],
+        "tau": 6
+      }
+    ],
+    "index": 0,
+    "kind": "physical_component",
+    "ports": [
+      6,
+      9
+    ],
+    "vertices": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "edges": [],
+    "exhaustive_masks": 2,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          []
+        ],
+        "tau": 0
+      },
+      {
+        "forced": [
+          4
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            4
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 1,
+    "kind": "physical_component",
+    "ports": [
+      4
+    ],
+    "vertices": [
+      4
+    ]
+  },
+  {
+    "edges": [
+      [
+        23,
+        7,
+        36
+      ],
+      [
+        36,
+        61,
+        62
+      ]
+    ],
+    "exhaustive_masks": 32,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            36
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          7
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            7,
+            36
+          ],
+          [
+            7,
+            61
+          ],
+          [
+            7,
+            62
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          23
+        ],
+        "forced_mask": 2,
+        "minimum_covers": [
+          [
+            23,
+            36
+          ],
+          [
+            23,
+            61
+          ],
+          [
+            23,
+            62
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          7,
+          23
+        ],
+        "forced_mask": 3,
+        "minimum_covers": [
+          [
+            7,
+            23,
+            36
+          ],
+          [
+            7,
+            23,
+            61
+          ],
+          [
+            7,
+            23,
+            62
+          ]
+        ],
+        "tau": 3
+      }
+    ],
+    "index": 2,
+    "kind": "physical_component",
+    "ports": [
+      7,
+      23
+    ],
+    "vertices": [
+      7,
+      23,
+      36,
+      61,
+      62
+    ]
+  },
+  {
+    "edges": [
+      [
+        24,
+        10,
+        40
+      ],
+      [
+        40,
+        69,
+        70
+      ]
+    ],
+    "exhaustive_masks": 32,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            40
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          10
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            10,
+            40
+          ],
+          [
+            10,
+            69
+          ],
+          [
+            10,
+            70
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          24
+        ],
+        "forced_mask": 2,
+        "minimum_covers": [
+          [
+            24,
+            40
+          ],
+          [
+            24,
+            69
+          ],
+          [
+            24,
+            70
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          10,
+          24
+        ],
+        "forced_mask": 3,
+        "minimum_covers": [
+          [
+            10,
+            24,
+            40
+          ],
+          [
+            10,
+            24,
+            69
+          ],
+          [
+            10,
+            24,
+            70
+          ]
+        ],
+        "tau": 3
+      }
+    ],
+    "index": 3,
+    "kind": "physical_component",
+    "ports": [
+      10,
+      24
+    ],
+    "vertices": [
+      10,
+      24,
+      40,
+      69,
+      70
+    ]
+  },
+  {
+    "edges": [],
+    "exhaustive_masks": 2,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          []
+        ],
+        "tau": 0
+      },
+      {
+        "forced": [
+          22
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            22
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 4,
+    "kind": "physical_component",
+    "ports": [
+      22
+    ],
+    "vertices": [
+      22
+    ]
+  },
+  {
+    "edges": [
+      [
+        95,
+        35,
+        96
+      ],
+      [
+        35,
+        97,
+        98
+      ],
+      [
+        29,
+        98,
+        99
+      ]
+    ],
+    "exhaustive_masks": 128,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            29,
+            35
+          ],
+          [
+            35,
+            98
+          ],
+          [
+            35,
+            99
+          ],
+          [
+            95,
+            98
+          ],
+          [
+            96,
+            98
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          29
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            29,
+            35
+          ]
+        ],
+        "tau": 2
+      }
+    ],
+    "index": 5,
+    "kind": "physical_component",
+    "ports": [
+      29
+    ],
+    "vertices": [
+      29,
+      35,
+      95,
+      96,
+      97,
+      98,
+      99
+    ]
+  },
+  {
+    "edges": [
+      [
+        30,
+        53,
+        54
+      ],
+      [
+        31,
+        55,
+        56
+      ],
+      [
+        53,
+        55,
+        100
+      ]
+    ],
+    "exhaustive_masks": 128,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            30,
+            55
+          ],
+          [
+            31,
+            53
+          ],
+          [
+            53,
+            55
+          ],
+          [
+            53,
+            56
+          ],
+          [
+            54,
+            55
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          30
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            30,
+            55
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          31
+        ],
+        "forced_mask": 2,
+        "minimum_covers": [
+          [
+            31,
+            53
+          ]
+        ],
+        "tau": 2
+      },
+      {
+        "forced": [
+          30,
+          31
+        ],
+        "forced_mask": 3,
+        "minimum_covers": [
+          [
+            30,
+            31,
+            53
+          ],
+          [
+            30,
+            31,
+            55
+          ],
+          [
+            30,
+            31,
+            100
+          ]
+        ],
+        "tau": 3
+      }
+    ],
+    "index": 6,
+    "kind": "physical_component",
+    "ports": [
+      30,
+      31
+    ],
+    "vertices": [
+      30,
+      31,
+      53,
+      54,
+      55,
+      56,
+      100
+    ]
+  },
+  {
+    "edges": [
+      [
+        33,
+        57,
+        58
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            33
+          ],
+          [
+            57
+          ],
+          [
+            58
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          33
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            33
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 7,
+    "kind": "physical_component",
+    "ports": [
+      33
+    ],
+    "vertices": [
+      33,
+      57,
+      58
+    ]
+  },
+  {
+    "edges": [
+      [
+        34,
+        59,
+        60
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            34
+          ],
+          [
+            59
+          ],
+          [
+            60
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          34
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            34
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 8,
+    "kind": "physical_component",
+    "ports": [
+      34
+    ],
+    "vertices": [
+      34,
+      59,
+      60
+    ]
+  },
+  {
+    "edges": [
+      [
+        37,
+        63,
+        64
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            37
+          ],
+          [
+            63
+          ],
+          [
+            64
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          37
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            37
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 9,
+    "kind": "physical_component",
+    "ports": [
+      37
+    ],
+    "vertices": [
+      37,
+      63,
+      64
+    ]
+  },
+  {
+    "edges": [
+      [
+        38,
+        65,
+        66
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            38
+          ],
+          [
+            65
+          ],
+          [
+            66
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 10,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      38,
+      65,
+      66
+    ]
+  },
+  {
+    "edges": [
+      [
+        39,
+        67,
+        68
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            39
+          ],
+          [
+            67
+          ],
+          [
+            68
+          ]
+        ],
+        "tau": 1
+      },
+      {
+        "forced": [
+          39
+        ],
+        "forced_mask": 1,
+        "minimum_covers": [
+          [
+            39
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 11,
+    "kind": "physical_component",
+    "ports": [
+      39
+    ],
+    "vertices": [
+      39,
+      67,
+      68
+    ]
+  },
+  {
+    "edges": [
+      [
+        41,
+        71,
+        72
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            41
+          ],
+          [
+            71
+          ],
+          [
+            72
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 12,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      41,
+      71,
+      72
+    ]
+  },
+  {
+    "edges": [
+      [
+        42,
+        73,
+        74
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            42
+          ],
+          [
+            73
+          ],
+          [
+            74
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 13,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      42,
+      73,
+      74
+    ]
+  },
+  {
+    "edges": [
+      [
+        43,
+        75,
+        76
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            43
+          ],
+          [
+            75
+          ],
+          [
+            76
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 14,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      43,
+      75,
+      76
+    ]
+  },
+  {
+    "edges": [
+      [
+        44,
+        77,
+        78
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            44
+          ],
+          [
+            77
+          ],
+          [
+            78
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 15,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      44,
+      77,
+      78
+    ]
+  },
+  {
+    "edges": [
+      [
+        45,
+        79,
+        80
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            45
+          ],
+          [
+            79
+          ],
+          [
+            80
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 16,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      45,
+      79,
+      80
+    ]
+  },
+  {
+    "edges": [
+      [
+        46,
+        81,
+        82
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            46
+          ],
+          [
+            81
+          ],
+          [
+            82
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 17,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      46,
+      81,
+      82
+    ]
+  },
+  {
+    "edges": [
+      [
+        47,
+        83,
+        84
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            47
+          ],
+          [
+            83
+          ],
+          [
+            84
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 18,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      47,
+      83,
+      84
+    ]
+  },
+  {
+    "edges": [
+      [
+        48,
+        85,
+        86
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            48
+          ],
+          [
+            85
+          ],
+          [
+            86
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 19,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      48,
+      85,
+      86
+    ]
+  },
+  {
+    "edges": [
+      [
+        49,
+        87,
+        88
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            49
+          ],
+          [
+            87
+          ],
+          [
+            88
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 20,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      49,
+      87,
+      88
+    ]
+  },
+  {
+    "edges": [
+      [
+        50,
+        89,
+        90
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            50
+          ],
+          [
+            89
+          ],
+          [
+            90
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 21,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      50,
+      89,
+      90
+    ]
+  },
+  {
+    "edges": [
+      [
+        51,
+        91,
+        92
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            51
+          ],
+          [
+            91
+          ],
+          [
+            92
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 22,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      51,
+      91,
+      92
+    ]
+  },
+  {
+    "edges": [
+      [
+        52,
+        93,
+        94
+      ]
+    ],
+    "exhaustive_masks": 8,
+    "forced_tables": [
+      {
+        "forced": [],
+        "forced_mask": 0,
+        "minimum_covers": [
+          [
+            52
+          ],
+          [
+            93
+          ],
+          [
+            94
+          ]
+        ],
+        "tau": 1
+      }
+    ],
+    "index": 23,
+    "kind": "physical_component",
+    "ports": [],
+    "vertices": [
+      52,
+      93,
+      94
+    ]
+  }
+]

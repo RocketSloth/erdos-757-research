@@ -1,0 +1,25 @@
+name: RS0003 actual shared payments
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shared-payment:
+    name: exact-physical-port-routing-and-shared-payments
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "a52b48ed022e4ac2f34f92dccd13e41234dd2949552b9157d802ee96db3ee87e  scripts/construct_rs0003_shared_payment.py" | sha256sum -c -
+          echo "c377753f1a515967cf5dfaa91e4d45bcd34338069903dba2cc43af90720b86b6  scripts/verify_rs0003_shared_payment.py" | sha256sum -c -
+          echo "0cfa722b3ae37b1cb6e55841be523a9a565a435e7916d0c3436e3396afe430ef  scripts/rs0003_shared_payment_io.py" | sha256sum -c -
+          echo "f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23  audits/phase28-rs0003-shared-payment/PROOF.md" | sha256sum -c -
+      - name: Reproduce physical forced ports and all endpoint routings
+        run: python3 -I -B scripts/construct_rs0003_shared_payment.py
+      - name: Independently enumerate forced covers and exact global minima
+        run: python3 -I -B scripts/verify_rs0003_shared_payment.py

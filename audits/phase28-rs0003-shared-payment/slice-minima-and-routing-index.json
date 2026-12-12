@@ -1,0 +1,320 @@
+[
+  {
+    "attaining_route_masks": [
+      0
+    ],
+    "component_extra": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 0,
+    "credit": 0,
+    "mask": 0,
+    "selected_centers": [],
+    "tau": 27
+  },
+  {
+    "attaining_route_masks": [
+      6,
+      7
+    ],
+    "component_extra": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 1,
+    "credit": 0,
+    "mask": 2,
+    "selected_centers": [
+      8
+    ],
+    "tau": 28
+  },
+  {
+    "attaining_route_masks": [
+      6,
+      7
+    ],
+    "component_extra": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 1,
+    "credit": 0,
+    "mask": 4,
+    "selected_centers": [
+      11
+    ],
+    "tau": 28
+  },
+  {
+    "attaining_route_masks": [
+      54,
+      55,
+      62,
+      63
+    ],
+    "component_extra": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 2,
+    "credit": 0,
+    "mask": 6,
+    "selected_centers": [
+      8,
+      11
+    ],
+    "tau": 29
+  },
+  {
+    "attaining_route_masks": [
+      3,
+      5,
+      7
+    ],
+    "component_extra": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 1,
+    "credit": 0,
+    "mask": 8,
+    "selected_centers": [
+      21
+    ],
+    "tau": 28
+  },
+  {
+    "attaining_route_masks": [
+      47
+    ],
+    "component_extra": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 1,
+    "credit": 1,
+    "mask": 10,
+    "selected_centers": [
+      8,
+      21
+    ],
+    "tau": 28
+  },
+  {
+    "attaining_route_masks": [
+      31
+    ],
+    "component_extra": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 1,
+    "credit": 1,
+    "mask": 12,
+    "selected_centers": [
+      11,
+      21
+    ],
+    "tau": 28
+  },
+  {
+    "attaining_route_masks": [
+      127,
+      254,
+      255,
+      375,
+      383
+    ],
+    "component_extra": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 2,
+    "credit": 1,
+    "mask": 14,
+    "selected_centers": [
+      8,
+      11,
+      21
+    ],
+    "tau": 29
+  }
+]
