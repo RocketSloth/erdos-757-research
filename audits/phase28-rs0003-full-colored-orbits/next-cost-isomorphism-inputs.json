@@ -1,0 +1,55 @@
+{
+  "acceptance": [
+    "Provide general proof that a nine-index bijection induces the subset-mask map and preserves the recovery function iff every512 entry agrees;cardinality then preserves credit. Do not infer a map from sorted cost distributions or zero sets alone.",
+    "Use two independent constructions/checks. Positive equivalences require the explicit nine-index permutation and all512 paired costs/credits;negative results require a complete invariant obstruction or certified complete search. If a resource bound interrupts search,retain undecided pairs and exact explored domains rather than claim inequivalence.",
+    "Pin and preserve all45 T/residual/attachment models,23040 inherited minima,baseline histogram25:20,26:16,27:7,28:2,18 full colored classes and the T34/T44 same512-array/nonisomorphism obstruction. Compare extras separately from baseline tau;different baselines do not automatically preclude extra-function equivalence.",
+    "Retain fresh geometry/assertions/exact argv/interpreter/versions/source-proof-input SHAs/dated exits/raw+LF logs;T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and historical failures. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "center_indices": 9,
+    "full_colored_orbits": 18,
+    "known_equal_cost_distinct_host_pair": [
+      34,
+      44
+    ],
+    "masks_per_function": 512,
+    "maximum_permutations_per_pair": 362880,
+    "ordered_cost_signatures": 17,
+    "representative_pairs": 153,
+    "representative_tids": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      14,
+      15,
+      19,
+      20,
+      21,
+      28,
+      29,
+      30,
+      34,
+      35,
+      39,
+      40,
+      44
+    ]
+  },
+  "evidence_base": "ba1eff085d14c5cf9610d0e0da3ae6f480a58e3a",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded coordinator proof/audit;abstract nine-center recovery functions of one existing finite arithmetic host,not new arithmetic isomorphisms/global recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-full-colored-orbits/PROOF.md": "311b21f82d725f904dbbe0604e387c60b09c98b01e33e05ddff149bea2a92a4f",
+    "audits/phase28-rs0003-full-colored-orbits/certificates.jsonl": "df66d24bc6eefc69552f4c6d6f58a22248da4b92a107744a82907de6fa391622",
+    "audits/phase28-rs0003-full-colored-orbits/independent.jsonl": "e404379018ec1f4409819d768c274c065dcc291a4d2a2e806dbc794d2fe92f4d",
+    "scripts/construct_rs0003_full_colored_orbits.py": "7fb94fd0bb80c69ad687e4feb82a56598629b814f43b8952871f2d968cd08d11",
+    "scripts/verify_rs0003_full_colored_orbits.py": "611c95b3a1b27179ae8d4d00911ccc008788547c14047f562b3bb65499cff4a9"
+  },
+  "status": "Prospective cost-function equivalence under arbitrary nine-center relabeling;full18 colored-host classes supplied",
+  "task": "Classify the activation extra-cost functions on the18 full colored-host orbit representatives up to arbitrary permutations of their nine center indices. The17 raw ordered signatures are not by definition this quotient. Determine whether different ordered arrays become identical after a genuine512-mask permutation. Use exact subset-color/incidence invariants and complete bounded bijection search when necessary;check all512 costs/credits for each explicit map. Preserve positive costs as well as zero-family membership. Keep full-host isomorphism,known subgroup action and abstract recovery-function equivalence distinct."
+}
