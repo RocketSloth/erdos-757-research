@@ -32,9 +32,9 @@ There is also a short lower-bound explanation. Center8 requires6 or7,both unsupp
 
 ## SP3: actual shared-payment covers and the triple control
 
-The saved center21 cover pays for7 in D7:it contains{7,36} there and{31,53} in P,with A at its minimum. Exactly the same residual cover also recovers8,since7 hits{6,7},33 hits{22,33},and40 hits{24,39}. Thus masks8 and10 have identical residual covers of size28;the latter full cover omits one additional center and gains credit1.
+The saved center21 cover pays for7 in D7:it contains{7,36} there and{31,53} in P,with A at its minimum. Exactly the same residual cover also recovers8,since7 hits{6,7},33 hits{22,33},and39 hits{24,39}. Thus masks8 and10 have identical residual covers of size28;the latter full cover omits one additional center and gains credit1.
 
-For{11,21},pay for10 in D10 and choose{30,55} in P. Then10 hits both11's{9,10} and21's{10,31};30 hits21's{7,30}. The rest of the checked outside cover supplies29,34 and36 for the other pairs. From the saved center21 cover,replace{7,31,53} by{10,30,55}. The residual cover size stays28. From the center11-only cover,the replacement is{9,31,53} to{10,30,55},moving the payment out of A. Similarly,from the center8-only cover replace6 by7. All exact remove/add sets,per-component budgets,activated constraints and full covers are checked.
+For{11,21},pay for10 in D10 and choose{30,55} in P. Then10 hits both11's{9,10} and21's{10,31};30 hits21's{7,30}. The rest of the checked outside cover supplies29,34 and37 for the other pairs. From the saved center21 cover,replace{7,31,53} by{10,30,55}. The residual cover size stays28. From the center11-only cover,the replacement is{9,31,53} to{10,30,55},moving the payment out of A. Similarly,from the center8-only cover replace6 by7. All exact remove/add sets,per-component budgets,activated constraints and full covers are checked.
 
 For the triple,the saved cover adds9 to the{8,21} cover and has size29. The two-unit lower bound for{8,11} proves that no one-payment triple exists. Q at the three-center availability is1,with attaining selections{8,21},{11,21},and the full triple;zero-family rank is0,with only the empty zero-cost selection. This is an actual countercontrol to inferring a common payment from the two sharing pairs. Summing individual costs is also false:each sharing pair has cost1 rather than2.
 

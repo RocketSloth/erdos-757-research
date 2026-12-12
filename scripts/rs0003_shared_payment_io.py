@@ -3,9 +3,9 @@ from pathlib import Path
 from hashlib import sha256
 from datetime import datetime,timezone
 import argparse,json,subprocess,sys
-ROOT=Path(__file__).resolve().parents[1];DIRECTORY='audits/phase28-rs0003-shared-payment'
+ROOT=Path(__file__).resolve().parents[1];DIRECTORY='audits/phase28-rs0003-shared-payment-corrected'
 SELF='scripts/rs0003_shared_payment_io.py';INPUT='audits/phase28-rs0003-cover-mechanism/next-shared-payment-inputs.json';INPUT_PIN='b6cfcf679268793c21cf6fe39774b3efd4f62176e5bab5c091437e62391da49c'
-PROOF=DIRECTORY+'/PROOF.md';PROOF_PIN='f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23';GATE=DIRECTORY+'/geometry-replay-manifest.json';GATE_PIN='66370a5b7205f4d2eab5f748aba617908820b0ddc12fba041e5a8d8dd5d3f873'
+PROOF='audits/phase28-rs0003-shared-payment/PROOF.md';PROOF_PIN='8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a';GATE=DIRECTORY+'/geometry-replay-manifest.json';GATE_PIN='66370a5b7205f4d2eab5f748aba617908820b0ddc12fba041e5a8d8dd5d3f873'
 def lf(b):return b.replace(b'\r\n',b'\n')
 def digest(b):return dict(raw=sha256(b).hexdigest(),lf=sha256(lf(b)).hexdigest())
 def run(program,emit,extra,stem):

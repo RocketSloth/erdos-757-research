@@ -16,9 +16,9 @@ jobs:
       - name: Pin proof and executable sources
         run: |
           echo "a52b48ed022e4ac2f34f92dccd13e41234dd2949552b9157d802ee96db3ee87e  scripts/construct_rs0003_shared_payment.py" | sha256sum -c -
-          echo "c377753f1a515967cf5dfaa91e4d45bcd34338069903dba2cc43af90720b86b6  scripts/verify_rs0003_shared_payment.py" | sha256sum -c -
-          echo "0cfa722b3ae37b1cb6e55841be523a9a565a435e7916d0c3436e3396afe430ef  scripts/rs0003_shared_payment_io.py" | sha256sum -c -
-          echo "f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23  audits/phase28-rs0003-shared-payment/PROOF.md" | sha256sum -c -
+          echo "b3cff22e4ede0930ee78af1f92cbef1c8518fe6a50d1e50be6b4abe96a9d55d9  scripts/verify_rs0003_shared_payment.py" | sha256sum -c -
+          echo "ef7365268e601419d09f6bf17a4fd5728b4f72c61aa62adc2b8abd7e908fbe41  scripts/rs0003_shared_payment_io.py" | sha256sum -c -
+          echo "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a  audits/phase28-rs0003-shared-payment/PROOF.md" | sha256sum -c -
       - name: Reproduce physical forced ports and all endpoint routings
         run: python3 -I -B scripts/construct_rs0003_shared_payment.py
       - name: Independently enumerate forced covers and exact global minima

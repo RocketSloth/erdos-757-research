@@ -4,7 +4,7 @@ from pathlib import Path
 from hashlib import sha256
 from itertools import combinations,product
 import json,runpy
-ROOT=Path(__file__).resolve().parents[1];SELF='scripts/verify_rs0003_shared_payment.py';ALL='audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl';CERT='audits/phase28-rs0003-shared-payment/certificates.jsonl';CP='9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4';PRIOR='scripts/verify_rs0003_cover_mechanism.py'
+ROOT=Path(__file__).resolve().parents[1];SELF='scripts/verify_rs0003_shared_payment.py';ALL='audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl';CERT='audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl';CP='9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4';PRIOR='scripts/verify_rs0003_cover_mechanism.py'
 def say(**r):print(json.dumps(r,sort_keys=True))
 def number(S):return sum(2**v for v in S)
 def selected(s):return frozenset(i for i in range(9) if (s//2**i)%2)
@@ -47,6 +47,7 @@ def emit():
     for before,after in [(8,10),(8,12),(2,10),(4,12),(10,14),(12,14),(6,14)]:
         C,D=witnesses[before],witnesses[after];check(kind='cover_exchange',before=before,after=after,remove=sorted(C-D),add=sorted(D-C),cost_before=cases[before]['extra'],cost_after=cases[after]['extra'],credit_before=cases[before]['credit'],credit_after=cases[after]['credit'],component_size_changes=[len(D&set(r['vertices']))-len(C&set(r['vertices'])) for r in tables])
     assert witnesses[8]==witnesses[10] and witnesses[2]-witnesses[10]=={6} and witnesses[10]-witnesses[2]=={7};assert witnesses[8]-witnesses[12]=={7,31,53} and witnesses[12]-witnesses[8]=={10,30,55};assert witnesses[4]-witnesses[12]=={9,31,53} and witnesses[12]-witnesses[4]=={10,30,55};assert witnesses[14]-witnesses[10]=={9} and not witnesses[10]-witnesses[14]
+    assert {7,33,39}<=witnesses[10] and {10,34,37}<=witnesses[12] and {29,30,10}<=witnesses[12]
     states=[]
     for s in [10,12,14]:
         aa=sorted(v for v in cases if selected(v)<=selected(s));q=max(len(selected(v))-cases[v]['extra'] for v in aa);z=max(len(selected(v)) for v in aa if cases[v]['extra']==0);qa=[v for v in aa if len(selected(v))-cases[v]['extra']==q];za=[v for v in aa if cases[v]['extra']==0 and len(selected(v))==z];assert (q,z)==(1,0);states.append(dict(mask=s,Q=q,rZ=z,Q_attainers=qa,rZ_attainers=za))

@@ -1,0 +1,10 @@
+{
+  "certificate_sha256_lf": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+  "corrected_proof_sha256_lf": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+  "geometry_reused_from_same_run": true,
+  "independent_sha256_lf": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+  "initial_commit": "5e75c9a804bb372094d44d6167c2a91665708cf1",
+  "mathematical_outputs_unchanged": true,
+  "original_proof_sha256_lf": "f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23",
+  "review_url": "https://github.com/RocketSloth/erdos-757-research/pull/79#discussion_r4898435648"
+}
