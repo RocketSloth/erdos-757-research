@@ -1,0 +1,86 @@
+{
+  "independent": {
+    "W": 2821,
+    "availability_occurrences": 16,
+    "baseline": 26,
+    "comparison_occurrences": 16,
+    "component_occurrences": 48,
+    "distinct_recertified_minima": 14,
+    "edge_subset_candidates": 195,
+    "exact_exchanges": 8,
+    "forced_queries": 10,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "combined_summary",
+    "maximumT": 9,
+    "new_minimal_coalition_mechanisms": 2,
+    "other_component_explanations_open": 6,
+    "packing_certificates": 58,
+    "paid_points": [
+      7,
+      10
+    ],
+    "retained_failed_covers": 6,
+    "scope": "two literal type10 FT1 instances;remaining six quadruple mechanisms prospective",
+    "triples": 2
+  },
+  "independent_methods": [
+    {
+      "algorithm": "named union-find/primal-packing proof checker/separate exact hitting-set recurrence",
+      "availability_states": 8,
+      "component_minima": 24,
+      "exact_recurrence_cache": {
+        "currsize": 150,
+        "hits": 370,
+        "maxsize": null,
+        "misses": 150
+      },
+      "failed_candidates_checked": 3,
+      "forced_queries": 5,
+      "full_slice_minima": 8,
+      "kind": "independent_method",
+      "literal_records_checked": 25
+    },
+    {
+      "algorithm": "named union-find/primal-packing proof checker/separate exact hitting-set recurrence",
+      "availability_states": 8,
+      "component_minima": 24,
+      "exact_recurrence_cache": {
+        "currsize": 192,
+        "hits": 548,
+        "maxsize": null,
+        "misses": 192
+      },
+      "failed_candidates_checked": 3,
+      "forced_queries": 5,
+      "full_slice_minima": 8,
+      "kind": "independent_method",
+      "literal_records_checked": 25
+    }
+  ],
+  "producer": {
+    "W": 2821,
+    "availability_occurrences": 16,
+    "baseline": 26,
+    "comparison_occurrences": 16,
+    "component_occurrences": 48,
+    "distinct_recertified_minima": 14,
+    "edge_subset_candidates": 195,
+    "exact_exchanges": 8,
+    "forced_queries": 10,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "combined_summary",
+    "maximumT": 9,
+    "new_minimal_coalition_mechanisms": 2,
+    "other_component_explanations_open": 6,
+    "packing_certificates": 58,
+    "paid_points": [
+      7,
+      10
+    ],
+    "retained_failed_covers": 6,
+    "scope": "two literal type10 FT1 instances;remaining six quadruple mechanisms prospective",
+    "triples": 2
+  }
+}

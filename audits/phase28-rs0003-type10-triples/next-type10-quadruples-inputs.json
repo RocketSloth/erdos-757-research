@@ -1,0 +1,113 @@
+{
+  "acceptance": [
+    "Verify six source pins and fresh geometry;preserve TT1-TT4,48 component occurrences/58 packing certificates/ten forced queries/14 distinct minima/16 availability occurrences/eight exchanges/six failed covers and all earlier controls.",
+    "Supply literal constraints,complete zero-family/Q/rZ attaining sets,primal covers and valid explicit lower certificates for all newly claimed minima. Separately solve every needed instance by independent exact recurrence;do not assume edge packings alone always suffice.",
+    "Prove a correctly stated conditional criterion with all hypotheses;test against actual85/86 and proper availabilities. Retain every endpoint/source hash/tau-cost-credit/residual-full witness,compatible payment/exchanges and failed candidate covers. Distinguish separate supported ports from a jointly compatible baseline.",
+    "At most two additional minimal coalition mechanisms;remaining90,101,102,106 prospective. Preserve all previous mechanisms/PR79 correction history/geometry/unequal-index terminology/W2821/fullledger5642 and distinct scientific,human,formal review gates.",
+    "Coordinator proof/audit only;assertions,exact argv/interpreter/version/source/proof pins/dated exits/raw+LF logs/independent replays. No access retry/bypass,desktop dispatch,new worker/model/spending,own approval/merge,later phase or universal promotion."
+  ],
+  "domain": {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline_inherited": 26,
+    "comparison_occurrences": 32,
+    "distinct_minima": 24,
+    "quadruples": [
+      {
+        "actual_centers": [
+          5,
+          11,
+          16,
+          21
+        ],
+        "indices": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "quadruple_mask": 85,
+        "slice_masks": [
+          0,
+          1,
+          4,
+          5,
+          16,
+          17,
+          20,
+          21,
+          64,
+          65,
+          68,
+          69,
+          80,
+          81,
+          84,
+          85
+        ]
+      },
+      {
+        "actual_centers": [
+          8,
+          11,
+          16,
+          21
+        ],
+        "indices": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "quadruple_mask": 86,
+        "slice_masks": [
+          0,
+          2,
+          4,
+          6,
+          16,
+          18,
+          20,
+          22,
+          64,
+          66,
+          68,
+          70,
+          80,
+          82,
+          84,
+          86
+        ]
+      }
+    ],
+    "remaining_quadruple_masks": [
+      90,
+      101,
+      102,
+      106
+    ],
+    "tid": 10
+  },
+  "evidence_base": "472203281dc9589b226e695a38162fb8049b0f88",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Two literal type10 quadruple mechanisms;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-type10-triples/PROOF.md": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df",
+    "audits/phase28-rs0003-type10-triples/certificates.jsonl": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c",
+    "audits/phase28-rs0003-type10-triples/independent.jsonl": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c",
+    "scripts/construct_rs0003_type10_triples.py": "60d3721a1195af97200df470e2524facfffd95c4e7c8c347b37d5a5032a1cd30",
+    "scripts/verify_rs0003_type10_triples.py": "de9179a75b3b8b312e2ed3f1bae3bef2cf290df3bcd99b4cb22f1a96033a9915"
+  },
+  "status": "Prospective first two type10 quadruple mechanisms;all representative triple mechanisms supplied",
+  "task": "Explain type10 minimal quadruple gaps at85 and86 with actual component/cover certificates. Identify the exact zero-cost family and paid-credit attaining selections before proposing a conditional rank2/credit3 criterion. Rebuild all demands and test whether one compatible paid point suffices;do not extend FT1 to four centers by assumption. Certify lower obstructions and explicit compatible upper covers,or retain a missing-hypothesis obstruction. Independently recertify24 distinct minima across32 comparison occurrences and complete all Q/rZ attainers and actual exchanges. Leave the other four quadruple mechanisms prospective."
+}
