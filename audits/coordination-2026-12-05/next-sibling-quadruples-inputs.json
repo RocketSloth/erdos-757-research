@@ -1,0 +1,114 @@
+{
+  "acceptance": [
+    "Verify six source pins and fresh geometry;preserve QD1-QD4,48 component occurrences/59 packing certificates/eleven forced queries/24 distinct minima/32 availability occurrences/16 saved-cover exchanges/six failed covers and alternate86 upper cover. Preserve initial probe syntax-failure replay separately from corrected science.",
+    "Re-certify every needed minimum using literal primal covers/valid lower certificates and a separate exact recurrence. Check all actual center labels,attachment endpoints,full constraint hashes,tau-cost-credit,residual/full covers and complete zero-family/Q/rZ attaining selections.",
+    "Check all QD1 hypotheses explicitly:every proper free-block subset zero,joint free block nonzero,21 nonzero,and compatible full upper cost1. Name exact unsupported alternatives/forced core/path certificates and simultaneous witness. Do not infer joint compatibility from pairwise support or extend a core automorphism without proof.",
+    "At most two additional minimal coalition mechanisms;remaining102/106 prospective. Preserve all prior controls/failures/PR79 correction history,geometry/unequal-index terminology/W2821/fullledger5642 and scientific,human,formal review distinctions.",
+    "Coordinator proof/audit only;assertions,exact argv/interpreter/version/source/proof pins/dated exits/raw+LF logs/independent replays. No access retry/bypass,desktop dispatch,new worker/model/spending,own approval/merge,later phase or universal promotion."
+  ],
+  "audit_input_commit": "bf709ceeb7ba71ea51a82071b71405171858cae1",
+  "domain": {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline_inherited": 26,
+    "comparison_occurrences": 32,
+    "distinct_minima": 30,
+    "quadruples": [
+      {
+        "actual_centers": [
+          8,
+          13,
+          16,
+          21
+        ],
+        "indices": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "quadruple_mask": 90,
+        "slice_masks": [
+          0,
+          2,
+          8,
+          10,
+          16,
+          18,
+          24,
+          26,
+          64,
+          66,
+          72,
+          74,
+          80,
+          82,
+          88,
+          90
+        ]
+      },
+      {
+        "actual_centers": [
+          5,
+          11,
+          20,
+          21
+        ],
+        "indices": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "quadruple_mask": 101,
+        "slice_masks": [
+          0,
+          1,
+          4,
+          5,
+          32,
+          33,
+          36,
+          37,
+          64,
+          65,
+          68,
+          69,
+          96,
+          97,
+          100,
+          101
+        ]
+      }
+    ],
+    "remaining_quadruple_masks": [
+      102,
+      106
+    ],
+    "tid": 10
+  },
+  "evidence_base": "76575f02c0ed4e4d25f3f65a2b1028712f9a00c4",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Two next literal type10 free-block quadruple mechanisms;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-type10-quadruples/PROOF.md": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64",
+    "audits/phase28-rs0003-type10-quadruples/certificates.jsonl": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e",
+    "audits/phase28-rs0003-type10-quadruples/independent.jsonl": "9e06f70eeea2d3ce12b9af23e76ba4603702afe8d61e7f8236a6b43f494bce36",
+    "scripts/construct_rs0003_type10_quadruples.py": "9f14ab14f2b5d62643fd1aea71ef536f6dcb59a5ce00751cf70f6ce957e32dc8",
+    "scripts/verify_rs0003_type10_quadruples.py": "893570c681439269de7c4044985923cb3f79c83eb979845703ee965eb7c17b5c"
+  },
+  "source_input_path": "audits/phase28-rs0003-type10-quadruples/next-sibling-quadruples-inputs.json",
+  "source_input_sha256_lf": "ca4f9abaaa985aefd9f61066ac01cfea52efeff5749043378dbda33ae36ed301",
+  "status": "Prospective next two type10 quadruple mechanisms;85/86 supplied",
+  "task": "Test QD1 for the type10 quadruples90 and101 with free blocks8,13,16 and5,11,20 plus paid21. Rebuild literal constraints,three pairwise-free baseline witnesses,and the joint three-port obstruction. Test compatible paid7/no path change or paid10/path swap constructions rather than assume them;preserve an actual missing-hypothesis obstruction if needed. Independently recertify30 distinct minima/32 comparison occurrences and all Q/rZ attainers. Retain physical exchanges,failed covers and alternative constructions without asserting optimal-cover exhaustion. Leave102/106 prospective."
+}
