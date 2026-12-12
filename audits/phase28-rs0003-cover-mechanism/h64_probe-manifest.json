@@ -1,0 +1,30 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-cover-mechanism\\h64_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T11:01:37.893510+00:00",
+  "input_sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-paid-factors/PROOF.md": "8731b220839c1267068e68f7ceaa7fee8651bdd4bf82119eb3b5576e15f27806",
+    "audits/phase28-rs0003-paid-factors/certificates.jsonl": "f3544833b0850e34e55cbf878aa2536603d025f811540754ca44be79dddd9085",
+    "audits/phase28-rs0003-paid-factors/independent.jsonl": "c2481ec8886b0836624548c3cf9e98a58ab4c584e3941ebd4b4c7a80f6ca9f79",
+    "scripts/construct_rs0003_paid_factors.py": "4927b037bb94361f30482b6978ae381e47cba3c48bb5de33ab12db96933cfa7c",
+    "scripts/verify_rs0003_paid_factors.py": "06b5cd4fc4c68a431cf23d16fbd8660f06969ce08ab504d95d7f485181f0061f"
+  },
+  "note": "Recorded replay of inspected bounded exploratory probe;six pins verified before reading",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "380e21b1b17a37aa0f7f3e4fafed83c14e3fc5e0948e1995e25b9b0fe02372cb",
+  "started_utc": "2026-12-12T11:01:37.414926+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "5f266c497e02689ece4a521669f94af1fa845aff3512adf641467388b5b359b7",
+    "raw": "93dc8902c9d540277ecaff85499d97fa6f1b643908aab8e646789fc450f2586f"
+  }
+}

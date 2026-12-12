@@ -1,0 +1,15 @@
+# The type0 disappearing gap has an actual cover mechanism
+
+At availability14={7,11,13},the paid triple is the sole credit2 optimum and zero-only rank is1. At15,center4 becomes available and zero-cost pairs{4,11} and{4,13} give credit2. This changes the selected recovery set;it doesnot make the old paid triple zero-cost. All available centers recovered together still cost2.
+
+CM1 gives conditional component-budget and port-exchange lemmas with a disjointness countercontrol. CM2 independently enumerates24 residual components(baseline26,largest9vertices),all minimum covers,plus a9vertex/15vertex pair of disjoint budget regions. The component exhaustive domain is1404 masks;regions33280. Their explicit lower bounds plus saved primal covers re-certify all16 four-center slice optima:f=b(1+a)+(1-b)cd for recovery of4,7,11,13. An independent exact global hitting-set recurrence also matches every one of these minima.
+
+CM3 records three literal cover exchanges. Recovering7 along with11,13 moves one cover unit from coreA to bridgeB at no additional residual cost;B's new cover includes10 and releases9 in A. The new zero-cost pairs each exchange0 for3 inside A while keeping the outside cover fixed. All actual edges/pair constraints,center labels,tau/cost/credit and full/residual covers are retained. Both availability states' complete Q/rZ-attainer lists are checked.
+
+CM4 checks68 saved-cover occurrences:16 slice entries and17 paid/35 zero attainers across all17 minimal representative coalitions. Every coalition has sole paid attainer equal to the whole coalition,cost1,credit|S|-1,zero rank|S|-2. The other16 component mechanisms remain unexplained;no literal or abstract analogy is promoted to a checked map. Minima outside the16 slice entries remain inherited.
+
+Both isolated record/default replays and fresh pinned geometry pass. Exact argv/interpreter/Python3.12.16/-I -B/assertions/source-input-proof SHA pins/dated exits/raw+LF logs and two inspected exploratory probes with recorded replays are retained. Mathematical implementations share no code;the common I/O only pins and records evidence. No installs/network in science execution.
+
+Basee596c15284e60705c0f4736b11364e976e6cc03c. Coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb/exact61 AP edges/4082925 quadruples/maximumT9/fulltau31/originalresidual26/W2821/ledger5642 unchanged. All prior factor/envelope/gap/rank/minimum/classification/raw-failure artifacts remain pinned,including full31 versus zero-only32 for four other types. Existing coordinator proof/audit,not assigned High/Medium execution or independent human/formal certification. Both assignments/universal weighted bound/global recovery/prescribed extension/sharp5/9 remain open.
+
+Next-shared-payment-inputs.json supplies six current pins and a bounded prospective type14 three-center/eight-cost audit for the paid pairs{8,21} and{11,21}. The remaining mechanisms are not marked completed. Existing hourly coordination/worker-access/capacity/cost/review boundaries remain unchanged.
