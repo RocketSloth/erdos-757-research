@@ -1,0 +1,574 @@
+[
+  {
+    "baselines": [
+      26
+    ],
+    "k": [
+      4
+    ],
+    "kind": "orbit",
+    "members": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "nonmatroid_members": [],
+    "oid": 0,
+    "ordered_signature_ids": [
+      3
+    ],
+    "representative": 0,
+    "size": 4,
+    "stabilizers": {
+      "0": [
+        8
+      ],
+      "1": [
+        8
+      ],
+      "2": [
+        8
+      ],
+      "3": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      4
+    ],
+    "nonmatroid_members": [],
+    "oid": 1,
+    "ordered_signature_ids": [
+      11
+    ],
+    "representative": 4,
+    "size": 1,
+    "stabilizers": {
+      "4": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      26
+    ],
+    "k": [
+      4
+    ],
+    "kind": "orbit",
+    "members": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "nonmatroid_members": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "oid": 2,
+    "ordered_signature_ids": [
+      1
+    ],
+    "representative": 5,
+    "size": 4,
+    "stabilizers": {
+      "5": [
+        8
+      ],
+      "6": [
+        8
+      ],
+      "7": [
+        8
+      ],
+      "8": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      9
+    ],
+    "nonmatroid_members": [],
+    "oid": 3,
+    "ordered_signature_ids": [
+      9
+    ],
+    "representative": 9,
+    "size": 1,
+    "stabilizers": {
+      "9": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      26
+    ],
+    "k": [
+      4
+    ],
+    "kind": "orbit",
+    "members": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "nonmatroid_members": [],
+    "oid": 4,
+    "ordered_signature_ids": [
+      0
+    ],
+    "representative": 10,
+    "size": 4,
+    "stabilizers": {
+      "10": [
+        8
+      ],
+      "11": [
+        8
+      ],
+      "12": [
+        8
+      ],
+      "13": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      14
+    ],
+    "nonmatroid_members": [],
+    "oid": 5,
+    "ordered_signature_ids": [
+      8
+    ],
+    "representative": 14,
+    "size": 1,
+    "stabilizers": {
+      "14": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      25
+    ],
+    "k": [
+      3
+    ],
+    "kind": "orbit",
+    "members": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "nonmatroid_members": [],
+    "oid": 6,
+    "ordered_signature_ids": [
+      6
+    ],
+    "representative": 15,
+    "size": 4,
+    "stabilizers": {
+      "15": [
+        8
+      ],
+      "16": [
+        8
+      ],
+      "17": [
+        8
+      ],
+      "18": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      19
+    ],
+    "nonmatroid_members": [],
+    "oid": 7,
+    "ordered_signature_ids": [
+      10
+    ],
+    "representative": 19,
+    "size": 1,
+    "stabilizers": {
+      "19": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      25
+    ],
+    "k": [
+      3
+    ],
+    "kind": "orbit",
+    "members": [
+      20,
+      22,
+      24,
+      26
+    ],
+    "nonmatroid_members": [],
+    "oid": 8,
+    "ordered_signature_ids": [
+      13
+    ],
+    "representative": 20,
+    "size": 4,
+    "stabilizers": {
+      "20": [
+        8
+      ],
+      "22": [
+        8
+      ],
+      "24": [
+        8
+      ],
+      "26": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      25
+    ],
+    "k": [
+      3
+    ],
+    "kind": "orbit",
+    "members": [
+      21,
+      23,
+      25,
+      27
+    ],
+    "nonmatroid_members": [],
+    "oid": 9,
+    "ordered_signature_ids": [
+      12
+    ],
+    "representative": 21,
+    "size": 4,
+    "stabilizers": {
+      "21": [
+        8
+      ],
+      "23": [
+        8
+      ],
+      "25": [
+        8
+      ],
+      "27": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      28
+    ],
+    "nonmatroid_members": [],
+    "oid": 10,
+    "ordered_signature_ids": [
+      15
+    ],
+    "representative": 28,
+    "size": 1,
+    "stabilizers": {
+      "28": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      29
+    ],
+    "nonmatroid_members": [],
+    "oid": 11,
+    "ordered_signature_ids": [
+      14
+    ],
+    "representative": 29,
+    "size": 1,
+    "stabilizers": {
+      "29": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      25
+    ],
+    "k": [
+      3
+    ],
+    "kind": "orbit",
+    "members": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "nonmatroid_members": [],
+    "oid": 12,
+    "ordered_signature_ids": [
+      16
+    ],
+    "representative": 30,
+    "size": 4,
+    "stabilizers": {
+      "30": [
+        8
+      ],
+      "31": [
+        8
+      ],
+      "32": [
+        8
+      ],
+      "33": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      28
+    ],
+    "k": [
+      6
+    ],
+    "kind": "orbit",
+    "members": [
+      34
+    ],
+    "nonmatroid_members": [],
+    "oid": 13,
+    "ordered_signature_ids": [
+      4
+    ],
+    "representative": 34,
+    "size": 1,
+    "stabilizers": {
+      "34": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      25
+    ],
+    "k": [
+      3
+    ],
+    "kind": "orbit",
+    "members": [
+      35,
+      36,
+      37,
+      38
+    ],
+    "nonmatroid_members": [],
+    "oid": 14,
+    "ordered_signature_ids": [
+      5
+    ],
+    "representative": 35,
+    "size": 4,
+    "stabilizers": {
+      "35": [
+        8
+      ],
+      "36": [
+        8
+      ],
+      "37": [
+        8
+      ],
+      "38": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      27
+    ],
+    "k": [
+      5
+    ],
+    "kind": "orbit",
+    "members": [
+      39
+    ],
+    "nonmatroid_members": [],
+    "oid": 15,
+    "ordered_signature_ids": [
+      7
+    ],
+    "representative": 39,
+    "size": 1,
+    "stabilizers": {
+      "39": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      26
+    ],
+    "k": [
+      4
+    ],
+    "kind": "orbit",
+    "members": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "nonmatroid_members": [],
+    "oid": 16,
+    "ordered_signature_ids": [
+      2
+    ],
+    "representative": 40,
+    "size": 4,
+    "stabilizers": {
+      "40": [
+        8
+      ],
+      "41": [
+        8
+      ],
+      "42": [
+        8
+      ],
+      "43": [
+        8
+      ]
+    }
+  },
+  {
+    "baselines": [
+      28
+    ],
+    "k": [
+      6
+    ],
+    "kind": "orbit",
+    "members": [
+      44
+    ],
+    "nonmatroid_members": [],
+    "oid": 17,
+    "ordered_signature_ids": [
+      4
+    ],
+    "representative": 44,
+    "size": 1,
+    "stabilizers": {
+      "44": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+]
