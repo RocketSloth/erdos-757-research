@@ -1,0 +1,43 @@
+{
+  "acceptance": [
+    "Supply a self-contained general invariance/refinement argument and two independent implementations with canonical labels across models. Preserve all45 literal T/residual/attachment maps and prior180 maps/92160 activation images/720 compositions.",
+    "Use explicit existing point maps to prove equivalence within known subgroup orbits;separation across all18 representatives is sufficient for the full orbit partition,but doesnot enumerate the complete automorphism group or certify affine-coordinate symmetries. Leave unresolved pairs explicit if invariants fail.",
+    "Retain all23040 inherited minima/cost/credit arrays,baseline histogram25:20,26:16,27:7,28:2;17 ordered signatures and18 structural orbits remain distinct. Preserve T34/T44 equal512 arrays and the proven full colored nonisomorphism.",
+    "Fresh source/proof pins,assertions,exact argv/interpreter/versions/dates/exits/raw+LF logs and geometry. Preserve T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and historical failures. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "edges": 61,
+    "known_ordered_cost_signatures": 17,
+    "known_subgroup_orbits": 18,
+    "points": 101,
+    "settled_collision": {
+      "P": [
+        29
+      ],
+      "colored_isomorphic": false,
+      "selected_counts": [
+        1,
+        0
+      ],
+      "tids": [
+        34,
+        44
+      ]
+    }
+  },
+  "evidence_base": "72762d34abf8c493a6e75839436d176271d1ea6d",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Coordinator bounded proof/audit;fixed finite host and distinguished maximumT colorings;global recovery/density open",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-colored-collision/PROOF.md": "268b68d7fbf04b555d2cba61fc3d10499983a01a3e5392e5a8820842c82f08dd",
+    "audits/phase28-rs0003-colored-collision/certificates.jsonl": "e6f98d2e5f7bb0401e801e9e8ceff7567b6e66d25918cb56eb8052def7190d1f",
+    "audits/phase28-rs0003-colored-collision/independent.jsonl": "f16c99541302288e6afdace8cf5a4223d705dab7519651a72849f5f5bb11ae50",
+    "scripts/construct_rs0003_colored_collision.py": "e97fd5f4618074bb33df597d5e789c1fb22c0047b079bed6d47db6d782af1dac",
+    "scripts/verify_rs0003_colored_collision.py": "75551641a263fbcb3840e2bf34d68c1cd5f749e2d601dadc51d4ec9634cc6690"
+  },
+  "status": "Prospective full colored-orbit partition for all45 saved maximumT choices;T34/T44 nonisomorphism supplied",
+  "task": "Determine whether the18 exhibited-subgroup orbits on all45 maximumT choices are exactly the full colored-hypergraph isomorphism classes. Start with independent exact selected incidence-neighborhood invariants,then canonical simultaneous point/edge color refinement if needed. Within each known orbit,retain existing explicit point maps as sufficiency witnesses. If invariants separate all18 orbit representatives,prove necessity and conclude the full T-orbit partition without claiming a full automorphism-group enumeration. If some known orbits remain indistinguishable,report precise gaps and use a bounded certified map search only as needed. Equal invariant/refinement values alone do not establish isomorphism."
+}

@@ -1,0 +1,2 @@
+{"P": [29], "W": 2821, "activation_systems": 1024, "base_tau": 28, "colored_isomorphic": false, "full_ledger": 5642, "full_tau": 31, "k": 6, "kind": "summary", "maximumT": 9, "models": 2, "paired_cases": 512, "scope": "CC1 general invariant and finite colored nonisomorphism;not full automorphism-group enumeration or universal recovery", "selected_counts": [1, 0], "source_minima": "inherited,not re-optimized"}
+scripts/construct_rs0003_colored_collision.py PASS: e6f98d2e5f7bb0401e801e9e8ceff7567b6e66d25918cb56eb8052def7190d1f

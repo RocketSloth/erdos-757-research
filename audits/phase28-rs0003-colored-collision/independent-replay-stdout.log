@@ -1,0 +1,2 @@
+{"P": [29], "W": 2821, "activation_systems": 1024, "base_tau": 28, "certificate_rows": 517, "colored_isomorphic": false, "full_ledger": 5642, "full_tau": 31, "k": 6, "kind": "summary", "maximumT": 9, "paired_cases": 512, "scope": "independent incidence/set audit;source minimum proofs inherited;not human review or formal certification", "selected_counts": [1, 0]}
+scripts/verify_rs0003_colored_collision.py PASS: f16c99541302288e6afdace8cf5a4223d705dab7519651a72849f5f5bb11ae50
