@@ -1,0 +1,25 @@
+name: RS0003 final representative free-block quadruples
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  final-quadruples:
+    name: exact-final-representative-quadruples-and-alternate-cover
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "523e20957e3c4f67978e8b96d738b9dfd796fdc3439fede5f7e7a82fe6822d5d  scripts/construct_rs0003_final_quadruples.py" | sha256sum -c -
+          echo "488ad1e07cbf6dabac374b734ce12a243a35282ca28bd675621d5bb5a1b5a50a  scripts/verify_rs0003_final_quadruples.py" | sha256sum -c -
+          echo "a802ce70e981d584a93c985e4386084ebe11b3b9f8ec1a1edaaab2aaa6734886  scripts/rs0003_final_quadruples_io.py" | sha256sum -c -
+          echo "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3  audits/phase28-rs0003-final-quadruples/PROOF.md" | sha256sum -c -
+      - name: Reproduce joint free-port obstruction and simultaneous paid cover
+        run: python3 -I -B scripts/construct_rs0003_final_quadruples.py
+      - name: Independently check exact minima attainers and failed candidates
+        run: python3 -I -B scripts/verify_rs0003_final_quadruples.py
