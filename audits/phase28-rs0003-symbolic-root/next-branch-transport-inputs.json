@@ -1,0 +1,104 @@
+{
+  "acceptance": [
+    "Supply explicit bijections or precisely scoped root/branch maps with all source/target point and center labels,not an unordered numerical cost-signature match. Check every actual edge and activation constraint;do not assume host automorphisms preserve coordinates or arithmetic.",
+    "Independently verify mapped formulas and all512 masks for each of the four targets,including K offsets/credits/full-host witnesses,72 zero-extra masks/11 minimal forbidden sets when valid. Use all45 source rows only to establish the exact four-target domain;their prior complete cubes/circuit census remain inherited,not a new classification.",
+    "Give a self-contained size-independent conditional branch-substitution proof with unit/disjointness/one-incidence/finite-message/no-extra-force-ban hypotheses,activation-independent common offsets and explicit baseline. Adversarially test unequal offsets,activation-dependent offsets,degree-two and singleton/infeasible failures. No numerical infinity arithmetic.",
+    "Keep all current8192 branch minima/4096 root parameters/128 actual pairs-3968 unrealized/192 full signatures,4338 local profiles/512 glued masks/131072 root values,all45-T-23040 costs,31/26/T9/W2821/fullledger5642,coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and all failed rules. Fresh geometry/exact argv/versions/SHAs/assertions/dated logs/raw+LF hashes before arithmetic claims. Distinct scientific/human/formal gates remain;no assigned-seat/access retry/new worker/model/spending,own approval/merge,later phase or universal density claim."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "all_maximum_T_cases": 23040,
+    "all_maximum_T_domain": 45,
+    "global_masks_per_T": 512,
+    "saved_minimal_forbidden": 11,
+    "saved_root_points": 17,
+    "saved_zero_masks": 72,
+    "source_T": [
+      5,
+      7,
+      10,
+      14,
+      17,
+      20,
+      22,
+      25,
+      29
+    ],
+    "targets": [
+      {
+        "T": [
+          5,
+          7,
+          10,
+          13,
+          16,
+          20,
+          22,
+          28,
+          29
+        ],
+        "base_tau": 26,
+        "tid": 5
+      },
+      {
+        "T": [
+          5,
+          7,
+          10,
+          13,
+          17,
+          19,
+          22,
+          27,
+          29
+        ],
+        "base_tau": 26,
+        "tid": 6
+      },
+      {
+        "T": [
+          5,
+          7,
+          10,
+          14,
+          16,
+          19,
+          22,
+          26,
+          29
+        ],
+        "base_tau": 26,
+        "tid": 7
+      },
+      {
+        "T": [
+          5,
+          7,
+          10,
+          14,
+          17,
+          20,
+          22,
+          25,
+          29
+        ],
+        "base_tau": 26,
+        "tid": 8
+      }
+    ],
+    "total_target_cases": 2048
+  },
+  "evidence_base": "a0d40934e54b95a4b7fceca8e6f3c4da3486363d",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;conditional fixed-root message class/four finite saved-host T choices,not prescribed arithmetic extension/global recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-symbolic-root/PROOF.md": "72503ac6100713830ecabab3769b2d01fe45463934250134b1dbddbdeaba54fd",
+    "audits/phase28-rs0003-symbolic-root/certificates.jsonl": "e0aa87c08905adcd369fef247201691415704e8a19344c910afd1d0a2cec3908",
+    "audits/phase28-rs0003-symbolic-root/independent.jsonl": "133ff4b81946403063adca5494a97da51ee8f409dc792745baec1ba60f4fd7a5",
+    "scripts/construct_rs0003_symbolic_root.py": "03d1d1f57f1e8ad5b0b7f67c39bb6687795463cec8180a1f558bc82a86b5cc67",
+    "scripts/verify_rs0003_symbolic_root.py": "e2db098244c036e90e49ada45a785b354064acbcfeb0986e73d31e533aec9ace"
+  },
+  "status": "Prospective activation-preserving transport and branch-substitution theorem for the four saved-host nonmatroid T choices;symbolic saved-T criterion supplied",
+  "task": "Explain the other three of the four known nonmatroid maximum-T cubes structurally,not by re-enumerating already supplied minimal costly sets. Seek explicit activation-preserving point/edge/center maps from saved tid8 symbolic17-point-root/branch model to tids5,6,7. Verify all full/residual/attachment maps and exact branch profiles before transporting formulas;retain failure if a full-host isomorphism is absent. Prove a conditional branch-substitution identity:after a valid root/center relabeling,replace each exterior by a disjoint unit one-incidence branch whose two messages equal the saved pair plus a common activation-independent constant c_v;then all global tau values shift by sum c_v and every relative extra/credit/zero-clause/exchange witness remains unchanged. No arithmetic realizability or arbitrary-host exhaustion is inferred."
+}
