@@ -1,0 +1,25 @@
+name: RS0003 exact cost interactions
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cost-interactions:
+    name: exact-signed-interactions-and-additive-factors
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "9a1777cf2815affd16b65ac977435465af8cec3e2cf9e007757572b116152c53  scripts/construct_rs0003_cost_interactions.py" | sha256sum -c -
+          echo "118debc3e10dd5e0e440c64753d426663f69d491161844a9f779d8a1da17f84e  scripts/verify_rs0003_cost_interactions.py" | sha256sum -c -
+          echo "6db89e72edd6326b3e40523898ee86507b6ea7431b39b0d0b1df060186815516  scripts/rs0003_cost_interactions_io.py" | sha256sum -c -
+          echo "6b1daf49eb71baa177cdf16b6c358da5149de58561fc14e3b1b36a061c6bcff6  audits/phase28-rs0003-cost-interactions/PROOF.md" | sha256sum -c -
+      - name: Reproduce signed coefficients and exact additive factors
+        run: python3 -I -B scripts/construct_rs0003_cost_interactions.py
+      - name: Independently verify inclusion exclusion and all factor reconstructions
+        run: python3 -I -B scripts/verify_rs0003_cost_interactions.py

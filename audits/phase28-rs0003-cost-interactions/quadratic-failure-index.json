@@ -1,0 +1,290 @@
+[
+  {
+    "selected_center_labels": [
+      7,
+      11,
+      13
+    ],
+    "tid": 0,
+    "witness": {
+      "cost": 1,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "mask": 14,
+      "truncation": 2
+    }
+  },
+  {
+    "selected_center_labels": [
+      4,
+      7,
+      35
+    ],
+    "tid": 4,
+    "witness": {
+      "cost": 4,
+      "indices": [
+        0,
+        1,
+        8
+      ],
+      "mask": 259,
+      "truncation": 5
+    }
+  },
+  {
+    "selected_center_labels": [
+      5,
+      10,
+      16
+    ],
+    "tid": 5,
+    "witness": {
+      "cost": 1,
+      "indices": [
+        0,
+        2,
+        4
+      ],
+      "mask": 21,
+      "truncation": 0
+    }
+  },
+  {
+    "selected_center_labels": [
+      7,
+      10,
+      29
+    ],
+    "tid": 9,
+    "witness": {
+      "cost": 4,
+      "indices": [
+        1,
+        2,
+        8
+      ],
+      "mask": 262,
+      "truncation": 5
+    }
+  },
+  {
+    "selected_center_labels": [
+      5,
+      11,
+      16
+    ],
+    "tid": 10,
+    "witness": {
+      "cost": 1,
+      "indices": [
+        0,
+        2,
+        4
+      ],
+      "mask": 21,
+      "truncation": 0
+    }
+  },
+  {
+    "selected_center_labels": [
+      8,
+      11,
+      21
+    ],
+    "tid": 14,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "mask": 14,
+      "truncation": 1
+    }
+  },
+  {
+    "selected_center_labels": [
+      10,
+      13,
+      16
+    ],
+    "tid": 15,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "mask": 14,
+      "truncation": 3
+    }
+  },
+  {
+    "selected_center_labels": [
+      22,
+      29,
+      35
+    ],
+    "tid": 19,
+    "witness": {
+      "cost": 3,
+      "indices": [
+        2,
+        7,
+        8
+      ],
+      "mask": 388,
+      "truncation": 4
+    }
+  },
+  {
+    "selected_center_labels": [
+      7,
+      11,
+      13
+    ],
+    "tid": 20,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "truncation": 3
+    }
+  },
+  {
+    "selected_center_labels": [
+      7,
+      11,
+      13
+    ],
+    "tid": 21,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "truncation": 3
+    }
+  },
+  {
+    "selected_center_labels": [
+      7,
+      11,
+      35
+    ],
+    "tid": 29,
+    "witness": {
+      "cost": 4,
+      "indices": [
+        0,
+        1,
+        8
+      ],
+      "mask": 259,
+      "truncation": 3
+    }
+  },
+  {
+    "selected_center_labels": [
+      7,
+      13,
+      16
+    ],
+    "tid": 30,
+    "witness": {
+      "cost": 3,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "truncation": 2
+    }
+  },
+  {
+    "selected_center_labels": [
+      22,
+      29,
+      35
+    ],
+    "tid": 34,
+    "witness": {
+      "cost": 3,
+      "indices": [
+        1,
+        7,
+        8
+      ],
+      "mask": 386,
+      "truncation": 4
+    }
+  },
+  {
+    "selected_center_labels": [
+      11,
+      13,
+      16
+    ],
+    "tid": 35,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "mask": 14,
+      "truncation": 3
+    }
+  },
+  {
+    "selected_center_labels": [
+      8,
+      11,
+      21
+    ],
+    "tid": 39,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "truncation": 1
+    }
+  },
+  {
+    "selected_center_labels": [
+      11,
+      13,
+      16
+    ],
+    "tid": 40,
+    "witness": {
+      "cost": 2,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "truncation": 3
+    }
+  }
+]
