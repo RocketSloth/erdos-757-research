@@ -1,0 +1,25 @@
+name: RS0003 complete marginals and squares
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  marginal-squares:
+    name: exact-cost-credit-marginal-square-classification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "e0ee6d65f939da2832ac80374cd6c4a8417574feb1ed572a4ae6bef5abc84807  scripts/construct_rs0003_marginal_squares.py" | sha256sum -c -
+          echo "22b4750a293df336a1e353d8910876630f4c9d0b7142e1cf3de60f9d72b866d6  scripts/verify_rs0003_marginal_squares.py" | sha256sum -c -
+          echo "30f8c4abe7b8c9add936c46c5355ea4001245de78864281c0d998831f645bed6  scripts/rs0003_marginal_squares_io.py" | sha256sum -c -
+          echo "5763fbf236f45dd77ff7bc7033805906ee878008e2bf42dabc08a75144c5a1f6  audits/phase28-rs0003-marginal-squares/PROOF.md" | sha256sum -c -
+      - name: Reproduce all first differences squares factors and transports
+        run: python3 -I -B scripts/construct_rs0003_marginal_squares.py
+      - name: Independently verify named subsets and every ordered subset pair
+        run: python3 -I -B scripts/verify_rs0003_marginal_squares.py

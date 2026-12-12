@@ -1,0 +1,23 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-marginal-squares\\exploration.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T08:04:26.857986+00:00",
+  "input_sha256_lf": "60d70f928fd881ef8aae8771c39dc43ab2e12bb7c4e2bdb125618fdee7e829cf",
+  "note": "Recorded replay of inspected initial bounded exploratory probe",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "5cc74cb0dffcdf2978d9003d9c4f74c319483d8539a7af65c99f8e866d9bda01",
+  "started_utc": "2026-12-12T08:04:26.683385+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "ddfe838043247a0bd2ed8090bc5c649d77c4382fdbdd14d62d7f427366b8be46",
+    "raw": "824783e86590b7e45f8ff74ce8923fe318a2c27b7ed550396de09f6bfd43e252"
+  }
+}

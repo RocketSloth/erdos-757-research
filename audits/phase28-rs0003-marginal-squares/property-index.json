@@ -1,0 +1,5656 @@
+[
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 123,
+            "1": 255,
+            "2": 63,
+            "3": 7
+          },
+          "cost_square": {
+            "-1": 54,
+            "-2": 6,
+            "0": 486,
+            "1": 126
+          },
+          "credit_first": {
+            "-1": 63,
+            "-2": 7,
+            "0": 255,
+            "1": 123
+          },
+          "credit_square": {
+            "-1": 126,
+            "0": 486,
+            "1": 54,
+            "2": 6
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              4,
+              7
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 1,
+            "base_center_labels": [
+              4
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              7,
+              35
+            ],
+            "cost_difference": -2,
+            "cost_values": [
+              0,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 2,
+            "credit_values": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              35
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              0,
+              256
+            ]
+          },
+          "credit_submodular": {
+            "base": 1,
+            "base_center_labels": [
+              4
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              7,
+              35
+            ],
+            "cost_difference": -2,
+            "cost_values": [
+              0,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 2,
+            "credit_values": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              4,
+              7
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1004,
+        "1": 1020,
+        "2": 252,
+        "3": 28
+      },
+      "cost_square": {
+        "-1": 216,
+        "-2": 24,
+        "0": 3864,
+        "1": 504
+      },
+      "credit_first": {
+        "-1": 252,
+        "-2": 28,
+        "0": 1020,
+        "1": 1004
+      },
+      "credit_square": {
+        "-1": 504,
+        "0": 3864,
+        "1": 216,
+        "2": 24
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 0,
+    "within_block_squares": 2688
+  },
+  {
+    "cross_block_squares": 3840,
+    "factors": [
+      {
+        "first_count": 32,
+        "histograms": {
+          "cost_first": {
+            "0": 4,
+            "1": 18,
+            "2": 10
+          },
+          "cost_square": {
+            "-1": 6,
+            "0": 16,
+            "1": 2
+          },
+          "credit_first": {
+            "-1": 10,
+            "0": 18,
+            "1": 4
+          },
+          "credit_square": {
+            "-1": 2,
+            "0": 16,
+            "1": 6
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 24,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 3,
+            "base_center_labels": [
+              4,
+              7
+            ],
+            "base_indices": [
+              0,
+              1
+            ],
+            "center_labels": [
+              11,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              3,
+              3,
+              4,
+              5
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              -1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              2,
+              8
+            ],
+            "masks": [
+              3,
+              7,
+              259,
+              263
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              11
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              1
+            ],
+            "masks": [
+              0,
+              2
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              11
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "credit_supermodular": {
+            "base": 3,
+            "base_center_labels": [
+              4,
+              7
+            ],
+            "base_indices": [
+              0,
+              1
+            ],
+            "center_labels": [
+              11,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              3,
+              3,
+              4,
+              5
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              -1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              2,
+              8
+            ],
+            "masks": [
+              3,
+              7,
+              259,
+              263
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1408,
+        "1": 576,
+        "2": 320
+      },
+      "cost_square": {
+        "-1": 192,
+        "0": 4352,
+        "1": 64
+      },
+      "credit_first": {
+        "-1": 320,
+        "0": 576,
+        "1": 1408
+      },
+      "credit_square": {
+        "-1": 64,
+        "0": 4352,
+        "1": 192
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 4,
+    "within_block_squares": 768
+  },
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 113,
+            "1": 263,
+            "2": 72
+          },
+          "cost_square": {
+            "-1": 52,
+            "0": 477,
+            "1": 137,
+            "2": 6
+          },
+          "credit_first": {
+            "-1": 72,
+            "0": 263,
+            "1": 113
+          },
+          "credit_square": {
+            "-1": 137,
+            "-2": 6,
+            "0": 477,
+            "1": 52
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              7
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 1,
+            "base_center_labels": [
+              5
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              29
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              0,
+              256
+            ]
+          },
+          "credit_submodular": {
+            "base": 1,
+            "base_center_labels": [
+              5
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              7
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 964,
+        "1": 1052,
+        "2": 288
+      },
+      "cost_square": {
+        "-1": 208,
+        "0": 3828,
+        "1": 548,
+        "2": 24
+      },
+      "credit_first": {
+        "-1": 288,
+        "0": 1052,
+        "1": 964
+      },
+      "credit_square": {
+        "-1": 548,
+        "-2": 24,
+        "0": 3828,
+        "1": 208
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 5,
+    "within_block_squares": 2688
+  },
+  {
+    "cross_block_squares": 3840,
+    "factors": [
+      {
+        "first_count": 32,
+        "histograms": {
+          "cost_first": {
+            "0": 3,
+            "1": 20,
+            "2": 9
+          },
+          "cost_square": {
+            "-1": 5,
+            "0": 14,
+            "1": 5
+          },
+          "credit_first": {
+            "-1": 9,
+            "0": 20,
+            "1": 3
+          },
+          "credit_square": {
+            "-1": 5,
+            "0": 14,
+            "1": 5
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 24,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              8
+            ],
+            "masks": [
+              0,
+              1,
+              256,
+              257
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              29
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              0,
+              256
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              8
+            ],
+            "masks": [
+              0,
+              1,
+              256,
+              257
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1376,
+        "1": 640,
+        "2": 288
+      },
+      "cost_square": {
+        "-1": 160,
+        "0": 4288,
+        "1": 160
+      },
+      "credit_first": {
+        "-1": 288,
+        "0": 640,
+        "1": 1376
+      },
+      "credit_square": {
+        "-1": 160,
+        "0": 4288,
+        "1": 160
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 9,
+    "within_block_squares": 768
+  },
+  {
+    "cross_block_squares": 1024,
+    "factors": [
+      {
+        "first_count": 1024,
+        "histograms": {
+          "cost_first": {
+            "0": 427,
+            "1": 510,
+            "2": 87
+          },
+          "cost_square": {
+            "-1": 192,
+            "0": 1368,
+            "1": 232
+          },
+          "credit_first": {
+            "-1": 87,
+            "0": 510,
+            "1": 427
+          },
+          "credit_square": {
+            "-1": 232,
+            "0": 1368,
+            "1": 192
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 1792,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              8
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 1,
+            "base_center_labels": [
+              5
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "indices": [
+              1,
+              6
+            ],
+            "masks": [
+              1,
+              3,
+              65,
+              67
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              32
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              0,
+              256
+            ]
+          },
+          "credit_submodular": {
+            "base": 1,
+            "base_center_labels": [
+              5
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "indices": [
+              1,
+              6
+            ],
+            "masks": [
+              1,
+              3,
+              65,
+              67
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              8
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1110,
+        "1": 1020,
+        "2": 174
+      },
+      "cost_square": {
+        "-1": 384,
+        "0": 3760,
+        "1": 464
+      },
+      "credit_first": {
+        "-1": 174,
+        "0": 1020,
+        "1": 1110
+      },
+      "credit_square": {
+        "-1": 464,
+        "0": 3760,
+        "1": 384
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 10,
+    "within_block_squares": 3584
+  },
+  {
+    "cross_block_squares": 4096,
+    "factors": [
+      {
+        "first_count": 4,
+        "histograms": {
+          "cost_first": {
+            "0": 1,
+            "1": 2,
+            "2": 1
+          },
+          "cost_square": {
+            "-1": 1
+          },
+          "credit_first": {
+            "-1": 1,
+            "0": 2,
+            "1": 1
+          },
+          "credit_square": {
+            "1": 1
+          }
+        },
+        "indices": [
+          0,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": true
+        },
+        "square_count": 1,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              32
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              8
+            ],
+            "masks": [
+              0,
+              1,
+              256,
+              257
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              32
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              0,
+              256
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              5,
+              32
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              8
+            ],
+            "masks": [
+              0,
+              1,
+              256,
+              257
+            ]
+          },
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 12,
+        "histograms": {
+          "cost_first": {
+            "0": 5,
+            "1": 7
+          },
+          "cost_square": {
+            "-1": 2,
+            "0": 3,
+            "1": 1
+          },
+          "credit_first": {
+            "0": 7,
+            "1": 5
+          },
+          "credit_square": {
+            "-1": 1,
+            "0": 3,
+            "1": 2
+          }
+        },
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": true,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 6,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 8,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              3
+            ],
+            "center_labels": [
+              8,
+              11
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              8,
+              10,
+              12,
+              14
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              1,
+              3
+            ],
+            "masks": [
+              0,
+              2,
+              8,
+              10
+            ]
+          },
+          "credit_monotone": null,
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              1,
+              3
+            ],
+            "masks": [
+              0,
+              2,
+              8,
+              10
+            ]
+          },
+          "credit_supermodular": {
+            "base": 8,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              3
+            ],
+            "center_labels": [
+              8,
+              11
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              8,
+              10,
+              12,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          7
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1472,
+        "1": 704,
+        "2": 128
+      },
+      "cost_square": {
+        "-1": 256,
+        "0": 4288,
+        "1": 64
+      },
+      "credit_first": {
+        "-1": 128,
+        "0": 704,
+        "1": 1472
+      },
+      "credit_square": {
+        "-1": 64,
+        "0": 4288,
+        "1": 256
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 14,
+    "within_block_squares": 512
+  },
+  {
+    "cross_block_squares": 1024,
+    "factors": [
+      {
+        "first_count": 1024,
+        "histograms": {
+          "cost_first": {
+            "0": 268,
+            "1": 549,
+            "2": 200,
+            "3": 7
+          },
+          "cost_square": {
+            "-1": 187,
+            "0": 1340,
+            "1": 253,
+            "2": 12
+          },
+          "credit_first": {
+            "-1": 200,
+            "-2": 7,
+            "0": 549,
+            "1": 268
+          },
+          "credit_square": {
+            "-1": 253,
+            "-2": 12,
+            "0": 1340,
+            "1": 187
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 1792,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              29
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              7
+            ],
+            "masks": [
+              0,
+              128
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 792,
+        "1": 1098,
+        "2": 400,
+        "3": 14
+      },
+      "cost_square": {
+        "-1": 374,
+        "0": 3704,
+        "1": 506,
+        "2": 24
+      },
+      "credit_first": {
+        "-1": 400,
+        "-2": 14,
+        "0": 1098,
+        "1": 792
+      },
+      "credit_square": {
+        "-1": 506,
+        "-2": 24,
+        "0": 3704,
+        "1": 374
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 15,
+    "within_block_squares": 3584
+  },
+  {
+    "cross_block_squares": 3328,
+    "factors": [
+      {
+        "first_count": 80,
+        "histograms": {
+          "cost_first": {
+            "0": 13,
+            "1": 42,
+            "2": 25
+          },
+          "cost_square": {
+            "-1": 13,
+            "0": 54,
+            "1": 13
+          },
+          "credit_first": {
+            "-1": 25,
+            "0": 42,
+            "1": 13
+          },
+          "credit_square": {
+            "-1": 13,
+            "0": 54,
+            "1": 13
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 80,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 256,
+            "base_center_labels": [
+              35
+            ],
+            "base_indices": [
+              8
+            ],
+            "center_labels": [
+              22,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              2,
+              7
+            ],
+            "masks": [
+              256,
+              260,
+              384,
+              388
+            ]
+          },
+          "credit_monotone": {
+            "base": 1,
+            "base_center_labels": [
+              7
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              10
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              1
+            ],
+            "masks": [
+              1,
+              3
+            ]
+          },
+          "credit_submodular": {
+            "base": 256,
+            "base_center_labels": [
+              35
+            ],
+            "base_indices": [
+              8
+            ],
+            "center_labels": [
+              22,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              2,
+              7
+            ],
+            "masks": [
+              256,
+              260,
+              384,
+              388
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              10
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1232,
+        "1": 672,
+        "2": 400
+      },
+      "cost_square": {
+        "-1": 208,
+        "0": 4192,
+        "1": 208
+      },
+      "credit_first": {
+        "-1": 400,
+        "0": 672,
+        "1": 1232
+      },
+      "credit_square": {
+        "-1": 208,
+        "0": 4192,
+        "1": 208
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 19,
+    "within_block_squares": 1280
+  },
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 116,
+            "1": 255,
+            "2": 70,
+            "3": 7
+          },
+          "cost_square": {
+            "-1": 92,
+            "0": 480,
+            "1": 100
+          },
+          "credit_first": {
+            "-1": 70,
+            "-2": 7,
+            "0": 255,
+            "1": 116
+          },
+          "credit_square": {
+            "-1": 100,
+            "0": 480,
+            "1": 92
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              2,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              0
+            ],
+            "masks": [
+              0,
+              1
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              2,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 976,
+        "1": 1020,
+        "2": 280,
+        "3": 28
+      },
+      "cost_square": {
+        "-1": 368,
+        "0": 3840,
+        "1": 400
+      },
+      "credit_first": {
+        "-1": 280,
+        "-2": 28,
+        "0": 1020,
+        "1": 976
+      },
+      "credit_square": {
+        "-1": 400,
+        "0": 3840,
+        "1": 368
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 20,
+    "within_block_squares": 2688
+  },
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 107,
+            "1": 255,
+            "2": 79,
+            "3": 7
+          },
+          "cost_square": {
+            "-1": 72,
+            "-2": 6,
+            "0": 486,
+            "1": 108
+          },
+          "credit_first": {
+            "-1": 79,
+            "-2": 7,
+            "0": 255,
+            "1": 107
+          },
+          "credit_square": {
+            "-1": 108,
+            "0": 486,
+            "1": 72,
+            "2": 6
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              32
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              2,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              0
+            ],
+            "masks": [
+              0,
+              1
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              32
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              2,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "indices": [
+              0,
+              7
+            ],
+            "masks": [
+              0,
+              1,
+              128,
+              129
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 940,
+        "1": 1020,
+        "2": 316,
+        "3": 28
+      },
+      "cost_square": {
+        "-1": 288,
+        "-2": 24,
+        "0": 3864,
+        "1": 432
+      },
+      "credit_first": {
+        "-1": 316,
+        "-2": 28,
+        "0": 1020,
+        "1": 940
+      },
+      "credit_square": {
+        "-1": 432,
+        "0": 3864,
+        "1": 288,
+        "2": 24
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 21,
+    "within_block_squares": 2688
+  },
+  {
+    "cross_block_squares": 3840,
+    "factors": [
+      {
+        "first_count": 32,
+        "histograms": {
+          "cost_first": {
+            "0": 3,
+            "1": 18,
+            "2": 11
+          },
+          "cost_square": {
+            "-1": 5,
+            "0": 16,
+            "1": 3
+          },
+          "credit_first": {
+            "-1": 11,
+            "0": 18,
+            "1": 3
+          },
+          "credit_square": {
+            "-1": 3,
+            "0": 16,
+            "1": 5
+          }
+        },
+        "indices": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 24,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 1,
+            "base_center_labels": [
+              7
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              11,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              2,
+              2,
+              3,
+              4
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              -1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              11
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              0
+            ],
+            "masks": [
+              0,
+              1
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              11
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "credit_supermodular": {
+            "base": 1,
+            "base_center_labels": [
+              7
+            ],
+            "base_indices": [
+              0
+            ],
+            "center_labels": [
+              11,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              2,
+              2,
+              3,
+              4
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              -1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              1,
+              3,
+              257,
+              259
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          2
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1376,
+        "1": 576,
+        "2": 352
+      },
+      "cost_square": {
+        "-1": 160,
+        "0": 4352,
+        "1": 96
+      },
+      "credit_first": {
+        "-1": 352,
+        "0": 576,
+        "1": 1376
+      },
+      "credit_square": {
+        "-1": 96,
+        "0": 4352,
+        "1": 160
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 29,
+    "within_block_squares": 768
+  },
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 99,
+            "1": 280,
+            "2": 67,
+            "3": 2
+          },
+          "cost_square": {
+            "-1": 57,
+            "0": 528,
+            "1": 87
+          },
+          "credit_first": {
+            "-1": 67,
+            "-2": 2,
+            "0": 280,
+            "1": 99
+          },
+          "credit_square": {
+            "-1": 87,
+            "0": 528,
+            "1": 57
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              22,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              -1,
+              -1
+            ],
+            "indices": [
+              4,
+              8
+            ],
+            "masks": [
+              0,
+              16,
+              256,
+              272
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              13
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              0
+            ],
+            "masks": [
+              0,
+              1
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              7,
+              13
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              22,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              -1,
+              -1
+            ],
+            "indices": [
+              4,
+              8
+            ],
+            "masks": [
+              0,
+              16,
+              256,
+              272
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 908,
+        "1": 1120,
+        "2": 268,
+        "3": 8
+      },
+      "cost_square": {
+        "-1": 228,
+        "0": 4032,
+        "1": 348
+      },
+      "credit_first": {
+        "-1": 268,
+        "-2": 8,
+        "0": 1120,
+        "1": 908
+      },
+      "credit_square": {
+        "-1": 348,
+        "0": 4032,
+        "1": 228
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 30,
+    "within_block_squares": 2688
+  },
+  {
+    "cross_block_squares": 4224,
+    "factors": [
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "1": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "0": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          0
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 12,
+        "histograms": {
+          "cost_first": {
+            "0": 3,
+            "1": 5,
+            "2": 4
+          },
+          "cost_square": {
+            "-1": 1,
+            "0": 3,
+            "1": 2
+          },
+          "credit_first": {
+            "-1": 4,
+            "0": 5,
+            "1": 3
+          },
+          "credit_square": {
+            "-1": 2,
+            "0": 3,
+            "1": 1
+          }
+        },
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 6,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              22,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              0,
+              2,
+              256,
+              258
+            ]
+          },
+          "cost_supermodular": {
+            "base": 256,
+            "base_center_labels": [
+              35
+            ],
+            "base_indices": [
+              8
+            ],
+            "center_labels": [
+              22,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              1,
+              7
+            ],
+            "masks": [
+              256,
+              258,
+              384,
+              386
+            ]
+          },
+          "credit_monotone": {
+            "base": 2,
+            "base_center_labels": [
+              22
+            ],
+            "base_indices": [
+              1
+            ],
+            "center_labels": [
+              35
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              1,
+              0
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              2,
+              258
+            ]
+          },
+          "credit_submodular": {
+            "base": 256,
+            "base_center_labels": [
+              35
+            ],
+            "base_indices": [
+              8
+            ],
+            "center_labels": [
+              22,
+              29
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              -1,
+              0
+            ],
+            "indices": [
+              1,
+              7
+            ],
+            "masks": [
+              256,
+              258,
+              384,
+              386
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              22,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "indices": [
+              1,
+              8
+            ],
+            "masks": [
+              0,
+              2,
+              256,
+              258
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          2
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1472,
+        "1": 576,
+        "2": 256
+      },
+      "cost_square": {
+        "-1": 64,
+        "0": 4416,
+        "1": 128
+      },
+      "credit_first": {
+        "-1": 256,
+        "0": 576,
+        "1": 1472
+      },
+      "credit_square": {
+        "-1": 128,
+        "0": 4416,
+        "1": 64
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 34,
+    "within_block_squares": 384
+  },
+  {
+    "cross_block_squares": 1024,
+    "factors": [
+      {
+        "first_count": 1024,
+        "histograms": {
+          "cost_first": {
+            "0": 326,
+            "1": 522,
+            "2": 160,
+            "3": 16
+          },
+          "cost_square": {
+            "-1": 235,
+            "0": 1313,
+            "1": 235,
+            "2": 9
+          },
+          "credit_first": {
+            "-1": 160,
+            "-2": 16,
+            "0": 522,
+            "1": 326
+          },
+          "credit_square": {
+            "-1": 235,
+            "-2": 9,
+            "0": 1313,
+            "1": 235
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 1792,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              0,
+              5
+            ],
+            "masks": [
+              0,
+              1,
+              32,
+              33
+            ]
+          },
+          "credit_monotone": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              32
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              7
+            ],
+            "masks": [
+              0,
+              128
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              0,
+              5
+            ],
+            "masks": [
+              0,
+              1,
+              32,
+              33
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              1,
+              2
+            ],
+            "masks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 908,
+        "1": 1044,
+        "2": 320,
+        "3": 32
+      },
+      "cost_square": {
+        "-1": 470,
+        "0": 3650,
+        "1": 470,
+        "2": 18
+      },
+      "credit_first": {
+        "-1": 320,
+        "-2": 32,
+        "0": 1044,
+        "1": 908
+      },
+      "credit_square": {
+        "-1": 470,
+        "-2": 18,
+        "0": 3650,
+        "1": 470
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 35,
+    "within_block_squares": 3584
+  },
+  {
+    "cross_block_squares": 3328,
+    "factors": [
+      {
+        "first_count": 80,
+        "histograms": {
+          "cost_first": {
+            "0": 17,
+            "1": 46,
+            "2": 17
+          },
+          "cost_square": {
+            "-1": 12,
+            "0": 56,
+            "1": 12
+          },
+          "credit_first": {
+            "-1": 17,
+            "0": 46,
+            "1": 17
+          },
+          "credit_square": {
+            "-1": 12,
+            "0": 56,
+            "1": 12
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 80,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              21,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              2,
+              8
+            ],
+            "masks": [
+              0,
+              4,
+              256,
+              260
+            ]
+          },
+          "cost_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              0,
+              2
+            ],
+            "masks": [
+              0,
+              1,
+              4,
+              5
+            ]
+          },
+          "credit_monotone": {
+            "base": 4,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              2
+            ],
+            "center_labels": [
+              35
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              -1
+            ],
+            "indices": [
+              8
+            ],
+            "masks": [
+              4,
+              260
+            ]
+          },
+          "credit_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              8,
+              21
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "indices": [
+              0,
+              2
+            ],
+            "masks": [
+              0,
+              1,
+              4,
+              5
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              21,
+              35
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "indices": [
+              2,
+              8
+            ],
+            "masks": [
+              0,
+              4,
+              256,
+              260
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          3
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          4
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 1296,
+        "1": 736,
+        "2": 272
+      },
+      "cost_square": {
+        "-1": 192,
+        "0": 4224,
+        "1": 192
+      },
+      "credit_first": {
+        "-1": 272,
+        "0": 736,
+        "1": 1296
+      },
+      "credit_square": {
+        "-1": 192,
+        "0": 4224,
+        "1": 192
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 39,
+    "within_block_squares": 1280
+  },
+  {
+    "cross_block_squares": 1920,
+    "factors": [
+      {
+        "first_count": 448,
+        "histograms": {
+          "cost_first": {
+            "0": 104,
+            "1": 268,
+            "2": 70,
+            "3": 6
+          },
+          "cost_square": {
+            "-1": 82,
+            "0": 492,
+            "1": 92,
+            "2": 6
+          },
+          "credit_first": {
+            "-1": 70,
+            "-2": 6,
+            "0": 268,
+            "1": 104
+          },
+          "credit_square": {
+            "-1": 92,
+            "-2": 6,
+            "0": 492,
+            "1": 82
+          }
+        },
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": false,
+          "cost_supermodular": false,
+          "credit_monotone": false,
+          "credit_submodular": false,
+          "credit_supermodular": false
+        },
+        "square_count": 672,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "cost_supermodular": {
+            "base": 16,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              4
+            ],
+            "center_labels": [
+              32,
+              35
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              7,
+              8
+            ],
+            "masks": [
+              16,
+              144,
+              272,
+              400
+            ]
+          },
+          "credit_monotone": {
+            "base": 16,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              4
+            ],
+            "center_labels": [
+              32
+            ],
+            "cost_difference": 2,
+            "cost_values": [
+              0,
+              2
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              1,
+              0
+            ],
+            "indices": [
+              7
+            ],
+            "masks": [
+              16,
+              144
+            ]
+          },
+          "credit_submodular": {
+            "base": 16,
+            "base_center_labels": [
+              21
+            ],
+            "base_indices": [
+              4
+            ],
+            "center_labels": [
+              32,
+              35
+            ],
+            "cost_difference": -1,
+            "cost_values": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "credit_difference": 1,
+            "credit_values": [
+              1,
+              0,
+              -1,
+              -1
+            ],
+            "indices": [
+              7,
+              8
+            ],
+            "masks": [
+              16,
+              144,
+              272,
+              400
+            ]
+          },
+          "credit_supermodular": {
+            "base": 0,
+            "base_center_labels": [],
+            "base_indices": [],
+            "center_labels": [
+              11,
+              13
+            ],
+            "cost_difference": 1,
+            "cost_values": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "credit_difference": -1,
+            "credit_values": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "indices": [
+              0,
+              1
+            ],
+            "masks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          5
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      },
+      {
+        "first_count": 1,
+        "histograms": {
+          "cost_first": {
+            "0": 1
+          },
+          "cost_square": {},
+          "credit_first": {
+            "1": 1
+          },
+          "credit_square": {}
+        },
+        "indices": [
+          6
+        ],
+        "properties": {
+          "cost_monotone": true,
+          "cost_submodular": true,
+          "cost_supermodular": true,
+          "credit_monotone": true,
+          "credit_submodular": true,
+          "credit_supermodular": true
+        },
+        "square_count": 0,
+        "witnesses": {
+          "cost_monotone": null,
+          "cost_submodular": null,
+          "cost_supermodular": null,
+          "credit_monotone": null,
+          "credit_submodular": null,
+          "credit_supermodular": null
+        }
+      }
+    ],
+    "histograms": {
+      "cost_first": {
+        "0": 928,
+        "1": 1072,
+        "2": 280,
+        "3": 24
+      },
+      "cost_square": {
+        "-1": 328,
+        "0": 3888,
+        "1": 368,
+        "2": 24
+      },
+      "credit_first": {
+        "-1": 280,
+        "-2": 24,
+        "0": 1072,
+        "1": 928
+      },
+      "credit_square": {
+        "-1": 368,
+        "-2": 24,
+        "0": 3888,
+        "1": 328
+      }
+    },
+    "properties": {
+      "cost_monotone": true,
+      "cost_submodular": false,
+      "cost_supermodular": false,
+      "credit_monotone": false,
+      "credit_submodular": false,
+      "credit_supermodular": false
+    },
+    "tid": 40,
+    "within_block_squares": 2688
+  }
+]

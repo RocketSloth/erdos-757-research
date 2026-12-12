@@ -1,0 +1,51 @@
+{
+  "acceptance": [
+    "Prove for nonnegative monotone integer f with f(empty)=0 that Q is normalized,monotone,integer,0<=Q(S)<=|S|,and every first increment lies in{0,1};use q(B+i)<=q(B)+1. Prove Q>=rZ and distinguish arbitrary optimal credit from zero-cost recoverable subsets. Do not assume submodularity or matroid-rank structure.",
+    "Use independent max-subset dynamic transform and direct subset enumeration,retaining every8192 Q/rZ value and deterministic attaining subsets. Check all45 transports and Q(full)=k=9-(31-baseline);preserve all original costs/credits/minima.",
+    "Classify Q/rZ submodularity with complete square/global-pair checks and exact smallest witnesses. If asserting matroid-rank interpretation,prove the required normalized monotone unit-increment/submodular criterion and tie it to the exact zero family;otherwise leave that interpretation explicitly open. A strict Q>rZ needs actual source labeled masks and every attaining cost/credit,not a graph-only control.",
+    "Retain all16 monotone-cost/nonmonotone-raw-credit/neither-submodular-nor-supermodular results,36864 first/73728 square tests/4194304 pair comparisons/103680 first and207360 square transports,707 signed coefficients/all quadratic failures/18 host-17 ordered-16 function classes/all23040 inherited minima. Fresh geometry/assertions/exact argv/interpreter/versions/source-proof-input SHAs/dated exits/raw+LF logs;T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb/historical failures. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "center_indices": 9,
+    "cost_types": 16,
+    "full_host_classes": 18,
+    "known_raw_credit_monotone_types": 0,
+    "masks_per_function": 512,
+    "ordered_cost_signatures": 17,
+    "representative_entries": 8192,
+    "representative_subset_inclusion_pairs": 314928,
+    "representative_tids": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      14,
+      15,
+      19,
+      20,
+      21,
+      29,
+      30,
+      34,
+      35,
+      39,
+      40
+    ]
+  },
+  "evidence_base": "35bb7af903c3776ea0c9df558dc43be3e0f0e191",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Coordinator bounded finite optional-credit selection/zero-family-rank audit,not arbitrary-host recovery or new density bound",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-marginal-squares/PROOF.md": "5763fbf236f45dd77ff7bc7033805906ee878008e2bf42dabc08a75144c5a1f6",
+    "audits/phase28-rs0003-marginal-squares/certificates.jsonl": "c23ab761de2eaab646dc5210602b406d45b2a7f5b66f2012c4423ed1400dae7a",
+    "audits/phase28-rs0003-marginal-squares/independent.jsonl": "dfaca6db3b3841e59434c4fb1af907e929183ba9836056d42442c922dffcc145",
+    "scripts/construct_rs0003_marginal_squares.py": "e0ee6d65f939da2832ac80374cd6c4a8417574feb1ed572a4ae6bef5abc84807",
+    "scripts/verify_rs0003_marginal_squares.py": "22b4750a293df336a1e353d8910876630f4c9d0b7142e1cf3de60f9d72b866d6"
+  },
+  "status": "Prospective optional-subset credit envelope versus zero-family rank;raw credit marginal/square classification supplied",
+  "task": "For each16 cost type define q(S)=|S|-f(S),Q(S)=max_{A subset S}q(A),and rZ(S)=max{|A|:A subset S and f(A)=0}. Compute complete Q/rZ tables with canonical attaining subsets and determine whether Q=rZ or a strict paid-credit advantage occurs. Test submodularity of Q/rZ separately from the already nonmonotone raw q. Supply a short general envelope argument and exact finite certificates or smallest gaps. Preserve negative raw marginals;forming an envelope doesnot correct or overwrite them."
+}
