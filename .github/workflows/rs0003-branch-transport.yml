@@ -1,0 +1,25 @@
+name: RS0003 branch transport and substitution
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  branch-transport:
+    name: exact-four-choice-maps-and-branch-substitution
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "99c26610041d1d968c0ddc3ae76fbe567e57d922994ef59f811fe1164f8bddf5  scripts/construct_rs0003_branch_transport.py" | sha256sum -c -
+          echo "4081a1b83593193c042c8d3fa1333ca69cae1150737ea40c1cc44dd3d53830cd  scripts/verify_rs0003_branch_transport.py" | sha256sum -c -
+          echo "cf0d2779126f1729a241304a935a0644d765fa63c49622cc8425a1853c204b12  scripts/rs0003_branch_transport_io.py" | sha256sum -c -
+          echo "dd8a645ffded21578f71e7fda3eabab75961ac762d6ef43c2d2a2656552e1c51  audits/phase28-rs0003-branch-transport/PROOF.md" | sha256sum -c -
+      - name: Reproduce point edge activation maps and fresh branch minima
+        run: python3 -I -B scripts/construct_rs0003_branch_transport.py
+      - name: Independently verify partitions covers substitutions and group table
+        run: python3 -I -B scripts/verify_rs0003_branch_transport.py

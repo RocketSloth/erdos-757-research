@@ -1,0 +1,119 @@
+{
+  "independent": {
+    "W": 2821,
+    "attachment_pair_images": 108,
+    "base_tau": 26,
+    "branch_conditional_minima": 32768,
+    "controls": 6,
+    "extra_histograms": {
+      "5": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "6": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "7": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "8": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      }
+    },
+    "full_edge_images": 244,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "global_cases": 2048,
+    "group_compositions": 16,
+    "kind": "summary",
+    "maximumT": 9,
+    "minimal_forbidden_total": 44,
+    "point_map_entries": 404,
+    "scope": "independent literal incidence/partition/raw-cover transport and concrete subset-control audit;not affine/arithmetic extension/global recovery/human/formal approval",
+    "targets": 4,
+    "transported_polynomial_terms": 132,
+    "weighted_raw_cover_states": 2140892,
+    "zero_masks_total": 288
+  },
+  "producer": {
+    "W": 2821,
+    "attachment_pair_images": 108,
+    "base_tau": 26,
+    "branch_conditional_minima": 32768,
+    "controls": 6,
+    "edge_cover_states": 2080,
+    "extra_histograms": {
+      "5": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "6": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "7": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      },
+      "8": {
+        "0": 72,
+        "1": 80,
+        "2": 160,
+        "3": 120,
+        "4": 56,
+        "5": 20,
+        "6": 4
+      }
+    },
+    "full_edge_images": 244,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "global_cases": 2048,
+    "group_compositions": 16,
+    "kind": "summary",
+    "maximumT": 9,
+    "minimal_forbidden_total": 44,
+    "point_map_entries": 404,
+    "scope": "four exact finite host transports and conditional common-message-offset theorem;not affine/arithmetic-extension/global recovery",
+    "targets": 4,
+    "zero_masks_total": 288
+  }
+}
