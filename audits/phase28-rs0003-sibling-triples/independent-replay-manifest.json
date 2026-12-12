@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_sibling_triples.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T16:09:06.259829+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-first-triple/PROOF.md": {
+      "lf": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5",
+      "raw": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5"
+    },
+    "audits/phase28-rs0003-first-triple/certificates.jsonl": {
+      "lf": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b",
+      "raw": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b"
+    },
+    "audits/phase28-rs0003-first-triple/independent.jsonl": {
+      "lf": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce",
+      "raw": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce"
+    },
+    "audits/phase28-rs0003-first-triple/next-sibling-triples-inputs.json": {
+      "lf": "572e7d7c2ba2fb81f72951b8784365a967bf7017a4f413c5ba9ac0e73da426e0",
+      "raw": "572e7d7c2ba2fb81f72951b8784365a967bf7017a4f413c5ba9ac0e73da426e0"
+    },
+    "audits/phase28-rs0003-sibling-triples/PROOF.md": {
+      "lf": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0",
+      "raw": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0"
+    },
+    "audits/phase28-rs0003-sibling-triples/certificates.jsonl": {
+      "lf": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba",
+      "raw": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba"
+    },
+    "audits/phase28-rs0003-sibling-triples/geometry-replay-manifest.json": {
+      "lf": "484a84e9c39f03ea21f9275269112774a9422d3028f174f4a2abd2ab647bf2cd",
+      "raw": "238e42070c96d4a43d57ca93a4a11b51303f09a9e058ef3dbd922259f825be62"
+    },
+    "scripts/construct_rs0003_first_triple.py": {
+      "lf": "502fff9047a9a1d666c5718c9d3a8e72f00651f9ef13d5dffee65cb335f03f81",
+      "raw": "502fff9047a9a1d666c5718c9d3a8e72f00651f9ef13d5dffee65cb335f03f81"
+    },
+    "scripts/rs0003_sibling_triples_io.py": {
+      "lf": "c22a7eb4743770d21a3fdd3ef63e5a7c795ffe78419f3c31a2a0e2d3d495246e",
+      "raw": "c22a7eb4743770d21a3fdd3ef63e5a7c795ffe78419f3c31a2a0e2d3d495246e"
+    },
+    "scripts/verify_rs0003_first_triple.py": {
+      "lf": "0ef31a7b93a63c0ea6a98eeeb0b0893bf1dca4db01fdbff03a45212e0930fafc",
+      "raw": "0ef31a7b93a63c0ea6a98eeeb0b0893bf1dca4db01fdbff03a45212e0930fafc"
+    },
+    "scripts/verify_rs0003_sibling_triples.py": {
+      "lf": "e85e596d81d201effa4bb12cc251938749578f42b6e2f3be97b28054a671b8ce",
+      "raw": "e85e596d81d201effa4bb12cc251938749578f42b6e2f3be97b28054a671b8ce"
+    }
+  },
+  "started_utc": "2026-12-12T16:09:05.576819+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "bb9808c968e688a464ba6e27029df0e3e0a271eff46ce48668996c7c1e1d76d7",
+    "raw": "e69e8bb48b5454058cb36af0578389c0a12b8f16b5f6374c0bcca5258ceb1d27"
+  }
+}
