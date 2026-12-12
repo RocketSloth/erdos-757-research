@@ -1,0 +1,2 @@
+{"attainer_witnesses_checked":4701,"extension_minima_outside_union":"Inherited pinned exact minima, not freshly recomputed","extension_occurrences_checked":356,"fresh_exact_union_minima":100,"fresh_geometry":false,"human_or_formal_acceptance":false,"kind":"independent_summary","recurrence_cached_states":11474}
+scripts/verify_rs0003_mechanism_atlas.py PASS: 1d07f6b556995b39721f36fed6cde08ae2dce8b0858c0d8517bb8813650a1035
