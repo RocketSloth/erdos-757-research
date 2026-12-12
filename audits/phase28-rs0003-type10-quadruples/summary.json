@@ -1,0 +1,88 @@
+{
+  "independent": {
+    "W": 2821,
+    "alternate_paid10_upper_for86": true,
+    "availability_occurrences": 32,
+    "baseline": 26,
+    "comparison_occurrences": 32,
+    "component_occurrences": 48,
+    "distinct_recertified_minima": 24,
+    "edge_subset_candidates": 185,
+    "exact_exchanges": 16,
+    "forced_queries": 11,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "combined_summary",
+    "maximumT": 9,
+    "new_minimal_coalition_mechanisms": 2,
+    "other_component_explanations_open": 4,
+    "packing_certificates": 59,
+    "paid_points": [
+      10,
+      7
+    ],
+    "quadruples": 2,
+    "retained_failed_covers": 6,
+    "scope": "conditional free-block criterion and two literal type10 quadruples;remaining four mechanisms prospective"
+  },
+  "independent_methods": [
+    {
+      "algorithm": "named union-find/primal-packing proof checker/separate exact hitting-set recurrence",
+      "availability_states": 16,
+      "component_minima": 24,
+      "exact_recurrence_cache": {
+        "currsize": 210,
+        "hits": 565,
+        "maxsize": null,
+        "misses": 210
+      },
+      "failed_candidates_checked": 3,
+      "forced_queries": 6,
+      "full_slice_minima": 16,
+      "kind": "independent_method",
+      "literal_records_checked": 45
+    },
+    {
+      "algorithm": "named union-find/primal-packing proof checker/separate exact hitting-set recurrence",
+      "availability_states": 16,
+      "component_minima": 24,
+      "exact_recurrence_cache": {
+        "currsize": 284,
+        "hits": 820,
+        "maxsize": null,
+        "misses": 284
+      },
+      "failed_candidates_checked": 3,
+      "forced_queries": 5,
+      "full_slice_minima": 16,
+      "kind": "independent_method",
+      "literal_records_checked": 45
+    }
+  ],
+  "producer": {
+    "W": 2821,
+    "alternate_paid10_upper_for86": true,
+    "availability_occurrences": 32,
+    "baseline": 26,
+    "comparison_occurrences": 32,
+    "component_occurrences": 48,
+    "distinct_recertified_minima": 24,
+    "edge_subset_candidates": 185,
+    "exact_exchanges": 16,
+    "forced_queries": 11,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "kind": "combined_summary",
+    "maximumT": 9,
+    "new_minimal_coalition_mechanisms": 2,
+    "other_component_explanations_open": 4,
+    "packing_certificates": 59,
+    "paid_points": [
+      10,
+      7
+    ],
+    "quadruples": 2,
+    "retained_failed_covers": 6,
+    "scope": "conditional free-block criterion and two literal type10 quadruples;remaining four mechanisms prospective"
+  }
+}

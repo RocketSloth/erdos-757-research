@@ -1,0 +1,25 @@
+name: RS0003 type10 free-block quadruples
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  type10-quadruples:
+    name: exact-free-block-quadruple-obstruction-and-credit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "9f14ab14f2b5d62643fd1aea71ef536f6dcb59a5ce00751cf70f6ce957e32dc8  scripts/construct_rs0003_type10_quadruples.py" | sha256sum -c -
+          echo "893570c681439269de7c4044985923cb3f79c83eb979845703ee965eb7c17b5c  scripts/verify_rs0003_type10_quadruples.py" | sha256sum -c -
+          echo "60eaea55cf9389921c107ddb0f13b5b144331f924796143b7863a9bf63221ef4  scripts/rs0003_type10_quadruples_io.py" | sha256sum -c -
+          echo "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64  audits/phase28-rs0003-type10-quadruples/PROOF.md" | sha256sum -c -
+      - name: Reproduce joint free-port obstruction and simultaneous paid cover
+        run: python3 -I -B scripts/construct_rs0003_type10_quadruples.py
+      - name: Independently check exact minima attainers and failed candidates
+        run: python3 -I -B scripts/verify_rs0003_type10_quadruples.py
