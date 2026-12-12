@@ -1,0 +1,55 @@
+{
+  "acceptance": [
+    "Prove finite first-difference and square criteria:cost monotonicity iff every first difference>=0;submodularity iff every two-index square<=0,supermodularity iff>=0. Prove necessity/sufficiency by telescoping. For credit,first difference=1-cost first difference and square=-cost square. Keep negative credit marginals explicit.",
+    "Use separate implementations:direct local differences and an independent all-subset-pair inequality check or independently justified exhaustive square construction. Retain exact positive/negative/zero counts and smallest witnesses ordered by(base cardinality,base mask,indices),with all four costs/credits/named center labels.",
+    "Reconcile additive factor blocks and all45 source transports. Preserve707 signed coefficients/degree histogram3:3,4:4,6:2,7:5,8:2/all16 three-center quadratic failures/47 free+1 modular variable occurrences,all23040 inherited minima/18 host-17 ordered-16 function classes and all positive costs. Do not promote a finite modularity classification to universal recovery or assume credit is a matroid rank function.",
+    "Fresh pinned geometry/assertions/exact argv/interpreter/versions/source-proof-input SHAs/dated exits/raw+LF logs;T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and historical failures. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "audit_input_commit": "35bb7af903c3776ea0c9df558dc43be3e0f0e191",
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "center_indices": 9,
+    "cost_types": 16,
+    "first_differences_per_function": 2304,
+    "full_host_classes": 18,
+    "masks_per_function": 512,
+    "ordered_cost_signatures": 17,
+    "representative_first_differences": 36864,
+    "representative_square_differences": 73728,
+    "representative_tids": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      14,
+      15,
+      19,
+      20,
+      21,
+      29,
+      30,
+      34,
+      35,
+      39,
+      40
+    ],
+    "square_differences_per_function": 4608
+  },
+  "evidence_base": "265d48310143487e38951656feee92e4c94d28d5",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Coordinator bounded finite difference/square proof-audit on existing recovery functions,not global recovery or new density bound",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-cost-interactions/PROOF.md": "6b1daf49eb71baa177cdf16b6c358da5149de58561fc14e3b1b36a061c6bcff6",
+    "audits/phase28-rs0003-cost-interactions/certificates.jsonl": "60d70f928fd881ef8aae8771c39dc43ab2e12bb7c4e2bdb125618fdee7e829cf",
+    "audits/phase28-rs0003-cost-interactions/independent.jsonl": "2d0bcd3ce040e533b46af6006bd4e14c2e242c105b86324aee16cb0d5d63f94e",
+    "scripts/construct_rs0003_cost_interactions.py": "9a1777cf2815affd16b65ac977435465af8cec3e2cf9e007757572b116152c53",
+    "scripts/verify_rs0003_cost_interactions.py": "118debc3e10dd5e0e440c64753d426663f69d491161844a9f779d8a1da17f84e"
+  },
+  "source_input_path": "audits/phase28-rs0003-cost-interactions/next-marginal-square-inputs.json",
+  "source_input_sha256_lf": "29a058300003f9018526e1142d6d6b43cdca2cdc3a21d17d2b40606c8e97fb08",
+  "status": "Prospective exact marginal/square classification of16 recovery-cost and credit functions;interaction/factor tables supplied",
+  "task": "Classify monotonicity,submodularity and supermodularity of all16 cost functions and credits q(S)=|S|-f(S),using exact first differences and two-index square differences. Do not infer these properties from individual Mobius coefficient signs. Explain the decomposition into certified additive blocks:cross-block squares vanish,within-block witnesses decide the global property. Supply complete finite censuses and smallest explicit actual violations where present. Transport through all45 certified center maps without confusing abstract functions with arithmetic host maps."
+}
