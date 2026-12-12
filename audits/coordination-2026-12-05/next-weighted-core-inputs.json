@@ -1,0 +1,73 @@
+{
+  "acceptance": [
+    "Independently rebuild root/branch maps and verify every actual root boundary point has exactly one potential exterior incident constraint(active count zero or one). Prove or falsify the one-incidence slope bound under explicit finite/unit/nonempty/no-additional-forcing hypotheses;preserve infeasibility controls and do not apply it to arbitrary boundary profiles.",
+    "Compute every4096 weighted core response by separate exact methods,including explicit covers/lower bounds,zero-weight boundary behavior and ordinary-cover deletion candidate. Derive the general conditional normalization identity separately from finite verification. Do not silently replace activation-dependent profiles by intersections of individually optimal boundary masks.",
+    "Recover all512 actual K/epsilon/root activations and costs,including192 absolute response signatures,72 free subsets,exchange I7/J5,10 and triple5,10,17. Preserve boundary-obstruction.json:proper-pair pattern intersection empty for the triple,but two common individual7/10 boundary patterns remain jointly costly. Shared center activation bits are global;omission credit counted once.",
+    "Add an explicit auxiliary two-incidence exterior control:edges{z,u},{z,v} give delta=-2/effective boundary weight-1,showing why the one-incidence hypothesis matters. Negative-weight extensions must not prune beneficial redundant/isolated boundary choices. Do not assert abstract controls arithmetic/source-host realizations.",
+    "Retain trueT9/full tau31/all45 actualT baselines25..28/k3..6,all original costs/known-optimum,W2821/fullledger5642,oldR0/R+,294/42 geometry/9570-600 choices,unequal-index terminology and previous failures. Fresh pinned geometry replay before new arithmetic claims;both assignments/universal recovery/density stay open,no new workers/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "d2788ee51fa12564d6dcab897d7cbdf9ec71b177",
+  "candidate_to_derive": "For finite unit-cover exterior pieces sharing only their root boundary vertex z,with at most one active exterior constraint incident to z(exactly one potential constraint in the actual source),all such constraints size>=2 and no extra bans/forces,prove or refute delta=m(1)-m(0) in {-1,0},where m(0)=tau_banned and m(1)=tau_forced-1. Let epsilon=-delta,K=sum m(0). Derive tau(S)=K(S)+g_a(epsilon),with boundary weights1-epsilon/internal weights1. Test g_a(epsilon)=tau(core active constraints not hit by the zero-weight boundary set). Keep all hypotheses and shared center activation maps.",
+  "evidence_base": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "finite_domain": "All16 direct root activation masks times all256 abstract binary boundary-saving masks=4096 weighted response states,plus exact recovery of all512 actual saved-T cases. Abstract exterior vectors are not automatically arithmetic/prescribed full-host realizations.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "root": {
+    "boundary": [
+      2,
+      4,
+      6,
+      11,
+      12,
+      23,
+      37,
+      98
+    ],
+    "exterior_incidence": {
+      "11": 1,
+      "12": 1,
+      "2": 1,
+      "23": 1,
+      "37": 1,
+      "4": 1,
+      "6": 1,
+      "98": 1
+    },
+    "support": [
+      5,
+      10,
+      22,
+      29
+    ],
+    "vertices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      11,
+      12,
+      23,
+      32,
+      35,
+      37,
+      95,
+      96,
+      97,
+      98
+    ]
+  },
+  "scope": "Existing coordinator bounded conditional proof/audit;finite profile catalog is not arbitrary-host template exhaustion/human/formal certification;worker/access/dispatch/cost boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-articulation-profiles/PROOF.md": "bc115005c359824fb24e000d21eed5af8f81792a9af1ec3fe4f0b0d0c9f5a651",
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+    "audits/phase28-rs0003-articulation-profiles/independent.jsonl": "ef60a34793f2ae678e912b87180686cd09e197d4e6f5a2a7192abc92e15c77c2",
+    "scripts/construct_rs0003_articulation_profiles.py": "3d0fc3c8cde3598db6328fd3b4f5042f48d953784c41f579b243baf917444c2c",
+    "scripts/verify_rs0003_articulation_profiles.py": "40cc233631a16679afe48829c617ad160982a8455dd68400e60e0cea0053d2c4"
+  },
+  "source_input_path": "audits/phase28-rs0003-articulation-profiles/next-weighted-core-inputs.json",
+  "source_input_sha256_lf": "8c41c8d4466797d3c05507245d05977bb4f9c9265cf44f970c8f8574af1141a5",
+  "status": "Prospective normalized zero/one weighted-core response under explicit one-incidence exterior hypotheses;complete articulation profiles supplied,global recovery open"
+}

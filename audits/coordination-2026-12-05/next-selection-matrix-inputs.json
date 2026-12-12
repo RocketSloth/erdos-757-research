@@ -1,0 +1,32 @@
+{
+  "acceptance": [
+    "Inspect/pin input and reconstruct every local-list product and matrix entry from literal graphs/components. Verify exact tauR,k,isolates,sum gamma/L and originalt9; do not rely only on reported spectra.",
+    "Compute exact mixed differences Mij-Mi0-M0j+M00 for tauR and relevant isolate/charge statistics. Prove additive separability within the stated domain if all vanish; otherwise give explicit nonzero witnesses,including realized-host witnesses where available. Two disconnected conflict components alone need not justify residual-cover factorization.",
+    "Explain row/column/interaction terms through explicit residual edge partitions or complete dual-matching arguments. A numerical matrix alone is not a structural theorem. State every hypothesis before any size-independent extension.",
+    "Retain the exact compensation sum gamma-954+600k=5360 and all initial/nonpositive/isolate/short/exact/long costs. The optimal31-cover remains a known hypothesis,not a new noncircular global recovery theorem.",
+    "Use an independent implementation,keep exact lists/witnesses/source/output hashes and previous failed invariance/omission/arithmetic controls. No cutoff implies impossibility,graph-only42 does not imply arbitrary nonrealizability,and no finite factorization proves universal density."
+  ],
+  "audit_input_commit": "5a9bc8eac3d891db0585a407c52438c48ac97caf",
+  "evidence_base": "3a468aea89046e510976427618cefba328831e9b",
+  "finite_domain": "All336 complete5-by-q maximum-selection matrices (10170 entries). Separate294 realized graphs/9570 selections from42 graph-only prescribed-source exclusions/600 selections. Local names across different hosts do not imply an arithmetic automorphism.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded structural audit for these336 graphs. Both assignments,unrestricted pool existence,universal300tau<=88n+53m and5/9 stay open; worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum/PROOF.md": "75abf2d9ae7a5aa5444b7736f7473a848633cd23a695be4e80fc32ef1696260e",
+    "audits/phase28-rs0003-all-maximum/certificates.jsonl": "d405faca04c6f7b16bd70d36669352dc5fc1eef61e018513e92d3ed629fe739f",
+    "audits/phase28-rs0003-all-maximum/independent.jsonl": "c1350eb1f63e92bf59fb76e7481106c77f46f4938ad33e3785fd53d1f57e4984",
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "scripts/construct_rs0003_all_maximum.py": "f13feed69627e6797f6b266b54566d49a891025e75a2c6f14d6f69478af2f155",
+    "scripts/verify_rs0003_all_maximum.py": "31e7b15d9df3b5d6aa6956f911a8d8eefc3a1c3484b2caf40da2a2b97ec3a83c"
+  },
+  "source": {
+    "case_field": "choices",
+    "certificate": "audits/phase28-rs0003-all-maximum/certificates.jsonl",
+    "layout": "setup;679 catalog rows;336 case rows;summary",
+    "matrix_columns": "Other12/13-vertex component has q in{2,3,5,6,8,9,12} maxima; local order is explicit in each case.",
+    "matrix_rows": "Identify the10-vertex conflict component by size,not assumed component index; it has5 maxima."
+  },
+  "source_input_path": "audits/phase28-rs0003-all-maximum/next-selection-matrix-inputs.json",
+  "source_input_sha256_lf": "8e87f340fe7858d9a8d135d97d2580f17f84baa5010b2a670939e3e583ce6507",
+  "status": "Prospective structural5-by-q selection-matrix audit; no additive factorization or extension theorem supplied"
+}

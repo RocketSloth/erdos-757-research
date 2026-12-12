@@ -1,0 +1,66 @@
+{
+  "acceptance": [
+    "Supply self-contained finite/unit/forced/banned proof with exact point/constraint/activation maps,disjointness,isolates,twins,duplicate shrunk edges,empty family and explicit infeasible empty edges. No assumption that the shrunk residual has degree<=2;apply the supplied higher-degree envelope only after correct preprocessing.",
+    "Rebuild the saved17-point root from pinned literal source,all16 activation masks and256 exact forced/banned boundary masks. Verify all4096 costs/covers/infeasible entries against prior tables by separate exact methods,including source labels/consistent global-center bits;no new standalone arithmetic host.",
+    "Independently exhaust the stated small3-state assignment domain with two enumerations/cover methods,envelope candidate census and all failed controls preserved. Keep overlap R\u2229A and singleton-banned failures distinct from finite costs;no numerical infinity arithmetic.",
+    "Preserve source589/14666 unbanned envelope states and2168/47512 subset counts,1044 small hypergraphs/16523 forced cases/current gap repair,all prior380 components/d2 A-B/1280L1/all23040 inherited global costs/baselines/saved72 zeros/every failure. Do not promote conditional root profiles to arbitrary-host/global recovery.",
+    "Inspect/pin before exact isolated execution,assertions enabled,fresh geometry before arithmetic claims,exact argv/versions/SHAs/dated exits/raw+LF logs,covers/matchings/lower bounds. Full tau31,trueT9,W2821/fullledger5642,oldR0/R+,everycost/known optimum,294/42 geometry/9570-600 choices/unequal-index terminology fixed. Both assignments/universal/global/prescribed-extension/review gates open,no extra worker/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "41520612d41ac1478a0c8ce5cc2a527ae4f89f2c",
+  "candidate": "For finite unit-cover H,disjoint forcedR and bannedA,delete constraints hit byR,then shrink every remaining edge byA. If R intersectsA or a remaining edge becomes empty,the state is infeasible. Otherwise deduplicate exact residual edge sets while retaining original-to-residual maps,remove selected/banned points,and derive tau(H;R,A)=|R|+min_{F subsetQres}[|F|+mres-|Bres(F)|-nu(Jres-Bres(F))]. Qres must use actual shrunk residual degrees. Prove/falsify both restriction/union directions and infeasibility;do not treat an empty edge as an empty edge family or subtract infinity.",
+  "domain": {
+    "activation_support": [
+      5,
+      10,
+      22,
+      29
+    ],
+    "adversarial": "Every labeled simple2/3-constraint family on0..4 named points and every disjoint forced/banned/free assignment(3^n),plus explicit overlap/empty-edge controls",
+    "boundary": [
+      2,
+      4,
+      6,
+      11,
+      12,
+      23,
+      37,
+      98
+    ],
+    "root_activation_boundary_rows": 4096,
+    "saved_feasible_rows": 3584,
+    "saved_infeasible_rows": 512,
+    "saved_root_points": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      11,
+      12,
+      23,
+      32,
+      35,
+      37,
+      95,
+      96,
+      97,
+      98
+    ]
+  },
+  "evidence_base": "9b2de096f57b54f89bd49a6b6d8372fc942ef96f",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;forced/banned extension prospective,not assigned-seat execution/human/formal approval",
+  "sha256_lf": {
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+    "audits/phase28-rs0003-higher-degree-envelope/PROOF.md": "699ebdd90912f77fc5d7a95307f5069532d380ba2f0a7c6ca7f2d570c946b67d",
+    "audits/phase28-rs0003-higher-degree-envelope/certificates.jsonl": "fc5f351f3d1d35eece59d41597017d73b50b04dd8f0712e0cfc09fc874383ff2",
+    "audits/phase28-rs0003-higher-degree-envelope/independent.jsonl": "23de5c72e037668ae2357b38e76aa5b9ecda9796e37eae16588418ee6e1229a6",
+    "scripts/construct_rs0003_higher_degree_envelope.py": "5da97002e2553e9c448e5f85909c2feb1d79b473f971430432ca20282f00ac46",
+    "scripts/verify_rs0003_higher_degree_envelope.py": "427e12f4e39528c40c266319c74c1e844fe178e86ccc15e982679c56240ee224"
+  },
+  "source_input_path": "audits/phase28-rs0003-higher-degree-envelope/next-forced-banned-envelope-inputs.json",
+  "source_input_sha256_lf": "9d49235d8bace81e54d4cfbb951e4fb40be58cb2d4f867fc142ee5799d2ddabb",
+  "status": "Prospective forced/banned preprocessing and envelope with explicit infeasibility;unbanned finite unit-cover envelope/gap proof supplied"
+}

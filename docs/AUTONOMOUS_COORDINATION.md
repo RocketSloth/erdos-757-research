@@ -1,0 +1,152 @@
+# Autonomous coordination contract — Phase XXVIII
+
+The owner requested that records stay current and authorized research continue without routine intervention. This contract implements that request within the existing phase, two-seat limit, reproducibility standards and scientific review rules. A scheduler or transport heartbeat is not evidence that a researcher is running.
+
+## Standing autonomous operating contract
+
+The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
+
+Latest verification, December12:18:05UTC run. Existing hourly automation ACTIVE/failed-run-only,all1702 runs across72 prior heads pass;PR85 adds56 passing workflows. Only coordinator verified,assigned High/Medium unattested. QD1 conditional free-block criterion/quadruples85,86/24 distinct minima supplied;next90,101. PR79 original P2 correction pending distinct review. Clean checkout reused on new branch;known attachment100 cap nonblocking,GitHub authoritative,no history deleted. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution or proof everyone is active.
+
+## Verified state at setup, December 4, 2026 (historical)
+
+- Accepted baseline: main7ff8dae06904443f896085ba1aa87e5ef28cc8cf, merged by PR12. Both original P1/P2 threads are resolved; original flawed scripts/certificates stay archived and superseded. TOL2 total-count needs F7-freeness. No universal bound or solution is established.
+- RS-0003/#9: initial High-seat deliverable9c430fb8e453303418c9a45d2294789ccd663c15 is saved; the assignment remains open for independent audit and further mixed-recovery obligations. Original output reproduced and separate routed-cost implementation checked both finite examples. This is not completion of Phase XXVIII.
+- RS-0004/#10: existing desktop chat is explicitly set to GPT-6.2 Sol Medium and has posted an ACTIVE claim. Check the latest issue comment before resuming or launching anything. The older detached background sessions are parked, not active seats.
+- GitHub issue histories are authoritative for worker/session claims and current heads. A closed issue whose only record says queued is inconsistent; investigate and reopen when its mathematical objective remains unfinished.
+
+## Persistent coordination
+
+Codex local thread heartbeat `erd-s-757-research-coordination` is ACTIVE, hourly, with failed-run-only notifications. The stored app automation prompt governs the recurring run; this file documents its operating contract. No duplicate hourly automation was found in the local Codex automation directory at setup. The previously described ChatGPT hourly monitor is not controlled by this automation and is not counted as a research worker.
+
+The heartbeat is local scheduled coordination, not continuous cloud execution or proof of worker availability. Desktop apps, authentication, network and an accessible Windows session must remain available for native Cursor actions. If they are not, continue safe local/connected-source work and record the exact limitation; never claim a task ran when only a message was queued. Do not disable locks, security controls or app permission barriers to keep it running.
+
+On each run:
+
+1. Refresh main and task issues9/10, recent PRs/findings and checks. Read current governance, handoff and claim limits. Compare actual live claims, outputs and commits; do not infer activity from a title, worktree or heartbeat.
+2. Advance bounded authorized work: inspect/reproduce submitted code, audit proofs adversarially, develop separate exact checks, fix defects, preserve counterexamples and open proof obligations. A first deliverable can be submitted while the broader assignment stays open.
+3. Use at most two concurrent research seats total, including mathematical/computational audit seats. Confirm actual model/session/base and no duplicate before dispatch. RS0003 requires gpt-6.2-sol-high; RS0004 requires gpt-6.2-sol-medium. Do not substitute models or provision extra paid/cloud workers.
+4. When a controller is detached, stop repeatedly waiting on it. Use an existing suitable desktop chat with its model explicitly selected, or process the two assignments sequentially. Save the current bounded deliverable and handoff before changing models. Do not relabel a High run as Medium.
+5. Routine reversible work, authorized continuation, reproducibility repair, current-state bookkeeping and review-PR preparation do not require another owner question. Routine verified Phase XXVIII artifacts may be proposed publicly under standing authorization, with exact classifications and release scope. New universal-bound/solution claims retain independent scientific-validation and release gates.
+6. Publish meaningful progress and exact source/output evidence through issues/commits/PRs, maintain current ledgers and docs/*-session-report.md, and leave a precise next task and acceptance criteria. Do not leave the only deliverable in an unpushed local checkout while reporting the task finished.
+7. Do not automatically merge or approve own work, change/bypass protection, delete research, expose credentials, contact OPL/outside researchers, incur unexpected costs, or start Phase XXIX/another unauthorized phase. The owner changed review settings for PR12; that is not standing permission to modify protection.
+
+## Exceptions requiring escalation
+
+Only request owner action when no authorized workaround exists for access/authentication, a genuinely unavailable model/capacity, new spending, an out-of-scope phase or research release/scientific-validation decision. Report what was completed, the exact blocker and the minimum needed action. Do not turn ordinary bookkeeping, switching between already-authorized local seats, or a failed approach into an approval gate.
+
+## Research acceptance remains separate
+
+Finite witnesses refuting shortcuts do not prove or refute the proposed universal weighted inequality. Independent AI audit is not human validation; CI checks only what it runs; the Lean starter proves a conditional algebra implication, not its weighted premise. Keep complete statements, hypotheses, code and reproducibility evidence with every deliverable. Preserve previous contributions and explicitly supersede errors.
+
+## Specific worker-status access boundary
+
+At the third hourly checkpoint the public worker URL redirected to authenticator.cursor.sh. Browser automatic review denied origin observation because it could expose/manipulate session material and specific authority was absent. Do not bypass through another browser/native surface or raw requests. Specific owner approval is requested once for that read-only inspection; while pending, do not repeatedly notify about the unchanged block. Continue local/connected repository audits and preserve the additional-dispatch hold until actual model/activity/capacity is verified. This does not pause the overall research automation or authorize credential/permission changes.
+
+## Compact current issue records
+
+Issue10's previous49452-character public body throughPR30 is preserved under audits/coordination-2026-12-05 as issue10-through-PR30.md, the exact JSON body snapshot and a hash/equality manifest. Its comments remain on GitHub. Current issue status uses marked current-checkpoint boundaries and immutable archive links rather than recursively nesting the whole old body. Before replacing a marked current section, push its research evidence/review PR and append repository log/session/claim records. Preserve the history section and original artifacts. This is record formatting under existing authority, not a new permission/model/activity claim.
+
+Issue9 now follows the same compact rule: its exact12600-character body throughPR33 is preserved as issue9-through-PR33.md/.snapshot.json/.manifest.json before marked current status replaces older nested display. Issue10 exact5748-character through-PR33 text is likewise preserved. All comments and preceding archives stay unchanged. Before future current replacements,push the checkpoint evidence/logs and preserve exact prior text,then edit only marked current sections; no recursive body nesting.
+
+Hybrid checkpoint: exact issue9/10 bodies throughPR35 (5331/7108 characters) are preserved as snapshot JSON,matching LF Markdown and hash manifests before marked replacements. The actual-host preload correction and current inputs are in PR36; the automation/capacity/access boundaries are unchanged.
+
+Remaining-leaf checkpoint: issue9/10 exact6332/8113-character through-PR36 texts are preserved as JSON,matching LF Markdown and manifests before marked current updates. PR37 supplies conditional reserve budgets; actual225/256 attainment is still prospective. Automation/capacity/access boundaries unchanged.
+
+Actual-attainment checkpoint: issue9/10 exact7133/8679-character through-PR37 texts are preserved as JSON,matching LF Markdown and manifests before current replacements. PR38 supplies four actual integer hosts; the next336-injection CORE8 coupling is prospective. Automation/capacity/access boundaries remain unchanged.
+
+Shared-CORE8 checkpoint: exact8028/9274-character issue9/10 bodies throughPR38 are preserved before marked replacement. Existing hourly automation rechecked ACTIVE with unchanged failed-run-only notifications/substantive continuation prompt; current next inputs are maximum-T9 residuals. Assigned worker activity remains unattested; coordinator execution continues without routine owner prompts.
+
+Maximum-nine checkpoint: exact7629/9911-character issue bodies throughPR39 preserved as snapshots,matching LF Markdown and manifests before current replacement. One supplied maximum choice per graph is classified; all maximum choices remain next. Existing hourly automation/worker/access/capacity/cost/review boundaries unchanged.
+
+All-maximum checkpoint: exact8488/10472-character issue bodies throughPR40 preserved as snapshots,matching LF Markdown/manifests before replacement. All10170 choices classified; next structural matrices are prospective. Automation/worker/access/capacity/cost/review boundaries unchanged.
+
+Structural matrix checkpoint: exact9280/11077-character issue bodies throughPR41 preserved as snapshots,matching LF Markdown/manifests before marked replacement. Boundary proof and222 nonadditive realized matrices supplied; Q-port penalty task remains prospective. Automation/worker/access/capacity/cost/review boundaries unchanged.
+
+Bridge-penalty checkpoint: exact9969/11621-character issue bodies throughPR42 preserved as snapshots,matching LF Markdown/manifests before replacement. Full2034-interface classification supplied;336 modified full hosts/882 arithmetic trials remain prospective. Automation/worker/access/capacity/cost/review boundaries unchanged.
+
+Full-host2/9 checkpoint: exact10295/12141-character issue bodies throughPR43 preserved as snapshots,matching LF Markdown/manifests before replacement. Maximum-center absorption and complete arithmetic supplied;separate original-host leaf addition remains prospective. Automation/worker/access/capacity/cost/review boundaries unchanged.
+
+Retained-leaf checkpoint (December10): exact11453/12868-character issue bodies throughPR44 preserved as JSON,matching LF Markdown/manifests before replacement. All-maxima retention and canonical joint-root cost supplied;complete response spectrum remains prospective. Existing hourly automation rechecked ACTIVE/failed-run-only;worker/access/capacity/cost/review boundaries unchanged.
+
+All-maximum leaf-response checkpoint (December10): exact10452/14198-character issue bodies throughPR45 preserved as JSON,matching LF Markdown/manifests before replacement. All10170 responses supplied,480 raised and9690 unchanged;all-choice joint-root profiles remain prospective. Existing hourly automation ACTIVE/failed-run-only and worker/access/capacity/cost/review boundaries unchanged.
+
+Joint-root checkpoint (December10): exact11249/15225-character issue bodies throughPR46 preserved as JSON,matching LF Markdown/manifests before replacement. Full profiles/conditional reduction supplied;stronger old-table structural proof remains prospective and has a separate graph-only countercontrol. Existing automation ACTIVE/failed-run-only;worker/access/capacity/cost/review boundaries unchanged.
+
+Structural four-port checkpoint (December10): exact12171/16160-character throughPR47 issue bodies preserved as JSON,matching LF Markdown/manifests before replacement. Conditional template proof supplied;one-spoke structural exposure remains prospective. Existing hourly automation ACTIVE/failed-run-only and worker/access/capacity/cost/review boundaries unchanged.
+
+One-spoke exposure checkpoint (December10): exact12548/16519-character throughPR48 bodies preserved as JSON,matching LF Markdown/manifests before replacement. The conditional288/0 explanation is supplied;arbitrary branch-profile composition remains prospective. Existing hourly automation ACTIVE/failed-run-only and worker/access/capacity/cost/review boundaries unchanged.
+
+December11 owner autonomy reconfirmation: existing hourly automation reread ACTIVE/failed-run-only. All372 prior-head workflows and21 new PR50 workflows pass. Existing coordinator continues verified bounded work automatically;separate assigned seats are not attested. No scheduler duplication or worker-access bypass. Exact13413/17392-character throughPR49 bodies archived before current replacement. Next joint profiles pinned;see autonomy-reconfirmation-2026-12-11-session-report.md.
+
+Joint boundary checkpoint: exact13522/18064-character throughPR50 issue bodies preserved as JSON,matching LF Markdown/manifests before current replacement. The conditional two-leaf theorem is supplied;higher-order private-leaf compatibility remains next. All128 structural cases/nine profile types/10170 source choices are checked;distinct review and all full-host qualifications remain.
+
+Completion-leaf checkpoint: exact14555/19098-character throughPR51 bodies preserved as JSON,matching LF Markdown/manifests before current replacement. The finite13526100-triple census and conditional all-cardinality criterion are supplied;broader residual private-edge compatibility remains next. Free private pools are not center-recovery credits. Existing worker/cost/review gates remain unchanged.
+
+Broader private-edge checkpoint:exact15376/19902-character throughPR52 bodies preserved as JSON,matching LF Markdown/manifests before replacement. The actual arithmetic triple obstruction is verified and scoped;the21-completion result is preserved. Next tests full local zero-cost families/exchange without inferring universal recovery. All old cost/numerical/review gates remain.
+
+Free-family checkpoint:exact16201/20741-character throughPR53 issue bodies preserved as JSON,matching LF Markdown/manifests before replacement. Standard matroid attribution and general proof are separated from finite source circuits/positive-cost failure controls. Original costs/geometry/ledger/review gates remain.
+
+Positive-cost checkpoint:exact16489/21038-character throughPR54 issue bodies preserved as JSON,matching LF Markdown/manifests before replacement. General graph proof,private-point cover specialization and finite evidence are separate;grouped center recovery/universal weighted questions remain open. All historical costs/geometry/ledger/review gates preserved.
+
+Arbitrary-forcing checkpoint:exact17142/21695-character throughPR55 bodies preserved as JSON,matching LF Markdown/manifests before replacement. Corrected fixed-point costs are distinct from grouped OR-constraints;the next finite full-host cube must retain independent minima,geometry/maximumT9/every cost/fullledger5642 and all scientific-review gates.
+
+Grouped-cube checkpoint:exact18027/22582-character issue preimages and56072-character PR14 preimage archived before replacement. Actual grouped counterexamples/fresh geometry/exact lower-upper bounds retained. TERMINOLOGY clarifies unequal-index pair sums;full host is not asserted Sidon. Scientific/global obligations stay open.
+
+All-T checkpoint:exact18843/23407-character issue bodies and60685-character PR14 body preserved before current metadata update/compaction. Full history remains in immutable archives;current body links them. Scientific/global obligations remain open;no inferred uniform baseline or universal recovery.
+
+Articulation checkpoint:exact19609/24174-character issue bodies and8414-character PR14 body preserved before current replacement. Conditional gluing and literal profiles remain separate from universal template/weighted closure. Source/all45T/geometry/ledger and scientific-review obligations stay open.
+
+Weighted-core checkpoint:exact20590/25157-character issue bodies and8780-character PR14 body preserved before current replacement. Conditional one-incidence reduction and literal profile tables do not prove arbitrary-host/global recovery. Negative-weight/infeasibility controls,all45T/geometry/ledger and scientific-review gates retained.
+
+All-T core checkpoint:exact21774/26338-character issue bodies and9329-character PR14 body preserved before current replacement. Conditional signed identity retains actual negative weights/repeated boundary attachments and all45T costs;no arbitrary-host/global closure. Scientific/human/formal review and source/geometry/ledger gates stay open.
+
+Double-incidence checkpoint:exact22765/27325-character issue bodies and9669-character PR14 body preserved before current replacement. General conditional local identities and finite profiles remain separate from arbitrary-host/global closure,scientific/human/formal certification. Source/geometry/ledger and worker/cost boundaries retained.
+
+Cover-union checkpoint:exact23483/28038-character issue bodies and9711-character PR14 body preserved before current replacement. Conditional union criterion and finite domain reconciliation do not establish arbitrary-host/global recovery;matching has an additional degree hypothesis. Scientific/human/formal and source/geometry/ledger/worker boundaries retained.
+
+Matching checkpoint:exact24151/28729-character issue bodies and9786-character PR14 body preserved before current replacement.1921 theorem-eligible and589 finite-only higher-degree states remain distinct;no actual source mismatch was found. Scientific/human/formal and source/geometry/ledger/worker boundaries retained.
+
+Higher-degree envelope checkpoint:exact24760/29334-character issue bodies and9644-character PR14 body preserved before current replacement. Exact but potentially exponential cover identity is separate from global recovery/density;source/finite/human/formal review and geometry/ledger/worker boundaries retained.
+
+Forced/banned checkpoint:exact25495/30061-character issue bodies and9704-character PR14 body preserved before current replacement. Owner autonomy request honored by continued substantive coordinator work and current handoff,without claiming unavailable assigned seats are running. General finite proof/finite source/human/formal review and geometry/ledger boundaries retained.
+
+Envelope tree-gluing checkpoint:exact24328/27017-character issue bodies and7021-character PR14 body preserved before current replacement. General consistent-cover identity/forest recurrence and finite saved-T evidence remain separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
+
+Symbolic root checkpoint:exact25019/27770-character issue bodies and6992-character PR14 body preserved before current replacement. Conditional one-incidence proof/literal17-point template/finite4096 parameters differ from universal recovery/density. Geometry/ledger/signed-exception/review/worker boundaries retained.
+
+Branch transport checkpoint:exact26213/28596-character issue bodies and7413-character PR14 body preserved before current replacement. Explicit Klein-four subgroup is separate from full-group/coordinate symmetry;finite transports/conditional message invariance are separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
+
+All-center orbit checkpoint:exact26928/29378-character issue bodies and7557-character PR14 body preserved before current replacement.18 subgroup orbits/17 numerical signatures are separate equivalence relations;T34/T44 full-group relation remains open. No universal recovery/density or full-group/coordinate claim;geometry/ledger/review/worker boundaries retained.
+
+Colored-collision checkpoint:exact27411/29956-character issue bodies and7642-character PR14 body preserved before replacement. CC1 invariant separates equal-cost T34/T44 under all hypergraph automorphisms;full45-T partition remains prospective. Existing geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Full colored-orbit checkpoint:exact27798/32541-character issue bodies and7871-character PR14 body preserved before replacement.18 full colored classes now proved;full group/kernel and affine-coordinate symmetry remain unclassified. Next abstract extra-cost equivalence is distinct from host isomorphism. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Cost-isomorphism checkpoint:exact29080/33842-character issue bodies and8465-character PR14 body preserved before replacement.16 cost types now proved;abstract permutations are not host/affine maps. Interaction/additive-factor task remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Cost-interaction checkpoint:exact29912/34707-character issue bodies and8629-character PR14 body preserved before replacement. General inversion/additive-factor proof and exact finite tables supplied;free-variable occurrences are not new arithmetic pools. Marginal/square classification remains prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Marginal-square checkpoint:exact30510/35314-character issue bodies and8553-character PR14 body preserved before replacement. Raw cost monotonicity/credit nonmonotonicity/neither submodular nor supermodular supplied for16 types;optional-subset envelopes remain prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Optional-credit checkpoint:exact31138/35959-character issue bodies and8508-character PR14 body preserved before replacement. Q/rZ rank classifications and actual full31-versus-zero-only32 witnesses supplied,without universal-bound promotion. Factor/coalition task remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Paid-factor checkpoint:exact32239/37087-character issue bodies and8953-character PR14 body preserved before replacement. Exact additive factorization,17 representative minimal coalitions and type0 disappearing gap supplied. Actual-cover mechanism remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Actual-cover checkpoint:exact32851/37318-character issue bodies and7583-character PR14 body preserved before replacement. Conditional component budgets,three literal exchanges,16 recertified slice minima and68 saved-cover checks supplied. Other16 component mechanisms remain open;type14 next. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Shared-payment checkpoint:exact33433/37883-character issue bodies and7467-character PR14 body preserved before replacement. Conditional exact routing,43 physical forced-port entries/729 orientations/eight recertified minima and seven exchanges supplied. Other14 component explanations remain open;common-kernel comparison next. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+P2 correction and current evidence: PR79 P2 review at initial5e75c9a correctly identified two wrong written hitting endpoints. Corrected head77733a7f25733edcb303cc2f3f31f8bc9a13f8e5 uses39 for{24,39} and37 for{23,37},with explicit actual-witness assertions. Initial proof/records and all50 initial checks are preserved;corrected record/default replays and all50 latest-head workflows pass with identical mathematical output hashes. Current proof LF8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a;current evidence/next input live in audits/phase28-rs0003-shared-payment-corrected. Same-run geometry copied byte-for-byte with original timestamps,no second execution claimed. Initial review finding is not self-resolved;distinct review of the correction and scientific/human/formal acceptance remain pending. No own approval or merge.
+
+Common-kernel checkpoint:exact35261/40027-character issue bodies and9151-character PR14 body preserved before replacement. Conditional common kernel/84 primal-packing certificates/12 recertified minima/six exchanges supplied across nonisomorphic residuals. Other12 mechanisms remain open;dual kernel next. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Dual-kernel checkpoint:exact34836/39612-character issue bodies and7830-character PR14 body preserved before replacement. Eight recertified minima/56 primal-packing certificates/two compatible path swaps/four exchanges and two failed naive covers supplied. Other11 mechanisms open;free-center triple next. Chat attachment creation returned the100-identity limit for the new worktree and PR;preserve old attachments and use persistent GitHub links rather than deleting history or treating this as worker/scientific capacity. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+First-triple checkpoint:exact35527/40304-character issue bodies and8152-character PR14 body preserved before replacement. Conditional FT1/29 packing certificates/eight exact minima/complete availability attainers/four exchanges/three actual failed covers supplied. Other10 mechanisms open;sibling family next. Chat cap doesnot block repository work;no old attachments deleted. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Sibling-triples checkpoint:exact36180/40976-character issue bodies and8154-character PR14 body preserved before replacement. ST1-ST4/58 packing certificates/12 distinct minima/all availability attainers/eight exchanges/six failed covers supplied. Other8 mechanisms open;type10 triples next. Known attachment cap doesnot block repository work;PR83 attempt returned the same limit. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Type10-triples checkpoint:exact37169/42096-character issue bodies and9229-character PR14 body preserved before replacement. TT1-TT4/58 packing certificates/14 distinct minima/all availability attainers/eight exchanges/six failed covers supplied;paid7 needs no path swap,paid10 does. Remaining6 quadruple mechanisms prospective. Known chat cap doesnot block repository work;PR84 attempt returned same limit. Geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+First-quadruples checkpoint:exact37793/42704-character issue bodies and9173-character PR14 body preserved before replacement. QD1-QD4/59 packing certificates/24 distinct minima/all32 availability attainers/16 exchanges/six failed covers and alternate86 paid10 upper supplied. Remaining4 mechanisms prospective. Initial probe syntax-failure source/replay retained separately;corrected probe/math pass. Known attachment cap doesnot block repository work;PR85 attempt returned same limit. Geometry/ledger/scientific-human-formal/worker boundaries retained.

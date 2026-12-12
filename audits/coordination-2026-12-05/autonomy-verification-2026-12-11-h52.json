@@ -1,0 +1,17 @@
+{
+  "assigned_models": [
+    "gpt-6.2-sol-high",
+    "gpt-6.2-sol-medium"
+  ],
+  "automation_id": "erd-s-757-research-coordination",
+  "checked_utc": "2026-12-11T23:00:11.708788+00:00",
+  "execution_attribution": "existing coordinator proof/audit",
+  "live_assigned_workers_attested": false,
+  "live_coordinator": true,
+  "matching_local_automations": 1,
+  "notification_policy": "failed_runs_only",
+  "owner_reaffirmed_unattended_continuation": true,
+  "schedule": "hourly",
+  "scope": "Routine authorized work continues without owner prompts;not continuous execution or proof that assigned seats are running;existing access/cost/review gates unchanged",
+  "status": "ACTIVE"
+}
