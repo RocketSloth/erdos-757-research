@@ -1,0 +1,823 @@
+[
+  {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline": 26,
+    "forced_obstruction_certificates": [
+      {
+        "baseline": 1,
+        "component": 2,
+        "forced": [
+          7
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            36,
+            61,
+            62
+          ]
+        ],
+        "source_edge_indices": [
+          38
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 3,
+        "forced": [
+          10
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            40,
+            69,
+            70
+          ]
+        ],
+        "source_edge_indices": [
+          42
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 4,
+        "forced": [
+          14
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            47,
+            83,
+            84
+          ]
+        ],
+        "source_edge_indices": [
+          49
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 5,
+        "forced": [
+          17
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            45,
+            79,
+            80
+          ]
+        ],
+        "source_edge_indices": [
+          47
+        ]
+      },
+      {
+        "baseline": 2,
+        "component": 9,
+        "forced": [
+          30,
+          31
+        ],
+        "forced_lower": 3,
+        "packing": [
+          [
+            53,
+            55,
+            100
+          ]
+        ],
+        "source_edge_indices": [
+          60
+        ]
+      },
+      {
+        "baseline": 3,
+        "component": 0,
+        "forced": [
+          6,
+          12,
+          15
+        ],
+        "forced_lower": 4,
+        "packing": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "source_edge_indices": [
+          0
+        ]
+      }
+    ],
+    "free_pair_covers": {
+      "10": [
+        2,
+        6,
+        12,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "18": [
+        1,
+        6,
+        15,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "24": [
+        0,
+        12,
+        15,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    "paid_quadruple_cover": [
+      0,
+      7,
+      12,
+      15,
+      29,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "prepared_baseline": [
+      0,
+      12,
+      15,
+      29,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "quadruple_hits": [
+      {
+        "center": 8,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          6,
+          7
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          33
+        ],
+        "pair": [
+          22,
+          33
+        ]
+      },
+      {
+        "center": 8,
+        "hitting_vertices": [
+          39
+        ],
+        "pair": [
+          24,
+          39
+        ]
+      },
+      {
+        "center": 13,
+        "hitting_vertices": [
+          12
+        ],
+        "pair": [
+          12,
+          14
+        ]
+      },
+      {
+        "center": 13,
+        "hitting_vertices": [
+          41
+        ],
+        "pair": [
+          25,
+          41
+        ]
+      },
+      {
+        "center": 13,
+        "hitting_vertices": [
+          44
+        ],
+        "pair": [
+          26,
+          44
+        ]
+      },
+      {
+        "center": 16,
+        "hitting_vertices": [
+          15
+        ],
+        "pair": [
+          15,
+          17
+        ]
+      },
+      {
+        "center": 16,
+        "hitting_vertices": [
+          42
+        ],
+        "pair": [
+          25,
+          42
+        ]
+      },
+      {
+        "center": 16,
+        "hitting_vertices": [
+          48
+        ],
+        "pair": [
+          27,
+          48
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          29
+        ],
+        "pair": [
+          4,
+          29
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          7
+        ],
+        "pair": [
+          7,
+          30
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          31
+        ],
+        "pair": [
+          10,
+          31
+        ]
+      }
+    ],
+    "retained_failed_transport": {
+      "cover": [
+        1,
+        6,
+        10,
+        15,
+        29,
+        30,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        55
+      ],
+      "residual_feasible": true,
+      "source_demands_feasible": true,
+      "source_input": "audits/phase28-rs0003-type10-quadruples/certificates.jsonl",
+      "source_quadruple": 86,
+      "target_quadruple": 90,
+      "unhit_target_pairs": [
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    "tid": 10
+  },
+  {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline": 26,
+    "forced_obstruction_certificates": [
+      {
+        "baseline": 0,
+        "component": 1,
+        "forced": [
+          4
+        ],
+        "forced_lower": 1,
+        "packing": [],
+        "source_edge_indices": []
+      },
+      {
+        "baseline": 1,
+        "component": 2,
+        "forced": [
+          7
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            36,
+            61,
+            62
+          ]
+        ],
+        "source_edge_indices": [
+          38
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 3,
+        "forced": [
+          10
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            40,
+            69,
+            70
+          ]
+        ],
+        "source_edge_indices": [
+          42
+        ]
+      },
+      {
+        "baseline": 1,
+        "component": 6,
+        "forced": [
+          19
+        ],
+        "forced_lower": 2,
+        "packing": [
+          [
+            43,
+            75,
+            76
+          ]
+        ],
+        "source_edge_indices": [
+          45
+        ]
+      },
+      {
+        "baseline": 2,
+        "component": 9,
+        "forced": [
+          30,
+          31
+        ],
+        "forced_lower": 3,
+        "packing": [
+          [
+            53,
+            55,
+            100
+          ]
+        ],
+        "source_edge_indices": [
+          60
+        ]
+      },
+      {
+        "baseline": 3,
+        "component": 0,
+        "forced": [
+          3,
+          9,
+          18
+        ],
+        "forced_lower": 4,
+        "packing": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "source_edge_indices": [
+          0
+        ]
+      }
+    ],
+    "free_pair_covers": {
+      "33": [
+        1,
+        3,
+        18,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "36": [
+        0,
+        9,
+        18,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "5": [
+        2,
+        3,
+        9,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    "paid_quadruple_cover": [
+      1,
+      3,
+      10,
+      18,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55
+    ],
+    "prepared_baseline": [
+      1,
+      3,
+      18,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55
+    ],
+    "quadruple_hits": [
+      {
+        "center": 5,
+        "hitting_vertices": [
+          3
+        ],
+        "pair": [
+          3,
+          4
+        ]
+      },
+      {
+        "center": 5,
+        "hitting_vertices": [
+          35
+        ],
+        "pair": [
+          23,
+          35
+        ]
+      },
+      {
+        "center": 5,
+        "hitting_vertices": [
+          38
+        ],
+        "pair": [
+          24,
+          38
+        ]
+      },
+      {
+        "center": 11,
+        "hitting_vertices": [
+          10
+        ],
+        "pair": [
+          9,
+          10
+        ]
+      },
+      {
+        "center": 11,
+        "hitting_vertices": [
+          34
+        ],
+        "pair": [
+          22,
+          34
+        ]
+      },
+      {
+        "center": 11,
+        "hitting_vertices": [
+          37
+        ],
+        "pair": [
+          23,
+          37
+        ]
+      },
+      {
+        "center": 20,
+        "hitting_vertices": [
+          18
+        ],
+        "pair": [
+          18,
+          19
+        ]
+      },
+      {
+        "center": 20,
+        "hitting_vertices": [
+          46
+        ],
+        "pair": [
+          26,
+          46
+        ]
+      },
+      {
+        "center": 20,
+        "hitting_vertices": [
+          49
+        ],
+        "pair": [
+          27,
+          49
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          29
+        ],
+        "pair": [
+          4,
+          29
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          30
+        ],
+        "pair": [
+          7,
+          30
+        ]
+      },
+      {
+        "center": 21,
+        "hitting_vertices": [
+          10
+        ],
+        "pair": [
+          10,
+          31
+        ]
+      }
+    ],
+    "retained_failed_transport": null,
+    "tid": 10
+  }
+]
