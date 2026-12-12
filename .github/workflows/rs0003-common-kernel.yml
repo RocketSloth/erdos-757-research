@@ -1,0 +1,25 @@
+name: RS0003 common physical paid kernel
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  common-kernel:
+    name: exact-common-kernel-primal-packing-and-costs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "3675dda1dff0a18c69ac983e09f908c625b0ff7937916a636b123b32384dfa1e  scripts/construct_rs0003_common_kernel.py" | sha256sum -c -
+          echo "fcd7e7bc80ebe77a5b73199441b5ac3226418633db3d6fad65bc335276109388  scripts/verify_rs0003_common_kernel.py" | sha256sum -c -
+          echo "db0ac250546d04bf99d3898fb2eb1b7cb3e81f220f10e45e9bd17f56d48c09ee  scripts/rs0003_common_kernel_io.py" | sha256sum -c -
+          echo "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227  audits/phase28-rs0003-common-kernel/PROOF.md" | sha256sum -c -
+      - name: Reproduce actual common kernel and primal packing certificates
+        run: python3 -I -B scripts/construct_rs0003_common_kernel.py
+      - name: Independently check all certificates and exact comparison minima
+        run: python3 -I -B scripts/verify_rs0003_common_kernel.py

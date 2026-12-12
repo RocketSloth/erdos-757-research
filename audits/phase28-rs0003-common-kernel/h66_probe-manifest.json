@@ -1,0 +1,30 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-common-kernel\\h66_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T13:04:17.120917+00:00",
+  "input_sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+    "audits/phase28-rs0003-shared-payment-corrected/independent.jsonl": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+    "audits/phase28-rs0003-shared-payment/PROOF.md": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+    "scripts/construct_rs0003_shared_payment.py": "a52b48ed022e4ac2f34f92dccd13e41234dd2949552b9157d802ee96db3ee87e",
+    "scripts/verify_rs0003_shared_payment.py": "b3cff22e4ede0930ee78af1f92cbef1c8518fe6a50d1e50be6b4abe96a9d55d9"
+  },
+  "note": "Recorded replay of inspected bounded probe;six pins checked before reading",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "94adeacae5e13ff26338230fba0664f76cdad47b2852885405f289611c8999ae",
+  "started_utc": "2026-12-12T13:04:16.652477+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "54f3cdc1a76e7c5c64921fe861cadfb963afe91981c554978dee46c62b1c102f",
+    "raw": "ee61e9cec6edc32c45d5b7c7d86ebbb7c48f5c531169dda91ebe9a4e57561c9f"
+  }
+}
