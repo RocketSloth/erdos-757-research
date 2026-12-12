@@ -1,0 +1,34 @@
+{
+  "independent": {
+    "attainer_witnesses_checked": 4701,
+    "extension_minima_outside_union": "Inherited pinned exact minima, not freshly recomputed",
+    "extension_occurrences_checked": 356,
+    "fresh_exact_union_minima": 100,
+    "fresh_geometry": false,
+    "human_or_formal_acceptance": false,
+    "kind": "independent_summary",
+    "recurrence_cached_states": 11474
+  },
+  "producer": {
+    "assignments_complete": false,
+    "availability_source_checks": 141,
+    "changed_minimal_Q_histogram": {
+      "False": 236,
+      "True": 120
+    },
+    "distinct_union_minima": 100,
+    "duplicated_keys": 64,
+    "extension_gap_histogram": {
+      "0": 14,
+      "1": 342
+    },
+    "extension_occurrences": 356,
+    "forced_selection_transport_failures": 339,
+    "kind": "summary",
+    "literal_occurrences": 232,
+    "mechanisms": 17,
+    "nested_pins": 34,
+    "source_files": 10,
+    "universal_recovery_proved": false
+  }
+}

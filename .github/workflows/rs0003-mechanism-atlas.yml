@@ -1,0 +1,25 @@
+name: RS0003 representative mechanism atlas
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    name: exact-mechanism-atlas-and-bounded-extensions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and inspected executable sources
+        run: |
+          echo "60636c3a27087c5bd63806291917fde4e066b903f710fdcd3e9c334aa6d6618c  scripts/construct_rs0003_mechanism_atlas.py" | sha256sum -c -
+          echo "d6e36d259c14731fc156edd3eda7eb67abd1e589debc9de46ee92860b188c1ed  scripts/verify_rs0003_mechanism_atlas.py" | sha256sum -c -
+          echo "d3f4410ad1e481da99bd9ac78edacb57854d727347f35f8adaffad213d0bdf51  scripts/rs0003_mechanism_atlas_io.py" | sha256sum -c -
+          echo "af05427b391a762bf76d4b9f4432c483f832be516537a927c38f9e50a1256f79  audits/phase28-rs0003-mechanism-atlas/PROOF.md" | sha256sum -c -
+      - name: Reproduce source extraction and bounded extension witnesses
+        run: python3 -I -B scripts/construct_rs0003_mechanism_atlas.py
+      - name: Independently recertify union minima and complete attainers
+        run: python3 -I -B scripts/verify_rs0003_mechanism_atlas.py

@@ -1,0 +1,2 @@
+{"assignments_complete":false,"availability_source_checks":141,"changed_minimal_Q_histogram":{"False":236,"True":120},"distinct_union_minima":100,"duplicated_keys":64,"extension_gap_histogram":{"0":14,"1":342},"extension_occurrences":356,"forced_selection_transport_failures":339,"kind":"summary","literal_occurrences":232,"mechanisms":17,"nested_pins":34,"source_files":10,"universal_recovery_proved":false}
+scripts/construct_rs0003_mechanism_atlas.py PASS: 46db11ff791178c02f429fe888c89ac3c0e27ef53dee483ca9acf03488cdaa07
