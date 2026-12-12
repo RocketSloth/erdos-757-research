@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December12:09:55UTC run. Owner reaffirmed unattended continuation;single hourly automation ACTIVE/failed-run-only,all1290 runs across64 prior heads pass;PR77 adds48 passing workflows. Only coordinator verified,assigned High/Medium unattested. Paid-factor/minimal-coalition/complete gap-transition audit supplied;next actual type0 cover/attachment mechanism. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
+Latest verification, December12:10:53UTC run. Existing hourly automation ACTIVE/failed-run-only,all1338 runs across65 prior heads pass;PR78 adds49 passing workflows. Only coordinator verified,assigned High/Medium unattested. Actual type0 cover mechanism/16 recertified slice minima supplied;next actual type14 shared-payment pairs. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -132,3 +132,5 @@ Marginal-square checkpoint:exact30510/35314-character issue bodies and8553-chara
 Optional-credit checkpoint:exact31138/35959-character issue bodies and8508-character PR14 body preserved before replacement. Q/rZ rank classifications and actual full31-versus-zero-only32 witnesses supplied,without universal-bound promotion. Factor/coalition task remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
 
 Paid-factor checkpoint:exact32239/37087-character issue bodies and8953-character PR14 body preserved before replacement. Exact additive factorization,17 representative minimal coalitions and type0 disappearing gap supplied. Actual-cover mechanism remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Actual-cover checkpoint:exact32851/37318-character issue bodies and7583-character PR14 body preserved before replacement. Conditional component budgets,three literal exchanges,16 recertified slice minima and68 saved-cover checks supplied. Other16 component mechanisms remain open;type14 next. Geometry/ledger/scientific-human-formal/worker boundaries retained.
