@@ -1,0 +1,98 @@
+{
+  "acceptance": [
+    "Verify six source pins and replay geometry before fresh arithmetic claims;preserve ST1-ST4,48 component occurrences/58 packing certificates/1916 edge-subset candidates/ten forced queries/12 distinct minima/16 availability occurrences/eight exchanges/six failed covers.",
+    "Rebuild literal type10 residual components and attachment maps. Supply primal plus valid explicit lower certificates for every newly claimed minimum;use a separately implemented exact recurrence. Do not assume disjoint-edge packing reaches every lower bound.",
+    "For both triples identify exact free/paid singleton structure,joint incompatibility and compatible one-payment or other verified upper cover. Check every named endpoint,full cover,constraint hash,tau-cost-credit and all Q/rZ attaining selections. Retain failed candidates and missing hypotheses.",
+    "At most two additional minimal coalition mechanisms;remaining six type10 quadruples prospective. Preserve earlier type0/14/35/39 mechanisms,all failures/PR79 correction history,geometry/W2821/fullledger5642 and worker/review/scientific boundaries.",
+    "Coordinator proof/audit only. Retain assertions,exact argv/interpreter/version/source/proof pins/dated exits/raw+LF logs and independent replays;no authenticator retry/bypass,desktop dispatch,new worker/model/spending,own approval/merge,later phase or universal promotion."
+  ],
+  "audit_input_commit": "472203281dc9589b226e695a38162fb8049b0f88",
+  "domain": {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline_inherited_not_recertified": 26,
+    "comparison_occurrences": 16,
+    "distinct_minima": 14,
+    "remaining_quadruple_masks": [
+      85,
+      86,
+      90,
+      101,
+      102,
+      106
+    ],
+    "tid": 10,
+    "triples": [
+      {
+        "actual_centers": [
+          5,
+          8,
+          21
+        ],
+        "indices": [
+          0,
+          1,
+          6
+        ],
+        "slice_masks": [
+          0,
+          1,
+          2,
+          3,
+          64,
+          65,
+          66,
+          67
+        ],
+        "triple_mask": 67
+      },
+      {
+        "actual_centers": [
+          11,
+          13,
+          21
+        ],
+        "indices": [
+          2,
+          3,
+          6
+        ],
+        "slice_masks": [
+          0,
+          4,
+          8,
+          12,
+          64,
+          68,
+          72,
+          76
+        ],
+        "triple_mask": 76
+      }
+    ]
+  },
+  "evidence_base": "181e44b652f4dffaa127e8c099d9dee09b243e47",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Two literal type10 minimal triple mechanisms;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-sibling-triples/PROOF.md": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0",
+    "audits/phase28-rs0003-sibling-triples/certificates.jsonl": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba",
+    "audits/phase28-rs0003-sibling-triples/independent.jsonl": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e",
+    "scripts/construct_rs0003_sibling_triples.py": "3f50cec9dda07a5ba5cd0234c8d7c7c4d4299e4d5a8f86c5c7bf67fd340e9c56",
+    "scripts/verify_rs0003_sibling_triples.py": "e85e596d81d201effa4bb12cc251938749578f42b6e2f3be97b28054a671b8ce"
+  },
+  "source_input_path": "audits/phase28-rs0003-sibling-triples/next-type10-triples-inputs.json",
+  "source_input_sha256_lf": "45496b7311495f73d4ddd366d9a781d63909a621d3bd9fe7db636a19f8618ec5",
+  "status": "Prospective two type10 minimal triple mechanisms;all type35 triples supplied",
+  "task": "Explain the two type10 minimal triple gaps at67 and76 using literal residual components and compatible covers. Test ST1/FT1 hypotheses rather than assume they hold. Rebuild every active pair,certify individual and joint lower obstructions,and construct a simultaneous upper witness. If FT1 fails,state the missing hypothesis and a correct limited criterion. Independently recertify14 distinct slice minima across16 comparison occurrences,complete Q/rZ attainers and all physical exchanges. Preserve failed candidate covers. Leave the six type10 quadruple mechanisms prospective."
+}
