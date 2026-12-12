@@ -1,0 +1,50 @@
+{
+  "acceptance": [
+    "Complete mathematical statement/proof for m>=1 with all hypotheses,or an exact counterexample;differentiate m1 shared-payment versus larger free-block cases.",
+    "Exactly119 remaining keys,plus first explained control if useful;complete candidates/actual labels/cost queries and failures/no omitted exceptions. Every saved repair adds one selected center and exchanges one residual point,as metadata only.",
+    "Separate independent exact or certificate check for the bounded hypothesis/physical-compatibility audit;assertions/resource bounds/argv/version/SHAs/dated exits/raw-LF logs. Geometry inherited unless fresh arithmetic claims justify new check.",
+    "Keep all first-kernel primal/packing proofs,three failed candidates,type0 rank catch-up,339 transport failures,both cache-limit histories,unsuccessful composite-target search andPR79 correction/preimage/original finding.",
+    "Both assignments/global recovery/prescribed extension/universal weighted closure/sharp5/9 and distinct scientific-human-formal review open;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "2ae5509a4eb6ff31e9d5d7df105db4e126cf8c2f",
+  "evidence_base": "c3aade58f1c5a4c908224379ac2d4c2a9a8892f5",
+  "first_remaining": {
+    "Q": 3,
+    "added_selection": 8,
+    "conditional_gap_lower": 1,
+    "mask": 75,
+    "minimal_mask": 67,
+    "monotone_best_selection": 75,
+    "payment": 0,
+    "rZ": 2,
+    "record_index": 879,
+    "residual_add": [
+      12
+    ],
+    "residual_remove": [
+      1
+    ],
+    "tid": 10,
+    "zero_rank_increase": 1
+  },
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "proposed_template": "For M=X union{z},w outside M and m=|X|>=1,assume normalized nonnegative monotone integer f,all proper Y subset X satisfy f(Y union{w})=0,f(X)>=1,f({z})>=1,and f(M union{w})<=1. Investigate the complete resulting cost formula and Q/rZ change;do not assume every saved repair fits.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "One generalized conditional free-block template and finite119-key hypothesis audit,not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-first-repair-kernel/PROOF.md": "4cff88d1a02b190f52f0b6e763589a6cd0036b74cccd24a2e792b832f1809533",
+    "audits/phase28-rs0003-first-repair-kernel/certificates.jsonl": "0c57c32926795061eb83eb6c7a46144a946e5c0fe1efa3221a477cedcaab9ce1",
+    "audits/phase28-rs0003-first-repair-kernel/independent.jsonl": "29e8c238372df7da48081ae7b240be07b7e8be8e14656d27c68a6c6b591d7119",
+    "audits/phase28-rs0003-first-repair-kernel/next-repair-obligations.json": "531919437cb676245a41c6964a5f2e74c90a8ee3cbf4a8966e93469a118f23fb",
+    "scripts/construct_rs0003_first_repair_kernel.py": "9e289c828164244935979ecc3accdde11af4b30dc072e27350c6ebd61690256b",
+    "scripts/verify_rs0003_first_repair_kernel.py": "507c49f54bd9baf7998088e850b822314ae8b64dd1f6d70bf250cb4919ff65b5"
+  },
+  "source_input_path": "audits/phase28-rs0003-first-repair-kernel/next-template-audit-inputs.json",
+  "source_input_sha256_lf": "9467dcd3cc78a8e8c5028ae430d75ec876828724d18a19b0040bdabbb659ed6b",
+  "status": "Prospective generalized free-block template audit for119 remaining saved one-point repairs",
+  "task": "Prove or falsify the proposed generalized free-block extension template,then audit its exact hypotheses on the119 remaining saved nontrivial one-point repairs in next-repair-obligations.json. First physical10/67\u219271 kernel is supplied;119 structural explanations remain prospective. Verify9 top-level+34 nested pins before parsing/execution. For each listed key,extract actual selected center w and original minimal M from pinned PR89;try every z in M and X=M minus{z},using only the exact bounded selection slice and its fully recertified costs. Save complete candidate hypotheses,actual label/cost witnesses and every failure,with no symmetry or uniqueness assumption. Separate template fit from the physical one-point exchange compatibility test;name every residual/old/new-demand edge that would lose or gain a hit. Determine whether fits cover all119 or leave exact exceptions;do not infer general host extension from this finite classification. One generalized conditional template only;retain a precise next physical/rank obligation."
+}
