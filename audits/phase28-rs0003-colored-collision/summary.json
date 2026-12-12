@@ -1,0 +1,45 @@
+{
+  "independent": {
+    "P": [
+      29
+    ],
+    "W": 2821,
+    "activation_systems": 1024,
+    "base_tau": 28,
+    "certificate_rows": 517,
+    "colored_isomorphic": false,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "k": 6,
+    "kind": "summary",
+    "maximumT": 9,
+    "paired_cases": 512,
+    "scope": "independent incidence/set audit;source minimum proofs inherited;not human review or formal certification",
+    "selected_counts": [
+      1,
+      0
+    ]
+  },
+  "producer": {
+    "P": [
+      29
+    ],
+    "W": 2821,
+    "activation_systems": 1024,
+    "base_tau": 28,
+    "colored_isomorphic": false,
+    "full_ledger": 5642,
+    "full_tau": 31,
+    "k": 6,
+    "kind": "summary",
+    "maximumT": 9,
+    "models": 2,
+    "paired_cases": 512,
+    "scope": "CC1 general invariant and finite colored nonisomorphism;not full automorphism-group enumeration or universal recovery",
+    "selected_counts": [
+      1,
+      0
+    ],
+    "source_minima": "inherited,not re-optimized"
+  }
+}

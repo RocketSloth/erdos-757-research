@@ -1,0 +1,25 @@
+name: RS0003 colored collision invariant
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  colored-collision:
+    name: exact-colored-nonisomorphism-and-equal-cost-cubes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "e97fd5f4618074bb33df597d5e789c1fb22c0047b079bed6d47db6d782af1dac  scripts/construct_rs0003_colored_collision.py" | sha256sum -c -
+          echo "75551641a263fbcb3840e2bf34d68c1cd5f749e2d601dadc51d4ec9634cc6690  scripts/verify_rs0003_colored_collision.py" | sha256sum -c -
+          echo "6c0a1bbea79b9217c43469e5609a1158ac8491710c659a6b4045b161f74cb7fd  scripts/rs0003_colored_collision_io.py" | sha256sum -c -
+          echo "268b68d7fbf04b555d2cba61fc3d10499983a01a3e5392e5a8820842c82f08dd  audits/phase28-rs0003-colored-collision/PROOF.md" | sha256sum -c -
+      - name: Reproduce distinguishing invariant and paired cubes
+        run: python3 -I -B scripts/construct_rs0003_colored_collision.py
+      - name: Independently verify incidence and cover witnesses
+        run: python3 -I -B scripts/verify_rs0003_colored_collision.py
