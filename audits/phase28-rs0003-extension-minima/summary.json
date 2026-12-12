@@ -1,0 +1,50 @@
+{
+  "independent": {
+    "attainer_witnesses": 4701,
+    "component_occurrences": 9127,
+    "conditional_repair_certificates": 342,
+    "edge_recurrence_cached_states": 4950,
+    "extension_gap_histogram": {
+      "0": 14,
+      "1": 342
+    },
+    "extension_occurrences": 356,
+    "forced_selection_transport_failures": 339,
+    "fresh_minima": 680,
+    "geometry": "Inherited,not rerun",
+    "kind": "independent_summary",
+    "new_minima": 580,
+    "payment_histogram": {
+      "0": 342
+    },
+    "rank_countercontrols": 1,
+    "union_controls": 100,
+    "universal_recovery": false
+  },
+  "preserved_failed_attempts": 2,
+  "producer": {
+    "assignments_complete": false,
+    "attainer_witnesses": 4701,
+    "component_occurrences": 9127,
+    "conditional_repair_certificates": 342,
+    "exact_recurrence_cached_states": 11770,
+    "extension_gap_histogram": {
+      "0": 14,
+      "1": 342
+    },
+    "extension_occurrences": 356,
+    "forced_selection_transport_failures": 339,
+    "fresh_domain_minima": 680,
+    "kind": "summary",
+    "new_minima": 580,
+    "payment_histogram": {
+      "0": 342
+    },
+    "rank_hypothesis_countercontrols": 1,
+    "repair_margin_histogram": {
+      "0": 342
+    },
+    "union_controls": 100,
+    "universal_recovery": false
+  }
+}

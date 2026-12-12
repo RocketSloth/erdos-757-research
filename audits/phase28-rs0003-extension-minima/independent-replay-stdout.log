@@ -1,0 +1,2 @@
+{"attainer_witnesses":4701,"component_occurrences":9127,"conditional_repair_certificates":342,"edge_recurrence_cached_states":4950,"extension_gap_histogram":{"0":14,"1":342},"extension_occurrences":356,"forced_selection_transport_failures":339,"fresh_minima":680,"geometry":"Inherited,not rerun","kind":"independent_summary","new_minima":580,"payment_histogram":{"0":342},"rank_countercontrols":1,"union_controls":100,"universal_recovery":false}
+scripts/verify_rs0003_extension_minima.py PASS: 206d59ca9c01f93290b8227904c902ed0e2291924013053559e39dfc262f1815
