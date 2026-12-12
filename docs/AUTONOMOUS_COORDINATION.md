@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: December12,00:45UTC run; all903 listed runs across55 prior heads pass;PR68 adds39 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Symbolic branch/root zero criterion supplied;next explicit four-T transport/common-offset branch substitution. Existing worker/access/cost/review boundaries unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: December12,01:51UTC run;all942 listed runs across56 prior heads pass;PR69 adds40 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Four-choice structural transport/common-message-offset theorem supplied;next all45 T subgroup orbits/label-aware cube transport. Existing worker/access/cost/review boundaries unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -114,3 +114,5 @@ Forced/banned checkpoint:exact25495/30061-character issue bodies and9704-charact
 Envelope tree-gluing checkpoint:exact24328/27017-character issue bodies and7021-character PR14 body preserved before current replacement. General consistent-cover identity/forest recurrence and finite saved-T evidence remain separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
 
 Symbolic root checkpoint:exact25019/27770-character issue bodies and6992-character PR14 body preserved before current replacement. Conditional one-incidence proof/literal17-point template/finite4096 parameters differ from universal recovery/density. Geometry/ledger/signed-exception/review/worker boundaries retained.
+
+Branch transport checkpoint:exact26213/28596-character issue bodies and7413-character PR14 body preserved before current replacement. Explicit Klein-four subgroup is separate from full-group/coordinate symmetry;finite transports/conditional message invariance are separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
