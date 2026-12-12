@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December12:08:56UTC run. Existing hourly ACTIVE/failed-run-only,all1243 runs across63 prior heads pass;PR76 adds47 passing workflows. Only coordinator verified,assigned High/Medium unattested. Actual paid-credit advantages over zero-only rank supplied;next factor/coalition/gap-transition explanation. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
+Latest verification, December12:09:55UTC run. Owner reaffirmed unattended continuation;single hourly automation ACTIVE/failed-run-only,all1290 runs across64 prior heads pass;PR77 adds48 passing workflows. Only coordinator verified,assigned High/Medium unattested. Paid-factor/minimal-coalition/complete gap-transition audit supplied;next actual type0 cover/attachment mechanism. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -130,3 +130,5 @@ Cost-interaction checkpoint:exact29912/34707-character issue bodies and8629-char
 Marginal-square checkpoint:exact30510/35314-character issue bodies and8553-character PR14 body preserved before replacement. Raw cost monotonicity/credit nonmonotonicity/neither submodular nor supermodular supplied for16 types;optional-subset envelopes remain prospective. Geometry/ledger/scientific-human-formal/worker boundaries retained.
 
 Optional-credit checkpoint:exact31138/35959-character issue bodies and8508-character PR14 body preserved before replacement. Q/rZ rank classifications and actual full31-versus-zero-only32 witnesses supplied,without universal-bound promotion. Factor/coalition task remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
+
+Paid-factor checkpoint:exact32239/37087-character issue bodies and8953-character PR14 body preserved before replacement. Exact additive factorization,17 representative minimal coalitions and type0 disappearing gap supplied. Actual-cover mechanism remains prospective;geometry/ledger/scientific-human-formal/worker boundaries retained.
