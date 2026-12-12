@@ -1,0 +1,25 @@
+name: RS0003 actual cover mechanism
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cover-mechanism:
+    name: exact-component-budgets-and-actual-cover-exchanges
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "448e8a91da98147fde32b65cffa1cc7ef90cb475c56d2bdf7cb92158700455f5  scripts/construct_rs0003_cover_mechanism.py" | sha256sum -c -
+          echo "fddd6dba8f3964fbad8da4816bf676ebce4c6af8b870cbc05dbb5b5cc6980686  scripts/verify_rs0003_cover_mechanism.py" | sha256sum -c -
+          echo "23452a689db5afd04811bf3a39a1e18e9cdbd91d6b017df57e09cf2dfaf6e5f4  scripts/rs0003_cover_mechanism_io.py" | sha256sum -c -
+          echo "b81cff9e967de8ec7e1c39f6dddd90a4c917c38fd890d5ca135573c01ea093ea  audits/phase28-rs0003-cover-mechanism/PROOF.md" | sha256sum -c -
+      - name: Reproduce component budgets saved covers and actual exchanges
+        run: python3 -I -B scripts/construct_rs0003_cover_mechanism.py
+      - name: Independently enumerate named covers and exact global slice minima
+        run: python3 -I -B scripts/verify_rs0003_cover_mechanism.py

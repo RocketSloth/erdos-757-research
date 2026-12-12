@@ -1,0 +1,210 @@
+[
+  {
+    "Q": 2,
+    "Q_attainers": [
+      14
+    ],
+    "available_centers": [
+      7,
+      11,
+      13
+    ],
+    "kind": "availability",
+    "mask": 14,
+    "rZ": 1,
+    "rZ_attainers": [
+      4,
+      8
+    ]
+  },
+  {
+    "Q": 2,
+    "Q_attainers": [
+      5,
+      9,
+      13,
+      14,
+      15
+    ],
+    "available_centers": [
+      4,
+      7,
+      11,
+      13
+    ],
+    "kind": "availability",
+    "mask": 15,
+    "rZ": 2,
+    "rZ_attainers": [
+      5,
+      9
+    ]
+  },
+  {
+    "A_after": [
+      2,
+      6,
+      12
+    ],
+    "A_before": [
+      0,
+      2,
+      9,
+      12
+    ],
+    "B_after": [
+      10,
+      30,
+      55
+    ],
+    "B_before": [
+      31,
+      53
+    ],
+    "after": 14,
+    "before": 12,
+    "cost_after": 1,
+    "cost_before": 1,
+    "credit_after": 2,
+    "credit_before": 1,
+    "kind": "cover_exchange",
+    "label": "paid-cost-moves-A-to-B",
+    "residual_add": [
+      6,
+      10,
+      30,
+      55
+    ],
+    "residual_remove": [
+      0,
+      9,
+      31,
+      53
+    ]
+  },
+  {
+    "A_after": [
+      2,
+      3,
+      9
+    ],
+    "A_before": [
+      0,
+      2,
+      9
+    ],
+    "B_after": [
+      31,
+      53
+    ],
+    "B_before": [
+      31,
+      53
+    ],
+    "after": 5,
+    "before": 4,
+    "cost_after": 0,
+    "cost_before": 0,
+    "credit_after": 2,
+    "credit_before": 1,
+    "kind": "cover_exchange",
+    "label": "zero-catch-up-11",
+    "residual_add": [
+      3
+    ],
+    "residual_remove": [
+      0
+    ]
+  },
+  {
+    "A_after": [
+      2,
+      3,
+      12
+    ],
+    "A_before": [
+      0,
+      2,
+      12
+    ],
+    "B_after": [
+      31,
+      53
+    ],
+    "B_before": [
+      31,
+      53
+    ],
+    "after": 9,
+    "before": 8,
+    "cost_after": 0,
+    "cost_before": 0,
+    "credit_after": 2,
+    "credit_before": 1,
+    "kind": "cover_exchange",
+    "label": "zero-catch-up-13",
+    "residual_add": [
+      3
+    ],
+    "residual_remove": [
+      0
+    ]
+  },
+  {
+    "availability_vs_selection": {
+      "all_selected_cost": 2,
+      "availability": 15,
+      "zero_costs": [
+        0,
+        0
+      ],
+      "zero_optimum_selections": [
+        5,
+        9
+      ]
+    },
+    "canonical_not_support": {
+      "alternative": [
+        0,
+        2,
+        9
+      ],
+      "canonical_A": [
+        0,
+        1,
+        2
+      ],
+      "supported_port": 9
+    },
+    "kind": "controls",
+    "overlapping_regions": {
+      "individual_costs": [
+        1,
+        1
+      ],
+      "invalid_sum": 2,
+      "joint_minimum_covers": [
+        [
+          3
+        ]
+      ],
+      "joint_tau": 1,
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "vertices": [
+        3,
+        4,
+        5
+      ]
+    },
+    "scope": "abstract overlap control;actual availability/canonical controls;no new host claim"
+  }
+]

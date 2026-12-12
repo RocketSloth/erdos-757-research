@@ -1,0 +1,155 @@
+[
+  {
+    "Q": 2,
+    "explanation": "CM2-CM3 literal context verified",
+    "kind": "coalition_scope",
+    "literal_type0_context": true,
+    "mask": 14,
+    "rZ": 1,
+    "tid": 0
+  },
+  {
+    "Q": 2,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 67,
+    "rZ": 1,
+    "tid": 10
+  },
+  {
+    "Q": 2,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 76,
+    "rZ": 1,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 85,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 86,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 90,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 101,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 102,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 3,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 106,
+    "rZ": 2,
+    "tid": 10
+  },
+  {
+    "Q": 1,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 10,
+    "rZ": 0,
+    "tid": 14
+  },
+  {
+    "Q": 1,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 12,
+    "rZ": 0,
+    "tid": 14
+  },
+  {
+    "Q": 1,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 33,
+    "rZ": 0,
+    "tid": 35
+  },
+  {
+    "Q": 2,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 38,
+    "rZ": 1,
+    "tid": 35
+  },
+  {
+    "Q": 2,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 42,
+    "rZ": 1,
+    "tid": 35
+  },
+  {
+    "Q": 2,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 50,
+    "rZ": 1,
+    "tid": 35
+  },
+  {
+    "Q": 1,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 5,
+    "rZ": 0,
+    "tid": 39
+  },
+  {
+    "Q": 1,
+    "explanation": "actual witnesses checked;component mechanism prospective",
+    "kind": "coalition_scope",
+    "literal_type0_context": false,
+    "mask": 6,
+    "rZ": 0,
+    "tid": 39
+  }
+]
