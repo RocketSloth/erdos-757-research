@@ -1,0 +1,13 @@
+# Disjoint factors explain the paid-credit gaps
+
+PF1 proves maximum-credit and zero-family-rank factorization for disjoint normalized nonnegative costs,including Cartesian attainers and canonical ties. Nonnegativity is essential for zero-rank factorization:a signed two-factor cancellation counterexample is retained. Gap values add but need not be monotone.
+
+Independent maximum-transform/product and named-subset enumeration agree on all1764 local entries,8192 representative entries and4322 strict-gap attainer checks. Five of17 coupled factors explain all724 representative/1744 labeled gaps. There are17 minimal representative coalitions:5 pairs,6 triples,6 quadruples. Complete36864 representative transitions split32912 zero-zero,1364 creations,24 disappearances,2564 positive persistences. All45 maps/23040 entries/103680 edges agree;56 labeled minimal coalitions and96 disappearance edges are checked.
+
+Only type0 loses a gap. Its exact predicate requires indices1,2,3 on and0,4,5 off,with6,7,8 free. At14 to15,Q remains2 while zero-family rank rises1 to2. Actual center labels and all paid/zero attainers on both sides and at every minimal coalition are saved. Types10,14,35,39 are upward closed and minimal coalitions reconstruct their gaps. No arithmetic-component decomposition is inferred from center-function factors.
+
+Both isolated record/default replays and fresh pinned geometry pass. Assertions,Python3.12.16/-I -B,stdlib only;exact argv/interpreter/source-input-proof SHA pins/dated exits/raw+LF hashes,inspected exploratory probe/replay retained. The auxiliary factor certificate is pinned before reading. Source lower bounds/maximumT census inherited;earlier128 saved-cover checks and raw negative credit marginals remain in pinned prior artifacts.
+
+Base55671c073786d397b6a57bc2119dd7afeef38087. Coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb,exact61 AP edges/4082925 quadruples/maximumT9/fulltau31/originalresidual26/W2821/ledger5642 unchanged. Prior Q/rZ rank classifications,full31 versus zero-only32 in four types,raw cost-credit failures/707 signed coefficients/18 host-17 ordered-16 function classes/baselines/all costs-knownoptimum/oldR0-R+/signed-degree2/failures preserved. No universal-bound or solved-conjecture claim;scientific/human/formal review pending. Both assignments/global recovery/prescribed extension/sharp5/9 remain open.
+
+The next exact input requests a bounded actual residual-cover/attachment explanation of type0 mask14 to15,with six immutable pins. This is prospective. Existing coordinator proof/audit,not assigned High/Medium execution. Hourly continuation proceeds without routine owner input;access/dispatch/capacity/cost/review boundaries remain unchanged.
