@@ -1,0 +1,30 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-type10-triples\\h70_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T17:07:28.027145+00:00",
+  "input_sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-sibling-triples/PROOF.md": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0",
+    "audits/phase28-rs0003-sibling-triples/certificates.jsonl": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba",
+    "audits/phase28-rs0003-sibling-triples/independent.jsonl": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e",
+    "scripts/construct_rs0003_sibling_triples.py": "3f50cec9dda07a5ba5cd0234c8d7c7c4d4299e4d5a8f86c5c7bf67fd340e9c56",
+    "scripts/verify_rs0003_sibling_triples.py": "e85e596d81d201effa4bb12cc251938749578f42b6e2f3be97b28054a671b8ce"
+  },
+  "note": "Recorded inspected bounded probe;six pins checked before reading",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "7afdd1d80fe0ffd657da9d6c6460f87b121fda3716fb4e9825063c597149419e",
+  "started_utc": "2026-12-12T17:07:27.687697+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "6cfdc738c5e40b291d23d648b4763f548def1e1b2062caed10b236b79db3025b",
+    "raw": "569b8e79fa51dc928e25d6ecfa9c004c66de3650392197b965c6f75ceda10458"
+  }
+}
