@@ -1,0 +1,69 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_type10_quadruples.py",
+    "--emit"
+  ],
+  "evidence_base": "76575f02c0ed4e4d25f3f65a2b1028712f9a00c4",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T18:10:48.160380+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-type10-quadruples/PROOF.md": {
+      "lf": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64",
+      "raw": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64"
+    },
+    "audits/phase28-rs0003-type10-quadruples/geometry-replay-manifest.json": {
+      "lf": "c3763fec7786557ac8ada09d37224354e7808c9fc06bcd939899a07c5eb1a7e1",
+      "raw": "206d136b31ace32ea564804a881910871dcc6ab905e721abba5aa46355cfbe50"
+    },
+    "audits/phase28-rs0003-type10-triples/PROOF.md": {
+      "lf": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df",
+      "raw": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df"
+    },
+    "audits/phase28-rs0003-type10-triples/certificates.jsonl": {
+      "lf": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c",
+      "raw": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c"
+    },
+    "audits/phase28-rs0003-type10-triples/independent.jsonl": {
+      "lf": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c",
+      "raw": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c"
+    },
+    "audits/phase28-rs0003-type10-triples/next-type10-quadruples-inputs.json": {
+      "lf": "8eeab2ee47a01ede7928fd511e9fffb40fd9cecad438fd28b11b077c740e7dd9",
+      "raw": "8eeab2ee47a01ede7928fd511e9fffb40fd9cecad438fd28b11b077c740e7dd9"
+    },
+    "scripts/construct_rs0003_type10_quadruples.py": {
+      "lf": "9f14ab14f2b5d62643fd1aea71ef536f6dcb59a5ce00751cf70f6ce957e32dc8",
+      "raw": "9f14ab14f2b5d62643fd1aea71ef536f6dcb59a5ce00751cf70f6ce957e32dc8"
+    },
+    "scripts/construct_rs0003_type10_triples.py": {
+      "lf": "60d3721a1195af97200df470e2524facfffd95c4e7c8c347b37d5a5032a1cd30",
+      "raw": "60d3721a1195af97200df470e2524facfffd95c4e7c8c347b37d5a5032a1cd30"
+    },
+    "scripts/rs0003_type10_quadruples_io.py": {
+      "lf": "60eaea55cf9389921c107ddb0f13b5b144331f924796143b7863a9bf63221ef4",
+      "raw": "60eaea55cf9389921c107ddb0f13b5b144331f924796143b7863a9bf63221ef4"
+    },
+    "scripts/verify_rs0003_type10_triples.py": {
+      "lf": "de9179a75b3b8b312e2ed3f1bae3bef2cf290df3bcd99b4cb22f1a96033a9915",
+      "raw": "de9179a75b3b8b312e2ed3f1bae3bef2cf290df3bcd99b4cb22f1a96033a9915"
+    }
+  },
+  "started_utc": "2026-12-12T18:10:47.598192+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e",
+    "raw": "20074343780fe570697a19072e7fe6185d0c6734f5fe016f9a54844aefefe7db"
+  }
+}

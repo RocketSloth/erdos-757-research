@@ -1,0 +1,4 @@
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\audits\phase28-rs0003-type10-quadruples\h71_probe-syntax-replay.py.txt", line 8
+    s=d['quadruple_mask'];pairs=[q['pair'] for m in T['attachment_maps'] if m['center'] in d['actual_centers'] for q in m['incident']];source=17 if s==85 else20;prepared=set(cases[source]['residual_cover']);prepared=(prepared-{31,53})|{30,55} if s==85 else prepared;payment=10 if s==85 else7;paid=prepared|{payment}
+                                                                                                                                              ^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
