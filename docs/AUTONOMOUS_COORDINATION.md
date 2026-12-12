@@ -6,7 +6,7 @@ The owner requested that records stay current and authorized research continue w
 
 The owner reaffirmed unattended continuation. The existing hourly automation was updated in place and persisted ACTIVE with failed-run-only notifications. Each run must advance a bounded authorized research/audit task when possible, finish appropriate checks, publish verified scope-limited review artifacts, update current records and save exact next inputs. Routine reversible work needs no owner reminder or confirmation. If assigned seats remain unavailable, this existing coordinator continues permitted proof/audit work with honest attribution; the whole project must not wait on a detached transport.
 
-Latest verification, December11: December12,02:54UTC run;all982 listed runs across57 prior heads pass;PR70 adds41 passing workflows. Hourly ACTIVE/failed-run-only,coordinator only;assigned High/Medium unattested. Complete45-T subgroup action/18 orbits versus17 ordered cost signatures supplied;next full colored-isomorphism invariant/map for T34/T44. Existing worker/access/cost/review boundaries unchanged,no retry/bypass,new spending,approval/merge;scheduled coordination is not continuous execution.
+Latest verification, December11: December12,03:54UTC run;owner reaffirmed unattended continuation. Existing hourly ACTIVE/failed-run-only;all1023 runs across58 prior heads pass;PR71 adds42 passing workflows. Coordinator only verified,assigned High/Medium unattested. Equal-cost T34/T44 full colored nonisomorphism proved by unique fixed29;next all45T/full colored orbit classification. No duplicate scheduler,access retry/bypass,new worker/model/spending,own approval/merge. Scheduled coordination is not continuous execution or evidence everyone is active.
 
 ## Verified state at setup, December 4, 2026 (historical)
 
@@ -118,3 +118,5 @@ Symbolic root checkpoint:exact25019/27770-character issue bodies and6992-charact
 Branch transport checkpoint:exact26213/28596-character issue bodies and7413-character PR14 body preserved before current replacement. Explicit Klein-four subgroup is separate from full-group/coordinate symmetry;finite transports/conditional message invariance are separate from global recovery/density. Geometry/ledger/review/worker boundaries retained.
 
 All-center orbit checkpoint:exact26928/29378-character issue bodies and7557-character PR14 body preserved before current replacement.18 subgroup orbits/17 numerical signatures are separate equivalence relations;T34/T44 full-group relation remains open. No universal recovery/density or full-group/coordinate claim;geometry/ledger/review/worker boundaries retained.
+
+Colored-collision checkpoint:exact27411/29956-character issue bodies and7642-character PR14 body preserved before replacement. CC1 invariant separates equal-cost T34/T44 under all hypergraph automorphisms;full45-T partition remains prospective. Existing geometry/ledger/scientific-human-formal/worker boundaries retained.
