@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-first-repair-kernel\\h76_next_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T23:26:56.270111+00:00",
+  "note": "Inspected metadata probe;9+34 source pins before parsing;not a structural repair explanation",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "1c7ea4813960abe7b57f4955f00b4f4dd8c05bb67ff168ac1439add9eaab4050",
+  "started_utc": "2026-12-12T23:26:56.181314+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "25aec563a869e5065b391d06a17674d4a4b957b5b849f932659904334cc81519",
+    "raw": "c80d1c2c6b11e7b7d6795c07a8d3b693159ccf0ff529f54d25c06709ab3ad494"
+  }
+}
