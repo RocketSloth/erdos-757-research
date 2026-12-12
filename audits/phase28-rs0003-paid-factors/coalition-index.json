@@ -1,0 +1,256 @@
+[
+  {
+    "gap_count": 8,
+    "gap_factors": [
+      {
+        "gap_count": 2,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8
+        ]
+      }
+    ],
+    "minimal_gap_masks": [
+      14
+    ],
+    "tid": 0,
+    "transition_histogram": {
+      "(0, 0)": 2244,
+      "(0, 1)": 24,
+      "(1, 0)": 24,
+      "(1, 1)": 12
+    },
+    "upward_closed": false
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 4,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 5,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 9,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 148,
+    "gap_factors": [
+      {
+        "gap_count": 74,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ]
+      }
+    ],
+    "minimal_gap_masks": [
+      67,
+      76,
+      85,
+      86,
+      90,
+      101,
+      102,
+      106
+    ],
+    "tid": 10,
+    "transition_histogram": {
+      "(0, 0)": 1456,
+      "(0, 1)": 364,
+      "(1, 1)": 484
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 192,
+    "gap_factors": [
+      {
+        "gap_count": 3,
+        "indices": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "minimal_gap_masks": [
+      10,
+      12
+    ],
+    "tid": 14,
+    "transition_histogram": {
+      "(0, 0)": 1280,
+      "(0, 1)": 320,
+      "(1, 1)": 704
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 15,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 19,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 20,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 21,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 29,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 30,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 34,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 184,
+    "gap_factors": [
+      {
+        "gap_count": 92,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ]
+      }
+    ],
+    "minimal_gap_masks": [
+      33,
+      38,
+      42,
+      50
+    ],
+    "tid": 35,
+    "transition_histogram": {
+      "(0, 0)": 1308,
+      "(0, 1)": 336,
+      "(1, 1)": 660
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 192,
+    "gap_factors": [
+      {
+        "gap_count": 12,
+        "indices": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ]
+      }
+    ],
+    "minimal_gap_masks": [
+      5,
+      6
+    ],
+    "tid": 39,
+    "transition_histogram": {
+      "(0, 0)": 1280,
+      "(0, 1)": 320,
+      "(1, 1)": 704
+    },
+    "upward_closed": true
+  },
+  {
+    "gap_count": 0,
+    "gap_factors": [],
+    "minimal_gap_masks": [],
+    "tid": 40,
+    "transition_histogram": {
+      "(0, 0)": 2304
+    },
+    "upward_closed": true
+  }
+]

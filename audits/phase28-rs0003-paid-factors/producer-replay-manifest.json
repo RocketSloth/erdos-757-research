@@ -1,0 +1,70 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_paid_factors.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T10:06:07.089697+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-cost-interactions/certificates.jsonl": {
+      "lf": "60d70f928fd881ef8aae8771c39dc43ab2e12bb7c4e2bdb125618fdee7e829cf",
+      "raw": "9bb3e84aaf4afc18edde07dcd3d521a5acd93b74bb263181f6e63c92b3df6172"
+    },
+    "audits/phase28-rs0003-optional-credit/PROOF.md": {
+      "lf": "b310ea733b66b7fe8c5529722ca8fd2e085782c59eafa0add9e20f1ac3224f90",
+      "raw": "09411ac842b39ec92bca8d23ec7bd505010c41465478fe27c2ff2dc82ae57d30"
+    },
+    "audits/phase28-rs0003-optional-credit/certificates.jsonl": {
+      "lf": "778eed6d94ade50e42f09180162810c64480c400ff29d225e566b8df21cba404",
+      "raw": "c044fdeac03735dfd042aa9a0babf00ba93f2361eb537f4570c889592f0dd527"
+    },
+    "audits/phase28-rs0003-optional-credit/independent.jsonl": {
+      "lf": "d5648d4956e1e9413fe4ff863cbabf0664539e7c3b3ea99ba0f4aa1fed8dddfd",
+      "raw": "25558fd31ff4ab92ac32be0d047a9ce731d95ab3b85076b9eaec5b883c95db07"
+    },
+    "audits/phase28-rs0003-optional-credit/next-paid-factor-inputs.json": {
+      "lf": "28a5bfd4003c4d3ca57fc49d10406243eebe0e802ae048067157c9d23dde3f95",
+      "raw": "ceefc3c14a90d1e9181394829dc4af804c8af0a82ece23fb5bd110af8c02d332"
+    },
+    "audits/phase28-rs0003-paid-factors/PROOF.md": {
+      "lf": "8731b220839c1267068e68f7ceaa7fee8651bdd4bf82119eb3b5576e15f27806",
+      "raw": "8731b220839c1267068e68f7ceaa7fee8651bdd4bf82119eb3b5576e15f27806"
+    },
+    "audits/phase28-rs0003-paid-factors/geometry-replay-manifest.json": {
+      "lf": "7c9c38b448d343f9830736c8f1271f621b940ac9b4801f14f09a2f4778557d1e",
+      "raw": "62c3093992a0b42db863741eb28fd4ed8bf37c35ad9335d74f8136ac5f5d228e"
+    },
+    "scripts/construct_rs0003_optional_credit.py": {
+      "lf": "a63359722b47a282e736b8ddfd3b21b9647ddb28c315e65d0cdad91ce94b7475",
+      "raw": "71638fa9d9d7972cc52dd01421e1923233c896fb572cdfde1d53161a7a7f54f0"
+    },
+    "scripts/construct_rs0003_paid_factors.py": {
+      "lf": "4927b037bb94361f30482b6978ae381e47cba3c48bb5de33ab12db96933cfa7c",
+      "raw": "4927b037bb94361f30482b6978ae381e47cba3c48bb5de33ab12db96933cfa7c"
+    },
+    "scripts/rs0003_paid_factors_io.py": {
+      "lf": "7e99fd6e2e1c36cd41fd556a8156a1f73bd981b51f32cb100c31e0650dc3dd15",
+      "raw": "7e99fd6e2e1c36cd41fd556a8156a1f73bd981b51f32cb100c31e0650dc3dd15"
+    },
+    "scripts/verify_rs0003_optional_credit.py": {
+      "lf": "c2b38ac2ddf4f46056bf5bb968e5a5cf5eb7ece130f7eac21df12182be1b0cc5",
+      "raw": "2ee856e772c2b7c0bc3ea85554523f020f2ee0360f7ddab01a54d97b4a20deb3"
+    }
+  },
+  "started_utc": "2026-12-12T10:06:05.824447+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "6a9006cdef2fda943a4740c7b326b838cadfa29018ae775be322fda5db546cb8",
+    "raw": "4d86a12d2bc75afb091fe85a95f1d6c2095035c8b070441f4bb642187a7595b0"
+  }
+}

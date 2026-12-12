@@ -1,0 +1,25 @@
+name: RS0003 paid factors and gap transitions
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paid-factors:
+    name: exact-paid-factor-coalitions-and-gap-transitions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "4927b037bb94361f30482b6978ae381e47cba3c48bb5de33ab12db96933cfa7c  scripts/construct_rs0003_paid_factors.py" | sha256sum -c -
+          echo "06b5cd4fc4c68a431cf23d16fbd8660f06969ce08ab504d95d7f485181f0061f  scripts/verify_rs0003_paid_factors.py" | sha256sum -c -
+          echo "7e99fd6e2e1c36cd41fd556a8156a1f73bd981b51f32cb100c31e0650dc3dd15  scripts/rs0003_paid_factors_io.py" | sha256sum -c -
+          echo "8731b220839c1267068e68f7ceaa7fee8651bdd4bf82119eb3b5576e15f27806  audits/phase28-rs0003-paid-factors/PROOF.md" | sha256sum -c -
+      - name: Reproduce factor envelopes Cartesian attainers and gap transitions
+        run: python3 -I -B scripts/construct_rs0003_paid_factors.py
+      - name: Independently enumerate named subsets and all transported edges
+        run: python3 -I -B scripts/verify_rs0003_paid_factors.py
