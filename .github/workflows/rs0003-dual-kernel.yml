@@ -1,0 +1,25 @@
+name: RS0003 dual physical paid kernel
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dual-kernel:
+    name: exact-dual-kernel-path-swap-and-costs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "d8fe3ba3ea7b65fb6446cd8f9ef71cf32a64905d456d7f2ee7fd0f73d6f2a0ef  scripts/construct_rs0003_dual_kernel.py" | sha256sum -c -
+          echo "aa5268c53907a4bf3e55fd7e97d776a91bc2eab97ae6bdbb7a74050432cb4e20  scripts/verify_rs0003_dual_kernel.py" | sha256sum -c -
+          echo "f474819bfd18864d4fedf092b40988be4a79ccb4b02392a0fa2cad62b3c8cb43  scripts/rs0003_dual_kernel_io.py" | sha256sum -c -
+          echo "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e  audits/phase28-rs0003-dual-kernel/PROOF.md" | sha256sum -c -
+      - name: Reproduce dual paid port and compatible path swaps
+        run: python3 -I -B scripts/construct_rs0003_dual_kernel.py
+      - name: Independently check certificates and exact comparison minima
+        run: python3 -I -B scripts/verify_rs0003_dual_kernel.py

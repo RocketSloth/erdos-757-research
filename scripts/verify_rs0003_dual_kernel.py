@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Named proof checking and the separately pinned independent exact solver."""
+from pathlib import Path
+from hashlib import sha256
+import json,runpy
+ROOT=Path(__file__).resolve().parents[1];SELF='scripts/verify_rs0003_dual_kernel.py';ALL='audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl';PRIOR='scripts/verify_rs0003_common_kernel.py';CERT='audits/phase28-rs0003-dual-kernel/certificates.jsonl';CP='f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1';MODELS=[(14,[0,4,8,12]),(39,[0,2,4,6])]
+def say(**r):print(json.dumps(r,sort_keys=True))
+def number(S):return sum(2**v for v in S)
+def selected(s):return frozenset(i for i in range(9) if (s//2**i)%2)
+def emit():
+    prior=runpy.run_path(str(ROOT/PRIOR));exact,canon=prior['exact'],prior['canon'];src=[json.loads(s) for s in (ROOT/ALL).read_bytes().splitlines()];cert=[json.loads(s) for s in (ROOT/CERT).read_bytes().splitlines()];E=src[0]['full_edges'];ts={r['tid']:r for r in src if r['kind']=='maximum_T'};cases={(r['tid'],r['bits']):r for r in src if r['kind']=='case'};cursor=count=packings=enumerated=0;paid_sizes=[];largest=[]
+    def take(kind):
+        nonlocal cursor
+        r=cert[cursor];assert r['kind']==kind,(cursor,kind);cursor+=1;return r
+    assert take('setup')==dict(kind='setup',models=[dict(tid=t,slice_masks=ss) for t,ss in MODELS],full_edges=E,parameters=dict(x=11,y=21,u=9,v=10,w=7,p=31,q=30),pinned_math_source='scripts/construct_rs0003_common_kernel.py')
+    for t,ss in MODELS:
+        T=ts[t];TT=T['T'];res=[e for e in E if not set(e)&set(TT)];maps=[dict(center=v,incident=[dict(edge_index=i,edge=e,pair=sorted(u for u in e if u!=v)) for i,e in enumerate(E) if v in e]) for v in TT];assert res==T['residual_edges'] and maps==T['attachment_maps'] and T['vertices']==sorted(set(range(101))-set(TT)) and all(len(m['incident'])==3 for m in maps) and all(len(set(e)&set(TT))<=1 for e in E);parent={v:v for v in T['vertices']}
+        def root(v):
+            while parent[v]!=v:v=parent[v]
+            return v
+        for e in res:
+            for v in e:parent[root(v)]=root(e[0])
+        groups={}
+        for v in T['vertices']:groups.setdefault(root(v),[]).append(v)
+        cc=sorted(groups.values(),key=lambda V:V[0]);assert len(cc)==24;r=take('model');comp=r['components'];assert len(comp)==24;base=frozenset(cases[t,0]['residual_cover']);assert {31,53}<=base and not base&{30,55,10};prepared=(base-{31,53})|{30,55};paid=prepared|{10};assert paid==frozenset(cases[t,ss[-1]]['residual_cover'])
+        for j,V in enumerate(cc):
+            q=comp[j];es=[e for e in res if set(e)<=set(V)];M=q['packing'];C=sorted(prepared&frozenset(V));assert q==dict(index=j,vertices=V,edges=es,packing=M,source_edge_indices=[E.index(e) for e in M],minimum_cover=C,tau=len(C));assert all(e in es for e in M) and sum(map(len,M))==len(set().union(*map(set,M))) and len(M)==len(C) and all(set(C)&set(e) for e in es) and exact(canon(es))==len(C);count+=1;packings+=1;enumerated+=2**len(es)
+        assert sum(q['tau'] for q in comp)==T['base_tau']==len(base)==len(prepared)==27;forced=r['forced_exclusion_certificates'];assert len(forced)==4
+        for F,q in zip([{9},{10},{7},{30,31}],forced):
+            j=next(j for j,V in enumerate(cc) if F<=set(V));M=q['packing'];es=[e for e in comp[j]['edges'] if not set(e)&F];lower=len(F)+len(M);assert q==dict(forced=sorted(F),component=j,packing=M,source_edge_indices=[E.index(e) for e in M],forced_lower=lower,baseline=comp[j]['tau']);assert all(e in es for e in M) and sum(map(len,M))==len(set().union(*map(set,M))) and lower==comp[j]['tau']+1 and exact(canon(comp[j]['edges']+[[v] for v in F]))==lower;packings+=1;enumerated+=2**len(es)
+        active=[dict(center=m['center'],edge_index=q['edge_index'],edge=q['edge'],pair=q['pair']) for m in maps if m['center'] in [11,21] for q in m['incident']];assert [a['pair'] for a in active]==[[9,10],[22,34],[23,37],[4,29],[7,30],[10,31]];unhit=[a['pair'] for a in active if not prepared&frozenset(a['pair'])];hits=[dict(center=a['center'],pair=a['pair'],hitting_vertices=sorted(paid&frozenset(a['pair']))) for a in active];assert unhit==[[9,10],[10,31]] and [a['hitting_vertices'] for a in hits]==[[10],[34],[37],[29],[30],[10]];owner=next(j for j,V in enumerate(cc) if 10 in V);paid_sizes.append(len(cc[owner]));largest.append(max(map(len,cc)));extras=[len(paid&frozenset(q['vertices']))-q['tau'] for q in comp];assert extras==[int(j==owner) for j in range(len(cc))];naive=base|{10};failed=[a['pair'] for a in active if not naive&frozenset(a['pair'])];assert failed==[[7,30]]
+        assert r==dict(kind='model',tid=t,T=TT,vertices=T['vertices'],residual_edges=res,attachment_maps=maps,components=comp,baseline=27,largest_component=max(map(len,cc)),forced_exclusion_certificates=forced,all_pair_constraints=active,source_baseline=sorted(base),prepared_baseline=sorted(prepared),baseline_exchange=dict(remove=[31,53],add=[30,55]),paid_cover=sorted(paid),prepared_unhit_pairs=unhit,pair_hits=hits,paid_component=owner,component_extra=extras,naive_paid_cover=sorted(naive),naive_unhit_pairs=failed)
+        for s in ss:
+            q=cases[t,s];chosen={TT[i] for i in selected(s)};pairs=[q2['pair'] for m in maps if m['center'] in chosen for q2 in m['incident']];constraints=res+pairs;key=canon(constraints);digest=sha256((json.dumps(list(key),separators=(',',':'))+'\n').encode()).hexdigest();C=frozenset(q['residual_cover']);FC=frozenset(q['full_cover']);f=int(s!=0);assert exact(key)==27+f==q['tau']==len(C)==len(q['residual_cover']) and q['extra']==f and q['credit']==len(chosen)-f and C<=frozenset(T['vertices']) and all(C&frozenset(e) for e in constraints) and FC==C|(frozenset(TT)-chosen) and len(FC)==len(q['full_cover'])==36-q['credit'] and all(FC&frozenset(e) for e in E) and digest==q['constraints_sha256_lf'];assert take('slice_case')==dict(kind='slice_case',tid=t,mask=s,selected_centers=sorted(chosen),activated_pairs=pairs,tau=q['tau'],cost=f,credit=q['credit'],residual_cover=q['residual_cover'],full_cover=q['full_cover'],constraints_sha256_lf=digest)
+        for before,after in [(ss[1],ss[3]),(ss[2],ss[3])]:
+            C=set(cases[t,before]['residual_cover']);D=set(cases[t,after]['residual_cover']);assert len(C)==len(D)==28 and D-C=={10,30,55} and C-D==({9,31,53} if before==ss[1] else {7,31,53});assert take('exchange')==dict(kind='exchange',tid=t,before=before,after=after,remove=sorted(C-D),add=sorted(D-C),residual_cost_change=0,credit_gain=1)
+    assert count==48 and packings==56 and paid_sizes==[5,25] and largest==[15,25];summary=dict(kind='summary',models=2,physical_component_occurrences=count,packing_certificates=packings,edge_subset_candidates=enumerated,baselines=[27,27],largest_components=largest,paid_component_sizes=paid_sizes,comparison_minima_recertified=8,new_type39_minima=4,cost_table=[0,1,1,1],forced_exclusion_certificates=8,saved_cover_checks=8,baseline_path_swaps=2,actual_exchanges=4,retained_failed_naive_covers=2,new_minimal_coalition_mechanisms=1,other_component_explanations_open=11,full_tau=31,maximumT=9,W=2821,full_ledger=5642,scope='exact dual paid-port10 kernel;not universal recovery');assert take('summary')==summary and cursor==len(cert)==16;say(kind='independent_method',literal_records_checked=cursor,component_minima=48,forced_queries=8,global_comparison_minima=8,pinned_math_source=PRIOR,exact_recurrence_cache=exact.cache_info()._asdict(),failed_naive_covers_checked=2,algorithm='named union-find/primal-packing checking/separately pinned exact recurrence');say(**summary)
+if __name__=='__main__':runpy.run_path(str(ROOT/'scripts/rs0003_dual_kernel_io.py'))['run'](SELF,emit,{CERT:CP},'independent')

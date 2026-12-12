@@ -1,0 +1,30 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-dual-kernel\\h67_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-12T14:02:03.379960+00:00",
+  "input_sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-common-kernel/PROOF.md": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227",
+    "audits/phase28-rs0003-common-kernel/certificates.jsonl": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef",
+    "audits/phase28-rs0003-common-kernel/independent.jsonl": "4f43640f73dd10e327eeef7c82bb72b7191ce1c9105f7d35d2ed34c32053c797",
+    "scripts/construct_rs0003_common_kernel.py": "3675dda1dff0a18c69ac983e09f908c625b0ff7937916a636b123b32384dfa1e",
+    "scripts/verify_rs0003_common_kernel.py": "fcd7e7bc80ebe77a5b73199441b5ac3226418633db3d6fad65bc335276109388"
+  },
+  "note": "Recorded inspected probe;six pins checked before reading/importing",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "312dbfd41815b9d188f1d0aeb19f6cc81eaeae07615b68f4699521626b30cd71",
+  "started_utc": "2026-12-12T14:02:02.913331+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "ded6c740f85345b4131f8ecbcfe6243d822af089f8e5b90b0d8ec5d09cf0b955",
+    "raw": "688a10b373afce6d1c67c0e6ef8e2e76963248112d781a6e8a4896476bd886f4"
+  }
+}
