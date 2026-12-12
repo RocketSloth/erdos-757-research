@@ -1,0 +1,25 @@
+name: RS0003 optional credit and zero family rank
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  optional-credit:
+    name: exact-optional-credit-versus-zero-family-rank
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin proof and executable sources
+        run: |
+          echo "a63359722b47a282e736b8ddfd3b21b9647ddb28c315e65d0cdad91ce94b7475  scripts/construct_rs0003_optional_credit.py" | sha256sum -c -
+          echo "c2b38ac2ddf4f46056bf5bb968e5a5cf5eb7ece130f7eac21df12182be1b0cc5  scripts/verify_rs0003_optional_credit.py" | sha256sum -c -
+          echo "5ec46269887d25f6a59b4891ee13ca4edf2e8230ab4809213d00c3eda90e8f1f  scripts/rs0003_optional_credit_io.py" | sha256sum -c -
+          echo "b310ea733b66b7fe8c5529722ca8fd2e085782c59eafa0add9e20f1ac3224f90  audits/phase28-rs0003-optional-credit/PROOF.md" | sha256sum -c -
+      - name: Reproduce maximum subset envelopes and all paid gap attainers
+        run: python3 -I -B scripts/construct_rs0003_optional_credit.py
+      - name: Independently enumerate subsets ranks and named cover witnesses
+        run: python3 -I -B scripts/verify_rs0003_optional_credit.py
