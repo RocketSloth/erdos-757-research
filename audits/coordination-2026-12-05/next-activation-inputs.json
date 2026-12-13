@@ -1,0 +1,4360 @@
+{
+  "abstract_control_free_actions": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "acceptance": [
+    "Complete conditional activation/feasible-prefix/completion/order-count proofs with all guard and independence assumptions explicit.",
+    "Literal nine-protocol physical audit plus complete bounded upward-Boolean-guard control domain,formula/DP/permutation checks and retained failed schedules.",
+    "No arbitrary-host protocol-existence,matroid,neutral-connectivity or weighted theorem inferred;all previous scientific histories preserved."
+  ],
+  "audit_input_commit": "ff26dd263e7a7228cb13ececb4af449961b4ced2",
+  "evidence_base": "82c5167c12f466fba74dfc8878390d25677dac81",
+  "expected_candidate_boolean_tables": 65814,
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "proposed_order_count": "(n+1)! * sum_{empty!=J subset preparation_groups} (-1)^(|J|+1)/(1+|union_{G in J}G|)",
+  "protocols": [
+    {
+      "free_components": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "paid_pivot": 3,
+      "physical_moves": [
+        {
+          "boundary": [
+            10,
+            24
+          ],
+          "component": 3,
+          "cost_delta": 1,
+          "edges": [
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            10,
+            40
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            40
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "vertices": [
+            10,
+            24,
+            40,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            29
+          ],
+          "component": 5,
+          "cost_delta": 0,
+          "edges": [
+            [
+              95,
+              35,
+              96
+            ],
+            [
+              35,
+              97,
+              98
+            ],
+            [
+              29,
+              98,
+              99
+            ]
+          ],
+          "gained_component_pairs": [
+            6
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            29,
+            35
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            35,
+            98
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "vertices": [
+            29,
+            35,
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 8,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 9,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "seed": 0,
+      "source_identities": [
+        [
+          "type14",
+          "0",
+          "component_index"
+        ],
+        [
+          "type14",
+          "0",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 342,
+      "target_number": 0,
+      "tid": 14,
+      "verified_valid_orders": [
+        [
+          5,
+          6,
+          3,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          3,
+          9,
+          8
+        ],
+        [
+          5,
+          6,
+          8,
+          3,
+          9
+        ],
+        [
+          5,
+          6,
+          8,
+          9,
+          3
+        ],
+        [
+          5,
+          6,
+          9,
+          3,
+          8
+        ],
+        [
+          5,
+          6,
+          9,
+          8,
+          3
+        ],
+        [
+          5,
+          8,
+          6,
+          3,
+          9
+        ],
+        [
+          5,
+          8,
+          6,
+          9,
+          3
+        ],
+        [
+          5,
+          8,
+          9,
+          3,
+          6
+        ],
+        [
+          5,
+          8,
+          9,
+          6,
+          3
+        ],
+        [
+          5,
+          9,
+          6,
+          3,
+          8
+        ],
+        [
+          5,
+          9,
+          6,
+          8,
+          3
+        ],
+        [
+          5,
+          9,
+          8,
+          3,
+          6
+        ],
+        [
+          5,
+          9,
+          8,
+          6,
+          3
+        ],
+        [
+          6,
+          5,
+          3,
+          8,
+          9
+        ],
+        [
+          6,
+          5,
+          3,
+          9,
+          8
+        ],
+        [
+          6,
+          5,
+          8,
+          3,
+          9
+        ],
+        [
+          6,
+          5,
+          8,
+          9,
+          3
+        ],
+        [
+          6,
+          5,
+          9,
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          9,
+          8,
+          3
+        ],
+        [
+          6,
+          8,
+          5,
+          3,
+          9
+        ],
+        [
+          6,
+          8,
+          5,
+          9,
+          3
+        ],
+        [
+          6,
+          8,
+          9,
+          3,
+          5
+        ],
+        [
+          6,
+          8,
+          9,
+          5,
+          3
+        ],
+        [
+          6,
+          9,
+          5,
+          3,
+          8
+        ],
+        [
+          6,
+          9,
+          5,
+          8,
+          3
+        ],
+        [
+          6,
+          9,
+          8,
+          3,
+          5
+        ],
+        [
+          6,
+          9,
+          8,
+          5,
+          3
+        ],
+        [
+          8,
+          5,
+          6,
+          3,
+          9
+        ],
+        [
+          8,
+          5,
+          6,
+          9,
+          3
+        ],
+        [
+          8,
+          5,
+          9,
+          3,
+          6
+        ],
+        [
+          8,
+          5,
+          9,
+          6,
+          3
+        ],
+        [
+          8,
+          6,
+          5,
+          3,
+          9
+        ],
+        [
+          8,
+          6,
+          5,
+          9,
+          3
+        ],
+        [
+          8,
+          6,
+          9,
+          3,
+          5
+        ],
+        [
+          8,
+          6,
+          9,
+          5,
+          3
+        ],
+        [
+          8,
+          9,
+          3,
+          5,
+          6
+        ],
+        [
+          8,
+          9,
+          3,
+          6,
+          5
+        ],
+        [
+          8,
+          9,
+          5,
+          3,
+          6
+        ],
+        [
+          8,
+          9,
+          5,
+          6,
+          3
+        ],
+        [
+          8,
+          9,
+          6,
+          3,
+          5
+        ],
+        [
+          8,
+          9,
+          6,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          6,
+          3,
+          8
+        ],
+        [
+          9,
+          5,
+          6,
+          8,
+          3
+        ],
+        [
+          9,
+          5,
+          8,
+          3,
+          6
+        ],
+        [
+          9,
+          5,
+          8,
+          6,
+          3
+        ],
+        [
+          9,
+          6,
+          5,
+          3,
+          8
+        ],
+        [
+          9,
+          6,
+          5,
+          8,
+          3
+        ],
+        [
+          9,
+          6,
+          8,
+          3,
+          5
+        ],
+        [
+          9,
+          6,
+          8,
+          5,
+          3
+        ],
+        [
+          9,
+          8,
+          3,
+          5,
+          6
+        ],
+        [
+          9,
+          8,
+          3,
+          6,
+          5
+        ],
+        [
+          9,
+          8,
+          5,
+          3,
+          6
+        ],
+        [
+          9,
+          8,
+          5,
+          6,
+          3
+        ],
+        [
+          9,
+          8,
+          6,
+          3,
+          5
+        ],
+        [
+          9,
+          8,
+          6,
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        5,
+        6,
+        7,
+        11
+      ],
+      "paid_pivot": 2,
+      "physical_moves": [
+        {
+          "boundary": [
+            7,
+            23
+          ],
+          "component": 2,
+          "cost_delta": 1,
+          "edges": [
+            [
+              23,
+              7,
+              36
+            ],
+            [
+              36,
+              61,
+              62
+            ]
+          ],
+          "gained_component_pairs": [
+            0,
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            7,
+            36
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            36
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            7,
+            23,
+            36,
+            61,
+            62
+          ]
+        },
+        {
+          "boundary": [
+            29
+          ],
+          "component": 5,
+          "cost_delta": 0,
+          "edges": [
+            [
+              95,
+              35,
+              96
+            ],
+            [
+              35,
+              97,
+              98
+            ],
+            [
+              29,
+              98,
+              99
+            ]
+          ],
+          "gained_component_pairs": [
+            6
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            29,
+            35
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            35,
+            98
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "vertices": [
+            29,
+            35,
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            31,
+            53
+          ],
+          "new_profile": 2,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            33
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              33,
+              57,
+              58
+            ]
+          ],
+          "gained_component_pairs": [
+            1
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            33
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            57
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            33,
+            57,
+            58
+          ]
+        },
+        {
+          "boundary": [
+            39
+          ],
+          "component": 11,
+          "cost_delta": 0,
+          "edges": [
+            [
+              39,
+              67,
+              68
+            ]
+          ],
+          "gained_component_pairs": [
+            2
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            39
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            67
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            39,
+            67,
+            68
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "seed": 0,
+      "source_identities": [
+        [
+          "type14",
+          "0",
+          "component_index"
+        ],
+        [
+          "type14",
+          "0",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 873,
+      "target_number": 1,
+      "tid": 14,
+      "verified_valid_orders": [
+        [
+          5,
+          6,
+          2,
+          7,
+          11
+        ],
+        [
+          5,
+          6,
+          2,
+          11,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          2,
+          11
+        ],
+        [
+          5,
+          6,
+          7,
+          11,
+          2
+        ],
+        [
+          5,
+          6,
+          11,
+          2,
+          7
+        ],
+        [
+          5,
+          6,
+          11,
+          7,
+          2
+        ],
+        [
+          5,
+          7,
+          6,
+          2,
+          11
+        ],
+        [
+          5,
+          7,
+          6,
+          11,
+          2
+        ],
+        [
+          5,
+          7,
+          11,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          11,
+          6,
+          2
+        ],
+        [
+          5,
+          11,
+          6,
+          2,
+          7
+        ],
+        [
+          5,
+          11,
+          6,
+          7,
+          2
+        ],
+        [
+          5,
+          11,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          11,
+          7,
+          6,
+          2
+        ],
+        [
+          6,
+          5,
+          2,
+          7,
+          11
+        ],
+        [
+          6,
+          5,
+          2,
+          11,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          2,
+          11
+        ],
+        [
+          6,
+          5,
+          7,
+          11,
+          2
+        ],
+        [
+          6,
+          5,
+          11,
+          2,
+          7
+        ],
+        [
+          6,
+          5,
+          11,
+          7,
+          2
+        ],
+        [
+          6,
+          7,
+          5,
+          2,
+          11
+        ],
+        [
+          6,
+          7,
+          5,
+          11,
+          2
+        ],
+        [
+          6,
+          7,
+          11,
+          2,
+          5
+        ],
+        [
+          6,
+          7,
+          11,
+          5,
+          2
+        ],
+        [
+          6,
+          11,
+          5,
+          2,
+          7
+        ],
+        [
+          6,
+          11,
+          5,
+          7,
+          2
+        ],
+        [
+          6,
+          11,
+          7,
+          2,
+          5
+        ],
+        [
+          6,
+          11,
+          7,
+          5,
+          2
+        ],
+        [
+          7,
+          5,
+          6,
+          2,
+          11
+        ],
+        [
+          7,
+          5,
+          6,
+          11,
+          2
+        ],
+        [
+          7,
+          5,
+          11,
+          2,
+          6
+        ],
+        [
+          7,
+          5,
+          11,
+          6,
+          2
+        ],
+        [
+          7,
+          6,
+          5,
+          2,
+          11
+        ],
+        [
+          7,
+          6,
+          5,
+          11,
+          2
+        ],
+        [
+          7,
+          6,
+          11,
+          2,
+          5
+        ],
+        [
+          7,
+          6,
+          11,
+          5,
+          2
+        ],
+        [
+          7,
+          11,
+          2,
+          5,
+          6
+        ],
+        [
+          7,
+          11,
+          2,
+          6,
+          5
+        ],
+        [
+          7,
+          11,
+          5,
+          2,
+          6
+        ],
+        [
+          7,
+          11,
+          5,
+          6,
+          2
+        ],
+        [
+          7,
+          11,
+          6,
+          2,
+          5
+        ],
+        [
+          7,
+          11,
+          6,
+          5,
+          2
+        ],
+        [
+          11,
+          5,
+          6,
+          2,
+          7
+        ],
+        [
+          11,
+          5,
+          6,
+          7,
+          2
+        ],
+        [
+          11,
+          5,
+          7,
+          2,
+          6
+        ],
+        [
+          11,
+          5,
+          7,
+          6,
+          2
+        ],
+        [
+          11,
+          6,
+          5,
+          2,
+          7
+        ],
+        [
+          11,
+          6,
+          5,
+          7,
+          2
+        ],
+        [
+          11,
+          6,
+          7,
+          2,
+          5
+        ],
+        [
+          11,
+          6,
+          7,
+          5,
+          2
+        ],
+        [
+          11,
+          7,
+          2,
+          5,
+          6
+        ],
+        [
+          11,
+          7,
+          2,
+          6,
+          5
+        ],
+        [
+          11,
+          7,
+          5,
+          2,
+          6
+        ],
+        [
+          11,
+          7,
+          5,
+          6,
+          2
+        ],
+        [
+          11,
+          7,
+          6,
+          2,
+          5
+        ],
+        [
+          11,
+          7,
+          6,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        6,
+        8,
+        9
+      ],
+      "paid_pivot": 3,
+      "physical_moves": [
+        {
+          "boundary": [
+            10,
+            24
+          ],
+          "component": 3,
+          "cost_delta": 1,
+          "edges": [
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            10,
+            40
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            40
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "vertices": [
+            10,
+            24,
+            40,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 8,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 9,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type14",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 342,
+      "target_number": 2,
+      "tid": 14,
+      "verified_valid_orders": [
+        [
+          6,
+          3,
+          8,
+          9
+        ],
+        [
+          6,
+          3,
+          9,
+          8
+        ],
+        [
+          6,
+          8,
+          3,
+          9
+        ],
+        [
+          6,
+          8,
+          9,
+          3
+        ],
+        [
+          6,
+          9,
+          3,
+          8
+        ],
+        [
+          6,
+          9,
+          8,
+          3
+        ],
+        [
+          8,
+          6,
+          3,
+          9
+        ],
+        [
+          8,
+          6,
+          9,
+          3
+        ],
+        [
+          8,
+          9,
+          3,
+          6
+        ],
+        [
+          8,
+          9,
+          6,
+          3
+        ],
+        [
+          9,
+          6,
+          3,
+          8
+        ],
+        [
+          9,
+          6,
+          8,
+          3
+        ],
+        [
+          9,
+          8,
+          3,
+          6
+        ],
+        [
+          9,
+          8,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        6,
+        7,
+        11
+      ],
+      "paid_pivot": 2,
+      "physical_moves": [
+        {
+          "boundary": [
+            7,
+            23
+          ],
+          "component": 2,
+          "cost_delta": 1,
+          "edges": [
+            [
+              23,
+              7,
+              36
+            ],
+            [
+              36,
+              61,
+              62
+            ]
+          ],
+          "gained_component_pairs": [
+            0,
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            7,
+            36
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            36
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            7,
+            23,
+            36,
+            61,
+            62
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            31,
+            53
+          ],
+          "new_profile": 2,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            33
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              33,
+              57,
+              58
+            ]
+          ],
+          "gained_component_pairs": [
+            1
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            33
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            57
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            33,
+            57,
+            58
+          ]
+        },
+        {
+          "boundary": [
+            39
+          ],
+          "component": 11,
+          "cost_delta": 0,
+          "edges": [
+            [
+              39,
+              67,
+              68
+            ]
+          ],
+          "gained_component_pairs": [
+            2
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            39
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            67
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            39,
+            67,
+            68
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          6
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type14",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 873,
+      "target_number": 3,
+      "tid": 14,
+      "verified_valid_orders": [
+        [
+          6,
+          2,
+          7,
+          11
+        ],
+        [
+          6,
+          2,
+          11,
+          7
+        ],
+        [
+          6,
+          7,
+          2,
+          11
+        ],
+        [
+          6,
+          7,
+          11,
+          2
+        ],
+        [
+          6,
+          11,
+          2,
+          7
+        ],
+        [
+          6,
+          11,
+          7,
+          2
+        ],
+        [
+          7,
+          6,
+          2,
+          11
+        ],
+        [
+          7,
+          6,
+          11,
+          2
+        ],
+        [
+          7,
+          11,
+          2,
+          6
+        ],
+        [
+          7,
+          11,
+          6,
+          2
+        ],
+        [
+          11,
+          6,
+          2,
+          7
+        ],
+        [
+          11,
+          6,
+          7,
+          2
+        ],
+        [
+          11,
+          7,
+          2,
+          6
+        ],
+        [
+          11,
+          7,
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        4,
+        6,
+        7
+      ],
+      "paid_pivot": 0,
+      "physical_moves": [
+        {
+          "boundary": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            24
+          ],
+          "component": 0,
+          "cost_delta": 1,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17
+            ],
+            [
+              18,
+              19,
+              20
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              1,
+              9,
+              12
+            ],
+            [
+              2,
+              15,
+              18
+            ],
+            [
+              24,
+              5,
+              38
+            ],
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              38,
+              65,
+              66
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            6,
+            8,
+            9
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            0,
+            4,
+            10,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "new_profile": 11,
+          "old_cost": 0,
+          "old_cover": [
+            0,
+            3,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            24,
+            38,
+            40,
+            65,
+            66,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 4,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seed": 0,
+      "source_identities": [
+        [
+          "type39",
+          "0",
+          "component_index"
+        ],
+        [
+          "type39",
+          "0",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 135344,
+      "target_number": 4,
+      "tid": 39,
+      "verified_valid_orders": [
+        [
+          4,
+          0,
+          6,
+          7
+        ],
+        [
+          4,
+          0,
+          7,
+          6
+        ],
+        [
+          4,
+          6,
+          0,
+          7
+        ],
+        [
+          4,
+          6,
+          7,
+          0
+        ],
+        [
+          4,
+          7,
+          0,
+          6
+        ],
+        [
+          4,
+          7,
+          6,
+          0
+        ],
+        [
+          6,
+          4,
+          0,
+          7
+        ],
+        [
+          6,
+          4,
+          7,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          4,
+          0,
+          6
+        ],
+        [
+          7,
+          4,
+          6,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          4
+        ],
+        [
+          7,
+          6,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        4,
+        5,
+        8
+      ],
+      "paid_pivot": 1,
+      "physical_moves": [
+        {
+          "boundary": [
+            7,
+            23
+          ],
+          "component": 1,
+          "cost_delta": 1,
+          "edges": [
+            [
+              23,
+              7,
+              36
+            ],
+            [
+              36,
+              61,
+              62
+            ]
+          ],
+          "gained_component_pairs": [
+            0,
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            7,
+            36
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            36
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            7,
+            23,
+            36,
+            61,
+            62
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 4,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            31,
+            53
+          ],
+          "new_profile": 2,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            33
+          ],
+          "component": 5,
+          "cost_delta": 0,
+          "edges": [
+            [
+              33,
+              57,
+              58
+            ]
+          ],
+          "gained_component_pairs": [
+            1
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            33
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            57
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            33,
+            57,
+            58
+          ]
+        },
+        {
+          "boundary": [
+            39
+          ],
+          "component": 8,
+          "cost_delta": 0,
+          "edges": [
+            [
+              39,
+              67,
+              68
+            ]
+          ],
+          "gained_component_pairs": [
+            2
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            39
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            67
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            39,
+            67,
+            68
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          4
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type39",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 17224,
+      "target_number": 5,
+      "tid": 39,
+      "verified_valid_orders": [
+        [
+          4,
+          1,
+          5,
+          8
+        ],
+        [
+          4,
+          1,
+          8,
+          5
+        ],
+        [
+          4,
+          5,
+          1,
+          8
+        ],
+        [
+          4,
+          5,
+          8,
+          1
+        ],
+        [
+          4,
+          8,
+          1,
+          5
+        ],
+        [
+          4,
+          8,
+          5,
+          1
+        ],
+        [
+          5,
+          4,
+          1,
+          8
+        ],
+        [
+          5,
+          4,
+          8,
+          1
+        ],
+        [
+          5,
+          8,
+          1,
+          4
+        ],
+        [
+          5,
+          8,
+          4,
+          1
+        ],
+        [
+          8,
+          4,
+          1,
+          5
+        ],
+        [
+          8,
+          4,
+          5,
+          1
+        ],
+        [
+          8,
+          5,
+          1,
+          4
+        ],
+        [
+          8,
+          5,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        4,
+        6,
+        7
+      ],
+      "paid_pivot": 0,
+      "physical_moves": [
+        {
+          "boundary": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            24
+          ],
+          "component": 0,
+          "cost_delta": 1,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17
+            ],
+            [
+              18,
+              19,
+              20
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              1,
+              9,
+              12
+            ],
+            [
+              2,
+              15,
+              18
+            ],
+            [
+              24,
+              5,
+              38
+            ],
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              38,
+              65,
+              66
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            8
+          ],
+          "lost_component_pairs": [
+            6,
+            9
+          ],
+          "new_cost": 1,
+          "new_cover": [
+            0,
+            3,
+            10,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "new_profile": 10,
+          "old_cost": 0,
+          "old_cover": [
+            0,
+            4,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "old_profile": 1,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            24,
+            38,
+            40,
+            65,
+            66,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 4,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type39",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 123568,
+      "target_number": 6,
+      "tid": 39,
+      "verified_valid_orders": [
+        [
+          4,
+          0,
+          6,
+          7
+        ],
+        [
+          4,
+          0,
+          7,
+          6
+        ],
+        [
+          4,
+          6,
+          0,
+          7
+        ],
+        [
+          4,
+          6,
+          7,
+          0
+        ],
+        [
+          4,
+          7,
+          0,
+          6
+        ],
+        [
+          4,
+          7,
+          6,
+          0
+        ],
+        [
+          6,
+          4,
+          0,
+          7
+        ],
+        [
+          6,
+          4,
+          7,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          4,
+          0,
+          6
+        ],
+        [
+          7,
+          4,
+          6,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          4
+        ],
+        [
+          7,
+          6,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        4,
+        6,
+        7
+      ],
+      "paid_pivot": 0,
+      "physical_moves": [
+        {
+          "boundary": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            24
+          ],
+          "component": 0,
+          "cost_delta": 1,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17
+            ],
+            [
+              18,
+              19,
+              20
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              1,
+              9,
+              12
+            ],
+            [
+              2,
+              15,
+              18
+            ],
+            [
+              24,
+              5,
+              38
+            ],
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              38,
+              65,
+              66
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            8
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 1,
+          "new_cover": [
+            0,
+            4,
+            10,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "new_profile": 11,
+          "old_cost": 0,
+          "old_cover": [
+            0,
+            4,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "old_profile": 1,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            24,
+            38,
+            40,
+            65,
+            66,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 4,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type39",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 135856,
+      "target_number": 7,
+      "tid": 39,
+      "verified_valid_orders": [
+        [
+          4,
+          0,
+          6,
+          7
+        ],
+        [
+          4,
+          0,
+          7,
+          6
+        ],
+        [
+          4,
+          6,
+          0,
+          7
+        ],
+        [
+          4,
+          6,
+          7,
+          0
+        ],
+        [
+          4,
+          7,
+          0,
+          6
+        ],
+        [
+          4,
+          7,
+          6,
+          0
+        ],
+        [
+          6,
+          4,
+          0,
+          7
+        ],
+        [
+          6,
+          4,
+          7,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          4,
+          0,
+          6
+        ],
+        [
+          7,
+          4,
+          6,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          4
+        ],
+        [
+          7,
+          6,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "free_components": [
+        4,
+        6,
+        7
+      ],
+      "paid_pivot": 0,
+      "physical_moves": [
+        {
+          "boundary": [
+            4,
+            5,
+            6,
+            9,
+            10,
+            24
+          ],
+          "component": 0,
+          "cost_delta": 1,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17
+            ],
+            [
+              18,
+              19,
+              20
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              1,
+              9,
+              12
+            ],
+            [
+              2,
+              15,
+              18
+            ],
+            [
+              24,
+              5,
+              38
+            ],
+            [
+              24,
+              10,
+              40
+            ],
+            [
+              38,
+              65,
+              66
+            ],
+            [
+              40,
+              69,
+              70
+            ]
+          ],
+          "gained_component_pairs": [
+            3,
+            8,
+            12
+          ],
+          "lost_component_pairs": [
+            6,
+            9
+          ],
+          "new_cost": 1,
+          "new_cover": [
+            0,
+            5,
+            10,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "new_profile": 12,
+          "old_cost": 0,
+          "old_cover": [
+            0,
+            4,
+            12,
+            15,
+            18,
+            38,
+            40
+          ],
+          "old_profile": 1,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            24,
+            38,
+            40,
+            65,
+            66,
+            69,
+            70
+          ]
+        },
+        {
+          "boundary": [
+            30,
+            31
+          ],
+          "component": 4,
+          "cost_delta": 0,
+          "edges": [
+            [
+              30,
+              53,
+              54
+            ],
+            [
+              31,
+              55,
+              56
+            ],
+            [
+              53,
+              55,
+              100
+            ]
+          ],
+          "gained_component_pairs": [
+            7
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            30,
+            55
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            53,
+            55
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            30,
+            31,
+            53,
+            54,
+            55,
+            56,
+            100
+          ]
+        },
+        {
+          "boundary": [
+            34
+          ],
+          "component": 6,
+          "cost_delta": 0,
+          "edges": [
+            [
+              34,
+              59,
+              60
+            ]
+          ],
+          "gained_component_pairs": [
+            4
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            34
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            59
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            34,
+            59,
+            60
+          ]
+        },
+        {
+          "boundary": [
+            37
+          ],
+          "component": 7,
+          "cost_delta": 0,
+          "edges": [
+            [
+              37,
+              63,
+              64
+            ]
+          ],
+          "gained_component_pairs": [
+            5
+          ],
+          "lost_component_pairs": [],
+          "new_cost": 0,
+          "new_cover": [
+            37
+          ],
+          "new_profile": 1,
+          "old_cost": 0,
+          "old_cover": [
+            63
+          ],
+          "old_profile": 0,
+          "pair_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": [
+            37,
+            63,
+            64
+          ]
+        }
+      ],
+      "preparation_groups": [
+        [
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seed": 1,
+      "source_identities": [
+        [
+          "type39",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "target_index": 148144,
+      "target_number": 8,
+      "tid": 39,
+      "verified_valid_orders": [
+        [
+          4,
+          0,
+          6,
+          7
+        ],
+        [
+          4,
+          0,
+          7,
+          6
+        ],
+        [
+          4,
+          6,
+          0,
+          7
+        ],
+        [
+          4,
+          6,
+          7,
+          0
+        ],
+        [
+          4,
+          7,
+          0,
+          6
+        ],
+        [
+          4,
+          7,
+          6,
+          0
+        ],
+        [
+          6,
+          4,
+          0,
+          7
+        ],
+        [
+          6,
+          4,
+          7,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          4,
+          0,
+          6
+        ],
+        [
+          7,
+          4,
+          6,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          4
+        ],
+        [
+          7,
+          6,
+          4,
+          0
+        ]
+      ]
+    }
+  ],
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "resource_limits": {
+    "assertions_required": true,
+    "max_candidate_boolean_tables": 100000,
+    "max_permutations": 100000,
+    "max_rational_terms": 100000,
+    "max_subset_checks": 10000000
+  },
+  "scope": "Conditional abstract action protocol plus literal nine instances;not a host-wide existence/weighted theorem",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-support/PROOF.md": "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "audits/phase28-rs0003-prefix-orders/PROOF.md": "0260befbfbbc1bcd30c62ab8943d8409c11757b4b04798bbabdf67547f1c664f",
+    "audits/phase28-rs0003-prefix-orders/certificates.jsonl": "097573a266bae4f121452f8c568474669d72e9fd284b96ded4607a9cafa17053",
+    "audits/phase28-rs0003-prefix-orders/independent.jsonl": "f2d75478a4075697dc789fd99822b34488122071352153723bf04cfe3a773715",
+    "audits/phase28-rs0003-readiness-guards/PROOF.md": "d0b9e9231ef7b00f263a2934e3d748d875fe07da0484fe5c2d78a5c71016567b",
+    "audits/phase28-rs0003-readiness-guards/certificates.jsonl": "3c7687348ea6b9f21241128a2fe02148c5de9908c3e6c379d7c903e1f0169995",
+    "audits/phase28-rs0003-readiness-guards/independent.jsonl": "e8e01823c693590e49d2263d053f63cb6a380b88bc340ee31e1e894bdb4c0cb1",
+    "scripts/construct_rs0003_readiness_guards.py": "0da577a1a957c92c5bf93a8874cb1e750ce40ad03e155f543ec7becc68a4ccad",
+    "scripts/verify_rs0003_readiness_guards.py": "f3c9bc6481d31808190fca6acc18095f3381fde087575490ac003327e0bcd9b0"
+  },
+  "source_input_path": "audits/phase28-rs0003-readiness-guards/next-activation-inputs.json",
+  "source_input_sha256_lf": "96289a657eae69d79908d6a940a5456cc069458142d1aad4323efdcae1fc2277",
+  "status": "Prospective conditional one-paid-pivot activation theorem and exact bounded controls",
+  "task": "Verify THIRTEEN top-level+34 nested pins first. Extract all nine literal protocols:29 unconditional free actions and9 paid pivots,each with two positive preparation groups. Prove size-independent CONDITIONAL protocol theorem for arbitrary finite free set U,pivot p and upward guard g(X)=OR_G[G subset X]. Characterize feasible prefixes exactly as X subset U or X union{p} with g(X);prove accessibility and union closure directly. Prove any sequence of distinct currently enabled actions can be completed by repeatedly choosing enabled actions when full set is feasible;do not claim arbitrary hypergraph profiles supply these assumptions. Derive exact rational inclusion-exclusion count of complete admissible permutations:(n+1)! sum_nonemptyJ (-1)^(|J|+1)/(1+|union_GinJ G|),with empty guard/empty preparation handled explicitly. Independently compare formula,subset-DP and literal permutation counts on all nine protocols and reconstruct their physical cover/THREE pair/cost moves from PC,retaining all198 invalid schedules and no fixed-poset fit. Enumerate every Boolean table on0..4 free actions(65814 candidate tables),filter upward-closed ones without presuming their count,and extract minimal positive groups. For every accepted abstract guard certify feasible-family equality,accessibility/union closure,enabled-action completion and exact formula/DP/permutation counts. Include constant false and true guards,overlapping groups and unused free actions. Record all completeness counts,resource bounds and any counterexample/failure. Keep abstract action feasibility distinct from center-set matroid claims and from universal host recovery/low-slack guarantees. Enforce100000 candidate tables/10million subset checks/100000 permutations/100000 rational terms;save precise cap cursor if needed. Preserve source/assertions/argv/version/pins/dated logs/exits/raw-LF histories and save next genuinely structural host-wide low-loss lemma or exact obstruction with all hypotheses. Both assignments/general weighted/global/prescribed/connected-minimal recovery/sharp5/9 and scientific-human-formal/worker/access/cost gates remain open;no retry,new worker/model/spending,own approval/merge or later phase.",
+  "top_level_pin_count": 13
+}
