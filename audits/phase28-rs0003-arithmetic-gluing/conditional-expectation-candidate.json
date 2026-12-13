@@ -1,0 +1,49 @@
+{
+  "additional_model": "Verified200-point two-copy type10 host,using literally relabeled component profiles",
+  "independent_probability_method": "Convolve component distributions of the3-bit pair-hit mask by bitwise OR;read probability111;do not share producer probability math",
+  "local_distribution": "weight lambda**profile_cost,normalized within each component;lambda0 supports only cost0;use exact rational arithmetic",
+  "models": [
+    {
+      "domain_mask": 319,
+      "tid": 0
+    },
+    {
+      "domain_mask": 383,
+      "tid": 10
+    },
+    {
+      "domain_mask": 14,
+      "tid": 14
+    },
+    {
+      "domain_mask": 447,
+      "tid": 35
+    },
+    {
+      "domain_mask": 391,
+      "tid": 39
+    }
+  ],
+  "new_host_actual_credit": 6,
+  "new_host_required_credit": -11,
+  "new_host_weighted_slack": 5148,
+  "objective": "number of named centers whose THREE actual pairs are all hit minus total component excess",
+  "orders": [
+    "component_index",
+    "decreasing_incident_center_count_then_index"
+  ],
+  "producer_probability_method": "For each center use inclusion-exclusion over its at most3 unhit-pair events:8 terms;component independence applies only across components,not within a profile",
+  "profile_count": 419,
+  "profile_source": "audits/phase28-rs0003-paid-support/certificates.jsonl",
+  "profile_source_sha256_lf": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+  "rational_paid_tilts": [
+    "0",
+    "1/64",
+    "1/16",
+    "1/4",
+    "1"
+  ],
+  "status": "Prospective constructive profile/conditional-expectation lemma and finite audit",
+  "target_formula": "max(|S|-sumexcess)>=ceil((300tauR+300|T|-88n-53m)/300)",
+  "warning": "This positive-slack host is not a low-slack stress test;no universal existence/optimization guarantee for the local distributions is supplied"
+}

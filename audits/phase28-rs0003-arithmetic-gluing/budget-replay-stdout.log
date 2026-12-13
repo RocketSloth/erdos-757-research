@@ -1,0 +1,2 @@
+{"all_budget_levels_checked":11,"arithmetic_union_verified":false,"binary_cached_states":8878,"budget_credits":[4,5,6],"exact_pair_evaluations":65536,"fresh_copy_minima":512,"full_graph_tau":62,"higher_cost_unrestricted_attainers":2108,"kind":"independent_summary","paid_profile_lower_queries":2,"residual_tau":52,"universal_recovery":false,"unrestricted_attainers":2304}
+scripts/verify_rs0003_budget_convolution.py PASS: 25deb8b94fd0c2128ae44621bedf3639b665556412336d58869b5e126408fc2c

@@ -1,0 +1,72 @@
+{
+  "fresh_budget_replay": {
+    "copy_minima": 512,
+    "exit": 0,
+    "pair_evaluations": 65536
+  },
+  "independent": {
+    "AP_edges": 116,
+    "all_triples_enumerated": 1313400,
+    "arithmetic_realization": true,
+    "base_distance_histogram": {
+      "5": 5626,
+      "6": 3915599
+    },
+    "base_quadruples_enumerated": 3921225,
+    "budget_credits": [
+      4,
+      5,
+      6
+    ],
+    "connected": false,
+    "full_distance_histogram": {
+      "5": 22852,
+      "6": 64662098
+    },
+    "full_quadruples_covered": 64684950,
+    "full_quadruples_individually_enumerated": false,
+    "full_tau": 62,
+    "graph_components": 8,
+    "hereditary_copy_matching_certificates": 4950,
+    "hereditary_union_removed_pairs": 19900,
+    "kind": "independent_summary",
+    "matching_membership_checks": 2308400,
+    "maximum_named_centers": 16,
+    "maximum_one_copy": 8,
+    "maximum_one_copy_attaining_sets": 18,
+    "maximum_subset_candidates": 524288,
+    "points": 200,
+    "residual_tau": 52,
+    "small_models": 255,
+    "universal_weighted_bound": false,
+    "weighted_slack": 5148
+  },
+  "producer": {
+    "AP_edges": 116,
+    "MIS_cached_states": 418,
+    "arithmetic_realization": true,
+    "assignments_complete": false,
+    "base_quadruples_enumerated": 3921225,
+    "budget_credits": [
+      4,
+      5,
+      6
+    ],
+    "connected": false,
+    "full_quadruples_covered": 64684950,
+    "full_quadruples_individually_enumerated": false,
+    "full_tau": 62,
+    "graph_components": 8,
+    "hereditary_one_copy_matching_cases": 4950,
+    "kind": "summary",
+    "matching_augment_calls": 683329,
+    "maximum_named_centers": 16,
+    "points": 200,
+    "residual_tau": 52,
+    "small_mixed_quadruples": 86592,
+    "small_mixed_triples": 32768,
+    "small_models": 255,
+    "universal_weighted_bound": false,
+    "weighted_slack": 5148
+  }
+}
