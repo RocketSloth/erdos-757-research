@@ -1,0 +1,25 @@
+name: RS0003 conditional activation theorem and exact controls
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  activation:
+    name: exact-activation-prefixes-completion-and-rational-order-counts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "f8db5f6c65af5940d9b965540415e7c56c3bea5a9f3742670a5febc9e794d0e1  scripts/construct_rs0003_activation.py" | sha256sum -c -
+          echo "3fdcc469508be2b75b3008efa383bea3646792218b3a5a60032da4594cacd4fc  scripts/verify_rs0003_activation.py" | sha256sum -c -
+          echo "be61ca3c345d024522f3f014f59d724dd5f887f9d70f5ca18956557a67ee7e8e  scripts/rs0003_activation_io.py" | sha256sum -c -
+          echo "aaeebb96a96e6b6a90d3a713f5990be4585ced972c7577ef131c3d68c48c682b  audits/phase28-rs0003-activation/PROOF.md" | sha256sum -c -
+      - name: Construct complete Boolean-guard census and exact activation controls
+        run: python3 -I -B scripts/construct_rs0003_activation.py
+      - name: Independently audit literal covers and formula DP position permutation counts
+        run: python3 -I -B scripts/verify_rs0003_activation.py
