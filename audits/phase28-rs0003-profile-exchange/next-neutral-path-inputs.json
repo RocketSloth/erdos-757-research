@@ -1,0 +1,303 @@
+{
+  "acceptance": [
+    "Complete product counts/histograms/minimum simultaneous improving radius with independently checked actual witnesses for both traps in each small model.",
+    "Threshold-restricted and genuinely stepwise-monotone single-change path questions are kept distinct;shortest paths or complete reachable components certified within recorded cap.",
+    "No geometry/minimum-cover rerun or new universal exchange/weighted claim inferred;all histories retained."
+  ],
+  "canonical_traps": [
+    {
+      "choices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domain_mask": 14,
+      "model": "type14",
+      "optimum": 1,
+      "pair_domain": 114,
+      "profile_tuple_count": 13824,
+      "score": 0,
+      "single_domain": 16,
+      "source_identities": [
+        [
+          "type14",
+          "0",
+          "component_index"
+        ],
+        [
+          "type14",
+          "0",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "tid": 14
+    },
+    {
+      "choices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domain_mask": 14,
+      "model": "type14",
+      "optimum": 1,
+      "pair_domain": 114,
+      "profile_tuple_count": 13824,
+      "score": 0,
+      "single_domain": 16,
+      "source_identities": [
+        [
+          "type14",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type14",
+          "1",
+          "component_index"
+        ],
+        [
+          "type14",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "tid": 14
+    },
+    {
+      "choices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domain_mask": 391,
+      "model": "type39",
+      "optimum": 1,
+      "pair_domain": 353,
+      "profile_tuple_count": 196608,
+      "score": 0,
+      "single_domain": 31,
+      "source_identities": [
+        [
+          "type39",
+          "0",
+          "component_index"
+        ],
+        [
+          "type39",
+          "0",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "tid": 39
+    },
+    {
+      "choices": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domain_mask": 391,
+      "model": "type39",
+      "optimum": 1,
+      "pair_domain": 353,
+      "profile_tuple_count": 196608,
+      "score": 0,
+      "single_domain": 31,
+      "source_identities": [
+        [
+          "type39",
+          "1/64",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/64",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/16",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1/4",
+          "decreasing_incident_center_count_then_index"
+        ],
+        [
+          "type39",
+          "1",
+          "component_index"
+        ],
+        [
+          "type39",
+          "1",
+          "decreasing_incident_center_count_then_index"
+        ]
+      ],
+      "tid": 39
+    }
+  ],
+  "evidence_base": "3d39a9c09cecd769f7aebe343f79a93542d55ce2",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "models": [
+    {
+      "domain_mask": 14,
+      "tid": 14,
+      "tuples": 13824
+    },
+    {
+      "domain_mask": 391,
+      "tid": 39,
+      "tuples": 196608
+    }
+  ],
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "resource_limits": {
+    "assertions_required": true,
+    "max_neighbor_lookups": 16000000,
+    "max_scored_tuples": 2000000,
+    "max_stored_states": 250000
+  },
+  "scope": "Finite exact landscapes for type14/B14 and type39/B391;not a universal exchange/low-slack theorem",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-arithmetic-gluing/certificates.jsonl": "91c01e922d13eab85ca4ed0b206519a29cc3370cdcdd26c3ee3a3581b2c28568",
+    "audits/phase28-rs0003-conditional-expectation/PROOF.md": "c45271db559cbcd324f0853bfe74ea01ea43b6dba6e9e99407f4b95d32f71481",
+    "audits/phase28-rs0003-conditional-expectation/certificates.jsonl": "2ac2a9daa3ef0f86f4e54a121bf227adac6ca6f6103c01a7128a393093921074",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-support/PROOF.md": "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "audits/phase28-rs0003-profile-exchange/PROOF.md": "f44f53ee7ebbf86fed561d1dd9a098d693486438060adc96694dabebea633f48",
+    "audits/phase28-rs0003-profile-exchange/certificates.jsonl": "8af01d42508cbe9d392a2cbb21a1b000926d8d24ba97a20f0ac69f73ce978314",
+    "audits/phase28-rs0003-profile-exchange/independent.jsonl": "f3ac5278876fb586d20ea56b5c411e714347a7415507e961e86d75c635f482ba",
+    "scripts/construct_rs0003_profile_exchange.py": "34740584683469871040fed60fcd07467ed4353f288935102b9d2a5ee24bf587",
+    "scripts/verify_rs0003_profile_exchange.py": "ac48b7a57fc11301397794a5e66e911253265cf0b2c5360fbd7f73020cc1a291"
+  },
+  "source_input_path": "audits/phase28-rs0003-profile-exchange/next-neutral-path-inputs.json",
+  "status": "Prospective complete small-profile landscape/minimum block/neutral-path audit",
+  "task": "Verify THIRTEEN top-level+34 nested pins first. Reconstruct all listed profiles for type14/B14 and type39/B391 and the four canonical trap tuples saved here. Enumerate the complete mixed-radix profile products13824 and196608 with exact score=number of named centers whose THREE actual pairs are hit minus sum of listed costs. Record complete score histograms and,for each trap,the joint score/Hamming-component-distance histogram,minimum simultaneous block radius permitting strict improvement,all nearest improving tuples/counts and literal cover witnesses;do not assume radius3 or optimality in advance. Fresh table optimum is a finite profile-domain result,not a new arbitrary-cover minimum. Independently enumerate/recompute complete tables via distinct exact logic and verify source/domain/count/all three pair/cost/witness evidence. Separately BFS the graph of single-component changes restricted to score>=the trap starting score. Find a shortest nondecreasing-to-start path to any strictly higher score (intermediate scores may fluctuate above starting threshold;do not mislabel as stepwise-monotone unless checked),or certify the complete reachable component and no higher score. Also determine whether a genuinely stepwise nondecreasing path exists by restricting each directed edge to newscore>=oldscore;save shortest paths or full unreachable evidence separately. Count neighbor lookups,retain all ties/neutral moves and explicit path edges/covers/costs. Enforce2million scoredtuples/250000 storedstates/16million total neighbor lookups in each implementation;on cap save exact cursor/unsearched state,not completeness. Preserve both different trap tuples per model and all original60 starts/50 radius-two traps. Larger four models are outside this next exhaustive product scope. No universal radius/plateau connectivity/good-distribution/weighted theorem follows from finite landscapes. Keep exact source/assertions/argv/version/pins/dated logs/exits/raw-LF hashes and save a precise next structural low-loss lemma or obstruction. Both assignments/general weighted/global/prescribed/connected-minimal recovery/sharp5/9 and scientific-human-formal/worker/access/cost gates stay open;no retry,new worker/model/spending,own approval/merge or later phase.",
+  "top_level_pin_count": 13
+}

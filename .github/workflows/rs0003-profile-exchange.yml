@@ -1,0 +1,25 @@
+name: RS0003 exact profile exchange and local traps
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  profile-exchange:
+    name: exact-single-two-exchange-completeness-and-independent-cover-audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "34740584683469871040fed60fcd07467ed4353f288935102b9d2a5ee24bf587  scripts/construct_rs0003_profile_exchange.py" | sha256sum -c -
+          echo "ac48b7a57fc11301397794a5e66e911253265cf0b2c5360fbd7f73020cc1a291  scripts/verify_rs0003_profile_exchange.py" | sha256sum -c -
+          echo "80b8f5342d2a77f616914a884c5531a3791d38eb14efcf905392c10afe174cda  scripts/rs0003_profile_exchange_io.py" | sha256sum -c -
+          echo "f44f53ee7ebbf86fed561d1dd9a098d693486438060adc96694dabebea633f48  audits/phase28-rs0003-profile-exchange/PROOF.md" | sha256sum -c -
+      - name: Produce exact exchange scans and terminal certificates
+        run: python3 -I -B scripts/construct_rs0003_profile_exchange.py
+      - name: Independently enumerate every candidate using literal union-cover bitsets
+        run: python3 -I -B scripts/verify_rs0003_profile_exchange.py
