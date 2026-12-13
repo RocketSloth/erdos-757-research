@@ -1,0 +1,111 @@
+{
+  "acceptance": [
+    "Complete conditional path-label obstruction/antichain proof,with exact budget0 and actual cost<=1 scope separated from general budgets.",
+    "All42 frames/both budgets independently certified with exact minimal cores/path provenance/deletion/superset checks and scope-preserving full-profile escape comparisons,or exact capped/unresolved ranges.",
+    "No global incompatibility/weighted-bound/assignment-completion promotion;save next exact structural obligation and pins."
+  ],
+  "domain": {
+    "budgets": [
+      0,
+      1
+    ],
+    "center_subsets": 10752,
+    "cubes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "known_frame_feasible_subsets": 700,
+    "known_frame_infeasible_subsets": 10052,
+    "models": [
+      {
+        "named_mask": 383,
+        "tid": 10
+      },
+      {
+        "named_mask": 447,
+        "tid": 35
+      }
+    ],
+    "named_centers_per_frame": 8,
+    "physical_states": 100352
+  },
+  "evidence_base": "1ee764d6e7cad33d9eed4074f6220b70e43134f1",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "open_host_wide_obligation": "Find compatible cost-accounted frames/pools reaching ceil((300tauR+300|T|-88n-53m)/300) under original host/center and any connected-minimal hypotheses. Fixed positive H101 frames and their internal obstruction cores do not settle this;actual disconnected H200 refutes universal one-global-payment saturation.",
+  "operating_limits": "Existing coordinator proof/audit while High/Medium unattested;no access/desktop retry,new worker/model/spending,own approval/merge,outside contact or later phase;distinct scientific/human/formal/latest-push gates remain.",
+  "resource_caps": {
+    "action_label_states": 1000000,
+    "center_subsets": 25000,
+    "changed_components": 14,
+    "label_union_candidates": 5000000,
+    "minimal_cores": 100000,
+    "optional_family_pairs": 1000000,
+    "optional_permutations": 100000,
+    "physical_escape_cover_checks": 100000,
+    "profile_comparisons": 50000
+  },
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-horn-compatibility/PROOF.md": "93cd4bf41c5daff809c9ec2b32b154efe3b5e15715105ac7bac7da03ebecd69b",
+    "audits/phase28-rs0003-horn-compatibility/certificates.jsonl": "3cf983ae24c666688857f5299483dbd97f0c9dcff15c736b04c427898bf5532a",
+    "audits/phase28-rs0003-horn-compatibility/independent.jsonl": "2a6fac8404d231f2fe7115f0ff0c3d7f3a326da6f35827986c9644c0942d45a3",
+    "audits/phase28-rs0003-large-factor-lift/PROOF.md": "ec979f2ea4a48e3f003fcce2d61b9ae96cab15518bd064f9343bfc31277f5d5e",
+    "audits/phase28-rs0003-large-factor-lift/certificates.jsonl": "248e9702f6aceaa5042abd17ea0ab321047fb78825292148b3d908d2f025f892",
+    "audits/phase28-rs0003-large-factor-lift/independent.jsonl": "82d51d9101b387f5e6e2724af6151613a8ebee08fd552b6f6d3aa7ed3542e1a3",
+    "audits/phase28-rs0003-paid-support/PROOF.md": "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "scripts/construct_rs0003_horn_compatibility.py": "e952d953ca14c1317b27393ac959e5e004d27edcef978cdca37663a320530b9a",
+    "scripts/verify_rs0003_horn_compatibility.py": "67be98b51aaa0fabeb8cbf9d454493349ea0a72b087cdc52da935f3c69e8964a"
+  },
+  "task": "RS0003 exact labeled Horn-path obstruction antichains and full-profile escape comparison",
+  "task_steps": [
+    "Prove exact provenance-labeled obstruction theorem for unary Horn selected-center constraints:a constant-false center gives a singleton obstruction;every forced-action to forbidden-action path gives the union of its seed/edge/terminal center labels. A selected-center set is infeasible iff it contains such a label set. Inclusion-minimal path-label sets give all minimal infeasible cores. Prove safe inclusion-dominance of label sets at the same action and termination/completeness of antichain propagation,including cycles/duplicate labels/empty constraint families.",
+    "For budget0 with c0=0 and nonnegative deltas,treat each positive-cost action as an unlabeled forbidden terminal;retain separate feasibility versus cost obstruction provenance. For the actual one-paid-bit/cost<=1 frames,budget1 infeasibility equals Horn infeasibility. Verify that physical hypothesis,do not generalize a single-path budget criterion to arbitrary positive budgets or multiple paid actions;preserve actual H200 obstruction.",
+    "Compute every minimal obstruction core at budgets0 and1 for all42 fixed frames,with explicit seed/edge/terminal paths and literal action/component/center labels. Independent selected-subset enumeration of the pinned exact cost matrices must check all21504 budget cases,all minimality/deletion witnesses,all supersets and exact antichain equality. Preserve any higher-order core and every pairwise-compatible-but-jointly-infeasible example IN THAT FRAME;do not infer a general matroid or global incompatibility.",
+    "For each minimal fixed-frame obstruction,compare the pinned complete PS cost0/1-profile result for the SAME actual centers,T/model and budget. Inspect source/schema first;map local masks by actual identities,not numeric coincidence. Retain any escape through another tuple/profile with its actual residual/full cover and three-pair/cost checks. An inherited >1 classification is not a fresh arbitrary-cover minimum or impossibility at larger cost. Keep one frame/tuple provenance throughout;do not union constraints from incompatible frames.",
+    "Keep source/proof/input pins,assertions,isolated argv/version/timestamps/exits/raw-LF logs and failed preimages. Save a precise next compatible-frame existence/weighted-credit lemma or obstruction under original host assumptions. No arbitrary-host target/pool existence or weighted closure inferred."
+  ]
+}

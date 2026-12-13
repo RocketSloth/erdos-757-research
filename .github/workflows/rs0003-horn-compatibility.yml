@@ -1,0 +1,25 @@
+name: RS0003 joint Horn compatibility and minimum binary-profile cost
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  horn-compatibility:
+    name: exact-joint-closures-and-exhaustive-whole-cover-minima
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "e952d953ca14c1317b27393ac959e5e004d27edcef978cdca37663a320530b9a  scripts/construct_rs0003_horn_compatibility.py" | sha256sum -c -
+          echo "67be98b51aaa0fabeb8cbf9d454493349ea0a72b087cdc52da935f3c69e8964a  scripts/verify_rs0003_horn_compatibility.py" | sha256sum -c -
+          echo "8cb33e70ad404f2f1f4d083ff0bd6a1ee34b06fb28bff59c0136fa3c7b90dfe6  scripts/rs0003_horn_compatibility_io.py" | sha256sum -c -
+          echo "93cd4bf41c5daff809c9ec2b32b154efe3b5e15715105ac7bac7da03ebecd69b  audits/phase28-rs0003-horn-compatibility/PROOF.md" | sha256sum -c -
+      - name: Construct every selected-center closure cost and actual primal cover
+        run: python3 -I -B scripts/construct_rs0003_horn_compatibility.py
+      - name: Independently audit all whole-cover subset minima and constraint traces
+        run: python3 -I -B scripts/verify_rs0003_horn_compatibility.py
