@@ -1,0 +1,19 @@
+{
+  "all_negative_square_witnesses": 0,
+  "minimal_group_sizes": {
+    "0": 385,
+    "1": 49,
+    "2": 66,
+    "3": 26,
+    "4": 9
+  },
+  "minimal_groups_per_guard": {
+    "1": 398,
+    "2": 49,
+    "3": 13
+  },
+  "mixed_difference_histogram": {
+    "0": 1403776,
+    "1": 110208
+  }
+}

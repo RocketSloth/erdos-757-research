@@ -1,0 +1,104 @@
+{
+  "acceptance": [
+    "Conditional exact interaction/inversion and sufficient-criterion proof with separate reachability/host-existence obligations.",
+    "All42 complete score/center coefficient tables independently reconstructed and inverted;negative/cancellation witnesses preserved or explicit unresolved ranges on cap.",
+    "No arbitrary-host weighted bound/assignment completion inferred;save precise next structural obligation and pins."
+  ],
+  "domain": {
+    "actions": 460,
+    "cubes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "direct_signed_subset_terms": 10983114,
+    "models": [
+      {
+        "named_mask": 383,
+        "tid": 10
+      },
+      {
+        "named_mask": 447,
+        "tid": 35
+      }
+    ],
+    "source_mixed_squares": 1513984,
+    "states": 100352
+  },
+  "evidence_base": "8fa37b377cc1590c120f385572acf9ccf1a1fb44",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "open_host_wide_obligation": "Compatible cost-accounted recovery pools reaching ceil((300tauR+300|T|-88n-53m)/300) under original host/center and any connected-minimal assumptions remain OPEN. Actual disconnected H200 refutes universal one-global-payment saturation.",
+  "operating_limits": "Existing coordinator proof/audit while High/Medium seats unattested;no access/desktop retry,new worker/model/spending,own approval/merge,outside contact or later phase;distinct scientific/human/formal/latest-push gates remain.",
+  "resource_caps": {
+    "changed_components": 14,
+    "coefficient_rows": 1000000,
+    "direct_signed_subset_terms": 30000000,
+    "dp_states": 1000000,
+    "optional_family_pairs": 1000000,
+    "optional_permutations": 100000,
+    "optional_square_tests": 10000000,
+    "states": 1000000
+  },
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-center-marginal/PROOF.md": "18b74de3a2d4eb07ea21ccc058cf5ac27aed5c57e074b295d966246125d6a6a7",
+    "audits/phase28-rs0003-center-marginal/certificates.jsonl": "6c6a975dfc170a26c86699ceb083b49233ddc7ce32d5b077abda89f7dc7ce4f1",
+    "audits/phase28-rs0003-center-marginal/independent.jsonl": "577ef69b259b5591d7f1652eba5b0e167f2a4ce363afb16a40489264edcdae75",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-large-factor-lift/PROOF.md": "ec979f2ea4a48e3f003fcce2d61b9ae96cab15518bd064f9343bfc31277f5d5e",
+    "audits/phase28-rs0003-large-factor-lift/certificates.jsonl": "248e9702f6aceaa5042abd17ea0ab321047fb78825292148b3d908d2f025f892",
+    "audits/phase28-rs0003-large-factor-lift/independent.jsonl": "82d51d9101b387f5e6e2724af6151613a8ebee08fd552b6f6d3aa7ed3542e1a3",
+    "audits/phase28-rs0003-paid-support/PROOF.md": "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "scripts/construct_rs0003_center_marginal.py": "420f85f5d2a2c93894129665f2084479669e96df3e73ed4cf630053ebcfee6b1",
+    "scripts/verify_rs0003_center_marginal.py": "5d89036074ac7016e76b9fef97e962f7d4c3d0d01a73fa57fae2b6fa7233f523"
+  },
+  "task": "RS0003 exact signed center interaction polynomials and positive-interaction criterion",
+  "task_steps": [
+    "Prove exact Boolean interaction expansion f(X)=sum_{S subset X} a(S),a(S)=sum_{U subset S}(-1)^(|S|-|U|)f(U),both for score F and each actual three-pair recovered-center indicator. Costs are affine:for |S|>=2 score coefficients equal sums of center coefficients. Prove nonnegative score coefficients at every |S|>=2 suffice for nonnegative mixed squares/supermodularity/positive guards;separate from full-target reachability and arbitrary-host pool existence. Do not infer necessity or that the coefficient condition holds.",
+    "Reconstruct every literal full-cover state in all42 pinned cubes. Compute and retain every signed score and center coefficient,including all negative linear/higher coefficients;check exact full-cube inversion and center/cost identities. Classify nonnegative-higher-interaction cubes and compare all42 certified-supermodular cubes. Preserve failures of the stronger coefficient criterion without calling prior square/guard results false. Provide reconstructible signed-subset witnesses and physical examples for negative higher coefficients,if any.",
+    "Producer may use fast subset-difference transform;independent whole-cover checker must derive coefficients by direct signed-subset sums over exactly10983114 subset terms,then verify full-cube inversion by a separately described method. Retain all point/pair/source mappings,degree/sign/cancellation census and existing full paths/counts. Identify any centerwise negative interactions canceled in the total score;do not assume per-center positivity from aggregate supermodularity.",
+    "Keep assertions/source/proof/input pins,isolated argv/version/timestamps/exits/raw-LF logs and failure preimages. Enforce caps with exact remaining ranges. Save next structural center/profile criterion or obstruction tied to arbitrary-host compatible weighted credit,not just an unqualified finite extrapolation."
+  ]
+}
