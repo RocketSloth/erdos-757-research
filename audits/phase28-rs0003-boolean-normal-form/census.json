@@ -1,0 +1,30 @@
+{
+  "controls": {
+    "accepted": 173,
+    "accepted_by_dimension": [
+      2,
+      4,
+      11,
+      37,
+      119
+    ],
+    "candidate_tables": 65814,
+    "function_state_values": 1050698,
+    "independent_signed_subset_domain": 5315486,
+    "normal_form_instances": 173,
+    "rejected": 65641
+  },
+  "mismatches": 0,
+  "one_loss_with_repair": 20,
+  "physical_center_truths": 802816,
+  "physical_forms": {
+    "gain": 112,
+    "one": 22,
+    "one_loss": 48,
+    "zero": 154
+  },
+  "physical_pair_truths": 2408448,
+  "physical_states": 100352,
+  "pure_one_loss": 28,
+  "rejected_witnesses": 65641
+}

@@ -1,0 +1,25 @@
+name: RS0003 exact Boolean center classification and full controls
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boolean-normal-form:
+    name: complete-Boolean-controls-and-literal-center-normal-forms
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "e16a9f212cbba728b28a88a3364243b6ea61b3b7a23be8a28aa1937543972df6  scripts/construct_rs0003_boolean_normal_form.py" | sha256sum -c -
+          echo "1b18b8cfd82561c2c7d6472b848a6b650384e867ee6c336e499970e329ccf350  scripts/verify_rs0003_boolean_normal_form.py" | sha256sum -c -
+          echo "006210a7ee15b3bad738510cf2fd612bf9d260d3e9b0106da25a4b6554359820  scripts/rs0003_boolean_normal_form_io.py" | sha256sum -c -
+          echo "2aff1fb6eaba3d9f8a46780a31ab03ed902359d8fdfe1bc3938b34e2de2af276  audits/phase28-rs0003-boolean-normal-form/PROOF.md" | sha256sum -c -
+      - name: Construct complete Boolean census and literal physical center interpretations
+        run: python3 -I -B scripts/construct_rs0003_boolean_normal_form.py
+      - name: Independently audit signed control coefficients generated forms and whole covers
+        run: python3 -I -B scripts/verify_rs0003_boolean_normal_form.py
