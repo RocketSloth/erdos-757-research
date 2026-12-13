@@ -1,0 +1,14 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "C:\\Users\\bkbwa\\Documents\\Codex\\2026-12-04\\rocketsloth-erdos-757-research-x20\\work\\h82_probe.py"
+  ],
+  "exit": 0,
+  "finished_utc": "2026-12-13T05:24:54.449638+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "b469c06ebb7f323c139b9432f46d03459c665189202048331595f2de52b56e16",
+  "started_utc": "2026-12-13T05:24:54.098003+00:00",
+  "stderr_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256_lf": "e4d2af0a7dc714def7843ff4dd1e5a32d12ac9e5ef1d23c6016cd636d63a2637"
+}

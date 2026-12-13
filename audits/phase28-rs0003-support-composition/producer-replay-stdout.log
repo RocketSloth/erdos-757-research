@@ -1,0 +1,2 @@
+{"assignments_complete":false,"augmentation_failures":0,"augmentation_pairs":147,"availability_states":680,"components":120,"composition_candidates":3476,"general_matroid_claim":false,"geometry":"Inherited,not rerun","kind":"summary","original_nonmatroid_minima":4,"profile_recurrence_states":334,"profiles":220,"relaxation_false_positives":156,"retained_coverage_masks":122,"selection_states":680,"universal_recovery":false,"zero_choices":40}
+scripts/construct_rs0003_support_composition.py PASS: 40fc3b8381b1d38583b23be7516d8ed922efeccef721ecc83b150b15cf24b67d

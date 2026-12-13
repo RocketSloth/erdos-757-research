@@ -1,0 +1,324 @@
+{
+  "corrected_verifier": {
+    "lf": "e075397bb8d0e3d40dac760de0461b0c1631c70dd7cac607e389c50fac5706c1",
+    "raw": "e075397bb8d0e3d40dac760de0461b0c1631c70dd7cac607e389c50fac5706c1"
+  },
+  "failed_attempt": "independent-attempt1.json",
+  "mathematical_output_changed": false,
+  "order_only_differences": [
+    {
+      "actual_source_edge": [
+        22,
+        8,
+        33
+      ],
+      "component": 2,
+      "packing_edge": [
+        8,
+        22,
+        33
+      ],
+      "tid": 0
+    },
+    {
+      "actual_source_edge": [
+        21,
+        10,
+        31
+      ],
+      "component": 3,
+      "packing_edge": [
+        10,
+        21,
+        31
+      ],
+      "tid": 0
+    },
+    {
+      "actual_source_edge": [
+        27,
+        14,
+        47
+      ],
+      "component": 4,
+      "packing_edge": [
+        14,
+        27,
+        47
+      ],
+      "tid": 0
+    },
+    {
+      "actual_source_edge": [
+        26,
+        17,
+        45
+      ],
+      "component": 5,
+      "packing_edge": [
+        17,
+        26,
+        45
+      ],
+      "tid": 0
+    },
+    {
+      "actual_source_edge": [
+        25,
+        19,
+        43
+      ],
+      "component": 6,
+      "packing_edge": [
+        19,
+        25,
+        43
+      ],
+      "tid": 0
+    },
+    {
+      "actual_source_edge": [
+        23,
+        7,
+        36
+      ],
+      "component": 2,
+      "packing_edge": [
+        7,
+        23,
+        36
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        24,
+        10,
+        40
+      ],
+      "component": 3,
+      "packing_edge": [
+        10,
+        24,
+        40
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        27,
+        14,
+        47
+      ],
+      "component": 4,
+      "packing_edge": [
+        14,
+        27,
+        47
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        26,
+        17,
+        45
+      ],
+      "component": 5,
+      "packing_edge": [
+        17,
+        26,
+        45
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        25,
+        19,
+        43
+      ],
+      "component": 6,
+      "packing_edge": [
+        19,
+        25,
+        43
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        95,
+        35,
+        96
+      ],
+      "component": 8,
+      "packing_edge": [
+        35,
+        95,
+        96
+      ],
+      "tid": 10
+    },
+    {
+      "actual_source_edge": [
+        23,
+        7,
+        36
+      ],
+      "component": 2,
+      "packing_edge": [
+        7,
+        23,
+        36
+      ],
+      "tid": 14
+    },
+    {
+      "actual_source_edge": [
+        24,
+        10,
+        40
+      ],
+      "component": 3,
+      "packing_edge": [
+        10,
+        24,
+        40
+      ],
+      "tid": 14
+    },
+    {
+      "actual_source_edge": [
+        95,
+        35,
+        96
+      ],
+      "component": 5,
+      "packing_edge": [
+        35,
+        95,
+        96
+      ],
+      "tid": 14
+    },
+    {
+      "actual_source_edge": [
+        24,
+        10,
+        40
+      ],
+      "component": 0,
+      "packing_edge": [
+        10,
+        24,
+        40
+      ],
+      "tid": 35
+    },
+    {
+      "actual_source_edge": [
+        23,
+        7,
+        36
+      ],
+      "component": 1,
+      "packing_edge": [
+        7,
+        23,
+        36
+      ],
+      "tid": 35
+    },
+    {
+      "actual_source_edge": [
+        27,
+        14,
+        47
+      ],
+      "component": 2,
+      "packing_edge": [
+        14,
+        27,
+        47
+      ],
+      "tid": 35
+    },
+    {
+      "actual_source_edge": [
+        26,
+        17,
+        45
+      ],
+      "component": 3,
+      "packing_edge": [
+        17,
+        26,
+        45
+      ],
+      "tid": 35
+    },
+    {
+      "actual_source_edge": [
+        25,
+        19,
+        43
+      ],
+      "component": 4,
+      "packing_edge": [
+        19,
+        25,
+        43
+      ],
+      "tid": 35
+    },
+    {
+      "actual_source_edge": [
+        24,
+        10,
+        40
+      ],
+      "component": 0,
+      "packing_edge": [
+        10,
+        24,
+        40
+      ],
+      "tid": 39
+    },
+    {
+      "actual_source_edge": [
+        23,
+        7,
+        36
+      ],
+      "component": 1,
+      "packing_edge": [
+        7,
+        23,
+        36
+      ],
+      "tid": 39
+    }
+  ],
+  "preimages": {
+    "audits/phase28-rs0003-support-composition/PROOF.md": {
+      "archive": "initial-proof.md",
+      "lf": "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be",
+      "raw": "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be"
+    },
+    "scripts/rs0003_support_composition_io.py": {
+      "archive": "initial-io.py.txt",
+      "lf": "35a665eaaaa9c39f8cb8eb4d1811bde70299af2634da11f55038c56cf3dabf8d",
+      "raw": "35a665eaaaa9c39f8cb8eb4d1811bde70299af2634da11f55038c56cf3dabf8d"
+    },
+    "scripts/verify_rs0003_support_composition.py": {
+      "archive": "initial-verifier.py.txt",
+      "lf": "7174ac75b8edff4ed0f2b1f2bc71fbea469229ca82154a88e9b60ace37d773a3",
+      "raw": "7174ac75b8edff4ed0f2b1f2bc71fbea469229ca82154a88e9b60ace37d773a3"
+    }
+  },
+  "reason": "Initial verifier used ordered list equality for unordered hyperedges;producer canonicalized packing edge order while source retained original vertex order. All packing edge sets match actual source edges.",
+  "recorded_utc": "2026-12-13T05:25:47.616280+00:00",
+  "resource_limit_changed": false
+}

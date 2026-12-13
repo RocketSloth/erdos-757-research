@@ -1,0 +1,53 @@
+{
+  "acceptance": [
+    "Complete exact costed-profile equivalence and safe same-cost/cost-dominance proof with actual projection definition;retain any failed minimal-cover-only rule.",
+    "All component profiles of excess0/1 certified,including isolated endpoint payments;independent680-state cost0/1/>1 classification and complete budget1 attainers,witnesses/lower bounds.",
+    "Exact masks/off-domain centers/source labels/assertions/limits/argv/versions/proof-source pins/dated logs/exits/raw-LF hashes retained. Failed initial edge-order checker sources/logs remain archived;no history overwritten.",
+    "General weighted recovery/host existence,global/prescribed extension/sharp5/9 and both assignments remain open. Geometry inherited unless new arithmetic claim demands fresh check. No access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "domains": [
+    {
+      "domain_mask": 319,
+      "states": 128,
+      "tid": 0
+    },
+    {
+      "domain_mask": 383,
+      "states": 256,
+      "tid": 10
+    },
+    {
+      "domain_mask": 14,
+      "states": 8,
+      "tid": 14
+    },
+    {
+      "domain_mask": 447,
+      "states": 256,
+      "tid": 35
+    },
+    {
+      "domain_mask": 391,
+      "states": 32,
+      "tid": 39
+    }
+  ],
+  "evidence_base": "60f0c7a29d454cee36be00b49ed7a04aeb3d3281",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Conditional exact costed-profile representation and bounded first layer;not arbitrary-host low-loss existence",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-support-composition/PROOF.md": "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be",
+    "audits/phase28-rs0003-support-composition/certificates.jsonl": "40fc3b8381b1d38583b23be7516d8ed922efeccef721ecc83b150b15cf24b67d",
+    "audits/phase28-rs0003-support-composition/independent.jsonl": "c370a698289932bd7e507f3683129de18b732f2c9da22d83997edcac98a899b3",
+    "audits/phase28-rs0003-support-composition/paid-layer-candidate.json": "5fc9b753cbee728b5fc8958d03b0365951452405e4b63e2289b66ab79ba33c6f",
+    "scripts/construct_rs0003_support_composition.py": "cedf88f96db1cb8a75f4df7f2541f735164d019fa2e187676fef90cf4da7d133",
+    "scripts/verify_rs0003_support_composition.py": "e075397bb8d0e3d40dac760de0461b0c1631c70dd7cac607e389c50fac5706c1"
+  },
+  "status": "Prospective costed component-support theorem and first paid layer",
+  "task": "Verify9 top-level+34 nested pins first. Extend SC1 to costed component profiles:w_j(P)=minimum size of a cover of Cj with exact endpoint projection P minus tau(Cj),infinity if infeasible. Prove c(S)=minimum sum_j w_j(Pj) over ONE compatible tuple meeting every selected demand,with a precise cost/coverage dominance rule. Then construct and independently certify all profiles of cost0 or1 for the same five named factor domains (680 states),and compose total budget<=1. Freshly classify every selection as cost0,exactly1,or>1 and verify complete budget1 rank/credit attainers with explicit witnesses or exact lower bounds. Do not enumerate only inclusion-minimal R covers:paid profiles may include isolates/redundant endpoints needed for demand pairs. Preserve the zero profiles,all156 support-union failures and original type8 nonmatroid control;never infer general center matroid structure from five passing augmentation families. Keep500000 recurrence/4096 profile/8192 antichain/2000000 candidate bounds unless a failure is preserved before adaptation. Distinguish mincost representation from the OPEN arbitrary-host obligation max(|S|-sumexcess)>=ceil((300tauR+300|T|-88n-53m)/300) under original host hypotheses;H101 has positive slack and does not settle it. Save a precise next quantitative compatibility/low-loss lemma or counterexample with hypotheses,pins and acceptance criteria."
+}
