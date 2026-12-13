@@ -1,0 +1,25 @@
+name: RS0003 exact prefix orders and physical recovery credit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prefix-orders:
+    name: exact-prefix-cubes-all-orders-and-independent-subset-chain-counts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "a78f28010628aa8cc5b8de156b03f602ba03cf909afc989dfbeeb9161d712900  scripts/construct_rs0003_prefix_orders.py" | sha256sum -c -
+          echo "530059e84380671ee40116591d1ba2c5c55af7dd1814c1ab4c99eabf046ae835  scripts/verify_rs0003_prefix_orders.py" | sha256sum -c -
+          echo "1f0270603ead16a1c5ebbfb3391e19ed073a79f0a39ba86510e26da7b55c19a5  scripts/rs0003_prefix_orders_io.py" | sha256sum -c -
+          echo "0260befbfbbc1bcd30c62ab8943d8409c11757b4b04798bbabdf67547f1c664f  audits/phase28-rs0003-prefix-orders/PROOF.md" | sha256sum -c -
+      - name: Construct all signed prefix states and component permutations
+        run: python3 -I -B scripts/construct_rs0003_prefix_orders.py
+      - name: Independently check whole covers and subset-DP valid chain counts
+        run: python3 -I -B scripts/verify_rs0003_prefix_orders.py
