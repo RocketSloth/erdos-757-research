@@ -1,0 +1,25 @@
+name: RS0003 exact conditional profile witnesses
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conditional-profile:
+    name: exact-probabilities-conditional-traces-and-full-cover-witnesses
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "746750bce698f1016114d480d0c4cca090adbd9b30f591ae5e43089862377437  scripts/construct_rs0003_conditional_expectation.py" | sha256sum -c -
+          echo "f37b0c7f79ae68267507021a6f997e6ae5cdb07a6aefab4e6490dc98eb22aab2  scripts/verify_rs0003_conditional_expectation.py" | sha256sum -c -
+          echo "359bb54cecb278fe91235cff48112f6f66bcbbe89373cddc07d9ee988639f7e6  scripts/rs0003_conditional_expectation_io.py" | sha256sum -c -
+          echo "c45271db559cbcd324f0853bfe74ea01ea43b6dba6e9e99407f4b95d32f71481  audits/phase28-rs0003-conditional-expectation/PROOF.md" | sha256sum -c -
+      - name: Produce exact eight-term conditional expectations and deterministic covers
+        run: python3 -I -B scripts/construct_rs0003_conditional_expectation.py
+      - name: Independently audit every conditional candidate by three-bit OR convolution
+        run: python3 -I -B scripts/verify_rs0003_conditional_expectation.py
