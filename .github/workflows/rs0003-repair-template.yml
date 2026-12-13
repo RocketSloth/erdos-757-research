@@ -1,0 +1,25 @@
+name: RS0003 generalized repair template and119-key audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  template:
+    name: exact-generalized-template-and-physical-exchanges
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "ed4b57f3bec53cd2aa0c70f6ae1a21aeee7705c8758492b0ad569b69e75aa2b4  scripts/construct_rs0003_repair_template.py" | sha256sum -c -
+          echo "8b6a33fecfcecf25eda1e6dc76b3b6f52872f418dcf37f6bd9532d475a76324d  scripts/verify_rs0003_repair_template.py" | sha256sum -c -
+          echo "9639707577dc3c285dc29df33b5640b22c5395be3d131eca470835ea6604a627  scripts/rs0003_repair_template_io.py" | sha256sum -c -
+          echo "b4f9623a8bb1a9f0bb1b244ed99e550b803b41abf0ca93c8c315891e7328d085  audits/phase28-rs0003-repair-template/PROOF.md" | sha256sum -c -
+      - name: Reproduce all119 physical checks and297 candidate hypotheses
+        run: python3 -I -B scripts/construct_rs0003_repair_template.py
+      - name: Independently recertify78 minima hypotheses and actual pair hits
+        run: python3 -I -B scripts/verify_rs0003_repair_template.py

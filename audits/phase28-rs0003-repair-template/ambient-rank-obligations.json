@@ -1,0 +1,1708 @@
+{
+  "ambient_extra_occurrences": 108,
+  "ambient_occurrences": [
+    {
+      "Q": 3,
+      "availability_mask": 79,
+      "input_status": "Prospective local ambient-rank proof;cost-derived inventory,not structural lower certificates",
+      "minimal_mask": 67,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        64
+      ],
+      "rZ": 2,
+      "record_index": 80,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 8,
+      "zero_rank_attainers": [
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    {
+      "Q": 3,
+      "availability_mask": 87,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 82,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 3,
+      "availability_mask": 91,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 83,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 3,
+      "availability_mask": 95,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 84,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 24
+    },
+    {
+      "Q": 3,
+      "availability_mask": 103,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 86,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 107,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 87,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 111,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 88,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 40
+    },
+    {
+      "Q": 3,
+      "availability_mask": 115,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 89,
+      "selected_mask": 83,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 119,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 90,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 48
+    },
+    {
+      "Q": 3,
+      "availability_mask": 123,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 91,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 48
+    },
+    {
+      "Q": 3,
+      "availability_mask": 127,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 92,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 56
+    },
+    {
+      "Q": 3,
+      "availability_mask": 327,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 93,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 331,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 94,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 335,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 95,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 264
+    },
+    {
+      "Q": 3,
+      "availability_mask": 339,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 96,
+      "selected_mask": 83,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 343,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 97,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 3,
+      "availability_mask": 347,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 98,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 3,
+      "availability_mask": 351,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 99,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 280
+    },
+    {
+      "Q": 3,
+      "availability_mask": 355,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 100,
+      "selected_mask": 99,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 359,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 101,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 363,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 102,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 367,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 103,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 296
+    },
+    {
+      "Q": 3,
+      "availability_mask": 371,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 104,
+      "selected_mask": 83,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 375,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 105,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 304
+    },
+    {
+      "Q": 3,
+      "availability_mask": 379,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 106,
+      "selected_mask": 75,
+      "tid": 10,
+      "unused_available_mask": 304
+    },
+    {
+      "Q": 3,
+      "availability_mask": 383,
+      "minimal_mask": 67,
+      "rZ": 2,
+      "record_index": 107,
+      "selected_mask": 71,
+      "tid": 10,
+      "unused_available_mask": 312
+    },
+    {
+      "Q": 3,
+      "availability_mask": 79,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 110,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 2
+    },
+    {
+      "Q": 3,
+      "availability_mask": 93,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 112,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 3,
+      "availability_mask": 94,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 113,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 3,
+      "availability_mask": 95,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 114,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 18
+    },
+    {
+      "Q": 3,
+      "availability_mask": 109,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 116,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 110,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 117,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 111,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 118,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 34
+    },
+    {
+      "Q": 3,
+      "availability_mask": 124,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 119,
+      "selected_mask": 92,
+      "tid": 10,
+      "unused_available_mask": 32
+    },
+    {
+      "Q": 3,
+      "availability_mask": 125,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 120,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 48
+    },
+    {
+      "Q": 3,
+      "availability_mask": 126,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 121,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 48
+    },
+    {
+      "Q": 3,
+      "availability_mask": 127,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 122,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 50
+    },
+    {
+      "Q": 3,
+      "availability_mask": 333,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 123,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 334,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 124,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 335,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 125,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 258
+    },
+    {
+      "Q": 3,
+      "availability_mask": 348,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 126,
+      "selected_mask": 92,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 349,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 127,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 3,
+      "availability_mask": 350,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 128,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 3,
+      "availability_mask": 351,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 129,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 274
+    },
+    {
+      "Q": 3,
+      "availability_mask": 364,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 130,
+      "selected_mask": 108,
+      "tid": 10,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 3,
+      "availability_mask": 365,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 131,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 366,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 132,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 367,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 133,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 290
+    },
+    {
+      "Q": 3,
+      "availability_mask": 380,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 134,
+      "selected_mask": 92,
+      "tid": 10,
+      "unused_available_mask": 288
+    },
+    {
+      "Q": 3,
+      "availability_mask": 381,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 135,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 304
+    },
+    {
+      "Q": 3,
+      "availability_mask": 382,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 136,
+      "selected_mask": 78,
+      "tid": 10,
+      "unused_available_mask": 304
+    },
+    {
+      "Q": 3,
+      "availability_mask": 383,
+      "minimal_mask": 76,
+      "rZ": 2,
+      "record_index": 137,
+      "selected_mask": 77,
+      "tid": 10,
+      "unused_available_mask": 306
+    },
+    {
+      "Q": 2,
+      "availability_mask": 39,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 140,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 4
+    },
+    {
+      "Q": 2,
+      "availability_mask": 43,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 142,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 8
+    },
+    {
+      "Q": 2,
+      "availability_mask": 45,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 143,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 8
+    },
+    {
+      "Q": 2,
+      "availability_mask": 47,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 144,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 12
+    },
+    {
+      "Q": 2,
+      "availability_mask": 51,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 146,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 2,
+      "availability_mask": 53,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 147,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 2,
+      "availability_mask": 55,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 148,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 20
+    },
+    {
+      "Q": 2,
+      "availability_mask": 57,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 149,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 16
+    },
+    {
+      "Q": 2,
+      "availability_mask": 59,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 150,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 24
+    },
+    {
+      "Q": 2,
+      "availability_mask": 61,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 151,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 24
+    },
+    {
+      "Q": 2,
+      "availability_mask": 63,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 152,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 28
+    },
+    {
+      "Q": 2,
+      "availability_mask": 163,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 153,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 128
+    },
+    {
+      "Q": 2,
+      "availability_mask": 165,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 154,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 128
+    },
+    {
+      "Q": 2,
+      "availability_mask": 167,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 155,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 132
+    },
+    {
+      "Q": 2,
+      "availability_mask": 169,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 156,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 128
+    },
+    {
+      "Q": 2,
+      "availability_mask": 171,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 157,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 136
+    },
+    {
+      "Q": 2,
+      "availability_mask": 173,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 158,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 136
+    },
+    {
+      "Q": 2,
+      "availability_mask": 175,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 159,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 140
+    },
+    {
+      "Q": 2,
+      "availability_mask": 177,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 160,
+      "selected_mask": 49,
+      "tid": 35,
+      "unused_available_mask": 128
+    },
+    {
+      "Q": 2,
+      "availability_mask": 179,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 161,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 144
+    },
+    {
+      "Q": 2,
+      "availability_mask": 181,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 162,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 144
+    },
+    {
+      "Q": 2,
+      "availability_mask": 183,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 163,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 148
+    },
+    {
+      "Q": 2,
+      "availability_mask": 185,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 164,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 144
+    },
+    {
+      "Q": 2,
+      "availability_mask": 187,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 165,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 152
+    },
+    {
+      "Q": 2,
+      "availability_mask": 189,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 166,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 152
+    },
+    {
+      "Q": 2,
+      "availability_mask": 191,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 167,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 156
+    },
+    {
+      "Q": 2,
+      "availability_mask": 291,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 168,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 2,
+      "availability_mask": 293,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 169,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 2,
+      "availability_mask": 295,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 170,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 260
+    },
+    {
+      "Q": 2,
+      "availability_mask": 297,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 171,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 2,
+      "availability_mask": 299,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 172,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 264
+    },
+    {
+      "Q": 2,
+      "availability_mask": 301,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 173,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 264
+    },
+    {
+      "Q": 2,
+      "availability_mask": 303,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 174,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 268
+    },
+    {
+      "Q": 2,
+      "availability_mask": 305,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 175,
+      "selected_mask": 49,
+      "tid": 35,
+      "unused_available_mask": 256
+    },
+    {
+      "Q": 2,
+      "availability_mask": 307,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 176,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 2,
+      "availability_mask": 309,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 177,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 2,
+      "availability_mask": 311,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 178,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 276
+    },
+    {
+      "Q": 2,
+      "availability_mask": 313,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 179,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 272
+    },
+    {
+      "Q": 2,
+      "availability_mask": 315,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 180,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 280
+    },
+    {
+      "Q": 2,
+      "availability_mask": 317,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 181,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 280
+    },
+    {
+      "Q": 2,
+      "availability_mask": 319,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 182,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 284
+    },
+    {
+      "Q": 2,
+      "availability_mask": 419,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 183,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 384
+    },
+    {
+      "Q": 2,
+      "availability_mask": 421,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 184,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 384
+    },
+    {
+      "Q": 2,
+      "availability_mask": 423,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 185,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 388
+    },
+    {
+      "Q": 2,
+      "availability_mask": 425,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 186,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 384
+    },
+    {
+      "Q": 2,
+      "availability_mask": 427,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 187,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 392
+    },
+    {
+      "Q": 2,
+      "availability_mask": 429,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 188,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 392
+    },
+    {
+      "Q": 2,
+      "availability_mask": 431,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 189,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 396
+    },
+    {
+      "Q": 2,
+      "availability_mask": 433,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 190,
+      "selected_mask": 49,
+      "tid": 35,
+      "unused_available_mask": 384
+    },
+    {
+      "Q": 2,
+      "availability_mask": 435,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 191,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 400
+    },
+    {
+      "Q": 2,
+      "availability_mask": 437,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 192,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 400
+    },
+    {
+      "Q": 2,
+      "availability_mask": 439,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 193,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 404
+    },
+    {
+      "Q": 2,
+      "availability_mask": 441,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 194,
+      "selected_mask": 41,
+      "tid": 35,
+      "unused_available_mask": 400
+    },
+    {
+      "Q": 2,
+      "availability_mask": 443,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 195,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 408
+    },
+    {
+      "Q": 2,
+      "availability_mask": 445,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 196,
+      "selected_mask": 37,
+      "tid": 35,
+      "unused_available_mask": 408
+    },
+    {
+      "Q": 2,
+      "availability_mask": 447,
+      "minimal_mask": 33,
+      "rZ": 1,
+      "record_index": 197,
+      "selected_mask": 35,
+      "tid": 35,
+      "unused_available_mask": 412
+    }
+  ],
+  "audit_occurrences": 119,
+  "distinct_selected_physical_swaps": 12,
+  "first_local_rank_target": {
+    "Q": 3,
+    "availability_mask": 79,
+    "input_status": "Prospective local ambient-rank proof;cost-derived inventory,not structural lower certificates",
+    "minimal_mask": 67,
+    "minimal_positive_cost_masks": [
+      3,
+      12,
+      64
+    ],
+    "rZ": 2,
+    "record_index": 80,
+    "selected_mask": 71,
+    "tid": 10,
+    "unused_available_mask": 8,
+    "zero_rank_attainers": [
+      5,
+      6,
+      9,
+      10
+    ]
+  },
+  "physical_swaps": [
+    {
+      "added_point": 9,
+      "minimal_mask": 67,
+      "occurrences": [
+        {
+          "availability_mask": 79,
+          "record_index": 80
+        },
+        {
+          "availability_mask": 87,
+          "record_index": 82
+        },
+        {
+          "availability_mask": 95,
+          "record_index": 84
+        },
+        {
+          "availability_mask": 103,
+          "record_index": 86
+        },
+        {
+          "availability_mask": 111,
+          "record_index": 88
+        },
+        {
+          "availability_mask": 119,
+          "record_index": 90
+        },
+        {
+          "availability_mask": 127,
+          "record_index": 92
+        },
+        {
+          "availability_mask": 327,
+          "record_index": 93
+        },
+        {
+          "availability_mask": 335,
+          "record_index": 95
+        },
+        {
+          "availability_mask": 343,
+          "record_index": 97
+        },
+        {
+          "availability_mask": 351,
+          "record_index": 99
+        },
+        {
+          "availability_mask": 359,
+          "record_index": 101
+        },
+        {
+          "availability_mask": 367,
+          "record_index": 103
+        },
+        {
+          "availability_mask": 375,
+          "record_index": 105
+        },
+        {
+          "availability_mask": 383,
+          "record_index": 107
+        }
+      ],
+      "removed_point": 1,
+      "selected_mask": 71,
+      "tid": 10
+    },
+    {
+      "added_point": 12,
+      "minimal_mask": 67,
+      "occurrences": [
+        {
+          "availability_mask": 75,
+          "record_index": 79
+        },
+        {
+          "availability_mask": 91,
+          "record_index": 83
+        },
+        {
+          "availability_mask": 107,
+          "record_index": 87
+        },
+        {
+          "availability_mask": 123,
+          "record_index": 91
+        },
+        {
+          "availability_mask": 331,
+          "record_index": 94
+        },
+        {
+          "availability_mask": 347,
+          "record_index": 98
+        },
+        {
+          "availability_mask": 363,
+          "record_index": 102
+        },
+        {
+          "availability_mask": 379,
+          "record_index": 106
+        }
+      ],
+      "removed_point": 1,
+      "selected_mask": 75,
+      "tid": 10
+    },
+    {
+      "added_point": 15,
+      "minimal_mask": 67,
+      "occurrences": [
+        {
+          "availability_mask": 83,
+          "record_index": 81
+        },
+        {
+          "availability_mask": 115,
+          "record_index": 89
+        },
+        {
+          "availability_mask": 339,
+          "record_index": 96
+        },
+        {
+          "availability_mask": 371,
+          "record_index": 104
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 83,
+      "tid": 10
+    },
+    {
+      "added_point": 18,
+      "minimal_mask": 67,
+      "occurrences": [
+        {
+          "availability_mask": 99,
+          "record_index": 85
+        },
+        {
+          "availability_mask": 355,
+          "record_index": 100
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 99,
+      "tid": 10
+    },
+    {
+      "added_point": 3,
+      "minimal_mask": 76,
+      "occurrences": [
+        {
+          "availability_mask": 77,
+          "record_index": 108
+        },
+        {
+          "availability_mask": 79,
+          "record_index": 110
+        },
+        {
+          "availability_mask": 93,
+          "record_index": 112
+        },
+        {
+          "availability_mask": 95,
+          "record_index": 114
+        },
+        {
+          "availability_mask": 109,
+          "record_index": 116
+        },
+        {
+          "availability_mask": 111,
+          "record_index": 118
+        },
+        {
+          "availability_mask": 125,
+          "record_index": 120
+        },
+        {
+          "availability_mask": 127,
+          "record_index": 122
+        },
+        {
+          "availability_mask": 333,
+          "record_index": 123
+        },
+        {
+          "availability_mask": 335,
+          "record_index": 125
+        },
+        {
+          "availability_mask": 349,
+          "record_index": 127
+        },
+        {
+          "availability_mask": 351,
+          "record_index": 129
+        },
+        {
+          "availability_mask": 365,
+          "record_index": 131
+        },
+        {
+          "availability_mask": 367,
+          "record_index": 133
+        },
+        {
+          "availability_mask": 381,
+          "record_index": 135
+        },
+        {
+          "availability_mask": 383,
+          "record_index": 137
+        }
+      ],
+      "removed_point": 0,
+      "selected_mask": 77,
+      "tid": 10
+    },
+    {
+      "added_point": 6,
+      "minimal_mask": 76,
+      "occurrences": [
+        {
+          "availability_mask": 78,
+          "record_index": 109
+        },
+        {
+          "availability_mask": 94,
+          "record_index": 113
+        },
+        {
+          "availability_mask": 110,
+          "record_index": 117
+        },
+        {
+          "availability_mask": 126,
+          "record_index": 121
+        },
+        {
+          "availability_mask": 334,
+          "record_index": 124
+        },
+        {
+          "availability_mask": 350,
+          "record_index": 128
+        },
+        {
+          "availability_mask": 366,
+          "record_index": 132
+        },
+        {
+          "availability_mask": 382,
+          "record_index": 136
+        }
+      ],
+      "removed_point": 0,
+      "selected_mask": 78,
+      "tid": 10
+    },
+    {
+      "added_point": 15,
+      "minimal_mask": 76,
+      "occurrences": [
+        {
+          "availability_mask": 92,
+          "record_index": 111
+        },
+        {
+          "availability_mask": 124,
+          "record_index": 119
+        },
+        {
+          "availability_mask": 348,
+          "record_index": 126
+        },
+        {
+          "availability_mask": 380,
+          "record_index": 134
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 92,
+      "tid": 10
+    },
+    {
+      "added_point": 18,
+      "minimal_mask": 76,
+      "occurrences": [
+        {
+          "availability_mask": 108,
+          "record_index": 115
+        },
+        {
+          "availability_mask": 364,
+          "record_index": 130
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 108,
+      "tid": 10
+    },
+    {
+      "added_point": 9,
+      "minimal_mask": 33,
+      "occurrences": [
+        {
+          "availability_mask": 35,
+          "record_index": 138
+        },
+        {
+          "availability_mask": 39,
+          "record_index": 140
+        },
+        {
+          "availability_mask": 43,
+          "record_index": 142
+        },
+        {
+          "availability_mask": 47,
+          "record_index": 144
+        },
+        {
+          "availability_mask": 51,
+          "record_index": 146
+        },
+        {
+          "availability_mask": 55,
+          "record_index": 148
+        },
+        {
+          "availability_mask": 59,
+          "record_index": 150
+        },
+        {
+          "availability_mask": 63,
+          "record_index": 152
+        },
+        {
+          "availability_mask": 163,
+          "record_index": 153
+        },
+        {
+          "availability_mask": 167,
+          "record_index": 155
+        },
+        {
+          "availability_mask": 171,
+          "record_index": 157
+        },
+        {
+          "availability_mask": 175,
+          "record_index": 159
+        },
+        {
+          "availability_mask": 179,
+          "record_index": 161
+        },
+        {
+          "availability_mask": 183,
+          "record_index": 163
+        },
+        {
+          "availability_mask": 187,
+          "record_index": 165
+        },
+        {
+          "availability_mask": 191,
+          "record_index": 167
+        },
+        {
+          "availability_mask": 291,
+          "record_index": 168
+        },
+        {
+          "availability_mask": 295,
+          "record_index": 170
+        },
+        {
+          "availability_mask": 299,
+          "record_index": 172
+        },
+        {
+          "availability_mask": 303,
+          "record_index": 174
+        },
+        {
+          "availability_mask": 307,
+          "record_index": 176
+        },
+        {
+          "availability_mask": 311,
+          "record_index": 178
+        },
+        {
+          "availability_mask": 315,
+          "record_index": 180
+        },
+        {
+          "availability_mask": 319,
+          "record_index": 182
+        },
+        {
+          "availability_mask": 419,
+          "record_index": 183
+        },
+        {
+          "availability_mask": 423,
+          "record_index": 185
+        },
+        {
+          "availability_mask": 427,
+          "record_index": 187
+        },
+        {
+          "availability_mask": 431,
+          "record_index": 189
+        },
+        {
+          "availability_mask": 435,
+          "record_index": 191
+        },
+        {
+          "availability_mask": 439,
+          "record_index": 193
+        },
+        {
+          "availability_mask": 443,
+          "record_index": 195
+        },
+        {
+          "availability_mask": 447,
+          "record_index": 197
+        }
+      ],
+      "removed_point": 1,
+      "selected_mask": 35,
+      "tid": 35
+    },
+    {
+      "added_point": 12,
+      "minimal_mask": 33,
+      "occurrences": [
+        {
+          "availability_mask": 37,
+          "record_index": 139
+        },
+        {
+          "availability_mask": 45,
+          "record_index": 143
+        },
+        {
+          "availability_mask": 53,
+          "record_index": 147
+        },
+        {
+          "availability_mask": 61,
+          "record_index": 151
+        },
+        {
+          "availability_mask": 165,
+          "record_index": 154
+        },
+        {
+          "availability_mask": 173,
+          "record_index": 158
+        },
+        {
+          "availability_mask": 181,
+          "record_index": 162
+        },
+        {
+          "availability_mask": 189,
+          "record_index": 166
+        },
+        {
+          "availability_mask": 293,
+          "record_index": 169
+        },
+        {
+          "availability_mask": 301,
+          "record_index": 173
+        },
+        {
+          "availability_mask": 309,
+          "record_index": 177
+        },
+        {
+          "availability_mask": 317,
+          "record_index": 181
+        },
+        {
+          "availability_mask": 421,
+          "record_index": 184
+        },
+        {
+          "availability_mask": 429,
+          "record_index": 188
+        },
+        {
+          "availability_mask": 437,
+          "record_index": 192
+        },
+        {
+          "availability_mask": 445,
+          "record_index": 196
+        }
+      ],
+      "removed_point": 1,
+      "selected_mask": 37,
+      "tid": 35
+    },
+    {
+      "added_point": 15,
+      "minimal_mask": 33,
+      "occurrences": [
+        {
+          "availability_mask": 41,
+          "record_index": 141
+        },
+        {
+          "availability_mask": 57,
+          "record_index": 149
+        },
+        {
+          "availability_mask": 169,
+          "record_index": 156
+        },
+        {
+          "availability_mask": 185,
+          "record_index": 164
+        },
+        {
+          "availability_mask": 297,
+          "record_index": 171
+        },
+        {
+          "availability_mask": 313,
+          "record_index": 179
+        },
+        {
+          "availability_mask": 425,
+          "record_index": 186
+        },
+        {
+          "availability_mask": 441,
+          "record_index": 194
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 41,
+      "tid": 35
+    },
+    {
+      "added_point": 18,
+      "minimal_mask": 33,
+      "occurrences": [
+        {
+          "availability_mask": 49,
+          "record_index": 145
+        },
+        {
+          "availability_mask": 177,
+          "record_index": 160
+        },
+        {
+          "availability_mask": 305,
+          "record_index": 175
+        },
+        {
+          "availability_mask": 433,
+          "record_index": 190
+        }
+      ],
+      "removed_point": 2,
+      "selected_mask": 49,
+      "tid": 35
+    }
+  ],
+  "status": "Finite ambient rank values verified from PR89;general local rank proofs prospective"
+}

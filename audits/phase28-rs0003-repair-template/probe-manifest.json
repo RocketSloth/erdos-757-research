@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-repair-template\\h77_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-13T00:18:24.319443+00:00",
+  "note": "Inspected119-key candidate probe;9+34 pins before parsing;geometry inherited",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "b4972b529a0670c0a7b346d4a2d9b9349a40f5cfd01fc924991accbb40d6831f",
+  "started_utc": "2026-12-13T00:18:24.183652+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "fc598f5b587b2a6ee4489f96d2ba557490eb149c8141f2fe7373d670b6fff807",
+    "raw": "aa317e9d85313747b01381d6cec7369dbe138e6b964606db39b01ad8732b0e52"
+  }
+}
