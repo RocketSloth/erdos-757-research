@@ -1,0 +1,25 @@
+name: RS0003 exact simultaneous component-support composition
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  support-composition:
+    name: exact-component-profiles-and-simultaneous-zero-recovery
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "cedf88f96db1cb8a75f4df7f2541f735164d019fa2e187676fef90cf4da7d133  scripts/construct_rs0003_support_composition.py" | sha256sum -c -
+          echo "e075397bb8d0e3d40dac760de0461b0c1631c70dd7cac607e389c50fac5706c1  scripts/verify_rs0003_support_composition.py" | sha256sum -c -
+          echo "35a665eaaaa9c39f8cb8eb4d1811bde70299af2634da11f55038c56cf3dabf8d  scripts/rs0003_support_composition_io.py" | sha256sum -c -
+          echo "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be  audits/phase28-rs0003-support-composition/PROOF.md" | sha256sum -c -
+      - name: Construct complete minimum-cover support profiles and coverage antichains
+        run: python3 -I -B scripts/construct_rs0003_support_composition.py
+      - name: Independently check forbidden supports CSP ranks and original nonmatroid control
+        run: python3 -I -B scripts/verify_rs0003_support_composition.py

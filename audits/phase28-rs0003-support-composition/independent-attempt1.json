@@ -1,0 +1,221 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/verify_rs0003_support_composition.py",
+    "--emit"
+  ],
+  "evidence_base": "60f0c7a29d454cee36be00b49ed7a04aeb3d3281",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 1,
+  "finished_utc": "2026-12-13T05:25:10.590571+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-common-kernel/PROOF.md": {
+      "lf": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227",
+      "raw": "c1dcfe0c400ae4979d436915796a5d3f7de6bd782d38d5a82e32910616edd320"
+    },
+    "audits/phase28-rs0003-common-kernel/certificates.jsonl": {
+      "lf": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef",
+      "raw": "400bdfcda0a996f2a46b14db8648a138809d1e18a90c240fff4b6976684ba524"
+    },
+    "audits/phase28-rs0003-common-kernel/independent.jsonl": {
+      "lf": "4f43640f73dd10e327eeef7c82bb72b7191ce1c9105f7d35d2ed34c32053c797",
+      "raw": "549464809b9331ff1b66b5d6e8332fa5db5095ea506b6d16daa05c5d04060c5a"
+    },
+    "audits/phase28-rs0003-cover-mechanism/PROOF.md": {
+      "lf": "b81cff9e967de8ec7e1c39f6dddd90a4c917c38fd890d5ca135573c01ea093ea",
+      "raw": "60b08c7b8f29c04e1ec445223e76855a5b7c6c516afd42bb79932e9ae853611a"
+    },
+    "audits/phase28-rs0003-cover-mechanism/certificates.jsonl": {
+      "lf": "f91e210a7cb288698c67d90a3dc0f721af5f32b751857b65312c76fcb7b8e061",
+      "raw": "bf50ac79aded939f178555824fdde16eb8782e9a9b2a5f8e0ca65e91f78125f0"
+    },
+    "audits/phase28-rs0003-cover-mechanism/independent.jsonl": {
+      "lf": "cb88d06df097932164e290cbe977fbaf21d14525b9ff0781a1dc6f835b21d6aa",
+      "raw": "39145c969bca016afa3e8b0119a793e9f9c5c586be9006b9a6eb091073da9d04"
+    },
+    "audits/phase28-rs0003-cover-mechanism/other-coalition-scope.json": {
+      "lf": "78d43db72fd070ab36b8bcf2c9a1a7f6553527abce0d27a1d149250b6da26e90",
+      "raw": "71e62006a97fc14ff87b6c16edbf7b3a716ef09c415bd717e6d0dbaff2859ab6"
+    },
+    "audits/phase28-rs0003-dual-kernel/PROOF.md": {
+      "lf": "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e",
+      "raw": "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e"
+    },
+    "audits/phase28-rs0003-dual-kernel/certificates.jsonl": {
+      "lf": "f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1",
+      "raw": "f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1"
+    },
+    "audits/phase28-rs0003-dual-kernel/independent.jsonl": {
+      "lf": "c91c5f0078a724150712bb137cf57b53bcdb75716c902668e6b20fa2271b0e15",
+      "raw": "c91c5f0078a724150712bb137cf57b53bcdb75716c902668e6b20fa2271b0e15"
+    },
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": {
+      "lf": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+      "raw": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915"
+    },
+    "audits/phase28-rs0003-final-quadruples/PROOF.md": {
+      "lf": "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3",
+      "raw": "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3"
+    },
+    "audits/phase28-rs0003-final-quadruples/certificates.jsonl": {
+      "lf": "5f6f4ca7dca42cb8b4c71eaa59793f65cabc8dec98ed03a3ba426dc7a7ea4e1a",
+      "raw": "5f6f4ca7dca42cb8b4c71eaa59793f65cabc8dec98ed03a3ba426dc7a7ea4e1a"
+    },
+    "audits/phase28-rs0003-final-quadruples/geometry-replay-manifest.json": {
+      "lf": "83f4993bfd6063b91e682280032109af7578e4b2091cca68c744cc7720ee8b6a",
+      "raw": "3ab0ab43d65cca4eba69e46731e940b3eeadc0aa229cbc9108e0939d01d46dd2"
+    },
+    "audits/phase28-rs0003-final-quadruples/independent.jsonl": {
+      "lf": "8f1326ccab0d0bcfebd56b99f0b73b12f68888e2e648f3527222783eee79784f",
+      "raw": "8f1326ccab0d0bcfebd56b99f0b73b12f68888e2e648f3527222783eee79784f"
+    },
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": {
+      "lf": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+      "raw": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8"
+    },
+    "audits/phase28-rs0003-first-triple/PROOF.md": {
+      "lf": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5",
+      "raw": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5"
+    },
+    "audits/phase28-rs0003-first-triple/certificates.jsonl": {
+      "lf": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b",
+      "raw": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b"
+    },
+    "audits/phase28-rs0003-first-triple/independent.jsonl": {
+      "lf": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce",
+      "raw": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce"
+    },
+    "audits/phase28-rs0003-paid-factors/coalition-index.json": {
+      "lf": "ff095da0c55db7b5cc5e3215ad60c9e224f006cf0fbd4eb881751baf8df8a905",
+      "raw": "2135c28c60fb7836b996fbe2aaa7dc8bcc571a3236c880ddccf2d620963a5970"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/CORRECTION.md": {
+      "lf": "cdbfea01aeb6c1cc732d31232f7bc75e84083fcba1a35a04aeb16101cff259a0",
+      "raw": "9bf626a7064cd61b6a5402743001ae08552540acbcf745b8a7659239d7d0e5cb"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/PROOF-before-P2.md": {
+      "lf": "f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23",
+      "raw": "e4152357093f669990be0f3a2be5e407b35620a8a33c8c2479efb11f2a12f655"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl": {
+      "lf": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+      "raw": "f2d239254ad4436e0d905bf856860e0c062867081694dd00e66a30593f3106be"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/independent.jsonl": {
+      "lf": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+      "raw": "fa1a1cea42f47e548feaacd068ee13984ebc66125e204c7b3b51e1ff727d3ad2"
+    },
+    "audits/phase28-rs0003-shared-payment/PROOF.md": {
+      "lf": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+      "raw": "473b11fc14c234c8492036b2d1315fbcfba000ecb0e20d9d91de59da11c44ad8"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/PROOF.md": {
+      "lf": "1f1347ecb14a521512f455f9e480c1df565ff2b5caf289da8ab33d1fd87bf8e9",
+      "raw": "1f1347ecb14a521512f455f9e480c1df565ff2b5caf289da8ab33d1fd87bf8e9"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/certificates.jsonl": {
+      "lf": "e85aa31633a338ed57febcf906b746032ae041a172ba6b032f668a8a3e05d1a3",
+      "raw": "e85aa31633a338ed57febcf906b746032ae041a172ba6b032f668a8a3e05d1a3"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/independent.jsonl": {
+      "lf": "08b141f27da0a38f49eb0caa742c0df541ebd5b954cdf0147bb71f1c2cc8f23c",
+      "raw": "08b141f27da0a38f49eb0caa742c0df541ebd5b954cdf0147bb71f1c2cc8f23c"
+    },
+    "audits/phase28-rs0003-sibling-triples/PROOF.md": {
+      "lf": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0",
+      "raw": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0"
+    },
+    "audits/phase28-rs0003-sibling-triples/certificates.jsonl": {
+      "lf": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba",
+      "raw": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba"
+    },
+    "audits/phase28-rs0003-sibling-triples/independent.jsonl": {
+      "lf": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e",
+      "raw": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e"
+    },
+    "audits/phase28-rs0003-support-composition/PROOF.md": {
+      "lf": "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be",
+      "raw": "cf5377a38b4f9cfec033e12d228ce71df022ff21373fc0185c9b8b7df53621be"
+    },
+    "audits/phase28-rs0003-support-composition/certificates.jsonl": {
+      "lf": "40fc3b8381b1d38583b23be7516d8ed922efeccef721ecc83b150b15cf24b67d",
+      "raw": "40fc3b8381b1d38583b23be7516d8ed922efeccef721ecc83b150b15cf24b67d"
+    },
+    "audits/phase28-rs0003-type10-quadruples/PROOF.md": {
+      "lf": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64",
+      "raw": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64"
+    },
+    "audits/phase28-rs0003-type10-quadruples/certificates.jsonl": {
+      "lf": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e",
+      "raw": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e"
+    },
+    "audits/phase28-rs0003-type10-quadruples/independent.jsonl": {
+      "lf": "9e06f70eeea2d3ce12b9af23e76ba4603702afe8d61e7f8236a6b43f494bce36",
+      "raw": "9e06f70eeea2d3ce12b9af23e76ba4603702afe8d61e7f8236a6b43f494bce36"
+    },
+    "audits/phase28-rs0003-type10-triples/PROOF.md": {
+      "lf": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df",
+      "raw": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df"
+    },
+    "audits/phase28-rs0003-type10-triples/certificates.jsonl": {
+      "lf": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c",
+      "raw": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c"
+    },
+    "audits/phase28-rs0003-type10-triples/independent.jsonl": {
+      "lf": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c",
+      "raw": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c"
+    },
+    "audits/phase28-rs0003-type35-core/PROOF.md": {
+      "lf": "19138e5f52cca15f20e2d0ba7be6035a78076c74a7cdacad440ee6608146174f",
+      "raw": "19138e5f52cca15f20e2d0ba7be6035a78076c74a7cdacad440ee6608146174f"
+    },
+    "audits/phase28-rs0003-type35-core/certificates.jsonl": {
+      "lf": "28de9bbcf65230ab73f1f28ed6e846b178e3f31acc7af848916da09a98dada61",
+      "raw": "28de9bbcf65230ab73f1f28ed6e846b178e3f31acc7af848916da09a98dada61"
+    },
+    "audits/phase28-rs0003-type35-core/independent.jsonl": {
+      "lf": "ccb3b2c180db6cbc0a9a3defbc319161220478f0ee267da88f9837f4ed88e912",
+      "raw": "ccb3b2c180db6cbc0a9a3defbc319161220478f0ee267da88f9837f4ed88e912"
+    },
+    "audits/phase28-rs0003-type35-core/next-support-composition-inputs.json": {
+      "lf": "a0c19b77e0ae83f7f46c6ea480cb56b34026aad114106c6ae67e19db1044cfea",
+      "raw": "a0c19b77e0ae83f7f46c6ea480cb56b34026aad114106c6ae67e19db1044cfea"
+    },
+    "audits/phase28-rs0003-type35-core/support-composition-candidate.json": {
+      "lf": "c202cae604d0424284b27e27db6ef34a2aaf2209b8db6babea4fc9ed510e0fc0",
+      "raw": "c202cae604d0424284b27e27db6ef34a2aaf2209b8db6babea4fc9ed510e0fc0"
+    },
+    "scripts/construct_rs0003_type35_core.py": {
+      "lf": "3d72ddeeaf4037102681d06b2e441f068a835bf3eb02fedd805fc4e2035ce9d2",
+      "raw": "3d72ddeeaf4037102681d06b2e441f068a835bf3eb02fedd805fc4e2035ce9d2"
+    },
+    "scripts/rs0003_support_composition_io.py": {
+      "lf": "35a665eaaaa9c39f8cb8eb4d1811bde70299af2634da11f55038c56cf3dabf8d",
+      "raw": "35a665eaaaa9c39f8cb8eb4d1811bde70299af2634da11f55038c56cf3dabf8d"
+    },
+    "scripts/verify_rs0003_support_composition.py": {
+      "lf": "7174ac75b8edff4ed0f2b1f2bc71fbea469229ca82154a88e9b60ace37d773a3",
+      "raw": "7174ac75b8edff4ed0f2b1f2bc71fbea469229ca82154a88e9b60ace37d773a3"
+    },
+    "scripts/verify_rs0003_type35_core.py": {
+      "lf": "125de7556862878ad8890c596d0b1a1ae6ef14134bd0dd0bc2135c0a32a6cc16",
+      "raw": "125de7556862878ad8890c596d0b1a1ae6ef14134bd0dd0bc2135c0a32a6cc16"
+    }
+  },
+  "started_utc": "2026-12-13T05:25:10.119379+00:00",
+  "stderr": {
+    "lf": "e36c693ad7579cc43c371f2bbf31dfeb6b1ca48e4d95cc2e6cc8e4e63a971c17",
+    "raw": "7cbf40b527edcbdba6e822d28611164480a580bf04a625cf636f542e898c848e"
+  },
+  "stdout": {
+    "lf": "b32b9c31a434dc6698788a185570bca98fd7a110c6a4778b1e5ed3a708eceb45",
+    "raw": "53d240eba121c30366adcf524c128c643e934a42325329ddfb1d8444e3d34643"
+  }
+}

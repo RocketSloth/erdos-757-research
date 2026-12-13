@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_support_composition.py", line 108, in <module>
+    if __name__=='__main__':run('scripts/verify_rs0003_support_composition.py',main,{'audits/phase28-rs0003-support-composition/certificates.jsonl':'40fc3b8381b1d38583b23be7516d8ed922efeccef721ecc83b150b15cf24b67d'},'independent')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\rs0003_support_composition_io.py", line 26, in run
+    if args.emit:emit();return
+                 ^^^^^^
+  File "C:\Users\bkbwa\.codex\worktrees\phase28-dual-kernel\erdos-757-research\scripts\verify_rs0003_support_composition.py", line 48, in main
+    tau=c['tau'];pack=c['packing'];flat=[v for e in pack for v in e];assert len(pack)==tau and len(flat)==len(set(flat)) and all(e in c['edges'] for e in pack) and minimum(c['edges'])==tau
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

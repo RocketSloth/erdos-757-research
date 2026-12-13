@@ -1,0 +1,99 @@
+{
+  "families": [
+    {
+      "baseline_zero": 14,
+      "beyond_one": 94,
+      "domain_mask": 319,
+      "first_paid_layer": 20,
+      "fresh_cost_histogram": {
+        "0": 14,
+        "1": 20,
+        "2": 28,
+        "3": 37,
+        "4": 21,
+        "5": 7,
+        "6": 1
+      },
+      "states": 128,
+      "tid": 0
+    },
+    {
+      "baseline_zero": 19,
+      "beyond_one": 179,
+      "domain_mask": 383,
+      "first_paid_layer": 58,
+      "fresh_cost_histogram": {
+        "0": 19,
+        "1": 58,
+        "2": 64,
+        "3": 81,
+        "4": 30,
+        "5": 4
+      },
+      "states": 256,
+      "tid": 10
+    },
+    {
+      "baseline_zero": 1,
+      "beyond_one": 2,
+      "domain_mask": 14,
+      "first_paid_layer": 5,
+      "fresh_cost_histogram": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "states": 8,
+      "tid": 14
+    },
+    {
+      "baseline_zero": 5,
+      "beyond_one": 227,
+      "domain_mask": 447,
+      "first_paid_layer": 24,
+      "fresh_cost_histogram": {
+        "0": 5,
+        "1": 24,
+        "2": 50,
+        "3": 57,
+        "4": 57,
+        "5": 46,
+        "6": 15,
+        "7": 2
+      },
+      "states": 256,
+      "tid": 35
+    },
+    {
+      "baseline_zero": 1,
+      "beyond_one": 24,
+      "domain_mask": 391,
+      "first_paid_layer": 7,
+      "fresh_cost_histogram": {
+        "0": 1,
+        "1": 7,
+        "2": 9,
+        "3": 7,
+        "4": 6,
+        "5": 2
+      },
+      "states": 32,
+      "tid": 39
+    }
+  ],
+  "general_bound_status": "Open under original host hypotheses;this positive-slack finite host does not establish it",
+  "original_nonmatroid_control": {
+    "I": 2,
+    "J": 5,
+    "failed_extensions": [
+      3,
+      6
+    ],
+    "tid": 8
+  },
+  "profile_warning": "A paid cover may include a residual isolate or another point redundant for R. Do not enumerate only inclusion-minimal residual covers.",
+  "required_general_bound": "max(|S|-sum(component_excess)) >= ceil((300*tauR+300*|T|-88*n-53*m)/300)",
+  "scope": "One-extra-point component budgets,not universal recovery",
+  "status": "Paid profile construction/one-extra composition prospective;target histograms regroup the freshly verified680 minima",
+  "zero_only_omits_paid_advantages": true
+}
