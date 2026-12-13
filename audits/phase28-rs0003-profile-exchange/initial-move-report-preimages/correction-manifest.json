@@ -1,0 +1,71 @@
+{
+  "accepted_moves": [
+    {
+      "after": 2,
+      "before": 1,
+      "block": 2,
+      "identity": [
+        "type0",
+        "1",
+        "component_index"
+      ]
+    },
+    {
+      "after": 2,
+      "before": 1,
+      "block": 2,
+      "identity": [
+        "type0",
+        "1",
+        "decreasing_incident_center_count_then_index"
+      ]
+    }
+  ],
+  "algorithm_or_result_change": false,
+  "corrected_report": {
+    "lf": "ba4242dbde85dcc325a6638ec5c7002a5f100be4d0bf0643c373a90af5e9fc17",
+    "raw": "ba4242dbde85dcc325a6638ec5c7002a5f100be4d0bf0643c373a90af5e9fc17"
+  },
+  "correction": "Two accepted two-component moves;zero accepted single-component moves",
+  "error": "Initial narrative mislabeled two accepted block2 moves as single-component;data and independent checker were correct",
+  "initial_head": "1ac495cb5a24f46cb5e2e18399dfe17ccbde94ee",
+  "observed_utc": "2026-12-13T10:37:08.115346+00:00",
+  "original_pr_body_snapshot": {
+    "lf": "5f6fd8d96b6231ae2182859c27adf6b2a7f0e2b91a23385d5ae0b96f578a3f97",
+    "raw": "5f6fd8d96b6231ae2182859c27adf6b2a7f0e2b91a23385d5ae0b96f578a3f97"
+  },
+  "original_report": {
+    "lf": "1638f97e2cee1f111f05ca4d2484b6b279d649475708aa290d25d0ba16d82948",
+    "raw": "1638f97e2cee1f111f05ca4d2484b6b279d649475708aa290d25d0ba16d82948"
+  },
+  "unchanged_scientific_files": {
+    "audits/phase28-rs0003-profile-exchange/PROOF.md": {
+      "lf": "f44f53ee7ebbf86fed561d1dd9a098d693486438060adc96694dabebea633f48",
+      "raw": "f44f53ee7ebbf86fed561d1dd9a098d693486438060adc96694dabebea633f48"
+    },
+    "audits/phase28-rs0003-profile-exchange/certificates.jsonl": {
+      "lf": "8af01d42508cbe9d392a2cbb21a1b000926d8d24ba97a20f0ac69f73ce978314",
+      "raw": "8af01d42508cbe9d392a2cbb21a1b000926d8d24ba97a20f0ac69f73ce978314"
+    },
+    "audits/phase28-rs0003-profile-exchange/independent.jsonl": {
+      "lf": "f3ac5278876fb586d20ea56b5c411e714347a7415507e961e86d75c635f482ba",
+      "raw": "f3ac5278876fb586d20ea56b5c411e714347a7415507e961e86d75c635f482ba"
+    },
+    "audits/phase28-rs0003-profile-exchange/next-neutral-path-inputs.json": {
+      "lf": "bfa2d83a014bf2e1521a0db7ee25108fe883bf26d9e7d7c2fb32fff4e13bc6ae",
+      "raw": "0ad9c1ceab0fabc932ed0c9733566c83e0a693930e78bb787588fe7c3cc267fe"
+    },
+    "scripts/construct_rs0003_profile_exchange.py": {
+      "lf": "34740584683469871040fed60fcd07467ed4353f288935102b9d2a5ee24bf587",
+      "raw": "34740584683469871040fed60fcd07467ed4353f288935102b9d2a5ee24bf587"
+    },
+    "scripts/rs0003_profile_exchange_io.py": {
+      "lf": "80b8f5342d2a77f616914a884c5531a3791d38eb14efcf905392c10afe174cda",
+      "raw": "80b8f5342d2a77f616914a884c5531a3791d38eb14efcf905392c10afe174cda"
+    },
+    "scripts/verify_rs0003_profile_exchange.py": {
+      "lf": "ac48b7a57fc11301397794a5e66e911253265cf0b2c5360fbd7f73020cc1a291",
+      "raw": "aeb70f616ccc57a27d9336c91542107827c5bda04fb15a59aab308039338d5ff"
+    }
+  }
+}
