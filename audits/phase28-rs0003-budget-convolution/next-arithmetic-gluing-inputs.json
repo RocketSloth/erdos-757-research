@@ -1,0 +1,28 @@
+{
+  "acceptance": [
+    "Complete separated-affine proof or exact counterexample with each quadruple split/AP case;strict inequalities and full source labels.",
+    "Fresh exact geometry/census or complete symbolic mixed-split certification with independent checker and explicit exhaustive counts;AP graph equals mapped116 edges.",
+    "Named-center versus maximum/heredity status exact;no arithmetic claim until all required fresh checks pass. Full/residual tau62/52 and budget credits independently tied to actual graph.",
+    "All prior failures/PR79/control histories preserved;both assignments/general weighted/global/prescribed recovery/sharp5/9 and scientific-human-formal review open. No access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "evidence_base": "884f55b6aacad5446b6f10131d73abd8a5307f52",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Separate bounded PhaseXXVIII realization/audit;current two-copy result remains graph-only",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+    "audits/phase28-rs0003-budget-convolution/PROOF.md": "4ffcd85d53e0e4d4bc765df9ac46fa5441ec452e315ff796f812ee860bd9dfc7",
+    "audits/phase28-rs0003-budget-convolution/arithmetic-gluing-candidate.json": "2c44d9e2bfeec74da4a4212c1b46e6af3522a3f40a1a4bed2935e86291589325",
+    "audits/phase28-rs0003-budget-convolution/certificates.jsonl": "d78e3b90050196f1af80f2eebd668225801bef98c4ed6f72d32cf39e8fbeca1e",
+    "audits/phase28-rs0003-budget-convolution/independent.jsonl": "25deb8b94fd0c2128ae44621bedf3639b665556412336d58869b5e126408fc2c",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "scripts/construct_rs0003_budget_convolution.py": "57d9fa99c476f5ee279382a293d20e7a95711bb0c1fbbee076b1195a2d806ae7",
+    "scripts/verify_rs0003_budget_convolution.py": "21e9a714ec3fa423d82e7072bb54099e9b1f12efcacd709a8510a2a173eb35de"
+  },
+  "status": "Prospective separated affine arithmetic realization of the two-copy obstruction",
+  "task": "Verify TEN top-level+34 nested pins before parsing/execution. Prove or falsify the separated affine gluing lemma for integer A subset[0,D],M=D+1,L=2MD+2D+1:all mixed APs are absent and every mixed quadruple has>=5 distances. Analyze3+1,1+3,2+2 and same-copy cases with strict inequalities;try small adversarial integer sets and preserve any failure. Use the saved source coordinate certificate with original label28 removed,normalize,and inspect the proposed200 labeled coordinates. Freshly certify exact AP equality with the116 mapped graph edges and full(4,5) coverage:exhaustively recheck100-point base quadruples and use a separately checked complete mixed-split certificate with counts,or exhaustively check all200-point quadruples. Do not present a few samples as geometry. Verify positive/distinct integer coordinates,degree/linearity/named independent degree3 centers,and separately test maximum-center/hereditary hypotheses if those are used;do not silently promote the named16 to maximum. Recertify residual/full covers and budget0/1/2 credit values4/5/6 by the exact identified graph and pinned evidence. Distinguish an arithmetic one-payment obstruction from a weighted counterexample:the general quantitative threshold/global recovery/sharp5/9 stay open. Keep existing assertions/500000 recurrence/2000000 pair-candidate limits and explicit geometry enumeration/count bounds;inspect all code,retain exact argv/version/SHAs/dated logs/exits/raw-LF hashes/failures. Save next sharply stated arbitrary-host compatibility/low-loss lemma after this realization check.",
+  "top_level_pin_count": 10
+}

@@ -1,0 +1,2 @@
+{"arithmetic_union_verified":false,"assignments_complete":false,"budget_credits":[4,5,6],"copies":2,"full_graph_tau":62,"graph_edges":116,"graph_vertices":200,"kind":"summary","named_centers":16,"one_copy_minima":256,"pair_candidates":65536,"pair_states":65536,"producer_exact_cached_states":2009,"residual_tau":52,"universal_recovery":false,"unrestricted_Q":6,"unrestricted_attainers":2304,"unrestricted_attainers_beyond_budget2":2108}
+scripts/construct_rs0003_budget_convolution.py PASS: d78e3b90050196f1af80f2eebd668225801bef98c4ed6f72d32cf39e8fbeca1e

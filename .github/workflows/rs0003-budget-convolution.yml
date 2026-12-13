@@ -1,0 +1,25 @@
+name: RS0003 budget convolution and two-copy payment obstruction
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  budget-convolution:
+    name: exact-two-copy-costs-budgets-and-complete-attainers
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "57d9fa99c476f5ee279382a293d20e7a95711bb0c1fbbee076b1195a2d806ae7  scripts/construct_rs0003_budget_convolution.py" | sha256sum -c -
+          echo "21e9a714ec3fa423d82e7072bb54099e9b1f12efcacd709a8510a2a173eb35de  scripts/verify_rs0003_budget_convolution.py" | sha256sum -c -
+          echo "eb05b955aa0f45919176ba2b7b5857586934f840a40cb8e28f6f58d5d92fd3c0  scripts/rs0003_budget_convolution_io.py" | sha256sum -c -
+          echo "4ffcd85d53e0e4d4bc765df9ac46fa5441ec452e315ff796f812ee860bd9dfc7  audits/phase28-rs0003-budget-convolution/PROOF.md" | sha256sum -c -
+      - name: Construct literal disjoint copies and all65536 cost pairs
+        run: python3 -I -B scripts/construct_rs0003_budget_convolution.py
+      - name: Independently solve both copies and audit complete budget attainers
+        run: python3 -I -B scripts/verify_rs0003_budget_convolution.py
