@@ -1,0 +1,25 @@
+name: RS0003 exact readiness guards and failed precedence fits
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  readiness-guards:
+    name: complete-order-fits-prime-guards-and-independent-literal-audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "0da577a1a957c92c5bf93a8874cb1e750ce40ad03e155f543ec7becc68a4ccad  scripts/construct_rs0003_readiness_guards.py" | sha256sum -c -
+          echo "f3c9bc6481d31808190fca6acc18095f3381fde087575490ac003327e0bcd9b0  scripts/verify_rs0003_readiness_guards.py" | sha256sum -c -
+          echo "d95e96cb0da5dcbeb2b43298a584d7425bb08903a814bbc7af2c4e0db6c42019  scripts/rs0003_readiness_guards_io.py" | sha256sum -c -
+          echo "d0b9e9231ef7b00f263a2934e3d748d875fe07da0484fe5c2d78a5c71016567b  audits/phase28-rs0003-readiness-guards/PROOF.md" | sha256sum -c -
+      - name: Construct exact precedence fits and exhaustive ternary guards
+        run: python3 -I -B scripts/construct_rs0003_readiness_guards.py
+      - name: Independently check literal covers and merged-minterm prime guards
+        run: python3 -I -B scripts/verify_rs0003_readiness_guards.py
