@@ -1,0 +1,25 @@
+name: RS0003 larger-factor literal lift and applicability
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  large-factor-lift:
+    name: exact-literal-covers-free-obstructions-and-complete-cubes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "8a6459fa917213d642d9702c21195fc7e555cf181376c865f589af4bd888530e  scripts/construct_rs0003_large_factor_lift.py" | sha256sum -c -
+          echo "58733316e500079c3a319e380a37b47b1d48d2e5d0f08976605fae24f54f2cf9  scripts/verify_rs0003_large_factor_lift.py" | sha256sum -c -
+          echo "a6264aef3d76a9028ad1573d9dfdb1956588f91979e09d89ae67babd4b42c7c9  scripts/rs0003_large_factor_lift_io.py" | sha256sum -c -
+          echo "ec979f2ea4a48e3f003fcce2d61b9ae96cab15518bd064f9343bfc31277f5d5e  audits/phase28-rs0003-large-factor-lift/PROOF.md" | sha256sum -c -
+      - name: Construct all42 literal larger-factor lift cubes and preserve failed hypotheses
+        run: python3 -I -B scripts/construct_rs0003_large_factor_lift.py
+      - name: Independently audit every whole-cover state edge and exact order count
+        run: python3 -I -B scripts/verify_rs0003_large_factor_lift.py
