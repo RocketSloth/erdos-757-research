@@ -1,0 +1,31 @@
+{
+  "acceptance": [
+    "Complete probability lower-bound/8-term formula/conditional-expectation proof with all independence and positive-support hypotheses;no grouped-center matroid assumption.",
+    "Exact-rational60-run audit,all conditional traces/final witnessed covers/costs/selected centers checked by a separate OR-mask probability implementation;finite optimum gaps retained,not hidden.",
+    "Explicit table-size/resource limits and source masks/off-domain centers;no new random seeds,packages,paid workers or geometry claims.",
+    "Both assignments/arbitrary-host weighted/global/prescribed recovery/sharp5/9 and scientific-human-formal-review open. Preserve all histories;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "be7b9bf5fc309b895c681ece7c69c6bc608d0d6c",
+  "evidence_base": "487f3494357b540f032be24f99321be77bdf096f",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "General conditional constructive profile lemma plus explicit finite distributions;not a universal weighted bound",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-arithmetic-gluing/PROOF.md": "ffabc216a2b6774e2dfdc5c7184c896756ead7a20d656544853ee5508faeea1b",
+    "audits/phase28-rs0003-arithmetic-gluing/certificates.jsonl": "91c01e922d13eab85ca4ed0b206519a29cc3370cdcdd26c3ee3a3581b2c28568",
+    "audits/phase28-rs0003-arithmetic-gluing/conditional-expectation-candidate.json": "785dc32ec91b1748d501fd59da0b4772a51a574ca7f4d107a3793f6307e8e6a2",
+    "audits/phase28-rs0003-arithmetic-gluing/independent.jsonl": "46cadc7b4a059a432ddeab5964b9d6e6da4c93ca20194f8a20c938aa6fe6a841",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "scripts/construct_rs0003_arithmetic_gluing.py": "ec3499ffd856cb2c4f80132873315deefe802fbc92a30ba6041c6d0c9926c2db",
+    "scripts/verify_rs0003_arithmetic_gluing.py": "ac91ff3b747c91e79487d67505c59fb4272c72043290e9ec6bf2b06eb2b772f8"
+  },
+  "source_input_path": "audits/phase28-rs0003-arithmetic-gluing/next-conditional-expectation-inputs.json",
+  "source_input_sha256_lf": "0da52550d15a5f85a634f01a78621b984ec8d192f296e3669cd36749066b54b3",
+  "status": "Prospective constructive randomized-profile lower bound and deterministic witness audit",
+  "task": "Verify TEN top-level+34 nested pins first. Prove that independent choices of witnessed component-cover profiles give Q>=sum_t P(all THREE actual demand pairs hit)-sum_j E(component_excess). Derive the exact8-term inclusion-exclusion formula using local avoidance probabilities without assuming within-component independence. Prove deterministic conditional expectation:fix one component at a time to a positive-probability profile maximizing the conditional objective;record monotonic conditional values and final cover/selected centers/actual costs. State complexity only in explicit profile-table size;do not assume compact tables exist for arbitrary hosts. Implement exact-rational paid-tilt grid0,1/64,1/16,1/4,1 and both saved component orders on five named factor domains plus the verified200-point two-copy type10 host (60 runs). Independently evaluate probabilities by3-bit pair-hit OR-distribution convolution,verify every conditional trace and literal final residual/full cover,and compare against known finite exact Q without assuming equality. Retain all shortfalls/failed distributions and original compatibility/isolate/nonmatroid/PR79 histories. The OPEN quantitative goal is existence of justified local distributions/structural rules whose expected score reaches ceil((300tauR+300|T|-88n-53m)/300) under original host hypotheses;the new host threshold is-11 and actualQ6,so its positive slack cannot prove that general existence claim. Preserve all exact sources/argv/versions/pins/logs/exits/raw-LF hashes/assertions/resource bounds and save a precise next low-loss lemma or exact obstruction.",
+  "top_level_pin_count": 10
+}
