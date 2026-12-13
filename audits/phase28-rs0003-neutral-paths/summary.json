@@ -1,0 +1,161 @@
+{
+  "independent": {
+    "assignments_complete": false,
+    "canonical_traps": 4,
+    "fresh_full_host_minima": false,
+    "geometry": "Inherited;not rerun",
+    "independent_neighbor_lookups": 17968,
+    "kind": "summary",
+    "method": "Literal vertex-cover products with odometer order;independent layer-wise graph search",
+    "models": 2,
+    "outcomes": [
+      {
+        "distance": 5,
+        "mode": "threshold",
+        "nearest_count": 2,
+        "radius": 5,
+        "seed": 0,
+        "status": "found",
+        "tid": 14
+      },
+      {
+        "distance": 5,
+        "mode": "stepwise",
+        "nearest_count": 2,
+        "radius": 5,
+        "seed": 0,
+        "status": "found",
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "nearest_count": 2,
+        "radius": 4,
+        "seed": 1,
+        "status": "found",
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "nearest_count": 2,
+        "radius": 4,
+        "seed": 1,
+        "status": "found",
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "nearest_count": 1,
+        "radius": 4,
+        "seed": 0,
+        "status": "found",
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "nearest_count": 1,
+        "radius": 4,
+        "seed": 0,
+        "status": "found",
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "nearest_count": 4,
+        "radius": 4,
+        "seed": 1,
+        "status": "found",
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "nearest_count": 4,
+        "radius": 4,
+        "seed": 1,
+        "status": "found",
+        "tid": 39
+      }
+    ],
+    "paths_checked": 8,
+    "profiles_validated": 95,
+    "table_tuples": 210432,
+    "universal_neutral_connectivity": false
+  },
+  "producer": {
+    "assignments_complete": false,
+    "canonical_traps": 4,
+    "fresh_full_host_minima": false,
+    "geometry": "Inherited;not rerun",
+    "kind": "summary",
+    "models": 2,
+    "neighbor_lookups": 25398,
+    "outcomes": [
+      {
+        "distance": 5,
+        "mode": "threshold",
+        "radius": 5,
+        "seed": 0,
+        "tid": 14
+      },
+      {
+        "distance": 5,
+        "mode": "stepwise",
+        "radius": 5,
+        "seed": 0,
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "radius": 4,
+        "seed": 1,
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "radius": 4,
+        "seed": 1,
+        "tid": 14
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "radius": 4,
+        "seed": 0,
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "radius": 4,
+        "seed": 0,
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "threshold",
+        "radius": 4,
+        "seed": 1,
+        "tid": 39
+      },
+      {
+        "distance": 4,
+        "mode": "stepwise",
+        "radius": 4,
+        "seed": 1,
+        "tid": 39
+      }
+    ],
+    "paths_found": 8,
+    "profiles_validated": 95,
+    "table_tuples": 210432,
+    "universal_neutral_connectivity": false
+  }
+}

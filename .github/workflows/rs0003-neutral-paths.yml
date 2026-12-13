@@ -1,0 +1,25 @@
+name: RS0003 complete small neutral profile landscapes
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  neutral-landscapes:
+    name: exact-profile-products-minimum-radius-and-independent-shortest-paths
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "8e806d29e2029fca347489871dbf141ef6aa9abf175b5a120a7ce04cd437f19b  scripts/construct_rs0003_neutral_paths.py" | sha256sum -c -
+          echo "444512431a0fee0783d1991096fdf7f1dfaed451ba518090efcae8129216b4b1  scripts/verify_rs0003_neutral_paths.py" | sha256sum -c -
+          echo "9154a15fb494b894e1d5431dde3b228d7d36bf0567fc86ff6f404c87738c15ff  scripts/rs0003_neutral_paths_io.py" | sha256sum -c -
+          echo "a639378578a063b58dcbc035c3e55a3909d317d021c79da51ee58471b681d8ff  audits/phase28-rs0003-neutral-paths/PROOF.md" | sha256sum -c -
+      - name: Construct all pair-mask profile states and shortest neutral paths
+        run: python3 -I -B scripts/construct_rs0003_neutral_paths.py
+      - name: Independently audit literal-cover products and level-wise shortest paths
+        run: python3 -I -B scripts/verify_rs0003_neutral_paths.py
