@@ -1,0 +1,33 @@
+{
+  "independent": {
+    "availability_states": 256,
+    "component_certificates": 32,
+    "exact_recurrence_cached_states": 2010,
+    "fresh_minima": 256,
+    "geometry": "Inherited,not rerun",
+    "kind": "independent_summary",
+    "rank": 2,
+    "universal_recovery": false,
+    "zero_choices": 19,
+    "zero_mismatches": []
+  },
+  "producer": {
+    "actual_named_factor": true,
+    "assignments_complete": false,
+    "availability_states": 256,
+    "baseline": 26,
+    "component_certificates": 32,
+    "components": 24,
+    "conditional_core_theorem": true,
+    "cover_candidates": 177,
+    "geometry": "Inherited,not rerun",
+    "kind": "summary",
+    "outside_minimum": 23,
+    "packing_candidates": 96,
+    "paid_path_queries": 1,
+    "rank": 2,
+    "universal_recovery": false,
+    "unsupported_queries": 7,
+    "zero_choices": 19
+  }
+}

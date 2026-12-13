@@ -1,0 +1,2 @@
+{"availability_states":256,"component_certificates":32,"exact_recurrence_cached_states":2010,"fresh_minima":256,"geometry":"Inherited,not rerun","kind":"independent_summary","rank":2,"universal_recovery":false,"zero_choices":19,"zero_mismatches":[]}
+scripts/verify_rs0003_uniform_core.py PASS: a3ee6ed0ebc3a93c72aa40d314ae9f11d19f177a68bba41bd95f774e42ff43e2
