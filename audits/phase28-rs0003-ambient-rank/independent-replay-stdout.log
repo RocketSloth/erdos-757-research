@@ -1,0 +1,2 @@
+{"ambient_slice_minima":32,"availability_states":32,"component_minima":24,"distinct_fresh_minima":36,"exact_recurrence_cached_states":442,"forced_queries":14,"geometry":"Inherited,not rerun","higher_order_controls":1,"higher_order_slice_minima":8,"incomplete_pair_guard_failures":1,"kind":"independent_summary","optional_credit":3,"primal_packing_certificates":38,"universal_recovery":false,"zero_rank":2}
+scripts/verify_rs0003_ambient_rank.py PASS: ffb920fb5640b4bdce063c07379f3fcd9ce78bc0db4760150ac1deb809edd955

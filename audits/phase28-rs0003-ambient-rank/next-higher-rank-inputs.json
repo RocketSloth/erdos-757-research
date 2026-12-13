@@ -1,0 +1,51 @@
+{
+  "acceptance": [
+    "Complete actual circuit/zero-attainer inventory for the named target,with exact source labels/pins/witnesses and no omitted higher-order circuit.",
+    "One complete local conditional rank proof with every physical forcing/compatibility/capacity hypothesis and explicit lower-upper certificate;test pairwise-only shortcut and preserve failures.",
+    "Separate inspected exact checker/assertions/resource bound/argv/version/SHAs/dated exits/raw-LF logs. Geometry inherited unless fresh arithmetic claim requires a fresh check.",
+    "Preserve A79 rank/formula/budget proof,36 fresh minima/38 certificates,incomplete-guard failure and actual5,11,16 triple control;retain all prior candidate/transport/cache/PR79 histories.",
+    "Both assignments/global recovery/prescribed extension/universal weighted closure/sharp5/9 and scientific-human-formal review open;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "evidence_base": "a132f4d129e3ec4daf57bd5a6e7117a3175ebbb6",
+  "first_higher_order_target": {
+    "availability_mask": 87,
+    "maximum_circuit_size": 3,
+    "minimal_positive_cost_masks": [
+      3,
+      21,
+      22,
+      64
+    ],
+    "source_occurrences": [
+      {
+        "Q": 3,
+        "availability_mask": 87,
+        "minimal_mask": 67,
+        "rZ": 2,
+        "record_index": 82,
+        "selected_mask": 71,
+        "tid": 10,
+        "unused_available_mask": 16
+      }
+    ],
+    "status": "Prospective local higher-order ambient-rank proof,cost-derived inventory only",
+    "tid": 10
+  },
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "One next local ambient guard with actual higher-order conflicts,not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-ambient-rank/PROOF.md": "515a0271a714a0d2863c6b75292e99e0726abcae5165a9b37924f037e2137aa1",
+    "audits/phase28-rs0003-ambient-rank/certificates.jsonl": "f4937eb88218d0ae00ab0ac6f2bfe8d3a035424ef190dae8f8a2d618f7a3959e",
+    "audits/phase28-rs0003-ambient-rank/independent.jsonl": "ffb920fb5640b4bdce063c07379f3fcd9ce78bc0db4760150ac1deb809edd955",
+    "audits/phase28-rs0003-ambient-rank/remaining-ambient-guards.json": "059caa1b008d6fdd18049e7f60fc16452c93381084da0386627dbcae2ef6b720",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "scripts/construct_rs0003_ambient_rank.py": "3861ffd2310bbb9af2a50ffdaef59c9572c746648fad8a91355784e6aeab8395",
+    "scripts/verify_rs0003_ambient_rank.py": "e49e384c9ffa248aae57c019f7bb1e1e82ff39f6740b764d523b42007b495ec1"
+  },
+  "status": "Prospective first higher-order local ambient-rank guard",
+  "task": "Prove one local rank guard for first_higher_order_target in remaining-ambient-guards.json. First domain10/A79 is supplied with a disjoint-pair rank proof;the next actual domain has higher-order minimal positive selections. Verify9 top-level+34 nested pins before parsing/execution. Extract exact labels/attachment maps/physical components/source covers for that availability and each listed M,S occurrence. Give local primal-packing or independent exact lower certificates for every minimal positive-cost circuit,including all higher-order ones,plus explicit maximal zero witnesses. Prove the complete rank bound from the conflict hypergraph and actual hypotheses;do not identify a pairwise graph independence bound with an attained zero rank. Preserve an actual false pairwise-zero prediction. Independently recertify the bounded availability slice and distinguish unused ambient centers from selected paid witnesses. Supply one complete conditional higher-order rank lemma or exact obstruction;general rank/pool existence remains open."
+}
