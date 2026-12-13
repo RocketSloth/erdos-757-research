@@ -1,0 +1,2 @@
+{"assignments_complete":false,"final_optimum_shortfalls":52,"gap_histogram":{"0":8,"1":42,"2":10},"geometry":"Inherited PR99;not rerun","initial_expectation_below_optimum":60,"kind":"summary","models":6,"new_universal_bound":false,"objective_evaluations":5796,"probability_method":"eight-term inclusion-exclusion","runs":60,"steps":1680}
+scripts/construct_rs0003_conditional_expectation.py PASS: 2ac2a9daa3ef0f86f4e54a121bf227adac6ca6f6103c01a7128a393093921074

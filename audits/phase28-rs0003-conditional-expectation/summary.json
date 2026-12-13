@@ -1,0 +1,41 @@
+{
+  "independent": {
+    "assignments_complete": false,
+    "candidates_checked": 5736,
+    "final_optimum_shortfalls": 52,
+    "gap_histogram": {
+      "0": 8,
+      "1": 42,
+      "2": 10
+    },
+    "geometry": "Inherited PR99;not rerun",
+    "initial_expectation_below_optimum": 60,
+    "kind": "summary",
+    "max_OR_states": 8,
+    "minimum_cover_values": "Inherited pinned PS/BC/AG audits;literal cover and packing checks fresh",
+    "new_universal_bound": false,
+    "objective_evaluations": 5796,
+    "probability_method": "independent three-bit OR convolution",
+    "profiles_validated": 633,
+    "runs": 60,
+    "steps": 1680
+  },
+  "producer": {
+    "assignments_complete": false,
+    "final_optimum_shortfalls": 52,
+    "gap_histogram": {
+      "0": 8,
+      "1": 42,
+      "2": 10
+    },
+    "geometry": "Inherited PR99;not rerun",
+    "initial_expectation_below_optimum": 60,
+    "kind": "summary",
+    "models": 6,
+    "new_universal_bound": false,
+    "objective_evaluations": 5796,
+    "probability_method": "eight-term inclusion-exclusion",
+    "runs": 60,
+    "steps": 1680
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_conditional_expectation.py",
+    "--emit"
+  ],
+  "evidence_base": "be7b9bf5fc309b895c681ece7c69c6bc608d0d6c",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-13T09:30:17.806160+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sources_and_inputs": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": {
+      "lf": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+      "raw": "d8632782bec06e7efae2b5b05a6884894dda86ab86422f6b9129120bc536d405"
+    },
+    "audits/phase28-rs0003-arithmetic-gluing/PROOF.md": {
+      "lf": "ffabc216a2b6774e2dfdc5c7184c896756ead7a20d656544853ee5508faeea1b",
+      "raw": "ffabc216a2b6774e2dfdc5c7184c896756ead7a20d656544853ee5508faeea1b"
+    },
+    "audits/phase28-rs0003-arithmetic-gluing/certificates.jsonl": {
+      "lf": "91c01e922d13eab85ca4ed0b206519a29cc3370cdcdd26c3ee3a3581b2c28568",
+      "raw": "91c01e922d13eab85ca4ed0b206519a29cc3370cdcdd26c3ee3a3581b2c28568"
+    },
+    "audits/phase28-rs0003-arithmetic-gluing/conditional-expectation-candidate.json": {
+      "lf": "785dc32ec91b1748d501fd59da0b4772a51a574ca7f4d107a3793f6307e8e6a2",
+      "raw": "785dc32ec91b1748d501fd59da0b4772a51a574ca7f4d107a3793f6307e8e6a2"
+    },
+    "audits/phase28-rs0003-arithmetic-gluing/independent.jsonl": {
+      "lf": "46cadc7b4a059a432ddeab5964b9d6e6da4c93ca20194f8a20c938aa6fe6a841",
+      "raw": "46cadc7b4a059a432ddeab5964b9d6e6da4c93ca20194f8a20c938aa6fe6a841"
+    },
+    "audits/phase28-rs0003-arithmetic-gluing/next-conditional-expectation-inputs.json": {
+      "lf": "0da52550d15a5f85a634f01a78621b984ec8d192f296e3669cd36749066b54b3",
+      "raw": "0da52550d15a5f85a634f01a78621b984ec8d192f296e3669cd36749066b54b3"
+    },
+    "audits/phase28-rs0003-common-kernel/PROOF.md": {
+      "lf": "b2d16c45b49957d61a7d17e365d0497c9bdb817a51b81fcd38880900d1bee227",
+      "raw": "c1dcfe0c400ae4979d436915796a5d3f7de6bd782d38d5a82e32910616edd320"
+    },
+    "audits/phase28-rs0003-common-kernel/certificates.jsonl": {
+      "lf": "8d4fa609e84a75dcefef601f7abc1f65b0b0c126cbe5d204ffabfb6e9f99aeef",
+      "raw": "400bdfcda0a996f2a46b14db8648a138809d1e18a90c240fff4b6976684ba524"
+    },
+    "audits/phase28-rs0003-common-kernel/independent.jsonl": {
+      "lf": "4f43640f73dd10e327eeef7c82bb72b7191ce1c9105f7d35d2ed34c32053c797",
+      "raw": "549464809b9331ff1b66b5d6e8332fa5db5095ea506b6d16daa05c5d04060c5a"
+    },
+    "audits/phase28-rs0003-conditional-expectation/PROOF.md": {
+      "lf": "c45271db559cbcd324f0853bfe74ea01ea43b6dba6e9e99407f4b95d32f71481",
+      "raw": "c45271db559cbcd324f0853bfe74ea01ea43b6dba6e9e99407f4b95d32f71481"
+    },
+    "audits/phase28-rs0003-cover-mechanism/PROOF.md": {
+      "lf": "b81cff9e967de8ec7e1c39f6dddd90a4c917c38fd890d5ca135573c01ea093ea",
+      "raw": "60b08c7b8f29c04e1ec445223e76855a5b7c6c516afd42bb79932e9ae853611a"
+    },
+    "audits/phase28-rs0003-cover-mechanism/certificates.jsonl": {
+      "lf": "f91e210a7cb288698c67d90a3dc0f721af5f32b751857b65312c76fcb7b8e061",
+      "raw": "bf50ac79aded939f178555824fdde16eb8782e9a9b2a5f8e0ca65e91f78125f0"
+    },
+    "audits/phase28-rs0003-cover-mechanism/independent.jsonl": {
+      "lf": "cb88d06df097932164e290cbe977fbaf21d14525b9ff0781a1dc6f835b21d6aa",
+      "raw": "39145c969bca016afa3e8b0119a793e9f9c5c586be9006b9a6eb091073da9d04"
+    },
+    "audits/phase28-rs0003-cover-mechanism/other-coalition-scope.json": {
+      "lf": "78d43db72fd070ab36b8bcf2c9a1a7f6553527abce0d27a1d149250b6da26e90",
+      "raw": "71e62006a97fc14ff87b6c16edbf7b3a716ef09c415bd717e6d0dbaff2859ab6"
+    },
+    "audits/phase28-rs0003-dual-kernel/PROOF.md": {
+      "lf": "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e",
+      "raw": "7c8c46a331bd50efc891fe983485ce6b0966517391f516d51877a40ce9203d4e"
+    },
+    "audits/phase28-rs0003-dual-kernel/certificates.jsonl": {
+      "lf": "f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1",
+      "raw": "f4293d78227a7b6fac46e4f842b8976e99db4f1721717766f65b9a075a15f3b1"
+    },
+    "audits/phase28-rs0003-dual-kernel/independent.jsonl": {
+      "lf": "c91c5f0078a724150712bb137cf57b53bcdb75716c902668e6b20fa2271b0e15",
+      "raw": "c91c5f0078a724150712bb137cf57b53bcdb75716c902668e6b20fa2271b0e15"
+    },
+    "audits/phase28-rs0003-final-quadruples/PROOF.md": {
+      "lf": "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3",
+      "raw": "bee140b17418d83f96769a201ed36ecc44788158cd821516289e07c897bd12c3"
+    },
+    "audits/phase28-rs0003-final-quadruples/certificates.jsonl": {
+      "lf": "5f6f4ca7dca42cb8b4c71eaa59793f65cabc8dec98ed03a3ba426dc7a7ea4e1a",
+      "raw": "5f6f4ca7dca42cb8b4c71eaa59793f65cabc8dec98ed03a3ba426dc7a7ea4e1a"
+    },
+    "audits/phase28-rs0003-final-quadruples/geometry-replay-manifest.json": {
+      "lf": "83f4993bfd6063b91e682280032109af7578e4b2091cca68c744cc7720ee8b6a",
+      "raw": "3ab0ab43d65cca4eba69e46731e940b3eeadc0aa229cbc9108e0939d01d46dd2"
+    },
+    "audits/phase28-rs0003-final-quadruples/independent.jsonl": {
+      "lf": "8f1326ccab0d0bcfebd56b99f0b73b12f68888e2e648f3527222783eee79784f",
+      "raw": "8f1326ccab0d0bcfebd56b99f0b73b12f68888e2e648f3527222783eee79784f"
+    },
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": {
+      "lf": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+      "raw": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8"
+    },
+    "audits/phase28-rs0003-first-triple/PROOF.md": {
+      "lf": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5",
+      "raw": "66136b4a03befb8b495f2443f11c496dc67b660b789db8a8e2aff7dda80dc2a5"
+    },
+    "audits/phase28-rs0003-first-triple/certificates.jsonl": {
+      "lf": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b",
+      "raw": "de44977c04b65fd9442be73ad0270bba98e786f6a6ed17329eb1e5877bdbfd7b"
+    },
+    "audits/phase28-rs0003-first-triple/independent.jsonl": {
+      "lf": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce",
+      "raw": "3fdab20468f4665651e359312fa961aa16e8c8c69ae878a53197fdf0150a24ce"
+    },
+    "audits/phase28-rs0003-paid-factors/coalition-index.json": {
+      "lf": "ff095da0c55db7b5cc5e3215ad60c9e224f006cf0fbd4eb881751baf8df8a905",
+      "raw": "2135c28c60fb7836b996fbe2aaa7dc8bcc571a3236c880ddccf2d620963a5970"
+    },
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": {
+      "lf": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+      "raw": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd"
+    },
+    "audits/phase28-rs0003-paid-support/independent.jsonl": {
+      "lf": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+      "raw": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/CORRECTION.md": {
+      "lf": "cdbfea01aeb6c1cc732d31232f7bc75e84083fcba1a35a04aeb16101cff259a0",
+      "raw": "9bf626a7064cd61b6a5402743001ae08552540acbcf745b8a7659239d7d0e5cb"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/PROOF-before-P2.md": {
+      "lf": "f20d0fdc93fd3e409e2be206d260bb450f3bd47878c46d8ac1d89c2826ec6f23",
+      "raw": "e4152357093f669990be0f3a2be5e407b35620a8a33c8c2479efb11f2a12f655"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/certificates.jsonl": {
+      "lf": "9e3e9b1a439179e812f8eea6747e94a86a61a0ea31394132bd161fc3228814c4",
+      "raw": "f2d239254ad4436e0d905bf856860e0c062867081694dd00e66a30593f3106be"
+    },
+    "audits/phase28-rs0003-shared-payment-corrected/independent.jsonl": {
+      "lf": "e709e12aa6aa954c4ab3e34985385443a30c5c89d05b39abdd3ebcd84866aba2",
+      "raw": "fa1a1cea42f47e548feaacd068ee13984ebc66125e204c7b3b51e1ff727d3ad2"
+    },
+    "audits/phase28-rs0003-shared-payment/PROOF.md": {
+      "lf": "8c7eb20021b33890d9f17a76cc93c7b96c461d963e716ac22baa0b04156f7c0a",
+      "raw": "473b11fc14c234c8492036b2d1315fbcfba000ecb0e20d9d91de59da11c44ad8"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/PROOF.md": {
+      "lf": "1f1347ecb14a521512f455f9e480c1df565ff2b5caf289da8ab33d1fd87bf8e9",
+      "raw": "1f1347ecb14a521512f455f9e480c1df565ff2b5caf289da8ab33d1fd87bf8e9"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/certificates.jsonl": {
+      "lf": "e85aa31633a338ed57febcf906b746032ae041a172ba6b032f668a8a3e05d1a3",
+      "raw": "e85aa31633a338ed57febcf906b746032ae041a172ba6b032f668a8a3e05d1a3"
+    },
+    "audits/phase28-rs0003-sibling-quadruples/independent.jsonl": {
+      "lf": "08b141f27da0a38f49eb0caa742c0df541ebd5b954cdf0147bb71f1c2cc8f23c",
+      "raw": "08b141f27da0a38f49eb0caa742c0df541ebd5b954cdf0147bb71f1c2cc8f23c"
+    },
+    "audits/phase28-rs0003-sibling-triples/PROOF.md": {
+      "lf": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0",
+      "raw": "4603534c3d2587e01019d41522b67f0f9491d976600bfcd2288cbc2974f186c0"
+    },
+    "audits/phase28-rs0003-sibling-triples/certificates.jsonl": {
+      "lf": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba",
+      "raw": "42a31fe5361e1ed0f9261f4a69f772592c1ec500bc123ee449bf5c222e3712ba"
+    },
+    "audits/phase28-rs0003-sibling-triples/independent.jsonl": {
+      "lf": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e",
+      "raw": "545a2f94f3f43102da954cb06a0501f2286ac1e81619b4929aa1a7e651038c8e"
+    },
+    "audits/phase28-rs0003-type10-quadruples/PROOF.md": {
+      "lf": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64",
+      "raw": "6029784616720072ab847e55e26cd0ee5d90d564169172e2e21de9438fcf4b64"
+    },
+    "audits/phase28-rs0003-type10-quadruples/certificates.jsonl": {
+      "lf": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e",
+      "raw": "157a63b5f12526e72a1fc56e0f5f4e594492439df6ab6cf456a15bf8449fdc8e"
+    },
+    "audits/phase28-rs0003-type10-quadruples/independent.jsonl": {
+      "lf": "9e06f70eeea2d3ce12b9af23e76ba4603702afe8d61e7f8236a6b43f494bce36",
+      "raw": "9e06f70eeea2d3ce12b9af23e76ba4603702afe8d61e7f8236a6b43f494bce36"
+    },
+    "audits/phase28-rs0003-type10-triples/PROOF.md": {
+      "lf": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df",
+      "raw": "586bf416bc06fed8e052f57d9d4002695a837d88a88669ba11770df8d28c27df"
+    },
+    "audits/phase28-rs0003-type10-triples/certificates.jsonl": {
+      "lf": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c",
+      "raw": "e8165b93adcef7d7b88a38abdf9d8616bba89ac6166d3a6a760b48c697311a4c"
+    },
+    "audits/phase28-rs0003-type10-triples/independent.jsonl": {
+      "lf": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c",
+      "raw": "5283a77b9febe37a39452c700d19867d7491efc4c12e0c5d8c07c78ab0c6034c"
+    },
+    "scripts/construct_rs0003_arithmetic_gluing.py": {
+      "lf": "ec3499ffd856cb2c4f80132873315deefe802fbc92a30ba6041c6d0c9926c2db",
+      "raw": "ec3499ffd856cb2c4f80132873315deefe802fbc92a30ba6041c6d0c9926c2db"
+    },
+    "scripts/construct_rs0003_conditional_expectation.py": {
+      "lf": "746750bce698f1016114d480d0c4cca090adbd9b30f591ae5e43089862377437",
+      "raw": "746750bce698f1016114d480d0c4cca090adbd9b30f591ae5e43089862377437"
+    },
+    "scripts/rs0003_conditional_expectation_io.py": {
+      "lf": "359bb54cecb278fe91235cff48112f6f66bcbbe89373cddc07d9ee988639f7e6",
+      "raw": "359bb54cecb278fe91235cff48112f6f66bcbbe89373cddc07d9ee988639f7e6"
+    },
+    "scripts/verify_rs0003_arithmetic_gluing.py": {
+      "lf": "ac91ff3b747c91e79487d67505c59fb4272c72043290e9ec6bf2b06eb2b772f8",
+      "raw": "ac91ff3b747c91e79487d67505c59fb4272c72043290e9ec6bf2b06eb2b772f8"
+    }
+  },
+  "started_utc": "2026-12-13T09:30:02.344780+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "2ac2a9daa3ef0f86f4e54a121bf227adac6ca6f6103c01a7128a393093921074",
+    "raw": "82d625d64c9f54fbdc9b80ad8a2215a88776b245c5b237eba32c9d171298765d"
+  }
+}

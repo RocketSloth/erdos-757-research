@@ -1,0 +1,44 @@
+{
+  "acceptance": [
+    "Exact conditional exchange/termination proof and all60 deterministic traces with actual cover/score witnesses.",
+    "Complete local no-improvement certificates at claimed terminal tuples,or explicit resource-cap boundary;independent exact delta and edge audit.",
+    "Finite optima inherited,not freshly recomputed;geometry inherited PR99,not rerun;positive weighted slack not low-slack evidence."
+  ],
+  "evidence_base": "be7b9bf5fc309b895c681ece7c69c6bc608d0d6c",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "models": [
+    "type0",
+    "type10",
+    "type14",
+    "type35",
+    "type39",
+    "two-copy"
+  ],
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "resource_limits": {
+    "assertions_required": true,
+    "max_profile_evaluations": 5000000,
+    "max_strict_steps_per_start": 128,
+    "maximum_exchange_block": 2
+  },
+  "scope": "Finite exact improvements and general conditional exchange accounting;not a universal exchange guarantee",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-arithmetic-gluing/certificates.jsonl": "91c01e922d13eab85ca4ed0b206519a29cc3370cdcdd26c3ee3a3581b2c28568",
+    "audits/phase28-rs0003-conditional-expectation/PROOF.md": "c45271db559cbcd324f0853bfe74ea01ea43b6dba6e9e99407f4b95d32f71481",
+    "audits/phase28-rs0003-conditional-expectation/certificates.jsonl": "2ac2a9daa3ef0f86f4e54a121bf227adac6ca6f6103c01a7128a393093921074",
+    "audits/phase28-rs0003-conditional-expectation/independent.jsonl": "1409a840438ab9ef10ee67d18f3b47857e3d49b08512447f475cdef50d13d59a",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-paid-support/PROOF.md": "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f",
+    "audits/phase28-rs0003-paid-support/certificates.jsonl": "82de03a6562ba82596ca4e70a3882af850428aa2d2852daa6bc5adc6fe68aacd",
+    "audits/phase28-rs0003-paid-support/independent.jsonl": "99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6",
+    "scripts/construct_rs0003_conditional_expectation.py": "746750bce698f1016114d480d0c4cca090adbd9b30f591ae5e43089862377437",
+    "scripts/verify_rs0003_conditional_expectation.py": "f37b0c7f79ae68267507021a6f997e6ae5cdb07a6aefab4e6490dc98eb22aab2"
+  },
+  "source_input_path": "audits/phase28-rs0003-conditional-expectation/next-profile-exchange-inputs.json",
+  "starting_runs": 60,
+  "status": "Prospective deterministic profile-exchange/local-trap audit",
+  "task": "Verify ELEVEN top-level+34 nested pins first. Reconstruct all60 CE starting profile tuples and actual three-pair demands. Prove exact exchange delta:change in fully hit named-center indicators minus sum of local excess changes,with no pairwise/matroid shortcut. From each tuple choose the largest strictly improving single-component replacement over ALL listed cost0/1 profiles,breaking ties by component index then profile index;repeat until none. Every strict step raises integer score;prove termination bound |A|+number_of_components (actual costs at most1 each),do not use zero-change cycling. Certify each terminal tuple against every single-component alternative. At every remaining suboptimal terminal state exhaust all unordered two-component/profile replacements within the5million cumulative evaluation cap;retain the best positive exchange or complete no-improvement certificate. Repeat strict best two-block improvement followed by singles as needed until no two-block improvement or finite optimum reached. If cap is hit,save partial evidence and exact unevaluated range,do not claim completeness. Independently validate literal covers,all three pair hits,delta accounting,max/tie rule,complete single/two-domain counts and terminal scores versus inherited finite optima. Retain all starting/final gaps and exact local traps;no universal local-optimality or bounded-exchange theorem is implied. Preserve failed approaches and pins/argv/version/limits/logs/exits/raw-LF hashes. Save a precise next low-loss lemma or obstruction. Both assignments/general weighted/global/prescribed/connected-minimal closure/sharp5/9 and distinct scientific-human-formal-review remain open;no access retry,new worker/model/spending,own approval/merge or later phase.",
+  "top_level_pin_count": 11
+}
