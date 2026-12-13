@@ -1,0 +1,47 @@
+{
+  "independent": {
+    "ambient_minima": "Inherited PR89",
+    "candidate_splits": 297,
+    "exact_recurrence_cached_states": 845,
+    "failed_splits": 118,
+    "fit_histogram": {
+      "1": 59,
+      "2": 60
+    },
+    "fresh_union_minima": 78,
+    "geometry": "Inherited,not rerun",
+    "kind": "independent_summary",
+    "no_exchange_failures": 119,
+    "passing_splits": 179,
+    "physical_same_component_histogram": {
+      "True": 119
+    },
+    "remaining_repairs": 119,
+    "universal_recovery": false
+  },
+  "producer": {
+    "ambient_minima": "Inherited PR89,not freshly recomputed",
+    "assignments_complete": false,
+    "candidate_splits": 297,
+    "failed_splits": 118,
+    "geometry": "Inherited,not rerun",
+    "kind": "summary",
+    "m_histogram": {
+      "1": 60,
+      "2": 59
+    },
+    "no_exchange_failures": 119,
+    "passing_splits": 179,
+    "physical_same_component_histogram": {
+      "True": 119
+    },
+    "remaining_repairs_audited": 119,
+    "repair_fit_histogram": {
+      "1": 59,
+      "2": 60
+    },
+    "selection_slice_union_minima": 78,
+    "template_exceptions": [],
+    "universal_recovery": false
+  }
+}
