@@ -1,0 +1,2485 @@
+{
+  "covered_domain": {
+    "availability_mask": 79,
+    "tid": 10
+  },
+  "covered_occurrences": 2,
+  "domains": [
+    {
+      "availability_mask": 87,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        21,
+        22,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 87,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 82,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 16
+        }
+      ],
+      "status": "Prospective local higher-order ambient-rank proof,cost-derived inventory only",
+      "tid": 10
+    },
+    {
+      "availability_mask": 91,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        25,
+        26,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 91,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 83,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 93,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        21,
+        25,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 93,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 112,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 94,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        22,
+        26,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 94,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 113,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 95,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        21,
+        22,
+        25,
+        26,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 95,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 84,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 24
+        },
+        {
+          "Q": 3,
+          "availability_mask": 95,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 114,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 18
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 103,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        37,
+        38,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 103,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 86,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 107,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        41,
+        42,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 107,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 87,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 109,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        37,
+        41,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 109,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 116,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 110,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        38,
+        42,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 110,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 117,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 111,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        37,
+        38,
+        41,
+        42,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 111,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 88,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 40
+        },
+        {
+          "Q": 3,
+          "availability_mask": 111,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 118,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 34
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 115,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 115,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 89,
+          "selected_mask": 83,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 119,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        21,
+        22,
+        37,
+        38,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 119,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 90,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 48
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 123,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        25,
+        26,
+        41,
+        42,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 123,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 91,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 48
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 124,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 124,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 119,
+          "selected_mask": 92,
+          "tid": 10,
+          "unused_available_mask": 32
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 125,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        21,
+        25,
+        37,
+        41,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 125,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 120,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 48
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 126,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        22,
+        26,
+        38,
+        42,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 126,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 121,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 48
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 127,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        21,
+        22,
+        25,
+        26,
+        37,
+        38,
+        41,
+        42,
+        48,
+        64
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 127,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 92,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 56
+        },
+        {
+          "Q": 3,
+          "availability_mask": 127,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 122,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 50
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 327,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 327,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 93,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 331,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 331,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 94,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 333,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 333,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 123,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 334,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 334,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 124,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 335,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 335,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 95,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 264
+        },
+        {
+          "Q": 3,
+          "availability_mask": 335,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 125,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 258
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 339,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 339,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 96,
+          "selected_mask": 83,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 343,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        21,
+        22,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 343,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 97,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 347,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        25,
+        26,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 347,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 98,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 348,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 348,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 126,
+          "selected_mask": 92,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 349,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        21,
+        25,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 349,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 127,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 350,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        22,
+        26,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 350,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 128,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 351,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        21,
+        22,
+        25,
+        26,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 351,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 99,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 280
+        },
+        {
+          "Q": 3,
+          "availability_mask": 351,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 129,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 274
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 355,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 355,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 100,
+          "selected_mask": 99,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 359,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        37,
+        38,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 359,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 101,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 363,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        41,
+        42,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 363,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 102,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 364,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 364,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 130,
+          "selected_mask": 108,
+          "tid": 10,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 365,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        37,
+        41,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 365,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 131,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 366,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        38,
+        42,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 366,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 132,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 367,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        37,
+        38,
+        41,
+        42,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 367,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 103,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 296
+        },
+        {
+          "Q": 3,
+          "availability_mask": 367,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 133,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 290
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 371,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        3,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 371,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 104,
+          "selected_mask": 83,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 375,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        21,
+        22,
+        37,
+        38,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 375,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 105,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 304
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 379,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        25,
+        26,
+        41,
+        42,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 379,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 106,
+          "selected_mask": 75,
+          "tid": 10,
+          "unused_available_mask": 304
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 380,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        12,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 380,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 134,
+          "selected_mask": 92,
+          "tid": 10,
+          "unused_available_mask": 288
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 381,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        21,
+        25,
+        37,
+        41,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 381,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 135,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 304
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 382,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        12,
+        22,
+        26,
+        38,
+        42,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 382,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 136,
+          "selected_mask": 78,
+          "tid": 10,
+          "unused_available_mask": 304
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 383,
+      "maximum_circuit_size": 3,
+      "minimal_positive_cost_masks": [
+        3,
+        12,
+        21,
+        22,
+        25,
+        26,
+        37,
+        38,
+        41,
+        42,
+        48,
+        64,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 3,
+          "availability_mask": 383,
+          "minimal_mask": 67,
+          "rZ": 2,
+          "record_index": 107,
+          "selected_mask": 71,
+          "tid": 10,
+          "unused_available_mask": 312
+        },
+        {
+          "Q": 3,
+          "availability_mask": 383,
+          "minimal_mask": 76,
+          "rZ": 2,
+          "record_index": 137,
+          "selected_mask": 77,
+          "tid": 10,
+          "unused_available_mask": 306
+        }
+      ],
+      "tid": 10
+    },
+    {
+      "availability_mask": 39,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 39,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 140,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 4
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 43,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 43,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 142,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 8
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 45,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 45,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 143,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 8
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 47,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 47,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 144,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 12
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 51,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        18,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 51,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 146,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 53,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        20,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 53,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 147,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 55,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        18,
+        20,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 55,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 148,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 20
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 57,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        24,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 57,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 149,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 16
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 59,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        18,
+        24,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 59,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 150,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 24
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 61,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        20,
+        24,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 61,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 151,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 24
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 63,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        18,
+        20,
+        24,
+        32
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 63,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 152,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 28
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 163,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 163,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 153,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 128
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 165,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 165,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 154,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 128
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 167,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 167,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 155,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 132
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 169,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 169,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 156,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 128
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 171,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 171,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 157,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 136
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 173,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 173,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 158,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 136
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 175,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 175,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 159,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 140
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 177,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 177,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 160,
+          "selected_mask": 49,
+          "tid": 35,
+          "unused_available_mask": 128
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 179,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        18,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 179,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 161,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 144
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 181,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        20,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 181,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 162,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 144
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 183,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        18,
+        20,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 183,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 163,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 148
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 185,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        24,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 185,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 164,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 144
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 187,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        18,
+        24,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 187,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 165,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 152
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 189,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        20,
+        24,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 189,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 166,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 152
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 191,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        18,
+        20,
+        24,
+        32,
+        128
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 191,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 167,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 156
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 291,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 291,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 168,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 293,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 293,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 169,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 295,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 295,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 170,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 260
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 297,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 297,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 171,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 299,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 299,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 172,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 264
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 301,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 301,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 173,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 264
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 303,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 303,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 174,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 268
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 305,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 305,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 175,
+          "selected_mask": 49,
+          "tid": 35,
+          "unused_available_mask": 256
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 307,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        18,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 307,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 176,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 309,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        20,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 309,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 177,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 311,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        18,
+        20,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 311,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 178,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 276
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 313,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        24,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 313,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 179,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 272
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 315,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        18,
+        24,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 315,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 180,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 280
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 317,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        20,
+        24,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 317,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 181,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 280
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 319,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        18,
+        20,
+        24,
+        32,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 319,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 182,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 284
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 419,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 419,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 183,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 384
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 421,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 421,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 184,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 384
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 423,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 423,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 185,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 388
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 425,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 425,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 186,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 384
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 427,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 427,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 187,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 392
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 429,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 429,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 188,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 392
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 431,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 431,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 189,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 396
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 433,
+      "maximum_circuit_size": 1,
+      "minimal_positive_cost_masks": [
+        1,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 433,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 190,
+          "selected_mask": 49,
+          "tid": 35,
+          "unused_available_mask": 384
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 435,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        18,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 435,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 191,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 400
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 437,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        20,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 437,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 192,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 400
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 439,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        18,
+        20,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 439,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 193,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 404
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 441,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        24,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 441,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 194,
+          "selected_mask": 41,
+          "tid": 35,
+          "unused_available_mask": 400
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 443,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        10,
+        18,
+        24,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 443,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 195,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 408
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 445,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        12,
+        20,
+        24,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 445,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 196,
+          "selected_mask": 37,
+          "tid": 35,
+          "unused_available_mask": 408
+        }
+      ],
+      "tid": 35
+    },
+    {
+      "availability_mask": 447,
+      "maximum_circuit_size": 2,
+      "minimal_positive_cost_masks": [
+        1,
+        6,
+        10,
+        12,
+        18,
+        20,
+        24,
+        32,
+        128,
+        256
+      ],
+      "source_occurrences": [
+        {
+          "Q": 2,
+          "availability_mask": 447,
+          "minimal_mask": 33,
+          "rZ": 1,
+          "record_index": 197,
+          "selected_mask": 35,
+          "tid": 35,
+          "unused_available_mask": 412
+        }
+      ],
+      "tid": 35
+    }
+  ],
+  "first_higher_order_target": {
+    "availability_mask": 87,
+    "maximum_circuit_size": 3,
+    "minimal_positive_cost_masks": [
+      3,
+      21,
+      22,
+      64
+    ],
+    "source_occurrences": [
+      {
+        "Q": 3,
+        "availability_mask": 87,
+        "minimal_mask": 67,
+        "rZ": 2,
+        "record_index": 82,
+        "selected_mask": 71,
+        "tid": 10,
+        "unused_available_mask": 16
+      }
+    ],
+    "status": "Prospective local higher-order ambient-rank proof,cost-derived inventory only",
+    "tid": 10
+  },
+  "remaining_domains": 99,
+  "remaining_occurrences": 106,
+  "status": "First domain10/A79 local proof supplied;other domains structurally prospective"
+}

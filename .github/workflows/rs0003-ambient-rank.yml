@@ -1,0 +1,25 @@
+name: RS0003 first local ambient rank guard
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ambient-rank:
+    name: exact-first-local-rank-and-higher-order-control
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "3861ffd2310bbb9af2a50ffdaef59c9572c746648fad8a91355784e6aeab8395  scripts/construct_rs0003_ambient_rank.py" | sha256sum -c -
+          echo "e49e384c9ffa248aae57c019f7bb1e1e82ff39f6740b764d523b42007b495ec1  scripts/verify_rs0003_ambient_rank.py" | sha256sum -c -
+          echo "623af949cef9918a8a00e282244933d6fc7e47f4c9bbd656791804c5c8bb5ec9  scripts/rs0003_ambient_rank_io.py" | sha256sum -c -
+          echo "515a0271a714a0d2863c6b75292e99e0726abcae5165a9b37924f037e2137aa1  audits/phase28-rs0003-ambient-rank/PROOF.md" | sha256sum -c -
+      - name: Reproduce local conflict rank and budget certificates
+        run: python3 -I -B scripts/construct_rs0003_ambient_rank.py
+      - name: Independently recertify exact minima attainers and higher-order failure
+        run: python3 -I -B scripts/verify_rs0003_ambient_rank.py

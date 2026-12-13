@@ -1,0 +1,22 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "audits\\phase28-rs0003-ambient-rank\\h78_probe.py"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-13T01:26:25.663168+00:00",
+  "note": "Inspected A79 physical/cost probe;9+34 pins before parsing;geometry inherited",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256_lf": "9a285135692e9ac08e16256390b94ccb3f573463a86f77bdca1c82907fa3320f",
+  "started_utc": "2026-12-13T01:26:25.317960+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "5e7a2b0a3a97c5f6e917e5043f0c2fc5990c6f8bae7433d951dc4b7ca8c91ec0",
+    "raw": "927adbf4d53256ca0eea74c97c8af8d10b2397198b8de2b3c032f32bf4f51386"
+  }
+}
