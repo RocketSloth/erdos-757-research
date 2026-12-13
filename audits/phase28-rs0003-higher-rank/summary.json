@@ -1,0 +1,57 @@
+{
+  "independent": {
+    "availability_states": 32,
+    "component_minima": 24,
+    "exact_recurrence_cached_states": 416,
+    "forced_queries": 11,
+    "fresh_minima": 32,
+    "geometry": "Inherited,not rerun",
+    "inapplicable_pair_blockers": 1,
+    "kind": "independent_summary",
+    "optional_credit": 3,
+    "pairwise_zero_failures": 2,
+    "primal_packing_certificates": 35,
+    "universal_recovery": false,
+    "zero_rank": 2
+  },
+  "producer": {
+    "Q_attainers": [
+      71,
+      83,
+      85,
+      86,
+      87
+    ],
+    "ambient_domain": 87,
+    "assignments_complete": false,
+    "availability_states": 32,
+    "cover_candidates": 1114,
+    "forced_queries": 11,
+    "fresh_minima": 32,
+    "full_selected_cost": 2,
+    "geometry": "Inherited,not rerun",
+    "inapplicable_pair_blockers": 1,
+    "kind": "summary",
+    "minimal_positive_masks": [
+      3,
+      21,
+      22,
+      64
+    ],
+    "optional_credit": 3,
+    "packing_candidates": 113,
+    "pairwise_zero_failures": 2,
+    "physical_components": 24,
+    "primal_packing_certificates": 35,
+    "selected71_cost": 1,
+    "universal_recovery": false,
+    "zero_rank": 2,
+    "zero_rank_attainers": [
+      5,
+      6,
+      17,
+      18,
+      20
+    ]
+  }
+}
