@@ -1,0 +1,25 @@
+name: RS0003 center and pair mixed marginals and exact minimal guards
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  center-marginal:
+    name: complete-square-census-and-minimal-enabling-contexts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "420f85f5d2a2c93894129665f2084479669e96df3e73ed4cf630053ebcfee6b1  scripts/construct_rs0003_center_marginal.py" | sha256sum -c -
+          echo "5d89036074ac7016e76b9fef97e962f7d4c3d0d01a73fa57fae2b6fa7233f523  scripts/verify_rs0003_center_marginal.py" | sha256sum -c -
+          echo "41e491b12a6a60f9a803ce0bc8df0a32bf0739f7f524a2e56773e73dfb1d7d63  scripts/rs0003_center_marginal_io.py" | sha256sum -c -
+          echo "18b74de3a2d4eb07ea21ccc058cf5ac27aed5c57e074b295d966246125d6a6a7  audits/phase28-rs0003-center-marginal/PROOF.md" | sha256sum -c -
+      - name: Construct complete mixed squares and all minimal enabling contexts
+        run: python3 -I -B scripts/construct_rs0003_center_marginal.py
+      - name: Independently audit whole covers center contributions squares and minimal groups
+        run: python3 -I -B scripts/verify_rs0003_center_marginal.py

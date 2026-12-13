@@ -1,0 +1,29 @@
+{
+  "argv_after_python": [
+    "-I",
+    "-B",
+    "scripts/construct_rs0003_center_marginal.py"
+  ],
+  "base_sha": "8fa37b377cc1590c120f385572acf9ccf1a1fb44",
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "exit": 0,
+  "finished_utc": "2026-12-13T17:36:26.702713+00:00",
+  "program": {
+    "lf": "420f85f5d2a2c93894129665f2084479669e96df3e73ed4cf630053ebcfee6b1",
+    "raw": "420f85f5d2a2c93894129665f2084479669e96df3e73ed4cf630053ebcfee6b1"
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "runner": {
+    "lf": "09dfd4ac19c0a078dc05982c0926ac2d49e265dc23ae2651cfab0a029d3b4c07",
+    "raw": "09dfd4ac19c0a078dc05982c0926ac2d49e265dc23ae2651cfab0a029d3b4c07"
+  },
+  "started_utc": "2026-12-13T17:36:18.052310+00:00",
+  "stderr": {
+    "lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "lf": "37e1116c7671b640d49b4537bdb9df5ac7f659c249045ad905815f6453818512",
+    "raw": "8bbd880e047611b089420bc3023eb4d6f8212b32b8a75404d4b59d463c23c7dd"
+  }
+}
