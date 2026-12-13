@@ -1,0 +1,53 @@
+{
+  "acceptance": [
+    "General component-support equivalence with every quantifier/compatibility condition;safe profile quotient proof or retained counterexample.",
+    "Literal supported/forbidden certificates and independent zero/rank/complete-attainer check across all680 named states;center augmentation checked separately from point exchange.",
+    "Type10/type35 proofs preserved;coordinate masks and unavailable centers exact;assertions/500000 recurrence bound plus explicit profile/candidate limits/exact argv/versions/source-proof pins/dated exits/raw-LF evidence retained.",
+    "No new geometry claim without fresh verification;all histories/PR79 correction/scientific-human-formal-review and both assignments/global recovery remain open. No access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "domains": [
+    {
+      "domain_mask": 319,
+      "states": 128,
+      "tid": 0
+    },
+    {
+      "domain_mask": 383,
+      "states": 256,
+      "tid": 10
+    },
+    {
+      "domain_mask": 14,
+      "states": 8,
+      "tid": 14
+    },
+    {
+      "domain_mask": 447,
+      "states": 256,
+      "tid": 35
+    },
+    {
+      "domain_mask": 391,
+      "states": 32,
+      "tid": 39
+    }
+  ],
+  "evidence_base": "bc608e6727a2deffb7b250ff3260352ed338f1b9",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Exact conditional component-support representation and bounded named-center families,not arbitrary-host low-loss pools",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-type35-core/PROOF.md": "19138e5f52cca15f20e2d0ba7be6035a78076c74a7cdacad440ee6608146174f",
+    "audits/phase28-rs0003-type35-core/certificates.jsonl": "28de9bbcf65230ab73f1f28ed6e846b178e3f31acc7af848916da09a98dada61",
+    "audits/phase28-rs0003-type35-core/independent.jsonl": "ccb3b2c180db6cbc0a9a3defbc319161220478f0ee267da88f9837f4ed88e912",
+    "audits/phase28-rs0003-type35-core/support-composition-candidate.json": "c202cae604d0424284b27e27db6ef34a2aaf2209b8db6babea4fc9ed510e0fc0",
+    "scripts/construct_rs0003_type35_core.py": "3d72ddeeaf4037102681d06b2e441f068a835bf3eb02fedd805fc4e2035ce9d2",
+    "scripts/verify_rs0003_type35_core.py": "125de7556862878ad8890c596d0b1a1ae6ef14134bd0dd0bc2135c0a32a6cc16"
+  },
+  "status": "Prospective general component-support composition theorem and five-factor audit",
+  "task": "Verify9 top-level+34 nested pins first. Prove the exact general zero-support composition statement:for disjoint residual components Cj,project each actual minimum-cover family onto its attachment endpoints Uj;one simultaneously chosen tuple of projected supports must meet every demand pair of every selected center. Prove equivalence in both directions,rank/attainer projection and precise conditions for merging equivalent profiles;never substitute the union of individually feasible supports. Validate this representation on the five named factor domains type0/10/14/35/39 (680 selections total),including yet-unproved type0/14/39 structural support witnesses,without blindly transferring type10/type35 labels or requiring all availabilities at once. Use exact component-profile certificates/primal-lower bounds and a separate checker,with bounded profile construction rather than unbounded enumeration of all full residual covers. Freshly verify zero families/complete rank attainers and center-family augmentation or exact failure witnesses;candidate metadata uses inherited minima only. Compare with point-family exchange only under a proved projection hypothesis. Preserve actual joint-support failures and give a literal countercontrol to support-union gluing. Record any resource failure with preimage/logs before changing algorithms. Save the next sharply stated arbitrary-host support/low-loss obligation with explicit hypotheses;do not infer universal recovery from five finite models."
+}

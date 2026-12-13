@@ -1,0 +1,25 @@
+name: RS0003 uniform type35 minimum-cover support reduction
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  type35-core:
+    name: exact-type35-core-support-and-rank
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "3d72ddeeaf4037102681d06b2e441f068a835bf3eb02fedd805fc4e2035ce9d2  scripts/construct_rs0003_type35_core.py" | sha256sum -c -
+          echo "125de7556862878ad8890c596d0b1a1ae6ef14134bd0dd0bc2135c0a32a6cc16  scripts/verify_rs0003_type35_core.py" | sha256sum -c -
+          echo "72b0267f92cf931fb906debf95df1a19fc5aff9557bea35d0668d5be4656f313  scripts/rs0003_type35_core_io.py" | sha256sum -c -
+          echo "19138e5f52cca15f20e2d0ba7be6035a78076c74a7cdacad440ee6608146174f  audits/phase28-rs0003-type35-core/PROOF.md" | sha256sum -c -
+      - name: Construct physical core classification and all pair blockers
+        run: python3 -I -B scripts/construct_rs0003_type35_core.py
+      - name: Independently check all256 minima core covers and complete attainers
+        run: python3 -I -B scripts/verify_rs0003_type35_core.py

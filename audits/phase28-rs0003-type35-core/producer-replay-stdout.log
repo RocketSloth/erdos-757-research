@@ -1,0 +1,2 @@
+{"assignments_complete":false,"availability_states":256,"baseline":25,"component_certificates":41,"components":24,"core_minimum":5,"core_minimum_covers":5,"cover_candidates":241381,"failed_transports":2,"geometry":"Inherited,not rerun","kind":"summary","outside_minimum":20,"packing_candidates":2501,"paid_path_queries":1,"port_pair_queries":6,"rank":1,"universal_recovery":false,"unsupported_queries":10,"zero_choices":5}
+scripts/construct_rs0003_type35_core.py PASS: 28de9bbcf65230ab73f1f28ed6e846b178e3f31acc7af848916da09a98dada61
