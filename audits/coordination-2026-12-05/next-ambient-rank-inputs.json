@@ -1,0 +1,52 @@
+{
+  "acceptance": [
+    "Exact target labels,A versus S distinction,and all minimal positive-cost selection circuits/zero attainers,with physical source pins/witnesses.",
+    "A complete local conditional rank proof with every conflict/compatibility hypothesis and lower-upper certificate;separate higher-order conflicts from pairwise ones.",
+    "Separate inspected exact checker/assertions/resource bounds/argv/version/SHAs/dated exits/raw-LF logs. Geometry inherited unless fresh arithmetic claim needs fresh check.",
+    "Retain297 candidate splits/179 passes/118 failures,all physical swaps/no-exchange failures,first kernel/three failures,type0 rank catch-up,339 probes,both cache histories,composite-search failure,PR79 correction/preimage/original finding.",
+    "Both assignments/global recovery/prescribed extension/universal weighted closure/sharp5/9 and scientific-human-formal review remain open;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "a132f4d129e3ec4daf57bd5a6e7117a3175ebbb6",
+  "evidence_base": "2ae5509a4eb6ff31e9d5d7df105db4e126cf8c2f",
+  "first_local_rank_target": {
+    "Q": 3,
+    "availability_mask": 79,
+    "input_status": "Prospective local ambient-rank proof;cost-derived inventory,not structural lower certificates",
+    "minimal_mask": 67,
+    "minimal_positive_cost_masks": [
+      3,
+      12,
+      64
+    ],
+    "rZ": 2,
+    "record_index": 80,
+    "selected_mask": 71,
+    "tid": 10,
+    "unused_available_mask": 8,
+    "zero_rank_attainers": [
+      5,
+      6,
+      9,
+      10
+    ]
+  },
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "One first local ambient zero-rank guard,not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-extension-minima/certificates.jsonl": "6572041ebd4703453808093e22032aa7a461b89c70bafaf847d0a9fbabea8915",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-repair-template/PROOF.md": "b4f9623a8bb1a9f0bb1b244ed99e550b803b41abf0ca93c8c315891e7328d085",
+    "audits/phase28-rs0003-repair-template/ambient-rank-obligations.json": "3651e821e3ed9fddd60d108e5cbe3517d6df8a56a67c75206c152c97ab3ddd81",
+    "audits/phase28-rs0003-repair-template/certificates.jsonl": "ee876785a2d1b05fde44bfb89a0095126db8a9f2043476081e08b97805748a2f",
+    "audits/phase28-rs0003-repair-template/independent.jsonl": "65c4d8a5ff2bd21a68db80c62f2685a3a9353aff93625e3587294dddcbcbe021",
+    "scripts/construct_rs0003_repair_template.py": "ed4b57f3bec53cd2aa0c70f6ae1a21aeee7705c8758492b0ad569b69e75aa2b4",
+    "scripts/verify_rs0003_repair_template.py": "8b6a33fecfcecf25eda1e6dc76b3b6f52872f418dcf37f6bd9532d475a76324d"
+  },
+  "source_input_path": "audits/phase28-rs0003-repair-template/next-ambient-rank-inputs.json",
+  "source_input_sha256_lf": "1550b22e3eece2b70a235500540f70edef7c9c04b6b5ff9985f825f0187253f3",
+  "status": "Prospective first local ambient zero-rank guard",
+  "task": "Prove a local ambient zero-rank guard for first_local_rank_target in ambient-rank-obligations.json. The generalized template and119 finite physical checks are supplied;ambient A may contain unused available centers outside selected S. Verify9 top-level+34 nested pins before parsing/execution. Extract actual labels/full attachment maps/physical residual components and all source covers for the named A,S,M. Give local primal/packing or independently exact certificates for the minimal positive-cost selections and explicit zero-rank attainers;derive the rank upper bound from a complete conflict/capacity argument,not merely a full-table assertion. Explain why allowing the unused center doesnot increase zero rank beyond the selected template,while the selected paid witness stays valid as an availability witness. If a proposed pairwise-conflict guard misses higher-order circuits,preserve the exact failure. Supply one complete conditional local rank lemma or obstruction and independently recertify its bounded availability slice. Do not assert arbitrary-host rank/pool existence."
+}
