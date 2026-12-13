@@ -1,0 +1,25 @@
+name: RS0003 uniform type10 zero-support core reduction
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uniform-core:
+    name: exact-uniform-core-support-and-rank
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "5422901ef3eb0cb7763714f3bd97bf484caa1631d6f233b14fb611a0bb0d45e2  scripts/construct_rs0003_uniform_core.py" | sha256sum -c -
+          echo "07bd38d16d7fd261f87acc882b5059d449317e0a1dae5b532b380121ebcc0e75  scripts/verify_rs0003_uniform_core.py" | sha256sum -c -
+          echo "72b068c0e1e774bf20cdf526a6e7da23ca91abb11f4c00ca6bbca414b794f5bc  scripts/rs0003_uniform_core_io.py" | sha256sum -c -
+          echo "b82d2c72b78d28dcafbfd520fefdfd6cae98bd9a5c2b060a26b1425540b45277  audits/phase28-rs0003-uniform-core/PROOF.md" | sha256sum -c -
+      - name: Construct physical forcing and simultaneous outside certificates
+        run: python3 -I -B scripts/construct_rs0003_uniform_core.py
+      - name: Independently check all256 minima and complete rank attainers
+        run: python3 -I -B scripts/verify_rs0003_uniform_core.py
