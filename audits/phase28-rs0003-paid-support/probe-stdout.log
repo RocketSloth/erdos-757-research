@@ -1,0 +1,1 @@
+{"boundary_queries": 1043, "components": 120, "isolated4_component": {"boundary": [4], "edges": [], "index": 1, "kind": "component_profiles", "packing": [], "profiles": [{"cover": [], "support": []}], "recurrence_states": 1, "tau": 0, "tid": 10, "vertices": [4]}, "max_boundary": 9, "max_component_vertices": 25, "nested_pins": 34, "top_pins": 9, "zero_profiles": 220}

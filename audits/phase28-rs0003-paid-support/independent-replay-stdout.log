@@ -1,0 +1,2 @@
+{"availability_states":680,"components":120,"cost0":40,"cost1":114,"cost_gt1":526,"csp_states":33237,"exact_recurrence_cached_states":5796,"fresh_minima":680,"geometry":"Inherited,not rerun","kind":"independent_summary","old_relaxation_false_positives":156,"original_nonmatroid_minima":4,"paid_profiles":199,"profile_queries":1043,"universal_one_payment":false,"universal_recovery":false,"unrestricted_credit_gaps":0,"zero_profiles":220}
+scripts/verify_rs0003_paid_support.py PASS: 99fbc9575922cb47a5ed0699e97b31a76d6d15b8d86828bc7a029433e91cb8a6

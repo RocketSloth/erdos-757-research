@@ -1,0 +1,25 @@
+name: RS0003 costed component supports and first paid layer
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paid-support:
+    name: exact-costed-profiles-and-budget-one-recovery
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "0f0c83345e982ef2da6bf597fb36d048098c650395ed23305bb3972d89171150  scripts/construct_rs0003_paid_support.py" | sha256sum -c -
+          echo "a208cf50e30612d2098a832b11fa18a49f17e512e5d8ec3bcb2b7e869b5ea152  scripts/verify_rs0003_paid_support.py" | sha256sum -c -
+          echo "7fea5bcd7863c142318e40f45018f37fbd954b9d2de92f3f58a7b9e2206fc766  scripts/rs0003_paid_support_io.py" | sha256sum -c -
+          echo "1d580c8c7c2feb409a45a7a60de5776f6f8b41204b07c2039fa5756fa44e951f  audits/phase28-rs0003-paid-support/PROOF.md" | sha256sum -c -
+      - name: Construct exact costed profiles and budget-one antichain
+        run: python3 -I -B scripts/construct_rs0003_paid_support.py
+      - name: Independently check all profile minima budgets attainers and false isolate shortcut
+        run: python3 -I -B scripts/verify_rs0003_paid_support.py

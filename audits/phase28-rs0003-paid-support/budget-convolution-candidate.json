@@ -1,0 +1,98 @@
+{
+  "all680_Q1_values_equal_unrestricted_Q": true,
+  "conditional_rule": "If named-factor costs add on disjoint center domains,global budget credit is max-plus convolution of factor budget-credit functions",
+  "embedding_status": "Graph/demand system only until an actual arithmetic embedding and all geometry are independently verified",
+  "finite_families": [
+    {
+      "Q1": 2,
+      "budget_credit_values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "domain_mask": 319,
+      "states": 128,
+      "tid": 0,
+      "unrestricted_Q": 2,
+      "zero_rank": 2
+    },
+    {
+      "Q1": 3,
+      "budget_credit_values": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "domain_mask": 383,
+      "states": 256,
+      "tid": 10,
+      "unrestricted_Q": 3,
+      "zero_rank": 2
+    },
+    {
+      "Q1": 1,
+      "budget_credit_values": [
+        0,
+        1,
+        1
+      ],
+      "domain_mask": 14,
+      "states": 8,
+      "tid": 14,
+      "unrestricted_Q": 1,
+      "zero_rank": 0
+    },
+    {
+      "Q1": 2,
+      "budget_credit_values": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "domain_mask": 447,
+      "states": 256,
+      "tid": 35,
+      "unrestricted_Q": 2,
+      "zero_rank": 1
+    },
+    {
+      "Q1": 1,
+      "budget_credit_values": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "domain_mask": 391,
+      "states": 32,
+      "tid": 39,
+      "unrestricted_Q": 1,
+      "zero_rank": 0
+    }
+  ],
+  "open_arbitrary_host_threshold": "max(|S|-sumexcess)>=ceil((300tauR+300|T|-88n-53m)/300) under original host hypotheses",
+  "prospective_two_copy_type10": {
+    "copy_states": 256,
+    "domain_mask": 383,
+    "pair_states": 65536,
+    "predicted_budget1_credit": 5,
+    "predicted_budget2_and_full_credit": 6,
+    "zero_credit": 4
+  },
+  "status": "Budget-convolution proof and literal two-copy graph-only control prospective",
+  "warning": "Finite value equality is not universal one-payment optimality and does not enumerate all unrestricted attainers"
+}
