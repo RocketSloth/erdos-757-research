@@ -1,0 +1,2 @@
+{"availability_states":32,"component_minima":24,"exact_recurrence_cached_states":416,"forced_queries":11,"fresh_minima":32,"geometry":"Inherited,not rerun","inapplicable_pair_blockers":1,"kind":"independent_summary","optional_credit":3,"pairwise_zero_failures":2,"primal_packing_certificates":35,"universal_recovery":false,"zero_rank":2}
+scripts/verify_rs0003_higher_rank.py PASS: a95df57ca41644b6b12da80dff7e1648bdb1371c2a538bebc518d805cd42d900

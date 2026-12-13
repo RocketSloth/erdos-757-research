@@ -1,0 +1,25 @@
+name: RS0003 higher-order local ambient rank guard
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  higher-rank:
+    name: exact-higher-order-local-rank-and-circuits
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin conditional proof and inspected executable sources
+        run: |
+          echo "9158684eb10b7d325b19a9d458d8c8395f183cfab3a265444bdc94e18100fd32  scripts/construct_rs0003_higher_rank.py" | sha256sum -c -
+          echo "63299eccd3afc249126a420f28af5232f8dd92349f7baf427841de75ac94c6db  scripts/verify_rs0003_higher_rank.py" | sha256sum -c -
+          echo "38ba7e63557d4d99cf438b52a6106b13eddf18401f5cf370cdb916f634b692cc  scripts/rs0003_higher_rank_io.py" | sha256sum -c -
+          echo "2e96bb1b4672254003faf8161ccf5d14022b2bd81d90659049da1354d1cb3f46  audits/phase28-rs0003-higher-rank/PROOF.md" | sha256sum -c -
+      - name: Reproduce higher-order conflict rank and budget certificates
+        run: python3 -I -B scripts/construct_rs0003_higher_rank.py
+      - name: Independently recertify exact minima attainers and false pairwise predictions
+        run: python3 -I -B scripts/verify_rs0003_higher_rank.py
