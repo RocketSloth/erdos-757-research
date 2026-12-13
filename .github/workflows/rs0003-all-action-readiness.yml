@@ -1,0 +1,25 @@
+name: RS0003 all-action positive readiness and literal covers
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-action-readiness:
+    name: complete-positive-guards-and-independent-cover-paths
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "dd5c6e02ea19e34bcfa5e76074534f86065365d0830b1a8dcacdc1c03d1e55a9  scripts/construct_rs0003_all_action_readiness.py" | sha256sum -c -
+          echo "1df0c6a4f46b6edcfb2494ba116ca55995d587bf7e5aeca10a1d7242d10dce96  scripts/verify_rs0003_all_action_readiness.py" | sha256sum -c -
+          echo "87c9482850d36d72eb7c75a366ea37744bd381c851fbe9d61caba25126cd4064  scripts/rs0003_all_action_readiness_io.py" | sha256sum -c -
+          echo "133f046f9038f3594da220c33626a345db1b8bbf78b5ce113c560d449d0ea36b  audits/phase28-rs0003-all-action-readiness/PROOF.md" | sha256sum -c -
+      - name: Construct all460 complete readiness guards and conditional action controls
+        run: python3 -I -B scripts/construct_rs0003_all_action_readiness.py
+      - name: Independently audit whole covers guards superset tests and predecessor paths
+        run: python3 -I -B scripts/verify_rs0003_all_action_readiness.py
