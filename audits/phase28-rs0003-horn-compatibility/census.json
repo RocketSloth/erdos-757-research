@@ -1,0 +1,30 @@
+{
+  "all42_targets_maximal": true,
+  "best_selection_total": 55,
+  "controls": {
+    "assignments": 2254,
+    "feasible_forms": 168,
+    "forms": 173,
+    "infeasible_forms": 5,
+    "negative_cost_counterexample": true
+  },
+  "feasible": 700,
+  "feasible_cost_histogram": {
+    "0": 215,
+    "1": 485
+  },
+  "infeasible": 10052,
+  "maximum_credit_by_model": {
+    "10": [
+      3
+    ],
+    "35": [
+      2
+    ]
+  },
+  "selected_center_cases": 10752,
+  "unsat_witness_histogram": {
+    "false_center": 9760,
+    "forbidden_action": 292
+  }
+}
