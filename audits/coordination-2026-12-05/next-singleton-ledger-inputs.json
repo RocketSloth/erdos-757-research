@@ -1,0 +1,57 @@
+{
+  "abstract_model": {
+    "candidate_pool_size": 6,
+    "groups": [
+      1,
+      1,
+      2,
+      2,
+      4,
+      4
+    ],
+    "host_status": "No actual full host, hereditary certificate or integer coordinates provided; counts alone do not establish feasibility.",
+    "hypothetical_counts_only": {
+      "m_host": 25,
+      "m_residual": 7,
+      "n_host": 27,
+      "n_residual": 21,
+      "tau_residual": 7
+    },
+    "original_selected_centers": 6,
+    "pattern_per_requested_component": 1998,
+    "requested_components": 3,
+    "routing_incidence_assignment": "Each of the same six sponsors requests one vertex in each of the three requested components; each requested component has two sponsors at each vertex. Other components have no requests. Unchosen endpoints and full hypergraph/AP geometry are unspecified.",
+    "singleton_components": 7,
+    "unrequested_components": 4
+  },
+  "acceptance": [
+    "Verify the model, source pattern, every ledger coefficient and its precise conditional/count-only meaning.",
+    "Supply a complete exact interval sign certificate or exact counterexample; retain all rational subdivision/polynomial data and a separate checker.",
+    "If the selected fixed-pool ledger is negative, distinguish insufficiency of that relaxation from full-host impossibility, failure of every pool/route, a weighted counterexample or a universal bound.",
+    "Preserve original t, all nonpositive costs and remaining global routed-pool obligations; no assigned High/Medium execution or new worker is inferred."
+  ],
+  "audit_input_commit": "28188a17755208ac633e9f8ab1e5371537c1b7cf",
+  "candidate_sublemma": "For f(p)=1-4p+3p^2-(1-p)^6, prove or falsify f(p)<=1/8 on [0,1/2] by exact rational polynomial certificates, without relying on floating point sampling.",
+  "evidence_base": "2bcbeb0647722cd2e866fe21c4830ce8522b8ce2",
+  "exact_singleton_cost": "Phi6(p)=6p-3p^2-1+(1-p)^6",
+  "fixed_pool_ledger": "B(p)=34*7-106*6+600*(6p-3*Phi6(p))",
+  "interval": "uniform independent retention p in [0,1/2]",
+  "ledger_polynomial_ascending": [
+    -398,
+    3600,
+    -21600,
+    36000,
+    -27000,
+    10800,
+    -1800
+  ],
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "sha256_lf": {
+    "audits/phase28-rs0003-singleton-loss/PROOF.md": "f7e435499d19decfd44d2a45dd8c407c91a1b201fad0fe136eb5c5672effa09f",
+    "audits/phase28-rs0003-singleton-loss/atlas.jsonl": "81bfbc86d46c27550bae19eb8ae3ba7bb6adccacefd29c814a9578610211c21d",
+    "audits/phase28-rs0003-singleton-loss/independent.jsonl": "a467df87726d3d0986c5651a9ba64e11e1026b765d8097906dbde0dfde28d398"
+  },
+  "source_input_path": "audits/phase28-rs0003-singleton-loss/next-ledger-gap-inputs.json",
+  "source_input_sha256_lf": "82bbd958ca6658ef57df388e3e1e1b4ad42bcd87944aa1ebe1daf38cc2ecd051",
+  "status": "Prospective exact interval audit only; no sign verdict, full-host realization or no-pool theorem supplied."
+}

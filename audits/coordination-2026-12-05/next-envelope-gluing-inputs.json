@@ -1,0 +1,44 @@
+{
+  "acceptance": [
+    "Prove the exact finite unit-cover gluing identity for this tree-of-bags scope,including disconnected/isolated pieces and feasible/infeasible states;all edge/point/boundary/center maps explicit. Do not assume arbitrary cyclic decompositions satisfy the same tree recurrence.",
+    "Reconstruct saved full host,residual edges,T,bags,articulation memberships/support maps from pinned source;verify4338 local profiles and512 global masks against source without trusting old costs as the new lower bound. Separate certificate construction from independent verification and prove finite completeness.",
+    "Preserve all45-T/23040 inherited global costs;this new task covers only the one savedT9. Retain31/26 minima,baselines25..28/k3..6,saved72zero cases,private-family/exchange failures,all589/14666 unbanned envelope states and1044/16523 old forced cases. No promotion to a universal bound/global recovery/prescribed extension.",
+    "Fresh geometry replay before arithmetic claims;retain inspected sourcepins/assertions/exact argv/versions/SHAs/dated exits/raw+LF hashes and failed attempts. Source coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb,W2821/fullledger5642 unchanged. Existing coordinator only;no worker/access/model/cost change,approval/merge or later phase."
+  ],
+  "audit_input_commit": "df2a4cccc3b5a5b774c7cdc14384b0f185ae53bd",
+  "domain": {
+    "articulations": 37,
+    "bags": 46,
+    "global_activations": 512,
+    "local_profiles": 4338,
+    "root_feasible": 3584,
+    "root_infeasible": 512,
+    "root_profiles": 4096,
+    "saved_T": [
+      5,
+      7,
+      10,
+      14,
+      17,
+      20,
+      22,
+      25,
+      29
+    ]
+  },
+  "evidence_base": "41520612d41ac1478a0c8ce5cc2a527ae4f89f2c",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator proof/audit;separate mathematical/human/formal review pending,not assigned-seat execution",
+  "sha256_lf": {
+    "audits/phase28-rs0003-articulation-profiles/certificates.jsonl": "d4d7af5f79761b8f1745ceb40b9929cf49d504f741c38487d9496bc6940069cf",
+    "audits/phase28-rs0003-forced-banned-envelope/PROOF.md": "c99a37c01d236188cf4ee063b01aa79093fa09d9df286f3770b0349ac41a752a",
+    "audits/phase28-rs0003-forced-banned-envelope/certificates.jsonl": "8d33ccacb2624bbc79dbca9d426948ffa72fdbf7046e28f860083449bd54d69d",
+    "audits/phase28-rs0003-forced-banned-envelope/independent.jsonl": "da2772312c9602d96adfb6adb66e7d14b4fcae1be2be4f9e519b50fba7b7b01e",
+    "scripts/construct_rs0003_forced_banned_envelope.py": "db6ff0a724a3166d67bc98ffb8abab2571357a899b2d16eca74b242da5cd7b0a",
+    "scripts/verify_rs0003_forced_banned_envelope.py": "f3f73e23254f2fd6bf451d563c28c87a64392647cb8d79542502fd6ad5520c37"
+  },
+  "source_input_path": "audits/phase28-rs0003-forced-banned-envelope/next-envelope-gluing-inputs.json",
+  "source_input_sha256_lf": "82e001a813c7fe337fa60a742e824ed7b1297ed0d5b5c86f51393959841c23f0",
+  "status": "Prospective whole saved-T articulation gluing with freshly envelope-certified local tables;forced/banned root theorem and finite audit supplied",
+  "task": "Independently rebuild all46 saved-T bags/37 articulations and all4338 local activation/boundary profiles. Replace local scans by FB1/FB2 forced/banned envelope certificates,then glue along the literal block-cut tree with shared boundary point costs counted once and one globally consistent9-center mask. Reproduce all512 saved-T global activation minima/covers and original center omission-credit/cost conventions using a second implementation. Detect infeasibility without infinity arithmetic. Do not add local costs without boundary agreement or count center credits per bag."
+}

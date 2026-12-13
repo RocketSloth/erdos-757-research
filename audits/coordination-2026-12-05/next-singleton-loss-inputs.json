@@ -1,0 +1,32 @@
+{
+  "acceptance": [
+    "Prove/falsify the arbitrary-probability identity and its precise fixed-pool SL3 substitution with no double counting.",
+    "Enumerate every declared capacity-pattern multiset; retain exact group labels/multiplicities, costs for all2^s sponsor subsets and rational polynomial coefficients.",
+    "Independently check complete subset expectations, I/J bounds and higher-order counterexamples; preserve failures and exact code/input/output/version/exit/raw+LF pins.",
+    "No full-host/arithmetic realization, certifying routing existence, general recovery or universal bound follows from local slot capacity; retain nonpositive exact costs and all other components."
+  ],
+  "candidate_formula": "E[e_K(union requests)] = sum_v(1-product_{a:v in P_a}(1-p_a)) - 1 + product_a(1-p_a), with e_K(A)=max(0,|A|-1)",
+  "comparison": "SL1 I=sum_a(|P_a|-1), J=number of unordered disjoint-group sponsor pairs; compare pI+p^2J with exact expectation.",
+  "domain": {
+    "candidate_vectors_before_capacity_filter": 2187,
+    "multiplicities": "each0..2; retain exactly vectors with every vertex load<=2, including the zero vector",
+    "nonempty_sponsor_groups": "all masks1..7",
+    "residual_component": "one singleton triple on vertices0,1,2",
+    "sponsors": "distinct independently retained centers, even for repeated endpoint groups",
+    "total_incidence_bound": 6
+  },
+  "execution": "Existing coordinator proof/audit only. Assigned High/Medium execution remains unattested; no new worker or access retry.",
+  "prior_independent_audit": "2bcbeb0647722cd2e866fe21c4830ce8522b8ce2",
+  "sha256_lf": {
+    "docs/phase-reports/RS-0003_FORCED_COVER_HANDOFF.md": "1c563916859552a48528187ca5a2cf753a7cf28a0774286a12bdbb991c4c9ef0",
+    "docs/phase-reports/RS-0003_SHORT_LOSS_HANDOFF.md": "48accbe2679e70ea3d8a149897c99105d659a63d086c22dd8866503a9da0978b",
+    "docs/phase-reports/RS-0003_SPOKE_FORCING_HANDOFF.md": "0580d1d4b630a1b2c495c5f8521b8e61c276f3f5ef19e3e350452b6c0219cf25",
+    "scripts/verify_rs0003_forced_cover.py": "986b2de6f19d010b144a000d7e7458f1b85f01f0a837b70908d2e89bf8b9954a",
+    "scripts/verify_rs0003_short_loss.py": "c28468edc86e387cd7e4540114313b4d63c849134bb97d4f83525edf73d7e268",
+    "scripts/verify_rs0003_spoke_forcing.py": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae"
+  },
+  "source_commit": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "status": "Prospective bounded target; no new singleton-pattern census or pool-existence result supplied here.",
+  "task": "RS0003 singleton-rich exact short-loss proof/audit",
+  "uniform_candidate": "sum_v(1-(1-p)^d_v)-1+(1-p)^s"
+}

@@ -1,0 +1,173 @@
+{
+  "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+  "workflow_runs": [
+    {
+      "id": 48730258993,
+      "name": "RS0003 singleton exact-loss checks",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258993"
+    },
+    {
+      "id": 48730258947,
+      "name": "Research integrity",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258947"
+    },
+    {
+      "id": 48730259021,
+      "name": "RS0003 remaining-leaf reserve checks",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259021"
+    },
+    {
+      "id": 48730259011,
+      "name": "RS0003 exact ledger interval and alignment",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259011"
+    },
+    {
+      "id": 48730258862,
+      "name": "RS0003 hybrid preload and reserve checks",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258862"
+    },
+    {
+      "id": 48730259098,
+      "name": "RS0003 exact boundary-profile response",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259098"
+    },
+    {
+      "id": 48730258951,
+      "name": "RS0003 all maximum-nine selections",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258951"
+    },
+    {
+      "id": 48730258974,
+      "name": "Lean verification",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258974"
+    },
+    {
+      "id": 48730258975,
+      "name": "RS0003 structural selection matrices",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258975"
+    },
+    {
+      "id": 48730258991,
+      "name": "RS0003 actual sharp-gap integer hosts",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258991"
+    },
+    {
+      "id": 48730258927,
+      "name": "Independent later RS0003 proof checks",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258927"
+    },
+    {
+      "id": 48730259298,
+      "name": "RS0003 retained leaf-to-leaf coupling",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259298"
+    },
+    {
+      "id": 48730258971,
+      "name": "Exact verification",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258971"
+    },
+    {
+      "id": 48730259045,
+      "name": "RS0003 maximum-nine residual and cover lifting",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259045"
+    },
+    {
+      "id": 48730258988,
+      "name": "RS0003 one-spoke exposure asymmetry",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258988"
+    },
+    {
+      "id": 48730259104,
+      "name": "RS0003 shared CORE8 exit census",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259104"
+    },
+    {
+      "id": 48730259002,
+      "name": "RS0003 forced-port bridge penalties",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730259002"
+    },
+    {
+      "id": 48730258928,
+      "name": "RS0003 all maximum retained-leaf responses",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258928"
+    },
+    {
+      "id": 48730258958,
+      "name": "RS0003 structural four-port reduction",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258958"
+    },
+    {
+      "id": 48730258977,
+      "name": "RS0003 complete joint root profiles",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258977"
+    },
+    {
+      "id": 48730258986,
+      "name": "RS0003 full-host coupled-port edge",
+      "head_sha": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/RocketSloth/erdos-757-research/actions/runs/48730258986"
+    }
+  ]
+}

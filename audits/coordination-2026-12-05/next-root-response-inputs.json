@@ -1,0 +1,42 @@
+{
+  "acceptance": [
+    "Verify exact roots/leaf labels,root membership after every maximum deletion and all host/selection mappings;do not transfer the canonical profile to other choices.",
+    "Independently compute old/new forced minima for every subset of present roots30/31,including actual joint constraints and all shifts from changing tau. Produce complete profiles,component/path or matching-sensitivity explanations,realized witnesses and failed shortcuts.",
+    "Prove or refute the prospective formula and classify joint excess versus marginal additivity. Retain old9690/480 response counts,the case12 choice25 witness,source294/42 geometry and originalt9/full ledger5642/every cost.",
+    "Preserve exact source/output hashes and independent actual minima,not only formula predictions. No root profile proves unrestricted recovery,pool existence,density or arbitrary reconstruction impossibility."
+  ],
+  "audit_input_commit": "9a12e60659cc4dd48b39436aa85d9c741cec9bad",
+  "candidate_to_derive": "For A subset of surviving roots, e_new(A)=min(1+e_old(A),e_old(A union {53}),e_old(A union {55}))-delta,where delta=min(1,e_old(53),e_old(55)). State all vertex/domain/freshness assumptions;do not infer any finite profile histogram.",
+  "evidence_base": "5d3c21ddfa92b45b16ca16ba355b4df2b95fca88",
+  "finite_domain": "All10170 unchanged maximum nine-sets in336 hosts;294 realized/9570 choices versus42 graph-only/600 choices. No new arithmetic trials when only T changes.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded conditional proof/finite root response audit only;both assignments and universal questions remain open. Existing coordinator only;worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "audits/phase28-rs0003-leaf-responses/PROOF.md": "3a3156db1bf5b75c84aebce526eec173f16d37c68348710a45c1c8378fa4e6e6",
+    "audits/phase28-rs0003-leaf-responses/certificates.jsonl": "439b15a3b7eaa088fb5aeec5412752a9ee855a0f2670787c1f16601ef5275baf",
+    "audits/phase28-rs0003-leaf-responses/independent.jsonl": "a0100a080e36af6082232cc82152e1654d3fdb9cc8597c993c024d8b7aaf9e2b",
+    "scripts/construct_rs0003_leaf_responses.py": "8fd6fa8a718063189fea2cc629088b55544bc645324bed7ade590716d6cc3baa",
+    "scripts/verify_rs0003_leaf_responses.py": "2d8fbfd9b2b40e2775480a4aede21f70dbe92b1b30cf9accbc37ba1734a08ec1"
+  },
+  "source": {
+    "choices": "audits/phase28-rs0003-leaf-responses/certificates.jsonl:case.choices[].T",
+    "full_hosts": "audits/phase28-rs0003-leaf-coupling/certificates.jsonl:case.original_edges and C",
+    "leaf_endpoints": [
+      53,
+      55
+    ],
+    "literal_roots": [
+      30,
+      31
+    ],
+    "new_edge": [
+      53,
+      55,
+      100
+    ]
+  },
+  "source_input_path": "audits/phase28-rs0003-leaf-responses/next-root-response-inputs.json",
+  "source_input_sha256_lf": "28db29d2cf9a4de62bb9b3cb9aa274ae769cc8cde62ba0fb931964b692585f0b",
+  "status": "Prospective all-maximum root-profile audit;canonical profile is not an all-choice theorem"
+}

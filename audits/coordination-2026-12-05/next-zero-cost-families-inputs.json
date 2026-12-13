@@ -1,0 +1,25 @@
+{
+  "acceptance": [
+    "Rebuild all private-edge/twin maps and enumerate every local eligible subset without a size3 cap. Verify exact cover/matching minima separately and recover all9721 low-order entries,8472 source triple obstructions and one freshly checked arithmetic-claw witness without altering source pins.",
+    "Extract complete minimal costly subsets and their cardinalities,zero-cost rank/generating functions and exact global source-weighted free-pool counts. Save all higher-than-triple minimal obstructions/counterexamples if present;do not assume pairwise sufficiency or the old completion partition rule.",
+    "Test full finite exchange and verify/prove or refute the proposed general exposed-maximum-matching set-system claim. Inspect authoritative primary literature/standard terminology before attribution;do not claim novelty or promote an unproved matroid/general structure from finite evidence.",
+    "Retain source oldR0 versus augmentedR+ distinction,294/42 geometry categories,known-optimum dependence,every cost/originalt9/full ledger5642 and prior controls/failures. New arithmetic witnesses require actual geometry checks. Zero-cost private sets are not arbitrary routed-center demands;no universal recovery/density,human/formal validation,new worker/spending or later phase."
+  ],
+  "audit_input_commit": "794c646fdd5dae1c322c9e1e71a82d8f5e899f12",
+  "candidate_to_derive": "For each component J and eligible private-edge subset A,fully classify zero cost nu(J-A)=nu(J),extract every inclusion-minimal costly subset and test independent-set exchange:if I,J are zero-cost with|I|<|J|,does some j in J minus I preserve zero cost for I plus j? Seek a rigorous general maximum-matching symmetric-difference/exposed-set proof with all hypotheses and primary attribution,not a finite inference.",
+  "evidence_base": "b0eba75943b192c9fa5c15ab45929a51044393f6",
+  "finite_domain": "All679 literal source components with at most9 private-edge representatives;all subsets per component(up to512),and exact source multiplicities over10170 maximum-T9 choices. The old21-completion domain remains a separately embedded restriction.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;both assignments/global questions open;worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-private-edges/PROOF.md": "6fff343d584d13982851962b7423f72e219d8ea16d1e0ac402bc094d2f41e9ef",
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+    "audits/phase28-rs0003-all-private-edges/independent.jsonl": "ae443f097bc2a5749e3b4b8cc2e1de0fdc443d5884d8ecabda69b8ee9b3103a5",
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "scripts/construct_rs0003_all_private_edges.py": "3f949fb828faac12f5995258b755c33a3a1f791e9fda8a2cbc7a16efffd8717e",
+    "scripts/verify_rs0003_all_private_edges.py": "c17217c7b5f374889f3d434f59ffe9c89031d8bd7d704b168bfa94e69224d56b"
+  },
+  "source_input_path": "audits/phase28-rs0003-all-private-edges/next-zero-cost-families-inputs.json",
+  "source_input_sha256_lf": "ce47ed41787106b6ef99e991842701eb2b0a4621377d643ff1f0ed0351564929",
+  "status": "Prospective complete zero-cost private-edge family/minimal-obstruction and exchange audit;broader pairwise shortcut refuted"
+}

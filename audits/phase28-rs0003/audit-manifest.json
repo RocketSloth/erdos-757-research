@@ -1,0 +1,22 @@
+{
+  "source_commit": "9c430fb8e453303418c9a45d2294789ccd663c15",
+  "baseline": "7ff8dae06904443f896085ba1aa87e5ef28cc8cf",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "assertions": true,
+  "independent_command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-I",
+    "-B",
+    "scripts/independent_rs0003_routed_cost.py",
+    "--source",
+    "scripts/verify_rs0003_joint_witness.py"
+  ],
+  "exit": 0,
+  "seconds": 0.355424165725708,
+  "stdout_raw_sha256": "ab74cec1ef835bba6b3b5cd44ca9f7df20712812cc207d9f3f9365cbd9f78819",
+  "stdout_lf_sha256": "f828706ee9e840b494b5938341c55dac7cc51342ec8edd334d5c588ff6d84244",
+  "sources": {
+    "scripts/verify_rs0003_joint_witness.py": "22911bd0024898e9ffb8ca0a2b711d93752c4fbb76bbb87c8115fd772bba18e8",
+    "scripts/independent_rs0003_routed_cost.py": "d97bfa309822f4809bdb008d144223a11403a85e6258284516171e7648e95454"
+  }
+}

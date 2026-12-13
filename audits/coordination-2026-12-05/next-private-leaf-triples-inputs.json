@@ -1,0 +1,25 @@
+{
+  "acceptance": [
+    "Rebuild all10170 T choices and all21 retained completion triples from actual pinned hosts. Chosen private representatives are the odd leaves53..93,not arbitrary42-point subsets;two leaves of one edge are outside this domain. Preserve source294/42 geometry categories and exact multiplicities.",
+    "Compute independently checked single/pair/triple excess costs and complete labelled counts. Component catalog compression/weights are permitted only with exact source maps and a separate completeness/multiplicity check. Match all known53/55 profiles and previous baseline/root counts.",
+    "Derive the general distinct-private-edge matching deletion criterion with all degree2 hypotheses. Test pairwise-to-triple shortcuts using a literal auxiliary dual-claw control;finite exclusions do not establish a universal Helly/recovery theorem. Retain all costly witnesses/failures and distinguish inherited realizability from freshly checked arithmetic.",
+    "If a source triple obstruction is found,save host index/injection,T,all actual edges,coordinates/source chart when available and exact forced minima/covers. Recheck geometry before a fresh arithmetic-host assertion. Preserve originalt9/every cost/full ledger5642/known-optimum dependence;no new density/global recovery,arbitrary extension,human/formal validation or later phase."
+  ],
+  "audit_input_commit": "187a4d1aa813d7db717c685f58b7636a4a2eaa49",
+  "candidate_to_derive": "For old residual R and edge-intersection graph J,force one private leaf from each distinct completion edge indexed by A. Derive and independently verify e(A)=nu(J)-nu(J-A),retaining graph/vertex isolates. Census triples with every pair cost0 but triple cost>0;produce actual source witnesses or a complete finite exclusion and seek a carefully conditional structural explanation.",
+  "evidence_base": "4f8156230a3a22b228e5991321fd3ce6d9de26cb",
+  "finite_domain": "All10170 original maximum-T9 choices;private representative leaves53,55,...,93,one in each of21 distinct retained completion edges. Per choice21 singles,210 pairs,1330 triples (13526100 labelled source/triple occurrences).",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;assignments/global questions open;worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-joint-boundary/PROOF.md": "79ecc8cda98b3839cb635c6e4d56fc00feab895f56ff636efd252f8d5fda66df",
+    "audits/phase28-rs0003-joint-boundary/certificates.jsonl": "591a3408774083d09141a65dcb0a9bda07ff3b6aed4fa06e12b5cfeef5245d0d",
+    "audits/phase28-rs0003-joint-boundary/independent.jsonl": "f0ffc22d340778adcea9bcbd4b27d85a476aba77131a1ca5e23c7665dd56854b",
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "scripts/construct_rs0003_joint_boundary.py": "53b95dc894346f88a448ffc8d29004396627786d24e67dd8b2dd3389b8325e39",
+    "scripts/verify_rs0003_joint_boundary.py": "cd068934616493a1122e04bddc6229a75199986de543021cff2c7929e26fd3b4"
+  },
+  "source_input_path": "audits/phase28-rs0003-joint-boundary/next-private-leaf-triples-inputs.json",
+  "source_input_sha256_lf": "4e612910300916203d6b409548ced7bab7ef546da548159feb13d3413bacd191",
+  "status": "Prospective private-completion-leaf triple compatibility audit;two-leaf branch theorem supplied"
+}

@@ -1,0 +1,9 @@
+{
+  "body_characters": 10334,
+  "body_utf8_sha256": "0bdb57ab4da80d97cc9c5911b28ccf06b654218ed52fbea1127caca8aa557535",
+  "exact_body_preserved": true,
+  "markdown_lf_sha256": "0bdb57ab4da80d97cc9c5911b28ccf06b654218ed52fbea1127caca8aa557535",
+  "snapshot_json_lf_sha256": "b078195c138024146d6819dca860a3299b737cf97fdc4c4d3e46d3df14b7fc2b",
+  "source_updated_at": "2026-12-13T04:32:18Z",
+  "source_url": "https://github.com/RocketSloth/erdos-757-research/pull/14"
+}

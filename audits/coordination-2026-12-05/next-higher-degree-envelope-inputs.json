@@ -1,0 +1,37 @@
+{
+  "acceptance": [
+    "Give self-contained proof or counterexample with all finite/nonempty/unit/forced-set/isolate/twin/overlap cases. Do not assume the degree-two identity on a higher-degree residual;use only the pair-cover upper bound and an explicitly justified optimal-cover split. Do not claim polynomial time for exponential Q enumeration or a universal recovery bound.",
+    "Independently compute every forcing envelope on all589 source degree3 E0 states and14666 point-deletion residuals,with exact F/B/J/matching/cover maps and complete no-cutoff subset census. Compare generic exact minima and the already verified finite zero gaps;no actual source counterexample was found by current single-point audit.",
+    "Complete the stated small adversarial domain by two independent enumerations/solvers,all forced sets included. Retain the three-pair common-point control:tau1 versus pair prediction2,and its negative uncorrected excess. Preserve failed approaches/counterexamples and separate finite agreement from general proof.",
+    "Keep1921 theorem-eligible states/24114 point queries separate from589 finite-only higher-degree states/14666 queries;the generic degree3 theorem remains unproved until the new proof obligations are supplied. All380 components/d2 A-B cases/1280L1 negatives/all23040 source costs/baselines/saved72 zeros and core-minimum provenance remain inherited.",
+    "Inspect/pin before isolated exact execution,assertions enabled,fresh geometry before arithmetic claims,exact argv/versions/SHAs/dated exits/raw+LF logs/covers/matchings/lower bounds. Preserve full tau31,trueT9,W2821/fullledger5642,oldR0/R+,every cost/known optimum,294/42 geometry/9570-600 choices/unequal-index terminology. Both assignments/universal/global/prescribed-extension/review gates open,no new worker/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "9b2de096f57b54f89bd49a6b6d8372fc942ef96f",
+  "candidate": "For finite unit-cover H with nonempty constraints,let Q be points of degree>=3,J full edge-intersection graph. Derive or falsify tau(H)=min_{F subset Q} [|F|+m-|B(F)|-nu(J-B(F))]. Each expression is a forced pair-cover upper bound;test an optimal cover split into high-degree selected points and remaining degree<=2 selected points for the reverse inequality. For an external forced set R,first apply AF1 to H_R,then form Q from that residual,not stale original degrees. Also derive exact excess=|R|-|B(R)|+nu(J)-nu(J-B(R))+gap(H)-gap(H_R),gap(H)=m-nu(J)-tau(H)>=0. These are prospective proof obligations,not asserted here.",
+  "domain": {
+    "adversarial": "All labeled simple nonempty2/3-constraint families on0..4 points,including empty families,with all forced sets;no degree/linearity filter",
+    "base_subset_candidates": 2168,
+    "forced_subset_candidates": 47512,
+    "high_point_count_histogram": {
+      "1": 364,
+      "2": 180,
+      "4": 45
+    },
+    "higher_degree_source_states": 589,
+    "source_forced_point_states": 14666
+  },
+  "evidence_base": "ec0bd1481902b9dfddcf2a2eb558596dfab6c927",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;higher-degree envelope/gap identity are prospective,not assigned-seat execution/human/formal approval",
+  "sha256_lf": {
+    "audits/phase28-rs0003-arbitrary-forcing/PROOF.md": "5d252a84d59540f6deca727443db661a4f8bf932945e101f9b4eddab8bcc081d",
+    "audits/phase28-rs0003-matching-unions/PROOF.md": "895e572ab0210a20ef18a0bd5c6e0b139f815eba9c54839bc302ff8e1153ee95",
+    "audits/phase28-rs0003-matching-unions/certificates.jsonl": "69000722ee2b13a2202ca407a84ff1a35eb2aa9b0ae7d6ea29346eab1b4371b4",
+    "audits/phase28-rs0003-matching-unions/independent.jsonl": "f1bad9c37bfee96657be8108e41087793932a7ea81c8444e0934daded65a5c2d",
+    "scripts/construct_rs0003_matching_unions.py": "8d72c84b8e5e7eee50e61e37d6c11e3014079091fdb4eb943470d70cf37c6bdf",
+    "scripts/verify_rs0003_matching_unions.py": "e7247721d0eca7768d68925c5d3d59587dbd46270b393aca363b90141a753031"
+  },
+  "source_input_path": "audits/phase28-rs0003-matching-unions/next-higher-degree-envelope-inputs.json",
+  "source_input_sha256_lf": "5da24939cec4c4f1d9521c4846f39df4c492c3935c5fb41fac0b2525675d8aa5",
+  "status": "Prospective higher-degree forcing/matching envelope and exact gap correction;no general degree3 extension claimed"
+}

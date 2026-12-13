@@ -1,0 +1,37 @@
+{
+  "acceptance": [
+    "Inspect and pin source; rebuild graphs/conflict components,enumerate all maximum sets without unjustified symmetry reductions,retain literal source labels and explicit set lists/counts/hashes.",
+    "For every global maximumT9,recompute all residual components including isolates,exact tauR,k,positive/nonpositive L and full charge identities. Compare with the supplied one-choice tauR26,k4 inventory; find exact counterexamples or prove independence within this finite family.",
+    "Separate294 realized graphs and42 prescribed-source-only exclusions. A maximum-set choice does not change host realizability. Do not claim those42 impossible under arbitrary source reconstruction.",
+    "Lift the known optimal31-cover to D=T minus C and exact routes where needed. Preserve originalt9,initial/isolate/nonpositive/short/exact/long costs. Knowing an optimal full cover is a hypothesis,not a noncircular proof of universal pool existence.",
+    "Use a separate implementation and exact completeness arguments. If enumeration exceeds a stated limit,retain partial work and explicit uncovered domain; no cutoff gives an exclusion. Preserve all previous failed accounting and arithmetic controls."
+  ],
+  "audit_input_commit": "3a468aea89046e510976427618cefba328831e9b",
+  "audited_choices": {
+    "case_records": "0..335 inclusive",
+    "certificate": "audits/phase28-rs0003-maximum-nine/certificates.jsonl",
+    "maximum_set_field": "T",
+    "summary_record": 336
+  },
+  "evidence_base": "6e4a6fcbce01ca46a1b6a2f5ad713dc12fb2750d",
+  "finite_domain": "All maximum independent degree-three sets in each of336 labeled graphs,not only the two canonical witness patterns. Degree-three conflict components have sizes10 and12/13 at source; independently recheck before enumeration. List every local maximum set and Cartesian product; prove maximum additivity and no duplicates/omissions. Total products are prospective,not supplied.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Finite all-maximum-set audit only. Both assignments,arbitrary-host recovery,universal300tau<=88n+53m and5/9 remain open. Worker/access/cost/review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "audits/phase28-rs0003-maximum-nine/PROOF.md": "84ede06d30c112b429ec94d25ffbf761d92bad9cc74f427f2729ca4b00ac5fd5",
+    "audits/phase28-rs0003-maximum-nine/certificates.jsonl": "fca1ac2068c71cb2629452a5ce9bf10608205f147a9b24fda644760f525e8154",
+    "audits/phase28-rs0003-maximum-nine/independent.jsonl": "bc845cdf49957e7ca412bb0a078f6000bac1395fea398e60ddbb4bf413ba3b92",
+    "scripts/construct_rs0003_maximum_nine.py": "b9a9709458d03d220fb1eaa66ba302cd3fcb1462e50d6079d2f52609dd419bbf",
+    "scripts/verify_rs0003_maximum_nine.py": "b8b46692601837b173ef890a6e090bbe0e05faa9ba28eb95d8539ae135e6c53c"
+  },
+  "source_graphs": {
+    "case_records": "1..336 inclusive",
+    "certificate": "audits/phase28-rs0003-core8-exits/certificates.jsonl",
+    "literal_graph": "setup.base_edges + case.core_edges",
+    "setup_record": 0
+  },
+  "source_input_path": "audits/phase28-rs0003-maximum-nine/next-all-maximum-inputs.json",
+  "source_input_sha256_lf": "0aa6f69796aa2f714f865c99181c785149fcc7114683a22d1919b5fd1e95c15e",
+  "status": "Prospective audit of all maximum-nine selections; no complete all-maxima count or selection-independent result supplied"
+}

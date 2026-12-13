@@ -1,0 +1,62 @@
+{
+  "acceptance": [
+    "Prove integer subset inversion f(S)=sum_{A subset S}mu(A). A disjoint-block additive decomposition exists exactly when every nonzero mixed coefficient lies wholly within a block;prove the minimal interaction-component partition and retain constant/linear terms explicitly.",
+    "Use independent fast subset transform and direct inclusion-exclusion constructions. Reconstruct every512 cost/credit entry per representative and transport the result via all45 certified nine-index maps. Preserve negative coefficients rather than infer submodularity or monotonicity from individual signs.",
+    "Test proposed pairwise/additive/zero-only simplifications adversarially with explicit coefficient/subset witnesses. Retain all positive costs,all45 T/residual/attachment models,23040 inherited minima,baseline histogram,18 host/17 ordered/16 cost classes and fixed numeric ledger. Do not infer arithmetic maps from abstract cost permutations.",
+    "Fresh pinned geometry/assertions/exact argv/interpreter/versions/source-proof-input SHAs/dated exits/raw+LF logs;T9/fulltau31/originalresidual26/W2821/ledger5642/coordinate LF30e8568b7ad18bf623977f0c0bb63531ddbbae3bd088a3dd5c1414445b7736fb and historical failures. Existing coordinator only;no access retry,new worker/model/spending,own approval/merge,later phase or universal-bound/human/formal promotion."
+  ],
+  "audit_input_commit": "265d48310143487e38951656feee92e4c94d28d5",
+  "comparison_source": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "domain": {
+    "T_choices": 45,
+    "center_indices": 9,
+    "cost_classes": 16,
+    "full_colored_host_classes": 18,
+    "known_equivalent_distinct_host_pairs": [
+      [
+        4,
+        28
+      ],
+      [
+        34,
+        44
+      ]
+    ],
+    "masks_per_function": 512,
+    "ordered_cost_signatures": 17,
+    "representative_tids": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      14,
+      15,
+      19,
+      20,
+      21,
+      29,
+      30,
+      34,
+      35,
+      39,
+      40
+    ],
+    "source_cases": 23040
+  },
+  "evidence_base": "aee312bd2a2148c7e4185277f8d568ce1da8671b",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Coordinator bounded exact proof/audit of finite recovery-function interactions;not global host recovery or new density bound",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-cost-isomorphism/PROOF.md": "95f0a7701aa1579d06c5bea2a2a462313a8e55601adeba6d144e767edf4b48a8",
+    "audits/phase28-rs0003-cost-isomorphism/certificates.jsonl": "e0c15550484f23721b934357ddf4c33d1174a19f68c1cdfa7dfbd702c891bee0",
+    "audits/phase28-rs0003-cost-isomorphism/independent.jsonl": "b94e0020fca70d24d95ef6a4b529b333f28efee3594c96560b7d46f04a7f457e",
+    "scripts/construct_rs0003_cost_isomorphism.py": "a312f493abb6a88dd1e6ed84f20d4c87a1d3a3c36c54e082cff335cae576ee7e",
+    "scripts/verify_rs0003_cost_isomorphism.py": "bbb4abeb0984d81824b316efc4294b40b62c2c4ca7286d9995dba92cbba9c183"
+  },
+  "source_input_path": "audits/phase28-rs0003-cost-isomorphism/next-cost-interaction-inputs.json",
+  "source_input_sha256_lf": "0c457d3b035e0689026ecaaeef508431b02e639b01c65d0b48d2c096f325457c",
+  "status": "Prospective exact interaction/additive-factor classification of16 recovery-function types;center-permutation quotient supplied",
+  "task": "Compute and independently audit the unique subset multilinear/Mobius coefficient tables for all16 recovery-function representatives. Determine the exact interaction orders and finest additive partition of center indices from nonzero coefficients on sets of size at least2. Give a self-contained inversion and decomposition proof;reconstruct all512 positive/zero costs and credits. Identify any pairwise/quadratic-only failure with a smallest exact subset witness,or prove the applicable restricted form. Separate free variables,nonzero modular costs and genuine coupled factors. This is a finite structural explanation,not universal recovery."
+}

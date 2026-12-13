@@ -1,0 +1,44 @@
+{
+  "acceptance": [
+    "Inspect/pin inputs,verify the literal53/55 labels and their original degree1,then all modified linearity/subcubic/connected/F7/hereditary hypotheses. Fresh100 and endpoint degrees must be explicit.",
+    "Recompute degree-three conflict data and maximum selected sets. If endpoint degree1->2 leaves D3 unchanged,prove the retained-edge conclusion using that fact;do not assume it from the failed2/9 addition. Distinguish all-maxima structural conclusions from a canonical residual census.",
+    "Use the original supplied T9 only after rechecking its maximal/maximum status. Rebuild every residual including isolates,exact full/residual minima,k,W,routes and all initial/nonpositive/isolate/short/exact/long charges with the true originalt. No t10 or canonical counts from the2/9 addition may be carried over.",
+    "Reconstruct the original100 preferred integer values and test x100=(x53+x55)/2,2*x53-x55,2*x55-x53. Classify collisions,proper-pair sums,AP middles/full target geometry,positivity/integrality and common translation/scaling separately. Every fixed-chart exclusion needs an exact witness,not a cutoff or arbitrary-reconstruction inference.",
+    "Use independent checks and exact counts/source/output hashes. Preserve the2/9 all-maxima absorption failure,negative-valid versus bad-four chart distinction,and all earlier matrix/port/invariance/omission/arithmetic controls. No finite retained edge establishes unrestricted pool existence or universal density."
+  ],
+  "addition": {
+    "edge": [
+      53,
+      55,
+      100
+    ],
+    "fresh_vertex": 100,
+    "m_to_verify": 61,
+    "n_to_verify": 101,
+    "scope": "Start AGAIN from original H on0..99;do NOT append a second edge to current H+(2,9,100),and do not reuse its fresh point100."
+  },
+  "audit_input_commit": "383aa0d4d5b2ba5cbf2b0daff513d080feed3eb7",
+  "evidence_base": "a9436cd1e1a84de85a1e20ede80336960582fa79",
+  "finite_domain": "All336 distinct original graph additions. All3 AP middles on294 preferred integer source charts (882 trials); source42 without a chart remain graph-only.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded alternative full-host leaf coupling only. Both assignments,global recovery,universal300tau<=88n+53m and5/9 stay open; worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-core8-exits/certificates.jsonl": "020a42ae19aa31c9388399accf1711ee94161600b10c0ce6ca3a697558468e92",
+    "audits/phase28-rs0003-coupled-edge/PROOF.md": "8621df272e3c01de01ca41f39492952e5b070cb82e324fe0f3f27560e85d50b0",
+    "audits/phase28-rs0003-coupled-edge/certificates.jsonl": "4b4c227649125bc3e8b64f7d7ad10bc4c18c83606d2dc09d73c99342dc2176bc",
+    "audits/phase28-rs0003-coupled-edge/independent.jsonl": "257c5dbb48651628b3d84079839756304901082b5fdd3d64ac234c1d78028832",
+    "scripts/construct_rs0003_coupled_edge.py": "41bdac6cfc391136928b42e328854aa928dd01fbb2016fdc44dd0356b39a4a64",
+    "scripts/verify_rs0003_coupled_edge.py": "e88690255c8f6afeda3be7ad40ef9042bfa4d8ee0098d5a4d7ab785c00030400"
+  },
+  "source": {
+    "ORIGINAL_full_hosts": "audits/phase28-rs0003-core8-exits/certificates.jsonl",
+    "canonical_old_T9": "case.max_degree3_set",
+    "graph": "setup.base_edges + case.core_edges on0..99",
+    "label_warning": "53 and55 are post-compression labels in these100-point hosts,not labels of the older101-point parent.",
+    "layout": "setup;336 case records;summary",
+    "preferred_arithmetic": "case.chosen_chart,294 realized/42 graph-only"
+  },
+  "source_input_path": "audits/phase28-rs0003-coupled-edge/next-leaf-coupling-inputs.json",
+  "source_input_sha256_lf": "5f02c7ab39ade96fc07ace0500cfd71d644945bba6348e5131b27c7c075436d8",
+  "status": "Prospective retained leaf-to-leaf full-host coupling; no graph,maximum,cover or arithmetic verdict supplied"
+}

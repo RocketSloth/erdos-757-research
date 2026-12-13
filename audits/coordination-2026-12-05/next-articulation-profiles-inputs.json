@@ -1,0 +1,39 @@
+{
+  "acceptance": [
+    "Recheck ancillary support-inspection.json independently. All45 full-potential-demand graphs are connected,so simple connected-component factorization gives no smaller blocks. On saved T,rebuild actual graph/cut maps,including37 expected articulation points;preserve any difference and isolate a small connected block carrying exchange/triple failure.",
+    "For each valid one-vertex cut z,derive complete exact forced/banned boundary profiles f_i(b,S) and prove tau_union(S)=min_b(f_left(b,S)+f_right(b,S)-b),with every constraint contained in a piece and all overlaps/isolates/center activation maps explicit. Extend recursively only under verified separators. Center labels may affect multiple pieces;keep shared activation bits and count global omitted-center credit once.",
+    "Independently solve every required piece/boundary/activation profile with exact covers and lower bounds;reconstruct all512 saved-T costs exactly,and explain I={7}/J={5,10} exchange failure and pairwise-free costly triple{5,10,17} from literal small profile tables. If irreducible blocks remain large or a claimed factorization fails,save the exact obstruction rather than asserting size-independent template exhaustion.",
+    "Retain full-host tau31,all45 actual maximumT9 choices,baseline25/26/27/28 counts20/16/7/2,k3/4/5/6,only4 nonmatroid choices,every source cost/known-optimum,W2821/ledger5642,oldR0/R+,294/42 original geometry/9570-600 choices,TERMINOLOGY unequal-index sum scope and prior failures. Replay pinned geometry before new arithmetic claims. Both assignments/universal recovery/density remain open;no new workers/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "f2bdfd31eeb14deb34f72142cbc7921b5b534051",
+  "evidence_base": "b1ee8297655fad781c3978eb083970e719ed2eb5",
+  "finite_domain": "Start with saved T={5,7,10,14,17,20,22,25,29};all512 activation patterns. Rebuild all-potential-demand primal graph,verify its37 articulation vertices,and recursively split into point-disjoint pieces meeting only at explicit cut vertices. All45T tables are comparison evidence,not an assumed template theorem.",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit;finite one-host arithmetic evidence is not universal closure/human/formal certification;worker/access/dispatch/cost boundaries unchanged.",
+  "selected_host": {
+    "W": 2821,
+    "chart": 242,
+    "full_ledger": 5642,
+    "index": 1,
+    "injection": [
+      0,
+      1,
+      3
+    ],
+    "m": 61,
+    "maximumT": 9,
+    "n": 101,
+    "tauH": 31
+  },
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/PROOF.md": "ce965e4e8bcecbe08b0bcd5b42fdc7804c913f062c6b04b17d167e526dffb7da",
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-all-maximum-cubes/independent.jsonl": "af640dc0e70d271bc666830c9f8ae438ab9ae9474e809e82aa0618f71cbaa5f0",
+    "audits/phase28-rs0003-all-private-edges/certificates.jsonl": "da58f151cdeb1535dbbf512c69b2f5219c9dad0d4873554a1a0ba9941e6b0d33",
+    "scripts/construct_rs0003_all_maximum_cubes.py": "34cee9e8456ceae3d9990d34864d00cf6bd689f22096e650cddd45a705b29de8",
+    "scripts/verify_rs0003_all_maximum_cubes.py": "ea702b695c30a2a3a7f7ef3c09bd209cdddaf513c3bdf0305e5579f9144acffa"
+  },
+  "source_input_path": "audits/phase28-rs0003-all-maximum-cubes/next-articulation-profiles-inputs.json",
+  "source_input_sha256_lf": "bd9fb0aecd316cebcdc4d26cd9e210c81f0e77da50d6f26f39739a6697034cac",
+  "status": "Prospective forced/banned articulation-boundary profiles for actual grouped recovery;all45T/23040 minima supplied,global closure open"
+}

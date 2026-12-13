@@ -1,0 +1,21 @@
+{
+  "automation_id": "erd-s-757-research-coordination",
+  "run_trigger_utc": "2026-12-12T13:56:45.595Z",
+  "tool": "mcp__codex_app__create_attachment",
+  "worktree": "C:\\Users\\bkbwa\\.codex\\worktrees\\phase28-dual-kernel\\erdos-757-research",
+  "pull_request": "https://github.com/RocketSloth/erdos-757-research/pull/81",
+  "pull_request_tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "thread attachment identity count exceeds 100"
+      }
+    ],
+    "isError": true
+  },
+  "observed_error": "thread attachment identity count exceeds 100",
+  "scope": "Chat attachment display capacity;not repository access,research/model capacity or scientific validation",
+  "fallback": "Persistent GitHub PR/body/issue/repository links;no deletion of historic attachments,no new chat,no bypass",
+  "research_blocked": false,
+  "owner_action_required": false
+}

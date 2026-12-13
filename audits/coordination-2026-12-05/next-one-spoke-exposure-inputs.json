@@ -1,0 +1,51 @@
+{
+  "acceptance": [
+    "Rebuild exact host/selection/component maps and all4830 one-spoke cases with no symmetry cut;pin which completion/leaf/spoke is retained.",
+    "Derive a conditional private-pendant matching/exposure criterion and seek a uniform structural explanation of288 free q-spoke choices and no free p-spoke choices. Use literal tree/core/fixed-branch interfaces,not conflict-disconnection-only additivity.",
+    "Independently compute actual matching/forced minima and relevant exterior-exposure witnesses;preserve case1 choice29,all other spoke states,the closed17-point proof and the two-path countercontrol. State any sharply isolated remaining lemma honestly.",
+    "Retain full table/root profiles,9690/480 baseline changes,all costs/originalt9/full ledger5642/known-optimum dependence and source294/42 scope. No new coordinate trials,unrestricted recovery/density promotion or arbitrary reconstruction exclusions."
+  ],
+  "audit_input_commit": "f5146f14f5fc4da8594887de6c94d8baf33d6de2",
+  "candidate_to_derive": "For the sole retained completion edge A and its spoke P,form the degree2 residual dual J and E=J minus {A,P}. Test/derive leaf excess0 iff P has a neighbor x in E with nu(E-x)=nu(E). Interpret every boundary/isolate exactly;do not assume this alone explains the finite288/0 asymmetry.",
+  "evidence_base": "bc0692dd193b6a57ce32278a79e08d33920f96dc",
+  "finite_domain": "All4830 exactly-one-spoke selections among10170 maxima in336 hosts;source294 realized/9570 total choices versus42 graph-only/600 total choices inherited.",
+  "observed_counts": {
+    "both_spokes": 480,
+    "neither_spoke": 4860,
+    "p_only_costly": 960,
+    "p_only_free": 0,
+    "q_only_costly": 3582,
+    "q_only_free": 288
+  },
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Existing coordinator bounded proof/audit only;both assignments and global questions remain open. Worker/access/cost/scientific-review/merge boundaries unchanged.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-four-port-structure/PROOF.md": "2926f553ad6ef2708b54353c71910dbb2d5416b0ef92166809c52400e2141c0c",
+    "audits/phase28-rs0003-four-port-structure/certificates.jsonl": "4b63edc95196143e0c0f67b75f8653aa6dee315090352d5633103ae0589e505f",
+    "audits/phase28-rs0003-four-port-structure/independent.jsonl": "09d952e9ae6fc77b44ee37c92f48bf65868b90472cb5e1915677cef54e288b69",
+    "audits/phase28-rs0003-leaf-coupling/certificates.jsonl": "aa34f6218bc0d872f23b96a1ac1c3bce30454e84cdf5f95c9f686823c6f18d32",
+    "scripts/construct_rs0003_four_port_structure.py": "0590b0799aa3575e58c29e06a7df214f32364c6f9e55e915a56468a81468a63d",
+    "scripts/verify_rs0003_four_port_structure.py": "8ed218378617b4b6fadbc35e343d5232fe6e6797e28e95b075dee4e69b2bf6ff"
+  },
+  "source": {
+    "choices": "audits/phase28-rs0003-four-port-structure/certificates.jsonl:case.choices[].T/spokes/a/b",
+    "completion_leaves": [
+      53,
+      55
+    ],
+    "hosts": "audits/phase28-rs0003-leaf-coupling/certificates.jsonl:case.original_edges",
+    "p": [
+      21,
+      7,
+      30
+    ],
+    "q": [
+      21,
+      10,
+      31
+    ]
+  },
+  "source_input_path": "audits/phase28-rs0003-four-port-structure/next-one-spoke-exposure-inputs.json",
+  "source_input_sha256_lf": "07e044ceef25017c232884c2170beed4ecb8e706869cb5e1c261679b40a87cb7",
+  "status": "Prospective uniform one-spoke exposure classification;finite state counts are supplied but not their structural asymmetry explanation"
+}

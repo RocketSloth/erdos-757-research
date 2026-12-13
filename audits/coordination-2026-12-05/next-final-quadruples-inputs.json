@@ -1,0 +1,112 @@
+{
+  "acceptance": [
+    "Verify six source pins and fresh geometry;preserve SQ1-SQ4,48 component occurrences/60 packing certificates/twelve forced queries/30 distinct minima/32 availability occurrences/16 exchanges/six failed candidates and the failed86-to90 alternate transport. Earlier syntax-failure replay remains historical.",
+    "Certify all needed minima via literal primal/valid lower certificates and a separately implemented exact recurrence. Check every actual label,attachment endpoint,source/full constraint hash,tau-cost-credit,residual/full witness and complete zero-family/Q/rZ attaining set.",
+    "Check all QD1 hypotheses explicitly:every proper free-block subset zero,whole free block nonzero,21 nonzero,compatible full excess1. Record literal core/path/unsupported-point certificates and primary/alternate upper covers separately. Preserve missing hypotheses,failed candidates and failed transports.",
+    "At most two further representative mechanisms,then all17 have scoped explanations if supported. Do not infer all larger gap availabilities structurally explained,arbitrary-host exhaustion,global recovery,assignment completion or a new bound. Save the next bounded full-atlas consistency/extension input with exact source pins instead of closing the project. Preserve PR79 correction/history/geometry/W2821/fullledger5642 and scientific,human,formal review gates.",
+    "Coordinator proof/audit only;assertions,exact argv/interpreter/version/source/proof pins/dated exits/raw+LF logs/independent replays. No access retry/bypass,desktop dispatch,new worker/model/spending,own approval/merge,later phase or universal promotion."
+  ],
+  "audit_input_commit": "ac5a830b3ca94ea6dcb3f343f61b208aad6caa36",
+  "domain": {
+    "T": [
+      5,
+      8,
+      11,
+      13,
+      16,
+      20,
+      21,
+      28,
+      32
+    ],
+    "baseline_inherited": 26,
+    "comparison_occurrences": 32,
+    "distinct_minima": 24,
+    "quadruples": [
+      {
+        "actual_centers": [
+          8,
+          11,
+          20,
+          21
+        ],
+        "indices": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "quadruple_mask": 102,
+        "slice_masks": [
+          0,
+          2,
+          4,
+          6,
+          32,
+          34,
+          36,
+          38,
+          64,
+          66,
+          68,
+          70,
+          96,
+          98,
+          100,
+          102
+        ]
+      },
+      {
+        "actual_centers": [
+          8,
+          13,
+          20,
+          21
+        ],
+        "indices": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "quadruple_mask": 106,
+        "slice_masks": [
+          0,
+          2,
+          8,
+          10,
+          32,
+          34,
+          40,
+          42,
+          64,
+          66,
+          72,
+          74,
+          96,
+          98,
+          104,
+          106
+        ]
+      }
+    ],
+    "remaining_after_success": 0,
+    "tid": 10,
+    "total_representative_minimal_coalitions": 17
+  },
+  "evidence_base": "bf709ceeb7ba71ea51a82071b71405171858cae1",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Final two representative type10 quadruple mechanisms;not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-sibling-quadruples/PROOF.md": "1f1347ecb14a521512f455f9e480c1df565ff2b5caf289da8ab33d1fd87bf8e9",
+    "audits/phase28-rs0003-sibling-quadruples/certificates.jsonl": "e85aa31633a338ed57febcf906b746032ae041a172ba6b032f668a8a3e05d1a3",
+    "audits/phase28-rs0003-sibling-quadruples/independent.jsonl": "08b141f27da0a38f49eb0caa742c0df541ebd5b954cdf0147bb71f1c2cc8f23c",
+    "scripts/construct_rs0003_sibling_quadruples.py": "66253888b8cfaf66b73aae5e6be4ff52674f35e51e87170957b9cc8ffe33c1de",
+    "scripts/verify_rs0003_sibling_quadruples.py": "ed448722561e6df6b11adb024dd4f264df643ed1a5dfdba13722152472262fca"
+  },
+  "source_input_path": "audits/phase28-rs0003-sibling-quadruples/next-final-quadruples-inputs.json",
+  "source_input_sha256_lf": "959649a05c729df5fdd167510c230e6337d956540bcb128d4d79442a00fc07c4",
+  "status": "Prospective final two representative type10 quadruple mechanisms;90/101 supplied",
+  "task": "Test QD1 on the final two representative type10 quadruples102/106 with free blocks8,11,20 and8,13,20 plus21. Rebuild literal demands,three free-pair baseline witnesses and joint forced core ports6,9,18 or6,12,18,including unsupported alternatives and paid21/path lower bounds. Test compatible paid7/no path swap and any separately claimed paid10 alternate without transporting an old witness by assumption. Independently recertify24 distinct minima/32 occurrences,all Q/rZ attainers,physical exchanges and failed covers. At most two additional representative mechanisms;even a complete finite mechanism atlas does not close either assignment or universal recovery."
+}

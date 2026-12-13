@@ -1,0 +1,42 @@
+{
+  "acceptance": [
+    "Build a literal full graph satisfying linear/subcubic/selected-center hypotheses and the exact actual gap probability; check F7 at ALL degree-three vertices, including those outside T, plus hereditary counts, all spoke routes and residual components.",
+    "Keep selected degree-three T distinct from the stronger claim that T contains every degree-three vertex. Verify any maximality requirement from the actual assignment.",
+    "Verify all256 retained-center subsets or an equivalent complete exact union distribution; leaf-hit and actual full-minus-short gap events must be compared, not assumed equal.",
+    "Compute exact full/residual covers and the original-t hybrid ledger with all initial/nonpositive/long costs.",
+    "Supply actual integer coordinates and separate geometry verification before asserting arithmetic attainment; graph-only attainment is a distinct result.",
+    "Provide independently implemented checks and exact proofs or explicit failures. A search cutoff supplies no impossibility theorem."
+  ],
+  "audit_input_commit": "f4182fb21e9a7e04cc46500d14d46cab37a6beca",
+  "candidate": {
+    "arithmetic_trial": "One candidate is to make fresh spoke endpoints AP middles between a center and its selected private vertex, with parity and separation checked exactly. Treat forced equalities or four-point failures as counterexamples to that construction, not graph impossibility.",
+    "private_capacity": "Each leaf has two private vertices, each used by two of its four sponsors. On three leaves, try the three different perfect matchings01|23,02|13,03|12 on the four sponsors; verify literal edge/routes and distinguish chosen from unchosen endpoints.",
+    "sponsors": "Eight centers in two disjoint groups of four. Every center in the first group requests one private vertex of each of three leaf blocks; every center in the other group requests the remaining two or three leaves. Add a third non-tree spoke for a two-leaf sponsor if needed, and track it explicitly.",
+    "templates": [
+      "rank-three path/chain on21 vertices with5 leaf blocks",
+      "rank-three star on21 vertices with6 leaf blocks"
+    ],
+    "unchosen_endpoints": "Propose a fresh residual vertex for the other endpoint of each tree spoke. Any extra non-tree spoke/vertices/residual components must be specified. Preliminary graph counts must be calculated from the actual template; do not assume n53,m34 when a two-leaf cluster needs additional spokes."
+  },
+  "controls": [
+    "Prior246-point m0 preload gap1 and true9746 versus wrong10346 ledger remain valid.",
+    "New complete3217-profile four-leaf census and7 maximal bipartitions are abstract probability evidence only.",
+    "Membership4,load5,p>1/2 and correlated-retention failures remain outside the theorem.",
+    "Keep the original28-point t1,k0 arithmetic regression and all earlier artifacts."
+  ],
+  "evidence_base": "b24b5311a6bcc1bbf12fec8339e8f18caf47826e",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Actual attainment is not host-wide good-pool existence, a weighted counterexample or a universal density theorem.",
+  "sha256_lf": {
+    "audits/phase28-rs0003-hybrid/PROOF.md": "39f6a4166d247ca00cacf269df2db265b7776335c4bd3011e9ddb60607d5db4a",
+    "audits/phase28-rs0003-hybrid/certificates.jsonl": "3247a963aa6024362fabb90082fa670ea7786953f093d299c81d2b986e5bcdc8",
+    "audits/phase28-rs0003-leaf-reserve/PROOF.md": "bebe86bb82cb266f539f150cb28fbc7992774850e02f5e6173d021395a49454e",
+    "audits/phase28-rs0003-leaf-reserve/certificates.jsonl": "4de6e15c90ebb4cd0c9c83d4681352663cc5d83ac8409c68f883822be892bec8",
+    "audits/phase28-rs0003-leaf-reserve/independent.jsonl": "5d310651146306e9468c554f3261bd108406aadb035024b145f77128d75d690c",
+    "scripts/verify_rs0003_spoke_forcing.py": "e3cca112e19e8c570b9137063112b2d2284e41d69adb505b6da33116c0e4b9ae"
+  },
+  "source_input_path": "audits/phase28-rs0003-leaf-reserve/next-attainment-inputs.json",
+  "source_input_sha256_lf": "554f955519e13df1764610ae7973a7fa4ef794881c513468111cb1167105c3d8",
+  "status": "Prospective actual-host attainment audit; no graph or arithmetic realization or actual-gap sharpness supplied here",
+  "target": "Determine whether an actual rank-three gap attains the sharp abstract225/256 leaf-hit probability, first in a full admissible graph and separately as an integer(4,5) host."
+}

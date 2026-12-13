@@ -1,0 +1,26 @@
+{
+  "acceptance": [
+    "Rebuild all45 literal residual+27 pair families and two independent bag inventories. Verify root constraint ownership,connected exterior components,unique core attachments,branch point partitions and every potential incidence. Do not transfer saved-T root labels or one-incidence hypotheses.",
+    "Classify each boundary potential degree d. A primal biconnected triangle can come from just one triple,so primal graph degree>=2 alone does not imply two internal constraints or exterior d<=1. Preserve any d>1 case and keep generalized slope[-d,0]/negative weights without zero/one deletion.",
+    "Where the exact one-incidence hypotheses hold,reconstruct all512 exterior m0/m1/K/epsilon/core activations and exact costs using separate implementations;recover all23040 inherited minima/covers. State complete domain and actual root-type catalog,baseline25..28/k3..6 frequencies20/16/7/2,72 saved-T zero subsets and all source failures.",
+    "Retain the auxiliary two-incidence and singleton/additional-ban failures. Distinguish abstract profile vectors from actual activation images;no arbitrary-host template exhaustion,global mixed recovery or prescribed extension follows.",
+    "Inspect and pin source before isolated execution,assertions enabled,fresh dated geometry gate before arithmetic claims;save commands/versions/SHAs/raw+LF logs/exits,covers/lower bounds,failed approaches. Preserve full tau31,true maximumT9,W2821/fullledger5642,oldR0/R+,294/42 geometry/9570-600 choices,every cost/known-optimum and terminology. No new workers/model/spending,access retry,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "060e2a3164bbad56dcf2799d1af2e518221301d9",
+  "domain": "Every45 actual maximum9-center set on the existing H+101/index1/injection013/chart242,all512 global activations per T;classify root/exterior constraints before claiming weighted reduction",
+  "evidence_base": "d2788ee51fa12564d6dcab897d7cbdf9ec71b177",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "root_selection": "Independently rebuild biconnected constraint-primal bags;choose the first lexicographic sorted vertex tuple among bags of maximum cardinality. Preserve isolated points and repeated exterior attachments explicitly.",
+  "scope": "Existing coordinator bounded audit;all45-T coverage remains prospective;both assignments/global/scientific-review gates open",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-weighted-core/PROOF.md": "0efa7bec5fd581214077b9b5276a891818d56c43a44594e7b13553b523897940",
+    "audits/phase28-rs0003-weighted-core/certificates.jsonl": "3c54e3af37323e20274ec3759d8833ef6b3333fe2ab36999583272bf297ffe52",
+    "audits/phase28-rs0003-weighted-core/independent.jsonl": "4e5f1b2b449d911367a20f43ee13fcd6927c83144436fc0638b5b86eda2cd936",
+    "scripts/construct_rs0003_weighted_core.py": "0e70da4ef966526f8c597db488c48c38b763f46bb3e33569bdb61957fc5c3c26",
+    "scripts/verify_rs0003_weighted_core.py": "90b7c95d742eb2f7faa360db290c92f9f427e6f04f47615f97af6bfdea7b6b52"
+  },
+  "source_input_path": "audits/phase28-rs0003-weighted-core/next-all-T-core-inputs.json",
+  "source_input_sha256_lf": "cdd52c335d4d4775a07cde9206058a56fbde487a0f0f5b11ebf0cb41c4769dd3",
+  "status": "Prospective all45 maximum-center core/exterior geometry and conditional normalization coverage;no universal exhaustion"
+}

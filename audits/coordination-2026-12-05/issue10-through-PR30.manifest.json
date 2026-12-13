@@ -1,0 +1,9 @@
+{
+  "body_characters": 49452,
+  "body_utf8_sha256": "0486d7d52f567fbd54150b422b9a44fd0e2b83ec04e57368a65bfddaf34f6266",
+  "markdown_sha256_lf": "6c00c1912f8718cc00bcd884ada9fc22542a464ca336d6887200d9f2656a0c02",
+  "scope": "Public issue body through PR30 preserved before compacting current status; comments unchanged.",
+  "snapshot_json_sha256_lf": "cc077a209b54daeac73793d6e745f4f091e2ec3b01d929ce8af9344e53a52352",
+  "source_updated_at": "2026-12-05T10:47:30Z",
+  "source_url": "https://github.com/RocketSloth/erdos-757-research/issues/10"
+}

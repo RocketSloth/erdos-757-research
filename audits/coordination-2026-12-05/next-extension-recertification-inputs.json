@@ -1,0 +1,30 @@
+{
+  "acceptance": [
+    "Exactly580 new keys,disjoint from100 union keys,total680;no unavailable external coordinates silently enabled.",
+    "Independent exact minima with assertions/resource bounds/dated logs/argv/version/SHAs/raw+LF hashes;do not import producer mathematics. Fresh arithmetic claims require fresh geometry;otherwise label geometry inherited.",
+    "All356 extension occurrences/complete Q and rZ attainers,4701 witness occurrences,14 gap0 and342 gap1 records and339 forced-selection transport failures reproduced;separate feasibility from optimality.",
+    "Preserve corrected PR79 proof/preimage/original thread and all earlier failure controls.",
+    "Both assignments,global recovery,prescribed extension,universal bound/sharp5/9/scientific-human-formal gates open;no access retry,new worker/model/spending,own approval/merge or later phase."
+  ],
+  "audit_input_commit": "2dcc2eef6b6ef4e09b3ee18bdffd34d1f56fab50",
+  "evidence_base": "f4733b77c9b8ea42e146a4a7798a218154a85b6c",
+  "inventory_path": "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json",
+  "nested_source_pin_count": 34,
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Finite coupled-factor minima,not arbitrary-host recovery",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-final-quadruples/mechanism-inventory.json": "27efebf6375389fa06e5df9d0ecbeaaf004bef4173ee11d97d45d02fca9c73d8",
+    "audits/phase28-rs0003-mechanism-atlas/PROOF.md": "af05427b391a762bf76d4b9f4432c483f832be516537a927c38f9e50a1256f79",
+    "audits/phase28-rs0003-mechanism-atlas/certificates.jsonl": "46db11ff791178c02f429fe888c89ac3c0e27ef53dee483ca9acf03488cdaa07",
+    "audits/phase28-rs0003-mechanism-atlas/independent.jsonl": "1d07f6b556995b39721f36fed6cde08ae2dce8b0858c0d8517bb8813650a1035",
+    "audits/phase28-rs0003-mechanism-atlas/remaining-extension-minima.json": "0c8e2a9fd987edf1a60f4fafbef925698342a3d52f422e11dff8e58ad24d0cc0",
+    "audits/phase28-rs0003-paid-factors/certificates.jsonl": "f3544833b0850e34e55cbf878aa2536603d025f811540754ca44be79dddd9085",
+    "scripts/construct_rs0003_mechanism_atlas.py": "60636c3a27087c5bd63806291917fde4e066b903f710fdcd3e9c334aa6d6618c",
+    "scripts/verify_rs0003_mechanism_atlas.py": "d6e36d259c14731fc156edd3eda7eb67abd1e589debc9de46ee92860b188c1ed"
+  },
+  "source_input_path": "audits/phase28-rs0003-mechanism-atlas/next-extension-recertification-inputs.json",
+  "source_input_sha256_lf": "345e4d5908d26555d41187078ba60c0d753821214e0f1e05b3f9c47447c87282",
+  "status": "Prospective exact recertification of580 remaining coupled-factor selection minima",
+  "task": "Independently recertify the580 remaining distinct selection minima in remaining-extension-minima.json;the100 source-union minima were freshly recertified here. Validate9 top-level then34 nested pins before parsing or execution. Use inspected separately implemented exact methods,save explicit source covers and lower/exact certificates or state recurrence completeness/resource limits. Recompute all356 bounded extension envelopes and4701 saved attainer witnesses from the fully recertified680-state factor domain. Preserve type0 rank catch-up and distinguish availability,selection,changed optimum and forced physical transport failures. Then identify one sharply stated conditional structural extension lemma or exact obstruction beyond the finite atlas;finite certification alone doesnot solve global recovery."
+}

@@ -1,0 +1,51 @@
+{
+  "acceptance": [
+    "Verify six current pins before reading/executing;actual coordinate geometry and literal model are mandatory. Distinguish availability mask S from selected attainer A and from cover vertices.",
+    "For every relevant attainer,retain actual center labels,activated attachment pair constraints,source tau/cost/credit,and exact residual/full-cover feasibility. Source minimum lower bounds are inherited unless separately re-proved with an independently checked exact certificate. Explain any different residual covers rather than merely comparing mask tables.",
+    "State a precise conditional component/exchange lemma if supported;include every hypothesis and a countercontrol for any dropped condition. A function factor is not by itself a vertex-disjoint host component. If no small valid exchange mechanism exists,preserve exact obstruction and narrow next task.",
+    "Retain all1764 local entries/65 factors/8192 Q-rZ entries/4322 strict-gap attainer checks/17 minimal coalitions/36864 transitions/45 transports/103680 edges/56 labeled minima/96 disappearance edges. Raw q failures,full31-versus-zero-only32 for four other types,all inherited minima/classes/ranks/geometry/ledger remain unchanged. Fresh geometry,assertions,independent check,exact argv/versions/SHAs/dated exits/raw+LF logs required.",
+    "Existing coordinator proof/audit only unless actual assigned model/session/capacity is verified through authorized access. No authenticator retry/bypass,new worker/model/spending,own approval/merge,later phase or universal/human/formal promotion."
+  ],
+  "audit_input_commit": "e596c15284e60705c0f4736b11364e976e6cc03c",
+  "domain": {
+    "added_index": 0,
+    "after_Q": 2,
+    "after_mask": 15,
+    "after_rZ": 2,
+    "before_Q": 2,
+    "before_mask": 14,
+    "before_rZ": 1,
+    "representative_gap_coalitions": 17,
+    "required_off": [
+      0,
+      4,
+      5
+    ],
+    "required_on": [
+      1,
+      2,
+      3
+    ],
+    "tid": 0,
+    "unrestricted": [
+      6,
+      7,
+      8
+    ]
+  },
+  "evidence_base": "55671c073786d397b6a57bc2119dd7afeef38087",
+  "research_source": "1d760097bc64a31928a030d7f1025eeaa0657998",
+  "scope": "Bounded actual type0 cover/attachment mechanism;not arbitrary-host recovery,universal bound or completion of either assignment",
+  "sha256_lf": {
+    "audits/phase28-rs0003-all-maximum-cubes/certificates.jsonl": "71c0478ccd37eaee40bc537465ef6d59baf4df5ef6917f58493609efcb69f4be",
+    "audits/phase28-rs0003-paid-factors/PROOF.md": "8731b220839c1267068e68f7ceaa7fee8651bdd4bf82119eb3b5576e15f27806",
+    "audits/phase28-rs0003-paid-factors/certificates.jsonl": "f3544833b0850e34e55cbf878aa2536603d025f811540754ca44be79dddd9085",
+    "audits/phase28-rs0003-paid-factors/independent.jsonl": "c2481ec8886b0836624548c3cf9e98a58ab4c584e3941ebd4b4c7a80f6ca9f79",
+    "scripts/construct_rs0003_paid_factors.py": "4927b037bb94361f30482b6978ae381e47cba3c48bb5de33ab12db96933cfa7c",
+    "scripts/verify_rs0003_paid_factors.py": "06b5cd4fc4c68a431cf23d16fbd8660f06969ce08ab504d95d7f485181f0061f"
+  },
+  "source_input_path": "audits/phase28-rs0003-paid-factors/next-cover-mechanism-inputs.json",
+  "source_input_sha256_lf": "455e72f95bc38233300d4bd1d51435a858a16408b4f7ff890ffe09dbfaad6509",
+  "status": "Prospective actual-cover explanation of type0 gap disappearance;factor audit supplied",
+  "task": "Explain the actual residual-cover mechanism behind type0 mask14 to15. Rebuild its literal T/residual/attachment pairs,enumerate every Q/rZ attainer at both availability masks and compare saved residual/full covers with exact pair constraints. Prove why adding index0 raises zero-only rank1 to2 while optional credit stays2. Identify any residual connected-component or attachment-constraint decomposition that explains this mechanism;do not identify a center-cost factor with an arithmetic component without a checked vertex/edge map. Produce a bounded cover-exchange or infeasibility certificate explaining the first minimal coalition and catch-up. Preserve failed structural shortcuts. Then specify which of the remaining16 minimal representative coalitions this mechanism can or cannot explain;do not silently generalize from type0."
+}

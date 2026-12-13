@@ -1,0 +1,14 @@
+{
+  "commit": "9c430fb8e453303418c9a45d2294789ccd663c15",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-I",
+    "-B",
+    "work\\rs0003-audit\\verify_rs0003_joint_witness.py"
+  ],
+  "exit": 0,
+  "seconds": 2.6233577728271484,
+  "source_lf_sha256": "22911bd0024898e9ffb8ca0a2b711d93752c4fbb76bbb87c8115fd772bba18e8",
+  "stdout_lf_sha256": "c8e92ee919096c3d2383e691e4ace157d768c4db8ab11f55a5e02bbf2d3c8c98"
+}
