@@ -1,0 +1,29 @@
+name: RS0003 separated arithmetic payment obstruction
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  arithmetic-gluing:
+    name: exact-arithmetic-geometry-maximum-heredity-and-budget-binding
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin arithmetic proof and inspected executable sources
+        run: |
+          echo "ec3499ffd856cb2c4f80132873315deefe802fbc92a30ba6041c6d0c9926c2db  scripts/construct_rs0003_arithmetic_gluing.py" | sha256sum -c -
+          echo "ac91ff3b747c91e79487d67505c59fb4272c72043290e9ec6bf2b06eb2b772f8  scripts/verify_rs0003_arithmetic_gluing.py" | sha256sum -c -
+          echo "6d8ac7c3bd08c18a09da1508fce44ecb7ad6074da763d2b975b841b07f3b2f15  scripts/rs0003_arithmetic_gluing_io.py" | sha256sum -c -
+          echo "ffabc216a2b6774e2dfdc5c7184c896756ead7a20d656544853ee5508faeea1b  audits/phase28-rs0003-arithmetic-gluing/PROOF.md" | sha256sum -c -
+          echo "21e9a714ec3fa423d82e7072bb54099e9b1f12efcacd709a8510a2a173eb35de  scripts/verify_rs0003_budget_convolution.py" | sha256sum -c -
+          echo "eb05b955aa0f45919176ba2b7b5857586934f840a40cb8e28f6f58d5d92fd3c0  scripts/rs0003_budget_convolution_io.py" | sha256sum -c -
+      - name: Construct fresh separated geometry and hereditary certificates
+        run: python3 -I -B scripts/construct_rs0003_arithmetic_gluing.py
+      - name: Independently check full triples base quadruples maximum and heredity
+        run: python3 -I -B scripts/verify_rs0003_arithmetic_gluing.py
+      - name: Freshly recertify actual identified graph cover budgets and complete attainers
+        run: python3 -I -B scripts/verify_rs0003_budget_convolution.py
