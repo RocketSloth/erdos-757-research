@@ -1,0 +1,151 @@
+{
+  "families": [
+    {
+      "augmentation_failures": [],
+      "augmentation_pairs": 53,
+      "domain_mask": 319,
+      "minimal_positive_masks": [
+        2,
+        12,
+        21,
+        25,
+        37,
+        41,
+        48,
+        256
+      ],
+      "states": 128,
+      "tid": 0,
+      "zero_choices": 14,
+      "zero_masks": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        16,
+        17,
+        20,
+        24,
+        32,
+        33,
+        36,
+        40
+      ],
+      "zero_rank": 2
+    },
+    {
+      "augmentation_failures": [],
+      "augmentation_pairs": 90,
+      "domain_mask": 383,
+      "minimal_positive_masks": [
+        3,
+        12,
+        21,
+        22,
+        25,
+        26,
+        37,
+        38,
+        41,
+        42,
+        48,
+        64,
+        256
+      ],
+      "states": 256,
+      "tid": 10,
+      "zero_choices": 19,
+      "zero_masks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        16,
+        17,
+        18,
+        20,
+        24,
+        32,
+        33,
+        34,
+        36,
+        40
+      ],
+      "zero_rank": 2
+    },
+    {
+      "augmentation_failures": [],
+      "augmentation_pairs": 0,
+      "domain_mask": 14,
+      "minimal_positive_masks": [
+        2,
+        4,
+        8
+      ],
+      "states": 8,
+      "tid": 14,
+      "zero_choices": 1,
+      "zero_masks": [
+        0
+      ],
+      "zero_rank": 0
+    },
+    {
+      "augmentation_failures": [],
+      "augmentation_pairs": 4,
+      "domain_mask": 447,
+      "minimal_positive_masks": [
+        1,
+        6,
+        10,
+        12,
+        18,
+        20,
+        24,
+        32,
+        128,
+        256
+      ],
+      "states": 256,
+      "tid": 35,
+      "zero_choices": 5,
+      "zero_masks": [
+        0,
+        2,
+        4,
+        8,
+        16
+      ],
+      "zero_rank": 1
+    },
+    {
+      "augmentation_failures": [],
+      "augmentation_pairs": 0,
+      "domain_mask": 391,
+      "minimal_positive_masks": [
+        1,
+        2,
+        4,
+        128,
+        256
+      ],
+      "states": 32,
+      "tid": 39,
+      "zero_choices": 1,
+      "zero_masks": [
+        0
+      ],
+      "zero_rank": 0
+    }
+  ],
+  "states": 680,
+  "status": "Prospective component-support composition proof/audit;family and augmentation metadata inherited from PR89 minima,not fresh support certificates",
+  "task_scope": "Exact named-center zero support,not point-cover exchange or arbitrary-host recovery"
+}
