@@ -1,0 +1,25 @@
+name: RS0003 exact signed center interactions and independent inversion
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobius:
+    name: exact-coefficient-tables-and-direct-signed-subset-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Pin inspected proof and independent algorithms
+        run: |
+          echo "7ab19d2e3ecba0108576c95eb538b7920e684923149a27b131625bded7b65a0f  scripts/construct_rs0003_mobius.py" | sha256sum -c -
+          echo "c4af3c14e8396ce7fc7211bded94795848ed9499d2ec758c158fa3fb3b6d943d  scripts/verify_rs0003_mobius.py" | sha256sum -c -
+          echo "f0b94ddab7e4e1a874d39cd496051e56090882cddd8f4d119cf471a9ab1a6bc3  scripts/rs0003_mobius_io.py" | sha256sum -c -
+          echo "af995e842db193c0ef2d70f5314d520f521fd4f5057f0d8e144a5a32f7f004a3  audits/phase28-rs0003-mobius/PROOF.md" | sha256sum -c -
+      - name: Construct complete score and center coefficient tables and exact inverses
+        run: python3 -I -B scripts/construct_rs0003_mobius.py
+      - name: Independently audit whole covers via direct signed subsets and unsigned inversions
+        run: python3 -I -B scripts/verify_rs0003_mobius.py
